@@ -1,0 +1,331 @@
+{
+ "n": 19,
+ "level": 1,
+ "title": "Ready to Start",
+ "zh": "準備開線",
+ "grammar": "be 動詞：am / is / are、was / were",
+ "scene": "產線與實驗室",
+ "tags": [
+  "be 動詞"
+ ],
+ "ep": {
+  "dur": 93.6,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.03,
+    "who": "",
+    "en": "這一集，注意說狀態的時候，形容詞前面一定要有代表「是」的那個小動詞。"
+   },
+   {
+    "s": 7.03,
+    "e": 8.84,
+    "who": "Tom",
+    "en": "Morning. Got the checklist?",
+    "z": "早。檢查表帶了嗎？"
+   },
+   {
+    "s": 9.16,
+    "e": 10.89,
+    "who": "Wei",
+    "en": "Right here. I'm ready, Tom.",
+    "z": "在這裡。我準備好了，Tom。",
+    "m": [
+     "I'm ready"
+    ]
+   },
+   {
+    "s": 11.21,
+    "e": 13.34,
+    "who": "Tom",
+    "en": "We'll see. First one. The floor.",
+    "z": "等著瞧。第一項，地板。"
+   },
+   {
+    "s": 13.66,
+    "e": 15.03,
+    "who": "Wei",
+    "en": "The floor is clean.",
+    "z": "地板是乾淨的。",
+    "m": [
+     "The floor is clean"
+    ]
+   },
+   {
+    "s": 15.35,
+    "e": 16.48,
+    "who": "Tom",
+    "en": "Is it dry?",
+    "z": "是乾的嗎？"
+   },
+   {
+    "s": 16.8,
+    "e": 21.18,
+    "who": "Wei",
+    "en": "Yes. Somebody washed it. It was wet an hour ago, but it's dry now.",
+    "z": "是。有人洗過地，一個小時前是濕的，現在乾了。",
+    "m": [
+     "It was wet",
+     "it's dry"
+    ]
+   },
+   {
+    "s": 21.5,
+    "e": 24.29,
+    "who": "Tom",
+    "en": "Good. I don't want to fall down again. The rollers?",
+    "z": "好，我可不想再滑倒一次。滾輪呢？"
+   },
+   {
+    "s": 24.61,
+    "e": 27.7,
+    "who": "Wei",
+    "en": "The rollers are clean too. I checked them twice.",
+    "z": "滾輪也是乾淨的，我檢查了兩次。",
+    "m": [
+     "The rollers are clean"
+    ]
+   },
+   {
+    "s": 28.02,
+    "e": 32.02,
+    "who": "Tom",
+    "en": "Check them three times. Dust is very small, and it's very patient.",
+    "z": "檢查三次。灰塵很小，又很有耐心。"
+   },
+   {
+    "s": 32.34,
+    "e": 35.38,
+    "who": "Wei",
+    "en": "Okay. They're still clean. And the oven is hot.",
+    "z": "好。還是乾淨的。烘箱也熱了。",
+    "m": [
+     "the oven is hot"
+    ]
+   },
+   {
+    "s": 35.7,
+    "e": 36.76,
+    "who": "Tom",
+    "en": "How hot?",
+    "z": "多熱？"
+   },
+   {
+    "s": 37.08,
+    "e": 40.67,
+    "who": "Wei",
+    "en": "Eighty degrees. Yesterday it was too cold, remember?",
+    "z": "八十度。昨天太冷了，記得嗎？",
+    "m": [
+     "Yesterday it was too cold"
+    ]
+   },
+   {
+    "s": 40.99,
+    "e": 44.84,
+    "who": "Tom",
+    "en": "I remember. We were here until nine. My dinner was cold too.",
+    "z": "記得。我們在這裡待到九點，我的晚餐也冷了。",
+    "m": [
+     "We were here"
+    ]
+   },
+   {
+    "s": 45.16,
+    "e": 48.83,
+    "who": "Wei",
+    "en": "Sorry about that. Tonight will be better. Next, the doors.",
+    "z": "真不好意思，今晚會好一點的。下一項，門。"
+   },
+   {
+    "s": 49.15,
+    "e": 50.51,
+    "who": "Tom",
+    "en": "Are they closed?",
+    "z": "都關了嗎？"
+   },
+   {
+    "s": 50.83,
+    "e": 52.93,
+    "who": "Wei",
+    "en": "They're closed. All four of them.",
+    "z": "都關了，四扇都是。",
+    "m": [
+     "They're closed"
+    ]
+   },
+   {
+    "s": 53.25,
+    "e": 55.6,
+    "who": "Tom",
+    "en": "Okay, son. Push the green button.",
+    "z": "好，年輕人，按綠色按鈕。"
+   },
+   {
+    "s": 55.92,
+    "e": 58.92,
+    "who": "Wei",
+    "en": "Okay, here we go. Huh. Why is the light red?",
+    "z": "開始囉。咦，燈怎麼是紅的？",
+    "m": [
+     "Why is the light red"
+    ]
+   },
+   {
+    "s": 59.24,
+    "e": 60.42,
+    "who": "Tom",
+    "en": "You tell me.",
+    "z": "你說呢。"
+   },
+   {
+    "s": 60.74,
+    "e": 65.28,
+    "who": "Wei",
+    "en": "The power is on. Everything is ready. Is the machine angry with me?",
+    "z": "電源開著，全部都準備好了。是機器在生我的氣嗎？",
+    "m": [
+     "Is the machine angry"
+    ]
+   },
+   {
+    "s": 65.6,
+    "e": 68.42,
+    "who": "Tom",
+    "en": "Machines aren't angry. People are careless.",
+    "z": "機器不會生氣，是人粗心。"
+   },
+   {
+    "s": 68.74,
+    "e": 71.14,
+    "who": "Wei",
+    "en": "But I was careful! I checked everything!",
+    "z": "可是我很小心啊！我全部都檢查過了！",
+    "m": [
+     "I was careful"
+    ]
+   },
+   {
+    "s": 71.46,
+    "e": 73.45,
+    "who": "Tom",
+    "en": "Everything? Look at door four.",
+    "z": "全部？你看看四號門。"
+   },
+   {
+    "s": 73.77,
+    "e": 77.38,
+    "who": "Wei",
+    "en": "It was closed a minute ago. Oh. What's that little blue thing?",
+    "z": "一分鐘前還是關的。喔，那個藍藍的是什麼？"
+   },
+   {
+    "s": 77.7,
+    "e": 79.73,
+    "who": "Tom",
+    "en": "That's a glove. It's in the door.",
+    "z": "是手套，夾在門上。"
+   },
+   {
+    "s": 80.05,
+    "e": 81.7,
+    "who": "Wei",
+    "en": "Who leaves a glove in a door?",
+    "z": "誰會把手套夾在門上啊？"
+   },
+   {
+    "s": 82.02,
+    "e": 83.81,
+    "who": "Tom",
+    "en": "Look at your hands, Wei.",
+    "z": "Wei，看看你的手。"
+   },
+   {
+    "s": 84.13,
+    "e": 86.13,
+    "who": "Wei",
+    "en": "One glove. Oh no. It's mine.",
+    "z": "只有一隻手套。糟糕，是我的。"
+   },
+   {
+    "s": 86.45,
+    "e": 89.22,
+    "who": "Tom",
+    "en": "Now the light is green. Add it to the list.",
+    "z": "現在燈綠了。把這項加進檢查表。"
+   },
+   {
+    "s": 89.54,
+    "e": 92.32,
+    "who": "Wei",
+    "en": "Number twelve. Wei's hands. Two gloves.",
+    "z": "第十二項：Wei 的手，兩隻手套。"
+   }
+  ],
+  "f": "audio/ep019-5cd16190.mp3",
+  "b": 749805
+ },
+ "rv": {
+  "dur": 34.6,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.96,
+    "who": "中文",
+    "en": "地板是乾淨的。",
+    "q": 1
+   },
+   {
+    "s": 5.96,
+    "e": 7.36,
+    "who": "Wei",
+    "en": "The floor is clean.",
+    "why": "clean 是形容詞，前面要有 is。"
+   },
+   {
+    "s": 8.96,
+    "e": 10.49,
+    "who": "中文",
+    "en": "滾輪也是乾淨的。",
+    "q": 1
+   },
+   {
+    "s": 14.49,
+    "e": 16.11,
+    "who": "Wei",
+    "en": "The rollers are clean too.",
+    "why": "rollers 是複數，要用 are，不是 is。"
+   },
+   {
+    "s": 17.71,
+    "e": 18.94,
+    "who": "中文",
+    "en": "昨天太冷了。",
+    "q": 1
+   },
+   {
+    "s": 22.94,
+    "e": 24.74,
+    "who": "Wei",
+    "en": "Yesterday it was too cold.",
+    "why": "講昨天的狀態要用 was；cold 前面不能沒有 be 動詞。"
+   },
+   {
+    "s": 26.34,
+    "e": 27.66,
+    "who": "中文",
+    "en": "燈怎麼是紅的？",
+    "q": 1
+   },
+   {
+    "s": 31.66,
+    "e": 33.03,
+    "who": "Wei",
+    "en": "Why is the light red?",
+    "why": "問句要把 is 移到 the light 前面。"
+   }
+  ],
+  "f": "audio/rv019-395d902d.mp3",
+  "b": 277677
+ }
+}

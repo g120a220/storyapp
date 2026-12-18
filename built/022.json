@@ -1,0 +1,338 @@
+{
+ "n": 22,
+ "level": 1,
+ "title": "The Secret Noodle Shop",
+ "zh": "祕密麵店",
+ "grammar": "there is / there are 對比 I have",
+ "scene": "同事閒聊",
+ "tags": [
+  "there is 與 have"
+ ],
+ "ep": {
+  "dur": 103.1,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 4.9,
+    "who": "",
+    "en": "這一集，注意講某個地方有什麼，和講我有什麼，說法不一樣。"
+   },
+   {
+    "s": 5.9,
+    "e": 10.67,
+    "who": "Mia",
+    "en": "You saw the new office! Tell me everything. Is there food?",
+    "z": "你去看新辦公室了！快全部告訴我。附近有吃的嗎？"
+   },
+   {
+    "s": 10.99,
+    "e": 14.41,
+    "who": "Wei",
+    "en": "Hi, Mia. Yes. There's a bakery across the street.",
+    "z": "嗨，Mia。有，對面有一家麵包店。",
+    "m": [
+     "There's a bakery"
+    ]
+   },
+   {
+    "s": 14.73,
+    "e": 17.56,
+    "who": "Mia",
+    "en": "I love it already. What else?",
+    "z": "我已經愛上了。還有呢？"
+   },
+   {
+    "s": 17.88,
+    "e": 20.89,
+    "who": "Wei",
+    "en": "There are two coffee shops, and there's a small park.",
+    "z": "有兩家咖啡店，還有一個小公園。",
+    "m": [
+     "There are two coffee shops",
+     "there's a small park"
+    ]
+   },
+   {
+    "s": 21.21,
+    "e": 22.41,
+    "who": "Mia",
+    "en": "Is there a gym?",
+    "z": "有健身房嗎？",
+    "m": [
+     "Is there a gym"
+    ]
+   },
+   {
+    "s": 22.73,
+    "e": 25.83,
+    "who": "Wei",
+    "en": "There is, but there aren't any windows. It looks sad.",
+    "z": "有，但沒有窗戶，看起來很悲慘。",
+    "m": [
+     "there aren't any windows"
+    ]
+   },
+   {
+    "s": 26.15,
+    "e": 30.93,
+    "who": "Mia",
+    "en": "Fine. I don't have time for a gym. Now, parking.",
+    "z": "沒差，我沒時間去健身房。那停車呢？"
+   },
+   {
+    "s": 31.25,
+    "e": 33.27,
+    "who": "Wei",
+    "en": "Ah. There's a problem with parking.",
+    "z": "啊，停車有點問題。",
+    "m": [
+     "There's a problem"
+    ]
+   },
+   {
+    "s": 33.59,
+    "e": 35.39,
+    "who": "Mia",
+    "en": "How big is the problem?",
+    "z": "多大的問題？"
+   },
+   {
+    "s": 35.71,
+    "e": 37.88,
+    "who": "Wei",
+    "en": "There are forty spaces for scooters.",
+    "z": "有四十個機車位。",
+    "m": [
+     "There are forty spaces"
+    ]
+   },
+   {
+    "s": 38.2,
+    "e": 39.5,
+    "who": "Mia",
+    "en": "Forty is good!",
+    "z": "四十個不錯啊！"
+   },
+   {
+    "s": 39.82,
+    "e": 42.11,
+    "who": "Wei",
+    "en": "There are two hundred people in the building.",
+    "z": "那棟樓有兩百個人。",
+    "m": [
+     "There are two hundred people"
+    ]
+   },
+   {
+    "s": 42.43,
+    "e": 44.01,
+    "who": "Mia",
+    "en": "Oh. Do you have a plan?",
+    "z": "喔。那你有計畫嗎？"
+   },
+   {
+    "s": 44.33,
+    "e": 47.81,
+    "who": "Wei",
+    "en": "I have an alarm clock. I'm going to wake up at six.",
+    "z": "我有鬧鐘，我打算六點起床。",
+    "m": [
+     "I have an alarm clock"
+    ]
+   },
+   {
+    "s": 48.13,
+    "e": 53.48,
+    "who": "Mia",
+    "en": "You? At six? Okay. And lunch? Are there any good places?",
+    "z": "你？六點？好吧。那午餐呢？有什麼好吃的店嗎？",
+    "m": [
+     "Are there any good places"
+    ]
+   },
+   {
+    "s": 53.8,
+    "e": 55.97,
+    "who": "Wei",
+    "en": "There's one place. But it's a secret.",
+    "z": "有一家，但這是祕密。",
+    "m": [
+     "There's one place"
+    ]
+   },
+   {
+    "s": 56.29,
+    "e": 58.31,
+    "who": "Mia",
+    "en": "I'm very good with secrets.",
+    "z": "我很會保守祕密的。"
+   },
+   {
+    "s": 58.63,
+    "e": 61.01,
+    "who": "Wei",
+    "en": "You told everybody about my birthday.",
+    "z": "你把我的生日告訴所有人。"
+   },
+   {
+    "s": 61.33,
+    "e": 64.51,
+    "who": "Mia",
+    "en": "That was for the cake. Come on. What is it?",
+    "z": "那是為了蛋糕。快說嘛，是什麼？"
+   },
+   {
+    "s": 64.83,
+    "e": 68.81,
+    "who": "Wei",
+    "en": "It's a noodle shop. There isn't a sign. There are only six chairs.",
+    "z": "是一家麵店，沒有招牌，只有六張椅子。"
+   },
+   {
+    "s": 69.13,
+    "e": 72.21,
+    "who": "Mia",
+    "en": "Six chairs? Do they have dumplings?",
+    "z": "六張椅子？他們有水餃嗎？"
+   },
+   {
+    "s": 72.53,
+    "e": 76.23,
+    "who": "Wei",
+    "en": "They do. The best in town. Please, Mia, don't tell anyone.",
+    "z": "有，全城最好吃的。拜託，Mia，別跟任何人說。"
+   },
+   {
+    "s": 76.55,
+    "e": 79.78,
+    "who": "Mia",
+    "en": "I won't. But I have a small question.",
+    "z": "不會啦。但我有個小問題。"
+   },
+   {
+    "s": 80.1,
+    "e": 80.73,
+    "who": "Wei",
+    "en": "What?",
+    "z": "什麼？"
+   },
+   {
+    "s": 81.05,
+    "e": 83.59,
+    "who": "Mia",
+    "en": "Is there a limit for group lunches?",
+    "z": "團體午餐有人數限制嗎？",
+    "m": [
+     "Is there a limit"
+    ]
+   },
+   {
+    "s": 83.91,
+    "e": 85.28,
+    "who": "Wei",
+    "en": "Mia. What did you do?",
+    "z": "Mia，你做了什麼？"
+   },
+   {
+    "s": 85.6,
+    "e": 90.66,
+    "who": "Mia",
+    "en": "I have a lunch group on my phone. There are fifty people in it.",
+    "z": "我手機裡有個午餐群組，裡面有五十個人。"
+   },
+   {
+    "s": 90.98,
+    "e": 93.09,
+    "who": "Wei",
+    "en": "Fifty people? For six chairs?",
+    "z": "五十個人？六張椅子？"
+   },
+   {
+    "s": 93.41,
+    "e": 98.75,
+    "who": "Mia",
+    "en": "Don't worry. I have one good friend, so I saved him a seat.",
+    "z": "別擔心，我有一個好朋友，所以幫他留了位子。"
+   },
+   {
+    "s": 99.07,
+    "e": 99.91,
+    "who": "Wei",
+    "en": "Is it me?",
+    "z": "是我嗎？"
+   },
+   {
+    "s": 100.23,
+    "e": 101.77,
+    "who": "Mia",
+    "en": "Bring your alarm clock.",
+    "z": "記得帶你的鬧鐘。"
+   }
+  ],
+  "f": "audio/ep022-8f33ae30.mp3",
+  "b": 825453
+ },
+ "rv": {
+  "dur": 35.3,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.05,
+    "who": "中文",
+    "en": "有兩家咖啡店。",
+    "q": 1
+   },
+   {
+    "s": 6.05,
+    "e": 7.69,
+    "who": "Wei",
+    "en": "There are two coffee shops.",
+    "why": "某地有東西用 there are，不用 have；兩家要加 s。"
+   },
+   {
+    "s": 9.29,
+    "e": 10.69,
+    "who": "中文",
+    "en": "停車有個問題。",
+    "q": 1
+   },
+   {
+    "s": 14.69,
+    "e": 16.43,
+    "who": "Wei",
+    "en": "There's a problem with parking.",
+    "why": "單數用 there's，problem 前面要有 a。"
+   },
+   {
+    "s": 18.03,
+    "e": 19.16,
+    "who": "中文",
+    "en": "我有一個鬧鐘。",
+    "q": 1
+   },
+   {
+    "s": 23.16,
+    "e": 24.73,
+    "who": "Wei",
+    "en": "I have an alarm clock.",
+    "why": "自己擁有的用 have；alarm 是母音開頭，用 an。"
+   },
+   {
+    "s": 26.33,
+    "e": 27.86,
+    "who": "中文",
+    "en": "有什麼好吃的店嗎？",
+    "q": 1
+   },
+   {
+    "s": 31.86,
+    "e": 33.74,
+    "who": "Mia",
+    "en": "Are there any good places?",
+    "why": "問句把 are 移到 there 前面，places 用複數。"
+   }
+  ],
+  "f": "audio/rv022-8e0bbaec.mp3",
+  "b": 283437
+ }
+}

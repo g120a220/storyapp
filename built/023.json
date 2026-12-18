@@ -1,0 +1,315 @@
+{
+ "n": 23,
+ "level": 1,
+ "title": "A Table for Six",
+ "zh": "六人一桌",
+ "grammar": "book / order / reserve / make 的分別",
+ "scene": "餐廳與購物",
+ "tags": [
+  "易混淆動詞"
+ ],
+ "ep": {
+  "dur": 85.8,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 3.9,
+    "who": "",
+    "en": "這一集，注意訂位、點餐、預約，用的動詞都不一樣。"
+   },
+   {
+    "s": 4.9,
+    "e": 7.84,
+    "who": "Staff",
+    "en": "Hello, Seven Ducks Kitchen. How can I help you?",
+    "z": "您好，七鴨小館，有什麼可以幫您？"
+   },
+   {
+    "s": 8.16,
+    "e": 10.63,
+    "who": "Wei",
+    "en": "Hi. I'd like to order a table for six.",
+    "z": "你好，我想點一張六人的桌子。"
+   },
+   {
+    "s": 10.95,
+    "e": 13.8,
+    "who": "Staff",
+    "en": "Sorry, sir. We don't sell tables. We sell duck.",
+    "z": "先生不好意思，我們不賣桌子，我們賣鴨子。"
+   },
+   {
+    "s": 14.12,
+    "e": 17.45,
+    "who": "Wei",
+    "en": "No, no. I want to book a table. For Friday night.",
+    "z": "不是不是，我要訂位，星期五晚上。",
+    "m": [
+     "I want to book a table"
+    ]
+   },
+   {
+    "s": 17.77,
+    "e": 20.47,
+    "who": "Staff",
+    "en": "Ah! Okay. Would you like to order some food too?",
+    "z": "喔！好的。那您要順便點餐嗎？",
+    "m": [
+     "Would you like to order"
+    ]
+   },
+   {
+    "s": 20.79,
+    "e": 24.19,
+    "who": "Wei",
+    "en": "Yes, sure. Six bowls of duck noodles, please.",
+    "z": "好啊，六碗鴨肉麵，麻煩了。"
+   },
+   {
+    "s": 24.51,
+    "e": 26.57,
+    "who": "Staff",
+    "en": "Six duck noodles. And your address?",
+    "z": "六碗鴨肉麵。您的地址是？"
+   },
+   {
+    "s": 26.89,
+    "e": 30.58,
+    "who": "Wei",
+    "en": "My address? Um, it's the Maple Building, third floor.",
+    "z": "我的地址？呃，楓葉大樓三樓。"
+   },
+   {
+    "s": 30.9,
+    "e": 33.05,
+    "who": "Staff",
+    "en": "Great. And is that cash or card?",
+    "z": "好的。付現還是刷卡？"
+   },
+   {
+    "s": 33.37,
+    "e": 36.26,
+    "who": "Wei",
+    "en": "Card, I guess. You ask a lot of questions.",
+    "z": "刷卡吧。你們問題還真多。"
+   },
+   {
+    "s": 36.58,
+    "e": 38.28,
+    "who": "Staff",
+    "en": "We want to make you happy, sir.",
+    "z": "我們希望讓您滿意，先生。"
+   },
+   {
+    "s": 38.6,
+    "e": 40.36,
+    "who": "Wei",
+    "en": "So, did you reserve the table?",
+    "z": "那位子幫我留了嗎？",
+    "m": [
+     "did you reserve the table"
+    ]
+   },
+   {
+    "s": 40.68,
+    "e": 41.7,
+    "who": "Staff",
+    "en": "What table?",
+    "z": "什麼位子？"
+   },
+   {
+    "s": 42.02,
+    "e": 46.18,
+    "who": "Wei",
+    "en": "The table for six! On Friday! I need to make a reservation.",
+    "z": "六個人的位子！星期五！我要訂位。",
+    "m": [
+     "I need to make a reservation"
+    ]
+   },
+   {
+    "s": 46.5,
+    "e": 48.17,
+    "who": "Staff",
+    "en": "Oh, you want to eat here!",
+    "z": "喔，您要在店裡吃啊！"
+   },
+   {
+    "s": 48.49,
+    "e": 52.16,
+    "who": "Wei",
+    "en": "Yes! I'm making a reservation. It's my friend's birthday.",
+    "z": "對！我在訂位。是我朋友生日。",
+    "m": [
+     "I'm making a reservation"
+    ]
+   },
+   {
+    "s": 52.48,
+    "e": 55.0,
+    "who": "Staff",
+    "en": "I see. Friday, six people. What time?",
+    "z": "了解。星期五，六位。幾點呢？"
+   },
+   {
+    "s": 55.32,
+    "e": 57.77,
+    "who": "Wei",
+    "en": "Seven o'clock. And can you make a cake?",
+    "z": "七點。你們可以做蛋糕嗎？",
+    "m": [
+     "can you make a cake"
+    ]
+   },
+   {
+    "s": 58.09,
+    "e": 59.74,
+    "who": "Staff",
+    "en": "We can make a duck cake.",
+    "z": "我們可以做鴨肉蛋糕。"
+   },
+   {
+    "s": 60.06,
+    "e": 61.42,
+    "who": "Wei",
+    "en": "A cake with duck in it?",
+    "z": "裡面包鴨肉的蛋糕？"
+   },
+   {
+    "s": 61.74,
+    "e": 64.35,
+    "who": "Staff",
+    "en": "A cake that looks like a duck. It's very cute.",
+    "z": "長得像鴨子的蛋糕，很可愛。"
+   },
+   {
+    "s": 64.67,
+    "e": 67.46,
+    "who": "Wei",
+    "en": "Perfect. I'll order one. No meat, please.",
+    "z": "太好了，我訂一個。不要放肉，謝謝。",
+    "m": [
+     "I'll order one"
+    ]
+   },
+   {
+    "s": 67.78,
+    "e": 70.79,
+    "who": "Staff",
+    "en": "Done. Your table is booked, and your cake is ordered.",
+    "z": "好了。您的位子訂好了，蛋糕也訂了。",
+    "m": [
+     "Your table is booked",
+     "your cake is ordered"
+    ]
+   },
+   {
+    "s": 71.11,
+    "e": 72.9,
+    "who": "Wei",
+    "en": "Thank you. That was hard work.",
+    "z": "謝謝，好累啊。"
+   },
+   {
+    "s": 73.22,
+    "e": 75.63,
+    "who": "Staff",
+    "en": "One more thing, sir. Please open your door.",
+    "z": "還有一件事，先生。麻煩您開個門。"
+   },
+   {
+    "s": 75.95,
+    "e": 77.1,
+    "who": "Wei",
+    "en": "My door? Why?",
+    "z": "我的門？為什麼？"
+   },
+   {
+    "s": 77.42,
+    "e": 79.96,
+    "who": "Staff",
+    "en": "The driver is there with your six duck noodles.",
+    "z": "外送員帶著您的六碗鴨肉麵到了。"
+   },
+   {
+    "s": 80.28,
+    "e": 82.47,
+    "who": "Wei",
+    "en": "Now? But I'm alone in the office!",
+    "z": "現在？可是辦公室只有我一個人！"
+   },
+   {
+    "s": 82.79,
+    "e": 84.49,
+    "who": "Staff",
+    "en": "Then I hope you're hungry.",
+    "z": "那希望您夠餓。"
+   }
+  ],
+  "f": "audio/ep023-28486ad7.mp3",
+  "b": 687213
+ },
+ "rv": {
+  "dur": 34.2,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.59,
+    "who": "中文",
+    "en": "我要訂位。",
+    "q": 1
+   },
+   {
+    "s": 5.59,
+    "e": 7.1,
+    "who": "Wei",
+    "en": "I want to book a table.",
+    "why": "訂位子用 book，不用 order；table 前面要有 a。"
+   },
+   {
+    "s": 8.7,
+    "e": 9.81,
+    "who": "中文",
+    "en": "我需要訂位。",
+    "q": 1
+   },
+   {
+    "s": 13.81,
+    "e": 15.64,
+    "who": "Wei",
+    "en": "I need to make a reservation.",
+    "why": "reservation 是名詞，要搭配 make；前面要有 a。"
+   },
+   {
+    "s": 17.24,
+    "e": 18.86,
+    "who": "中文",
+    "en": "你有把那桌留下來嗎？",
+    "q": 1
+   },
+   {
+    "s": 22.86,
+    "e": 24.65,
+    "who": "Wei",
+    "en": "Did you reserve the table?",
+    "why": "把位子保留下來用 reserve；有 Did，動詞用原形。"
+   },
+   {
+    "s": 26.25,
+    "e": 27.45,
+    "who": "中文",
+    "en": "我會訂一個。",
+    "q": 1
+   },
+   {
+    "s": 31.45,
+    "e": 32.61,
+    "who": "Wei",
+    "en": "I'll order one.",
+    "why": "要店家準備一樣東西用 order，不是 book。"
+   }
+  ],
+  "f": "audio/rv023-29b6b9dd.mp3",
+  "b": 274413
+ }
+}

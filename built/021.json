@@ -1,0 +1,320 @@
+{
+ "n": 21,
+ "level": 1,
+ "title": "The Last Train",
+ "zh": "末班車",
+ "grammar": "過去式：疑問句與連續事件",
+ "scene": "旅行與交通",
+ "tags": [
+  "過去式"
+ ],
+ "ep": {
+  "dur": 81.3,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.35,
+    "who": "",
+    "en": "這一集，注意問過去的事怎麼問，還有一件接一件發生的事怎麼說。"
+   },
+   {
+    "s": 6.35,
+    "e": 8.33,
+    "who": "Emma",
+    "en": "Wei, why do you have sand in your hair?",
+    "z": "Wei，你頭髮裡怎麼有沙子？"
+   },
+   {
+    "s": 8.65,
+    "e": 11.14,
+    "who": "Wei",
+    "en": "Good morning, Emma. I had a long night.",
+    "z": "早安，Emma。我昨晚過得很漫長。",
+    "m": [
+     "I had a long night"
+    ]
+   },
+   {
+    "s": 11.46,
+    "e": 12.73,
+    "who": "Emma",
+    "en": "Where did you sleep?",
+    "z": "你睡在哪裡？",
+    "m": [
+     "Where did you sleep"
+    ]
+   },
+   {
+    "s": 13.05,
+    "e": 16.4,
+    "who": "Wei",
+    "en": "On a bench. Near the beach. I missed the last train.",
+    "z": "長椅上，在海邊附近。我錯過末班車了。"
+   },
+   {
+    "s": 16.72,
+    "e": 18.95,
+    "who": "Emma",
+    "en": "You missed it? What time did you get there?",
+    "z": "錯過了？你幾點到的？",
+    "m": [
+     "What time did you get there"
+    ]
+   },
+   {
+    "s": 19.27,
+    "e": 23.13,
+    "who": "Wei",
+    "en": "Two minutes late. I saw the train. I ran, and I waved at it.",
+    "z": "晚了兩分鐘。我看到火車，就跑過去，對它揮手。",
+    "m": [
+     "I saw the train",
+     "I ran",
+     "I waved at it"
+    ]
+   },
+   {
+    "s": 23.45,
+    "e": 24.42,
+    "who": "Emma",
+    "en": "Did it stop?",
+    "z": "它有停嗎？",
+    "m": [
+     "Did it stop"
+    ]
+   },
+   {
+    "s": 24.74,
+    "e": 26.81,
+    "who": "Wei",
+    "en": "No. But a little girl waved back.",
+    "z": "沒有，但有個小女孩跟我揮手。"
+   },
+   {
+    "s": 27.13,
+    "e": 28.74,
+    "who": "Emma",
+    "en": "So what did you do then?",
+    "z": "那你後來怎麼辦？"
+   },
+   {
+    "s": 29.06,
+    "e": 31.6,
+    "who": "Wei",
+    "en": "First, I called Jay. He didn't answer.",
+    "z": "我先打給 Jay，他沒接。"
+   },
+   {
+    "s": 31.92,
+    "e": 33.94,
+    "who": "Emma",
+    "en": "Of course he didn't. And a taxi?",
+    "z": "他當然不會接。那計程車呢？"
+   },
+   {
+    "s": 34.26,
+    "e": 37.4,
+    "who": "Wei",
+    "en": "I found one, but I only had forty dollars.",
+    "z": "有找到一台，但我身上只有四十塊。",
+    "m": [
+     "I only had forty dollars"
+    ]
+   },
+   {
+    "s": 37.72,
+    "e": 39.87,
+    "who": "Emma",
+    "en": "Oh, Wei. Did you eat anything, at least?",
+    "z": "唉，Wei。你至少有吃東西吧？"
+   },
+   {
+    "s": 40.19,
+    "e": 44.12,
+    "who": "Wei",
+    "en": "I bought some crackers. Then I sat on the bench, and a dog came.",
+    "z": "我買了些餅乾。然後坐在長椅上，來了一隻狗。",
+    "m": [
+     "I bought some crackers",
+     "I sat on the bench"
+    ]
+   },
+   {
+    "s": 44.44,
+    "e": 46.16,
+    "who": "Emma",
+    "en": "A dog? Did it bite you?",
+    "z": "狗？牠有咬你嗎？"
+   },
+   {
+    "s": 46.48,
+    "e": 50.27,
+    "who": "Wei",
+    "en": "No, it ate my crackers. Then it fell asleep on my feet.",
+    "z": "沒有，牠把我的餅乾吃了，然後在我腳上睡著。",
+    "m": [
+     "it ate my crackers"
+    ]
+   },
+   {
+    "s": 50.59,
+    "e": 51.75,
+    "who": "Emma",
+    "en": "Were you cold?",
+    "z": "你冷不冷？"
+   },
+   {
+    "s": 52.07,
+    "e": 54.82,
+    "who": "Wei",
+    "en": "Not really. It was a very warm dog.",
+    "z": "還好，那隻狗很暖。"
+   },
+   {
+    "s": 55.14,
+    "e": 57.29,
+    "who": "Emma",
+    "en": "This isn't funny. Why didn't you call me?",
+    "z": "這不好笑。你為什麼不打給我？"
+   },
+   {
+    "s": 57.61,
+    "e": 60.27,
+    "who": "Wei",
+    "en": "It was midnight. But I sent you a message.",
+    "z": "那時候半夜了。不過我有傳訊息給你。"
+   },
+   {
+    "s": 60.59,
+    "e": 62.42,
+    "who": "Emma",
+    "en": "You did not. What did you write?",
+    "z": "你才沒有。你寫了什麼？"
+   },
+   {
+    "s": 62.74,
+    "e": 64.17,
+    "who": "Wei",
+    "en": "I wrote, are you awake?",
+    "z": "我寫：你醒著嗎？"
+   },
+   {
+    "s": 64.49,
+    "e": 65.88,
+    "who": "Emma",
+    "en": "And what did I say?",
+    "z": "那我說什麼？"
+   },
+   {
+    "s": 66.2,
+    "e": 67.2,
+    "who": "Wei",
+    "en": "You said, no.",
+    "z": "你說：沒有。"
+   },
+   {
+    "s": 67.52,
+    "e": 69.24,
+    "who": "Emma",
+    "en": "Oh. I thought it was a dream.",
+    "z": "喔，我以為我在作夢。",
+    "m": [
+     "I thought it was a dream"
+    ]
+   },
+   {
+    "s": 69.56,
+    "e": 71.47,
+    "who": "Wei",
+    "en": "So I said good night to the dog.",
+    "z": "所以我就跟狗說晚安了。"
+   },
+   {
+    "s": 71.79,
+    "e": 74.81,
+    "who": "Emma",
+    "en": "Next time, call me ten times. I mean it. Are you hungry?",
+    "z": "下次打給我十次，我說真的。你餓了嗎？"
+   },
+   {
+    "s": 75.13,
+    "e": 77.06,
+    "who": "Wei",
+    "en": "Very. The dog had my dinner.",
+    "z": "很餓，我的晚餐被狗吃了。"
+   },
+   {
+    "s": 77.38,
+    "e": 79.96,
+    "who": "Emma",
+    "en": "Sit down. I made noodles. With vegetables.",
+    "z": "坐下，我煮了麵，有加青菜。"
+   }
+  ],
+  "f": "audio/ep021-7c0bcbbf.mp3",
+  "b": 650925
+ },
+ "rv": {
+  "dur": 34.4,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.73,
+    "who": "中文",
+    "en": "你睡在哪裡？",
+    "q": 1
+   },
+   {
+    "s": 5.73,
+    "e": 7.02,
+    "who": "Emma",
+    "en": "Where did you sleep?",
+    "why": "用了 did，後面回到原形 sleep，不是 slept。"
+   },
+   {
+    "s": 8.62,
+    "e": 10.09,
+    "who": "中文",
+    "en": "你幾點到那裡的？",
+    "q": 1
+   },
+   {
+    "s": 14.09,
+    "e": 15.79,
+    "who": "Emma",
+    "en": "What time did you get there?",
+    "why": "did 後面用原形 get；there 前面不加 to。"
+   },
+   {
+    "s": 17.39,
+    "e": 18.91,
+    "who": "中文",
+    "en": "你為什麼不打給我？",
+    "q": 1
+   },
+   {
+    "s": 22.91,
+    "e": 24.42,
+    "who": "Emma",
+    "en": "Why didn't you call me?",
+    "why": "didn't 放在 you 前面，call 用原形，後面直接接 me。"
+   },
+   {
+    "s": 26.02,
+    "e": 27.36,
+    "who": "中文",
+    "en": "我買了一些餅乾。",
+    "q": 1
+   },
+   {
+    "s": 31.36,
+    "e": 32.82,
+    "who": "Wei",
+    "en": "I bought some crackers.",
+    "why": "buy 的過去式是 bought；crackers 要加 s。"
+   }
+  ],
+  "f": "audio/rv021-0240c971.mp3",
+  "b": 276141
+ }
+}

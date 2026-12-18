@@ -1,0 +1,330 @@
+{
+ "n": 24,
+ "level": 1,
+ "title": "Whose Tent Is It?",
+ "zh": "誰的帳篷",
+ "grammar": "borrow / lend、bring / take",
+ "scene": "電話與預約",
+ "tags": [
+  "易混淆動詞"
+ ],
+ "ep": {
+  "dur": 87.1,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.41,
+    "who": "",
+    "en": "這一集，注意借進來和借出去、帶過來和帶過去，用的動詞不一樣。"
+   },
+   {
+    "s": 6.41,
+    "e": 7.67,
+    "who": "Wei",
+    "en": "Ben, are you busy?",
+    "z": "Ben，你在忙嗎？"
+   },
+   {
+    "s": 7.99,
+    "e": 10.05,
+    "who": "Ben",
+    "en": "Very. I'm lying on the floor.",
+    "z": "很忙，我正躺在地上。"
+   },
+   {
+    "s": 10.37,
+    "e": 12.5,
+    "who": "Wei",
+    "en": "Can I borrow your tent this weekend?",
+    "z": "這週末可以跟你借帳篷嗎？",
+    "m": [
+     "Can I borrow your tent"
+    ]
+   },
+   {
+    "s": 12.82,
+    "e": 15.28,
+    "who": "Ben",
+    "en": "My tent? Sure. I can lend you the big one.",
+    "z": "我的帳篷？可以啊，大的那個借你。",
+    "m": [
+     "I can lend you"
+    ]
+   },
+   {
+    "s": 15.6,
+    "e": 18.01,
+    "who": "Wei",
+    "en": "Great. And can you lend me a sleeping bag?",
+    "z": "太好了。那可以借我一個睡袋嗎？",
+    "m": [
+     "can you lend me"
+    ]
+   },
+   {
+    "s": 18.33,
+    "e": 20.08,
+    "who": "Ben",
+    "en": "I have two. One is clean.",
+    "z": "我有兩個，有一個是乾淨的。"
+   },
+   {
+    "s": 20.4,
+    "e": 23.24,
+    "who": "Wei",
+    "en": "I'll borrow the clean one. Do you have a lamp?",
+    "z": "我借乾淨的那個。你有燈嗎？",
+    "m": [
+     "I'll borrow the clean one"
+    ]
+   },
+   {
+    "s": 23.56,
+    "e": 26.3,
+    "who": "Ben",
+    "en": "I lent it to my neighbor. He never gave it back.",
+    "z": "我借給鄰居了，他一直沒還。",
+    "m": [
+     "I lent it to my neighbor"
+    ]
+   },
+   {
+    "s": 26.62,
+    "e": 28.16,
+    "who": "Wei",
+    "en": "Some people are terrible.",
+    "z": "有些人真的很糟糕。"
+   },
+   {
+    "s": 28.48,
+    "e": 30.87,
+    "who": "Ben",
+    "en": "I know, right? So when do you need everything?",
+    "z": "就是說啊。那你什麼時候要用？"
+   },
+   {
+    "s": 31.19,
+    "e": 33.4,
+    "who": "Wei",
+    "en": "Friday. Can you bring it to my place?",
+    "z": "星期五。你可以帶來我家嗎？",
+    "m": [
+     "Can you bring it"
+    ]
+   },
+   {
+    "s": 33.72,
+    "e": 35.7,
+    "who": "Ben",
+    "en": "That's far. And I'm on the floor.",
+    "z": "好遠喔，而且我還躺在地上。"
+   },
+   {
+    "s": 36.02,
+    "e": 38.84,
+    "who": "Wei",
+    "en": "Okay, I'll come to you. I'll bring some beer.",
+    "z": "好吧，我去找你，我會帶啤酒過去。",
+    "m": [
+     "I'll bring some beer"
+    ]
+   },
+   {
+    "s": 39.16,
+    "e": 41.18,
+    "who": "Ben",
+    "en": "Now we're friends. Come at seven.",
+    "z": "這才是朋友。七點來。"
+   },
+   {
+    "s": 41.5,
+    "e": 45.01,
+    "who": "Wei",
+    "en": "Seven is good. I'll take the tent home on my scooter.",
+    "z": "七點可以。我騎車把帳篷載回家。",
+    "m": [
+     "I'll take the tent home"
+    ]
+   },
+   {
+    "s": 45.33,
+    "e": 48.3,
+    "who": "Ben",
+    "en": "On your scooter? It's really big. You'll need a rope.",
+    "z": "騎車？它很大耶，你會需要一條繩子。"
+   },
+   {
+    "s": 48.62,
+    "e": 51.56,
+    "who": "Wei",
+    "en": "I'll take a rope with me, then. What color is it?",
+    "z": "那我帶條繩子去。它是什麼顏色？",
+    "m": [
+     "I'll take a rope"
+    ]
+   },
+   {
+    "s": 51.88,
+    "e": 54.93,
+    "who": "Ben",
+    "en": "Orange. It has a hole near the door. And a little star.",
+    "z": "橘色。門旁邊有一個洞，還有一顆小星星。"
+   },
+   {
+    "s": 55.25,
+    "e": 58.1,
+    "who": "Wei",
+    "en": "A star? Did somebody draw it with a blue pen?",
+    "z": "星星？是用藍筆畫的嗎？"
+   },
+   {
+    "s": 58.42,
+    "e": 59.93,
+    "who": "Ben",
+    "en": "Yes! How did you know?",
+    "z": "對！你怎麼知道？"
+   },
+   {
+    "s": 60.25,
+    "e": 62.79,
+    "who": "Wei",
+    "en": "Because I drew it. Ben, that's my tent!",
+    "z": "因為是我畫的。Ben，那是我的帳篷！"
+   },
+   {
+    "s": 63.11,
+    "e": 65.07,
+    "who": "Ben",
+    "en": "No, it isn't. Wait. Is it?",
+    "z": "不是吧。等等，是嗎？"
+   },
+   {
+    "s": 65.39,
+    "e": 68.2,
+    "who": "Wei",
+    "en": "You borrowed it three years ago! For one night!",
+    "z": "你三年前跟我借的！說只借一晚！",
+    "m": [
+     "You borrowed it"
+    ]
+   },
+   {
+    "s": 68.52,
+    "e": 70.43,
+    "who": "Ben",
+    "en": "Oh. It was a very long night.",
+    "z": "喔，那一晚還真長。"
+   },
+   {
+    "s": 70.75,
+    "e": 73.12,
+    "who": "Wei",
+    "en": "So I'm asking to borrow my own tent.",
+    "z": "所以我現在是在跟你借我自己的帳篷。"
+   },
+   {
+    "s": 73.44,
+    "e": 75.64,
+    "who": "Ben",
+    "en": "And I said yes. I'm a good friend.",
+    "z": "而且我還答應了，我真是個好朋友。"
+   },
+   {
+    "s": 75.96,
+    "e": 77.51,
+    "who": "Wei",
+    "en": "What about the sleeping bag?",
+    "z": "那睡袋呢？"
+   },
+   {
+    "s": 77.83,
+    "e": 80.41,
+    "who": "Ben",
+    "en": "The clean one is mine. The other one is yours.",
+    "z": "乾淨的那個是我的，另一個是你的。"
+   },
+   {
+    "s": 80.73,
+    "e": 83.75,
+    "who": "Wei",
+    "en": "Then I'm taking the beer home too, Ben. All of it.",
+    "z": "那啤酒我也要帶回家，Ben，全部。",
+    "m": [
+     "I'm taking the beer home"
+    ]
+   },
+   {
+    "s": 84.07,
+    "e": 85.82,
+    "who": "Ben",
+    "en": "But you haven't brought it yet!",
+    "z": "可是你都還沒帶來！"
+   }
+  ],
+  "f": "audio/ep024-65215d07.mp3",
+  "b": 697773
+ },
+ "rv": {
+  "dur": 36.0,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.07,
+    "who": "中文",
+    "en": "可以跟你借帳篷嗎？",
+    "q": 1
+   },
+   {
+    "s": 6.07,
+    "e": 7.65,
+    "who": "Wei",
+    "en": "Can I borrow your tent?",
+    "why": "跟別人借進來用 borrow，不是 lend。"
+   },
+   {
+    "s": 9.25,
+    "e": 10.84,
+    "who": "中文",
+    "en": "你可以借我一個睡袋嗎？",
+    "q": 1
+   },
+   {
+    "s": 14.84,
+    "e": 16.63,
+    "who": "Wei",
+    "en": "Can you lend me a sleeping bag?",
+    "why": "對方借出來給你用 lend；後面先接 me，再接東西。"
+   },
+   {
+    "s": 18.23,
+    "e": 19.71,
+    "who": "中文",
+    "en": "你可以帶來我家嗎？",
+    "q": 1
+   },
+   {
+    "s": 23.71,
+    "e": 25.45,
+    "who": "Wei",
+    "en": "Can you bring it to my place?",
+    "why": "往說話的人這邊帶，用 bring，不是 take。"
+   },
+   {
+    "s": 27.05,
+    "e": 28.81,
+    "who": "中文",
+    "en": "我會把帳篷帶回家。",
+    "q": 1
+   },
+   {
+    "s": 32.81,
+    "e": 34.35,
+    "who": "Wei",
+    "en": "I'll take the tent home.",
+    "why": "從那裡帶走用 take；home 前面不加 to。"
+   }
+  ],
+  "f": "audio/rv024-9acd7a9e.mp3",
+  "b": 288429
+ }
+}
