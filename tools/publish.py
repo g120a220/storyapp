@@ -13,7 +13,7 @@ for n in N:
     for p in(f'episodes/{n:03d}.json',f'built/{n:03d}.json',b['ep']['f'],b['rv']['f']):
         os.makedirs(os.path.dirname(f'{T}/{p}'),exist_ok=True);shutil.copy(f'{ROOT}/{p}',f'{T}/{p}');keep.append(p)
 for go in range(10):
-    git('fetch','-q','--depth','1','origin','main');git('reset','-q','--hard','origin/main')
+    git('fetch','-q','--depth','1','origin','main');git('reset','-q','--hard','FETCH_HEAD')
     for p in keep:shutil.copy(f'{T}/{p}',f'{ROOT}/{p}')
     tracked=set(git('ls-files','built').stdout.split())|{p for p in keep if p.startswith('built/')}
     D=sorted((load(f'{ROOT}/{p}') for p in tracked),key=lambda e:e['n'])
