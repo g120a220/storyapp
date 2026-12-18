@@ -1,0 +1,195 @@
+{
+ "n": 119,
+ "level": 3,
+ "title": "A Cat Called Monday",
+ "zh": "一隻叫星期一的貓",
+ "scene": "社交聊天",
+ "tags": [
+  "to V 與 Ving"
+ ],
+ "grammar": "regret / can't help / be worth + Ving",
+ "intro": "這一集，注意講後悔、忍不住、值不值得的時候，後面的動詞要用哪一種形式。",
+ "lines": [
+  {
+   "who": "Mia",
+   "en": "Wei, I need a second opinion, and I need you to be brutally honest.",
+   "z": "Wei，我需要別人的意見，而且你要狠狠地說實話。"
+  },
+  {
+   "who": "Wei",
+   "en": "Brutal's not really my thing, but I'll give it a shot. What's up?",
+   "z": "狠狠的不太是我的風格，但我試試。怎麼了？"
+  },
+  {
+   "who": "Mia",
+   "en": "There's a cat at the shelter. One ear, no manners. I *can't stop thinking* about him.",
+   "z": "收容所有一隻貓，只有一隻耳朵，很沒禮貌。我一直想著牠。"
+  },
+  {
+   "who": "Wei",
+   "en": "So what's holding you back?",
+   "z": "那是什麼讓你猶豫？"
+  },
+  {
+   "who": "Mia",
+   "en": "Everything. I'm hardly ever home, my flat's the size of a shoebox, and I *can't help worrying* I'd be bad at it.",
+   "z": "什麼都有。我很少在家，我家跟鞋盒一樣小，而且我忍不住擔心自己養不好。"
+  },
+  {
+   "who": "Wei",
+   "en": "Those are fair points. I'm not going to brush them aside.",
+   "z": "這些都很合理，我不會隨便帶過。"
+  },
+  {
+   "who": "Mia",
+   "en": "I was sort of hoping you would.",
+   "z": "我有點希望你會。"
+  },
+  {
+   "who": "Wei",
+   "en": "You asked for brutal. Who'd look after him when you travel?",
+   "z": "是你要狠狠的。你出差的時候誰照顧牠？"
+  },
+  {
+   "who": "Mia",
+   "en": "My neighbor. She's *offered to feed* him. She's practically begging.",
+   "z": "我鄰居，她主動說要餵牠，幾乎是用求的。"
+  },
+  {
+   "who": "Wei",
+   "en": "And the cost? Vets don't come cheap.",
+   "z": "那費用呢？看獸醫不便宜。"
+  },
+  {
+   "who": "Mia",
+   "en": "I did the math. If I *give up buying* shoes I don't wear, I come out ahead.",
+   "z": "我算過了。如果我不再買那些不穿的鞋子，還有剩。"
+  },
+  {
+   "who": "Wei",
+   "en": "So you've got an answer for everything. It sounds to me like your mind's made up.",
+   "z": "所以每個問題你都有答案。我聽起來，你已經決定了。"
+  },
+  {
+   "who": "Mia",
+   "en": "Then why am I dragging my feet?",
+   "z": "那我為什麼一直拖？"
+  },
+  {
+   "who": "Wei",
+   "en": "Maybe you're scared of getting attached. He's an old cat, isn't he?",
+   "z": "也許你是怕有了感情。牠是隻老貓，對吧？"
+  },
+  {
+   "who": "Mia",
+   "en": "Thirteen. How did you know?",
+   "z": "十三歲。你怎麼知道？"
+  },
+  {
+   "who": "Wei",
+   "en": "You said *no manners*. That takes years of practice.",
+   "z": "你說牠沒禮貌，那需要練很多年。"
+  },
+  {
+   "who": "Mia",
+   "en": "The lady there was upfront with me. She said he might only have a few years left.",
+   "z": "那邊的小姐很坦白，她說牠可能只剩幾年。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's a tough one. I can't tell you it won't hurt.",
+   "z": "這很難。我沒辦法說不會難過。"
+  },
+  {
+   "who": "Mia",
+   "en": "That's the part that keeps me up at night. *Is it worth getting* my heart broken?",
+   "z": "讓我睡不著的就是這個。值得為了牠心碎嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "I can only speak for myself. I've *regretted not doing* things far more often than doing them.",
+   "z": "我只能說我自己。比起做過的事，我後悔沒做的事多太多了。"
+  },
+  {
+   "who": "Mia",
+   "en": "Such as?",
+   "z": "例如？"
+  },
+  {
+   "who": "Wei",
+   "en": "There was a dog in a park once. I *kept telling myself* I'd go back. Then one day he'd found a home, just not with me.",
+   "z": "有一次公園裡有一隻狗，我一直跟自己說會再去。後來有一天，牠有家了，只是不是我家。"
+  },
+  {
+   "who": "Mia",
+   "en": "Oh, Wei. You never told me that.",
+   "z": "喔，Wei，你從來沒跟我說過。"
+  },
+  {
+   "who": "Wei",
+   "en": "I was happy for him. Mostly. But this isn't about me. What does your gut say?",
+   "z": "我替牠高興，大致上啦。但重點不是我。你的直覺怎麼說？"
+  },
+  {
+   "who": "Mia",
+   "en": "My gut bought a litter box last night.",
+   "z": "我的直覺昨晚買了貓砂盆。"
+  },
+  {
+   "who": "Wei",
+   "en": "Mia! You could have led with that!",
+   "z": "Mia！你怎麼不先講這個！"
+  },
+  {
+   "who": "Mia",
+   "en": "I wanted to be talked into it properly. What if he hates me?",
+   "z": "我想被好好說服嘛。萬一牠討厭我呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Then you'll have a roommate with one ear who ignores you. I've had worse.",
+   "z": "那你就有一個只有一隻耳朵、不理你的室友，我遇過更糟的。"
+  },
+  {
+   "who": "Mia",
+   "en": "I'm calling them. Right now, before I *start overthinking* again. I'm naming him Monday.",
+   "z": "我現在就打給他們，趁我又開始想太多之前。我要叫牠星期一。"
+  },
+  {
+   "who": "Wei",
+   "en": "Monday? Why would you do that to him?",
+   "z": "星期一？你幹嘛這樣對牠？"
+  },
+  {
+   "who": "Mia",
+   "en": "So that for once in my life, I'll *look forward to seeing* one.",
+   "z": "這樣我這輩子總算會期待看到星期一。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "值得讓自己心碎嗎？",
+   "en": "Is it worth getting my heart broken?",
+   "who": "Mia",
+   "why": "worth 後面直接接 ing，不能說 worth to get。"
+  },
+  {
+   "zh": "我會期待見到一個。",
+   "en": "I'll look forward to seeing one.",
+   "who": "Mia",
+   "why": "look forward to 的 to 後面接 ing，不是原形 see。"
+  },
+  {
+   "zh": "那我為什麼一直拖？",
+   "en": "Then why am I dragging my feet?",
+   "who": "Mia",
+   "why": "drag one's feet 是拖拖拉拉、遲遲不行動。"
+  },
+  {
+   "zh": "你的直覺怎麼說？",
+   "en": "What does your gut say?",
+   "who": "Wei",
+   "why": "gut 是直覺，像肚子裡的感覺；幫朋友做決定時很好用。"
+  }
+ ]
+}

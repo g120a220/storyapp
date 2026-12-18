@@ -1,0 +1,180 @@
+{
+ "n": 117,
+ "level": 2,
+ "title": "Eat First, Ask Later",
+ "zh": "先吃再問",
+ "scene": "餐廳與購物",
+ "tags": [
+  "被動語態"
+ ],
+ "grammar": "is made with / is served with",
+ "intro": "這一集，注意介紹食物是用什麼做的、怎麼吃，要用哪一種說法。",
+ "lines": [
+  {
+   "who": "Jake",
+   "en": "Man, this place is unreal! Where do we even start?",
+   "z": "天啊，這裡太誇張了！我們要從哪裡開始？"
+  },
+  {
+   "who": "Wei",
+   "en": "Pace yourself, Jake. Rule number one, we share everything. That way, you can try more.",
+   "z": "慢慢來，Jake。第一條規則，什麼都分著吃，這樣可以多吃幾樣。"
+  },
+  {
+   "who": "Jake",
+   "en": "I like rule number one. What's that? It smells amazing.",
+   "z": "我喜歡第一條。那是什麼？好香喔。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's an oyster omelet. *It's made with* eggs, oysters, and a sort of starch, so it's a bit chewy.",
+   "z": "那是蚵仔煎，用蛋、蚵仔，還有一種粉漿做的，所以有點嚼勁。"
+  },
+  {
+   "who": "Jake",
+   "en": "And the red stuff on top?",
+   "z": "上面紅紅的是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "*It's covered in* a sweet sauce. Go on, dig in.",
+   "z": "淋了一層甜甜的醬。來，開動吧。"
+  },
+  {
+   "who": "Jake",
+   "en": "Oh, wow. Okay. That's sweet, salty, and slippery, all at once. I'm into it.",
+   "z": "喔，哇。又甜又鹹又滑，全部一起來。我喜歡。"
+  },
+  {
+   "who": "Wei",
+   "en": "Next up, a pepper bun. *It's stuffed with* pork and green onions, and *it's baked* on the wall of that oven.",
+   "z": "接下來是胡椒餅。裡面包豬肉和蔥，貼在那個爐子的內壁烤的。"
+  },
+  {
+   "who": "Jake",
+   "en": "On the wall? How does it not fall off?",
+   "z": "貼在牆上？怎麼不會掉下來？"
+  },
+  {
+   "who": "Wei",
+   "en": "As a coating engineer, I'd call that excellent adhesion.",
+   "z": "以塗布工程師的角度來說，這叫做附著力極佳。"
+  },
+  {
+   "who": "Jake",
+   "en": "You can't switch it off, can you? Ow! Hot, hot, hot!",
+   "z": "你就是停不下來，對吧？噢！燙燙燙！"
+  },
+  {
+   "who": "Wei",
+   "en": "I should've warned you. *They're served* straight from the fire. Here, have some winter melon tea.",
+   "z": "我應該先提醒你的，這是剛出爐就直接賣的。來，喝點冬瓜茶。"
+  },
+  {
+   "who": "Jake",
+   "en": "Thanks. What's winter melon?",
+   "z": "謝謝。冬瓜是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's a giant vegetable that pretends to be a fruit. *It's cooked* with brown sugar for hours.",
+   "z": "一種假裝是水果的巨大蔬菜，加黑糖煮好幾個小時。"
+  },
+  {
+   "who": "Jake",
+   "en": "Wei, what is that smell? Is something wrong with the drains?",
+   "z": "Wei，那是什麼味道？水溝有問題嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Ah. That, my friend, is stinky tofu.",
+   "z": "啊，朋友，那是臭豆腐。"
+  },
+  {
+   "who": "Jake",
+   "en": "People eat that? On purpose?",
+   "z": "有人吃那個？自願的？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's an acquired taste. *It's fermented*, then *it's deep-fried*, and *it's served with* pickled cabbage.",
+   "z": "要吃習慣才會愛。先發酵，再油炸，配泡菜一起吃。"
+  },
+  {
+   "who": "Jake",
+   "en": "I came all this way. I'm not going to chicken out now.",
+   "z": "我大老遠來，可不能現在退縮。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's the spirit. Don't think, just bite.",
+   "z": "就是要這樣。別想，咬下去就對了。"
+  },
+  {
+   "who": "Jake",
+   "en": "Huh. Hold on. It's crunchy. It's juicy. Why is this good?",
+   "z": "咦，等等，脆脆的，又多汁。為什麼會好吃？"
+  },
+  {
+   "who": "Wei",
+   "en": "Nobody knows. It's one of life's great mysteries.",
+   "z": "沒有人知道，這是人生一大謎團。"
+  },
+  {
+   "who": "Jake",
+   "en": "I need another plate. Two more plates. Can I take some home?",
+   "z": "我要再來一盤，再兩盤。我可以帶一些回家嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "On a plane? You'd be arrested.",
+   "z": "帶上飛機？你會被抓起來。"
+  },
+  {
+   "who": "Jake",
+   "en": "It'd be worth it. So what's next? I've still got room.",
+   "z": "值得啊。那接下來是什麼？我還吃得下。"
+  },
+  {
+   "who": "Wei",
+   "en": "We've done four stalls out of a hundred and twenty.",
+   "z": "一百二十攤，我們才吃了四攤。"
+  },
+  {
+   "who": "Jake",
+   "en": "How many nights am I here again?",
+   "z": "我總共要待幾個晚上？"
+  },
+  {
+   "who": "Wei",
+   "en": "Three. I'd loosen that belt if I were you.",
+   "z": "三晚。我是你的話，就先把皮帶放鬆。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "它是用蛋和蚵仔做的。",
+   "en": "It's made with eggs, oysters, and a sort of starch.",
+   "who": "Wei",
+   "why": "介紹食材用 is made with；東西是被做的，所以用被動。"
+  },
+  {
+   "zh": "它們是剛從火上直接端出來的。",
+   "en": "They're served straight from the fire.",
+   "who": "Wei",
+   "why": "端上桌、供應用 be served；straight from 是直接從哪裡來。"
+  },
+  {
+   "zh": "要吃習慣才會喜歡。",
+   "en": "It's an acquired taste.",
+   "who": "Wei",
+   "why": "acquired taste 是一開始不習慣、後來才會愛上的味道或事物。"
+  },
+  {
+   "zh": "我現在可不能退縮。",
+   "en": "I'm not going to chicken out now.",
+   "who": "Jake",
+   "why": "chicken out 是因為害怕而臨陣退縮，口語。"
+  }
+ ]
+}
