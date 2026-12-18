@@ -1,0 +1,180 @@
+{
+ "n": 32,
+ "level": 1,
+ "title": "Whose Hat Is This?",
+ "zh": "這是誰的帽子",
+ "scene": "聊家人朋友",
+ "tags": [
+  "第三人稱與 he/she"
+ ],
+ "grammar": "him / her / them、whose",
+ "intro": "這一集，注意他、她、他們放在動詞後面的時候，要換一個字。",
+ "lines": [
+  {
+   "who": "Emma",
+   "en": "Sit down. We have three boxes of photos and one afternoon.",
+   "z": "坐下。我們有三箱照片，和一個下午。"
+  },
+  {
+   "who": "Wei",
+   "en": "Hello to you too, Emma. Who's this? I don't know *him*.",
+   "z": "你好啊，Emma。這是誰？我不認識他。"
+  },
+  {
+   "who": "Emma",
+   "en": "That's Uncle Henry. You met *him* at every New Year.",
+   "z": "那是亨利叔叔。你每年過年都有看到他。"
+  },
+  {
+   "who": "Wei",
+   "en": "The man with the candy! *I love him*.",
+   "z": "那個發糖果的！我超愛他。"
+  },
+  {
+   "who": "Emma",
+   "en": "You loved the candy. And this lady?",
+   "z": "你愛的是糖果。那這位女士呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "No idea. Is she family?",
+   "z": "不知道。她是親戚嗎？"
+  },
+  {
+   "who": "Emma",
+   "en": "She was our neighbor. *You called her* Mom for a year.",
+   "z": "她是我們的鄰居。你叫她媽媽叫了一年。"
+  },
+  {
+   "who": "Wei",
+   "en": "What? Why? I had a mom. She was at home.",
+   "z": "什麼？為什麼？我有媽媽啊，她就在家裡。"
+  },
+  {
+   "who": "Emma",
+   "en": "She had a dog.",
+   "z": "因為她有養狗。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay, that's a very good reason. Ooh, *whose hat is this*?",
+   "z": "這理由很充分。喔，這是誰的帽子？"
+  },
+  {
+   "who": "Emma",
+   "en": "Which one? The big yellow one?",
+   "z": "哪一頂？黃色很大那頂？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. It looks like a lamp.",
+   "z": "對，看起來像檯燈。"
+  },
+  {
+   "who": "Emma",
+   "en": "That's mine, thank you very much.",
+   "z": "那是我的，真是謝謝你喔。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh. It's a very nice lamp.",
+   "z": "喔，是很漂亮的檯燈。"
+  },
+  {
+   "who": "Emma",
+   "en": "Next photo. Who are these two boys?",
+   "z": "下一張。這兩個男生是誰？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I remember them*! They lived upstairs. *We played with them* every day.",
+   "z": "我記得他們！他們住樓上，我們每天一起玩。"
+  },
+  {
+   "who": "Emma",
+   "en": "You cried when they moved.",
+   "z": "他們搬走的時候你還哭了。"
+  },
+  {
+   "who": "Wei",
+   "en": "I did not. And *whose baby is that*? He looks angry.",
+   "z": "我才沒有。那這是誰家的小孩？他看起來很生氣。"
+  },
+  {
+   "who": "Emma",
+   "en": "That's Jay. Dad is holding *him*.",
+   "z": "那是 Jay，爸爸抱著他。"
+  },
+  {
+   "who": "Wei",
+   "en": "He has the same face today.",
+   "z": "他現在還是這張臉。"
+  },
+  {
+   "who": "Emma",
+   "en": "I'll send it to him. He won't answer.",
+   "z": "我把這張傳給他，他不會回的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Hey, why am I not in any of these?",
+   "z": "欸，為什麼這些照片裡都沒有我？"
+  },
+  {
+   "who": "Emma",
+   "en": "Look at the bottom of the photos.",
+   "z": "你看照片的下面。"
+  },
+  {
+   "who": "Wei",
+   "en": "There's a finger. In every picture. *Whose finger is it*?",
+   "z": "有一根手指，每張都有。是誰的手指？"
+  },
+  {
+   "who": "Emma",
+   "en": "Yours. Dad gave you the camera. You were six.",
+   "z": "你的。爸爸把相機給你，那時你六歲。"
+  },
+  {
+   "who": "Wei",
+   "en": "So I took all of these?",
+   "z": "所以這些全是我拍的？"
+  },
+  {
+   "who": "Emma",
+   "en": "Every one. *Mom kept them* because of the finger.",
+   "z": "每一張都是。媽就是因為那根手指才留著的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Now I'm crying.",
+   "z": "好吧，現在我真的要哭了。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我不認識他。",
+   "en": "I don't know him.",
+   "who": "Wei",
+   "why": "放在動詞後面要用 him，不是 he。"
+  },
+  {
+   "zh": "這是誰的帽子？",
+   "en": "Whose hat is this?",
+   "who": "Wei",
+   "why": "問「誰的」用 whose，不是 who's，後面直接接東西。"
+  },
+  {
+   "zh": "我記得他們。",
+   "en": "I remember them.",
+   "who": "Wei",
+   "why": "動詞後面的他們是 them，不是 they。"
+  },
+  {
+   "zh": "我們每天跟他們一起玩。",
+   "en": "We played with them every day.",
+   "who": "Wei",
+   "why": "with 後面也要用 them；以前的事，play 要加 ed。"
+  }
+ ]
+}

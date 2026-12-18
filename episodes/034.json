@@ -1,0 +1,180 @@
+{
+ "n": 34,
+ "level": 1,
+ "title": "House Rules",
+ "zh": "室友守則",
+ "scene": "生活大小事",
+ "tags": [
+  "現在式"
+ ],
+ "grammar": "現在式頻率：always / usually / never + 動詞加 s",
+ "intro": "這一集，注意講平常的習慣，說他或她的時候動詞要加 s。",
+ "lines": [
+  {
+   "who": "Owen",
+   "en": "Hi, Wei. Thanks for the key. Can we talk about house rules?",
+   "z": "嗨，Wei，謝謝你的鑰匙。我們可以聊一下室友守則嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Sure. I don't really have any.",
+   "z": "好啊。我其實沒什麼規則。"
+  },
+  {
+   "who": "Owen",
+   "en": "That's fine. I have twelve.",
+   "z": "沒關係，我有十二條。"
+  },
+  {
+   "who": "Wei",
+   "en": "Twelve. Okay. Let me sit down.",
+   "z": "十二條。好，讓我坐下來。"
+  },
+  {
+   "who": "Owen",
+   "en": "First, *I always get up at five thirty*.",
+   "z": "第一，我都是五點半起床。"
+  },
+  {
+   "who": "Wei",
+   "en": "Five thirty in the morning? Every day?",
+   "z": "早上五點半？每天嗎？"
+  },
+  {
+   "who": "Owen",
+   "en": "Yes. *I usually clean the kitchen* before breakfast.",
+   "z": "對。我通常在早餐前打掃廚房。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh. *I usually eat breakfast* on my scooter.",
+   "z": "喔。我早餐通常是在機車上吃的。"
+  },
+  {
+   "who": "Owen",
+   "en": "That isn't safe, and it isn't clean. When do you go to bed?",
+   "z": "那樣不安全，也不衛生。你都幾點睡？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I never sleep before midnight*. Is that a problem?",
+   "z": "我從來沒在十二點前睡過。會有問題嗎？"
+  },
+  {
+   "who": "Owen",
+   "en": "*My last roommate played the drums* at night.",
+   "z": "我的前室友半夜打鼓。"
+  },
+  {
+   "who": "Wei",
+   "en": "Then I'm an angel. What about shoes?",
+   "z": "那我簡直是天使。鞋子呢？"
+  },
+  {
+   "who": "Owen",
+   "en": "Shoes stay by the door. They face the wall.",
+   "z": "鞋子放門口，鞋頭朝牆壁。"
+  },
+  {
+   "who": "Wei",
+   "en": "Why do they face the wall?",
+   "z": "為什麼要朝牆壁？"
+  },
+  {
+   "who": "Owen",
+   "en": "*My mother always says*, shoes need a rest too.",
+   "z": "我媽總是說，鞋子也需要休息。"
+  },
+  {
+   "who": "Wei",
+   "en": "Your mother sounds nice. Does she visit often?",
+   "z": "你媽聽起來人很好。她常來嗎？"
+  },
+  {
+   "who": "Owen",
+   "en": "*She comes every Sunday*. She checks the fridge.",
+   "z": "她每個星期天都來，還會檢查冰箱。"
+  },
+  {
+   "who": "Wei",
+   "en": "My sister does that too. *She looks for vegetables*.",
+   "z": "我姊也會，她專門找青菜。"
+  },
+  {
+   "who": "Owen",
+   "en": "Good. They can meet and check it together. Now, the plant.",
+   "z": "太好了，可以介紹她們認識，一起檢查。再來，那盆植物。"
+  },
+  {
+   "who": "Wei",
+   "en": "What plant? I don't have a plant.",
+   "z": "什麼植物？我沒有養植物啊。"
+  },
+  {
+   "who": "Owen",
+   "en": "The brown one by the window. Is it dead?",
+   "z": "窗邊咖啡色那盆。它死了嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's sleeping. *I water it* when I remember.",
+   "z": "它在睡覺。我想到就會澆水。"
+  },
+  {
+   "who": "Owen",
+   "en": "How often do you remember?",
+   "z": "你多久想到一次？"
+  },
+  {
+   "who": "Wei",
+   "en": "At New Year, usually.",
+   "z": "通常是過年的時候。"
+  },
+  {
+   "who": "Owen",
+   "en": "Rule thirteen. I water the plant.",
+   "z": "第十三條：植物由我來澆。"
+  },
+  {
+   "who": "Wei",
+   "en": "I like this rule. *Do you cook*, Owen?",
+   "z": "我喜歡這條。你會煮飯嗎，Owen？"
+  },
+  {
+   "who": "Owen",
+   "en": "*I cook every night*. I always make too much.",
+   "z": "我每天晚上都煮，而且老是煮太多。"
+  },
+  {
+   "who": "Wei",
+   "en": "Welcome home. I'll turn my shoes around.",
+   "z": "歡迎回家。我這就去把鞋子轉過來。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我通常在機車上吃早餐。",
+   "en": "I usually eat breakfast on my scooter.",
+   "who": "Wei",
+   "why": "usually 放在動詞前面；講習慣用現在式，不用 am eating。"
+  },
+  {
+   "zh": "我從來不在十二點前睡。",
+   "en": "I never sleep before midnight.",
+   "who": "Wei",
+   "why": "never 已經是否定，不要再加 don't。"
+  },
+  {
+   "zh": "她每個星期天都來。",
+   "en": "She comes every Sunday.",
+   "who": "Owen",
+   "why": "she 後面的 come 要加 s；every Sunday 前面不加 on。"
+  },
+  {
+   "zh": "我姊姊也會那樣做。",
+   "en": "My sister does that too.",
+   "who": "Wei",
+   "why": "主詞是一個人，do 要變 does。"
+  }
+ ]
+}

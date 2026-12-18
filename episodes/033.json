@@ -1,0 +1,180 @@
+{
+ "n": 33,
+ "level": 1,
+ "title": "Secret Gift",
+ "zh": "神祕禮物",
+ "scene": "同事閒聊",
+ "tags": [
+  "第三人稱與 he/she"
+ ],
+ "grammar": "everybody / nobody / each + 單數動詞",
+ "intro": "這一集，注意「每個人」和「沒有人」都算一個人，後面的動詞要加 s。",
+ "lines": [
+  {
+   "who": "Marco",
+   "en": "Wei, look. I have my gift. It's a lamp. It looks like a chicken.",
+   "z": "Wei，你看，我拿到禮物了。是一盞燈，長得像雞。"
+  },
+  {
+   "who": "Wei",
+   "en": "Wow. *Everybody has a normal gift* except you.",
+   "z": "哇。除了你，每個人的禮物都很正常。"
+  },
+  {
+   "who": "Marco",
+   "en": "I need to know. Who gave me this?",
+   "z": "我一定要知道，這是誰送我的？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's a secret, Marco. *Nobody knows*. That's the game.",
+   "z": "這是祕密，Marco。沒有人知道，這就是遊戲規則。"
+  },
+  {
+   "who": "Marco",
+   "en": "*Somebody knows*. Let's think. Is it Karin?",
+   "z": "一定有人知道。我們來想想。是 Karin 嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. Karin gives everybody the same thing. Socks.",
+   "z": "不是。Karin 送大家的都一樣，襪子。"
+  },
+  {
+   "who": "Marco",
+   "en": "True. *Everybody has her socks*. What about Priya?",
+   "z": "沒錯，每個人都有她送的襪子。那 Priya 呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Priya likes you. She doesn't hate you.",
+   "z": "Priya 喜歡你，她又不討厭你。"
+  },
+  {
+   "who": "Marco",
+   "en": "Is the chicken bad?",
+   "z": "這隻雞很糟嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "*Nobody wants a chicken lamp*, Marco.",
+   "z": "沒有人想要雞造型的燈，Marco。"
+  },
+  {
+   "who": "Marco",
+   "en": "But it works! Look. Its eyes are red.",
+   "z": "可是它會亮耶！你看，眼睛是紅的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Please turn it off.",
+   "z": "拜託關掉。"
+  },
+  {
+   "who": "Marco",
+   "en": "Okay, detective time. *Each gift has a card*. Read mine.",
+   "z": "好，偵探時間。每份禮物都有卡片，你唸我的。"
+  },
+  {
+   "who": "Wei",
+   "en": "It says, for the loudest man on the third floor.",
+   "z": "上面寫：送給三樓嗓門最大的男人。"
+  },
+  {
+   "who": "Marco",
+   "en": "That's not me. I'm a very quiet person.",
+   "z": "那不是我，我很安靜的。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Everybody thinks it's you*. I can hear you from the street.",
+   "z": "每個人都覺得是你。我在馬路上都聽得到你。"
+  },
+  {
+   "who": "Marco",
+   "en": "Look at the writing. It's very small and clean.",
+   "z": "你看這筆跡，很小，又很工整。"
+  },
+  {
+   "who": "Wei",
+   "en": "Hmm. *Everyone writes like that* here. We're engineers.",
+   "z": "嗯。這裡每個人寫字都這樣，我們是工程師。"
+  },
+  {
+   "who": "Marco",
+   "en": "*Nobody writes the letter g* like this. Only one person.",
+   "z": "沒有人的字母 g 是這樣寫的，只有一個人。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh? Who?",
+   "z": "喔？誰？"
+  },
+  {
+   "who": "Marco",
+   "en": "The man who writes my sample labels every day.",
+   "z": "那個每天幫我寫樣品標籤的男人。"
+  },
+  {
+   "who": "Wei",
+   "en": "I don't know what you're talking about.",
+   "z": "我不知道你在說什麼。"
+  },
+  {
+   "who": "Marco",
+   "en": "Wei! You gave me the chicken!",
+   "z": "Wei！這隻雞是你送的！"
+  },
+  {
+   "who": "Wei",
+   "en": "Your desk is always dark! And you told us about your first pet. It was a chicken.",
+   "z": "你的桌子老是很暗啊！而且你跟我們說過你的第一隻寵物，是一隻雞。"
+  },
+  {
+   "who": "Marco",
+   "en": "You remembered that?",
+   "z": "你還記得這件事？"
+  },
+  {
+   "who": "Wei",
+   "en": "*Everybody remembers it*. You tell us every Monday.",
+   "z": "每個人都記得，你每個星期一都在講。"
+  },
+  {
+   "who": "Marco",
+   "en": "I love it. I'm going to call her Wei.",
+   "z": "我好喜歡。我要把她取名叫 Wei。"
+  },
+  {
+   "who": "Wei",
+   "en": "Please don't.",
+   "z": "拜託不要。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "沒有人知道。",
+   "en": "Nobody knows.",
+   "who": "Wei",
+   "why": "nobody 當一個人，know 要加 s；也不用再加 not。"
+  },
+  {
+   "zh": "每份禮物都有一張卡片。",
+   "en": "Each gift has a card.",
+   "who": "Marco",
+   "why": "each 後面接單數，所以是 gift has，不是 gifts have。"
+  },
+  {
+   "zh": "每個人都覺得是你。",
+   "en": "Everybody thinks it's you.",
+   "who": "Wei",
+   "why": "everybody 意思是大家，文法上卻算一個人，think 要加 s。"
+  },
+  {
+   "zh": "每個人都記得。",
+   "en": "Everybody remembers it.",
+   "who": "Wei",
+   "why": "everybody 後面動詞加 s；別漏了 it。"
+  }
+ ]
+}

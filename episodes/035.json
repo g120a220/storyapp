@@ -1,0 +1,180 @@
+{
+ "n": 35,
+ "level": 1,
+ "title": "Photo Club",
+ "zh": "攝影社",
+ "scene": "聊影集與興趣",
+ "tags": [
+  "現在式"
+ ],
+ "grammar": "like / enjoy + Ving、what kind of",
+ "intro": "這一集，注意喜歡做某件事的時候，後面的動詞要加上正在做的那個尾巴。",
+ "lines": [
+  {
+   "who": "Lucy",
+   "en": "Hi! Is this seat free?",
+   "z": "嗨！這個位子有人坐嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes, please. Is this your first time here too?",
+   "z": "沒有，請坐。你也是第一次來嗎？"
+  },
+  {
+   "who": "Lucy",
+   "en": "Third time. I'm Lucy. *I like taking pictures* of old doors.",
+   "z": "第三次了。我是 Lucy，我喜歡拍老舊的門。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm Wei. Old doors? Just doors?",
+   "z": "我是 Wei。老舊的門？只拍門？"
+  },
+  {
+   "who": "Lucy",
+   "en": "Just doors. *What kind of photos do you take*?",
+   "z": "只拍門。你都拍哪一種照片？"
+  },
+  {
+   "who": "Wei",
+   "en": "People, mostly. But *I don't like asking them* to smile.",
+   "z": "大部分是人像。但我不喜歡叫人家笑。"
+  },
+  {
+   "who": "Lucy",
+   "en": "Why not?",
+   "z": "為什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "They stop looking real. And I get nervous.",
+   "z": "那樣看起來就不自然了，而且我會緊張。"
+  },
+  {
+   "who": "Lucy",
+   "en": "Ha. Doors never make me nervous.",
+   "z": "哈，門從來不會讓我緊張。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Do you enjoy working alone*, then?",
+   "z": "那你喜歡一個人拍嗎？"
+  },
+  {
+   "who": "Lucy",
+   "en": "Yes, but *I love walking with other people*. What about early mornings?",
+   "z": "喜歡，但我也很愛跟別人一起走走拍拍。早起你可以嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I hate getting up early*. Why?",
+   "z": "我討厭早起。怎麼了？"
+  },
+  {
+   "who": "Lucy",
+   "en": "The light is best at five. I go out every Saturday.",
+   "z": "五點的光線最好，我每個星期六都出門拍。"
+  },
+  {
+   "who": "Wei",
+   "en": "Five in the morning? On a Saturday?",
+   "z": "早上五點？星期六？"
+  },
+  {
+   "who": "Lucy",
+   "en": "*I enjoy seeing the city* before it wakes up.",
+   "z": "我喜歡在城市醒來之前看看它。"
+  },
+  {
+   "who": "Wei",
+   "en": "That sounds beautiful. And terrible.",
+   "z": "聽起來很美，也很可怕。"
+  },
+  {
+   "who": "Lucy",
+   "en": "Show me one of your photos.",
+   "z": "給我看一張你拍的照片。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. This one is my friend Ben. He's asleep on a bus.",
+   "z": "好。這張是我朋友 Ben，他在公車上睡著了。"
+  },
+  {
+   "who": "Lucy",
+   "en": "He looks so peaceful. This is really good, Wei!",
+   "z": "他看起來好安詳。Wei，這張真的很棒！"
+  },
+  {
+   "who": "Wei",
+   "en": "Thanks. *He likes sleeping*. I have two hundred of these.",
+   "z": "謝謝。他喜歡睡覺，這種照片我有兩百張。"
+  },
+  {
+   "who": "Lucy",
+   "en": "Two hundred photos of a sleeping man?",
+   "z": "兩百張睡覺男人的照片？"
+  },
+  {
+   "who": "Wei",
+   "en": "It sounds strange when you say it.",
+   "z": "你這樣一講，聽起來好奇怪。"
+  },
+  {
+   "who": "Lucy",
+   "en": "No, I like it. I have three hundred doors.",
+   "z": "不會，我喜歡。我有三百張門。"
+  },
+  {
+   "who": "Wei",
+   "en": "So, *what kind of camera do you use*?",
+   "z": "那你用哪一種相機？"
+  },
+  {
+   "who": "Lucy",
+   "en": "This old one. It was my aunt's. It only works when it's happy.",
+   "z": "這台舊的，是我阿姨的。它心情好才會動。"
+  },
+  {
+   "who": "Wei",
+   "en": "I know people like that.",
+   "z": "我也認識這種人。"
+  },
+  {
+   "who": "Lucy",
+   "en": "So, Saturday at five? Bring Ben. He can sleep by a door.",
+   "z": "那星期六五點？帶 Ben 來，他可以睡在門邊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Perfect. That's a photo for both of us.",
+   "z": "完美，這樣我們兩個都有得拍。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我喜歡拍老舊的門。",
+   "en": "I like taking pictures of old doors.",
+   "who": "Lucy",
+   "why": "like 後面的動詞加 ing；拍照是 take pictures，pictures 加 s。"
+  },
+  {
+   "zh": "你都拍哪一種照片？",
+   "en": "What kind of photos do you take?",
+   "who": "Lucy",
+   "why": "問種類用 what kind of，後面還要有 do you，不能直接接動詞。"
+  },
+  {
+   "zh": "我討厭早起。",
+   "en": "I hate getting up early.",
+   "who": "Wei",
+   "why": "hate 後面用 getting；起床是 get up，up 不能漏。"
+  },
+  {
+   "zh": "他喜歡睡覺。",
+   "en": "He likes sleeping.",
+   "who": "Wei",
+   "why": "he 後面的 like 加 s，再接 sleeping。"
+  }
+ ]
+}

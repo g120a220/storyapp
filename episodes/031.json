@@ -1,0 +1,180 @@
+{
+ "n": 31,
+ "level": 1,
+ "title": "The Umbrella",
+ "zh": "那把雨傘",
+ "scene": "聊家人朋友",
+ "tags": [
+  "第三人稱與 he/she"
+ ],
+ "grammar": "過去式的 he / she 故事",
+ "intro": "這一集，注意講他和她以前的故事，人不要講反，動詞用過去式。",
+ "lines": [
+  {
+   "who": "Priya",
+   "en": "What's that old umbrella on your desk?",
+   "z": "你桌上那把舊雨傘是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "It was my grandfather's. *He gave it to my grandmother* in the rain.",
+   "z": "那是我爺爺的。他在下雨天把它送給我奶奶。"
+  },
+  {
+   "who": "Priya",
+   "en": "Stop. I love this already. Tell me everything.",
+   "z": "等等，我已經愛上這故事了。全部告訴我。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. *She worked in a bookshop*. He walked past it every day.",
+   "z": "好。她在書店上班，他每天都從那裡經過。"
+  },
+  {
+   "who": "Priya",
+   "en": "Did he like books?",
+   "z": "他喜歡看書嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. *He didn't like books* at all. He liked her.",
+   "z": "不喜歡，一點都不喜歡。他喜歡的是她。"
+  },
+  {
+   "who": "Priya",
+   "en": "Aw! So what did he do?",
+   "z": "喔！那他怎麼做？"
+  },
+  {
+   "who": "Wei",
+   "en": "One day, *he went in and bought a cookbook*.",
+   "z": "有一天，他走進去買了一本食譜。"
+  },
+  {
+   "who": "Priya",
+   "en": "Could he cook?",
+   "z": "他會做菜嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. The next day he bought another one. And another one.",
+   "z": "不會。隔天他又買一本，然後再一本。"
+  },
+  {
+   "who": "Priya",
+   "en": "How many did he buy?",
+   "z": "他總共買了幾本？"
+  },
+  {
+   "who": "Wei",
+   "en": "Nineteen. *She thought he was a chef*.",
+   "z": "十九本。她以為他是廚師。"
+  },
+  {
+   "who": "Priya",
+   "en": "That's so cute. Where does the umbrella come in?",
+   "z": "太可愛了。那雨傘是什麼時候出現的？"
+  },
+  {
+   "who": "Wei",
+   "en": "One evening it rained hard. *She didn't have an umbrella*.",
+   "z": "有天晚上雨下得很大，她沒帶雨傘。"
+  },
+  {
+   "who": "Priya",
+   "en": "And he did!",
+   "z": "但他有帶！"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. *He gave her his umbrella*, and then *he ran home* in the rain.",
+   "z": "對。他把雨傘給了她，然後自己淋雨跑回家。"
+  },
+  {
+   "who": "Priya",
+   "en": "Like a hero in a drama.",
+   "z": "好像韓劇男主角。"
+  },
+  {
+   "who": "Wei",
+   "en": "Not really. *He caught a cold*. He stayed in bed for a week.",
+   "z": "也沒有啦。他感冒了，在床上躺了一個禮拜。"
+  },
+  {
+   "who": "Priya",
+   "en": "Oh no! Did she know?",
+   "z": "糟了！她知道嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "He didn't come to the shop, so *she looked for him*.",
+   "z": "他沒去書店，所以她就去找他。"
+  },
+  {
+   "who": "Priya",
+   "en": "She found his house?",
+   "z": "她找到他家？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. And she said, you're a chef. Where's your soup?",
+   "z": "對。然後她說，你不是廚師嗎？你的湯呢？"
+  },
+  {
+   "who": "Priya",
+   "en": "What did he say?",
+   "z": "他怎麼說？"
+  },
+  {
+   "who": "Wei",
+   "en": "*He told her the truth*. He couldn't even cook rice.",
+   "z": "他跟她說了實話，他連飯都不會煮。"
+  },
+  {
+   "who": "Priya",
+   "en": "And she laughed?",
+   "z": "然後她笑了？"
+  },
+  {
+   "who": "Wei",
+   "en": "She laughed, and then she made the soup. For fifty years.",
+   "z": "她笑了，然後煮了湯，一煮就是五十年。"
+  },
+  {
+   "who": "Priya",
+   "en": "I'm not crying. You're crying.",
+   "z": "我沒有哭，是你在哭。"
+  },
+  {
+   "who": "Wei",
+   "en": "Take the umbrella, Priya. It's raining on your face.",
+   "z": "雨傘拿去，Priya，你臉上在下雨。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "她在書店上班。",
+   "en": "She worked in a bookshop.",
+   "who": "Wei",
+   "why": "講以前的工作，work 要加 ed；bookshop 前面要有 a。"
+  },
+  {
+   "zh": "他一點都不喜歡書。",
+   "en": "He didn't like books at all.",
+   "who": "Wei",
+   "why": "didn't 後面的 like 用原形；books 要加 s。"
+  },
+  {
+   "zh": "她沒有雨傘。",
+   "en": "She didn't have an umbrella.",
+   "who": "Wei",
+   "why": "didn't 後面用 have，不是 had；umbrella 前面用 an。"
+  },
+  {
+   "zh": "他跟她說了實話。",
+   "en": "He told her the truth.",
+   "who": "Wei",
+   "why": "tell 的過去式是 told，後面直接接 her；實話是 the truth。"
+  }
+ ]
+}

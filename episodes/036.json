@@ -1,0 +1,180 @@
+{
+ "n": 36,
+ "level": 1,
+ "title": "Platform Two",
+ "zh": "第二月台",
+ "scene": "旅行與交通",
+ "tags": [
+  "現在式"
+ ],
+ "grammar": "時刻表、does it stop at…?",
+ "intro": "這一集，注意講時刻表的時候用現在式，問句前面要加一個助動詞。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Excuse me. *Does this train stop* at Green Lake?",
+   "z": "不好意思，這班車有停綠湖嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "No, sir. *This one doesn't stop* there. It's an express.",
+   "z": "沒有，先生，這班不停，這是快車。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. *Which train goes* to Green Lake?",
+   "z": "好。那哪一班有到綠湖？"
+  },
+  {
+   "who": "Clerk",
+   "en": "You want the local train. *It leaves at ten fifteen*. Platform two.",
+   "z": "區間車，十點十五分開，第二月台。"
+  },
+  {
+   "who": "Wei",
+   "en": "And *what time does it arrive*?",
+   "z": "那幾點會到？"
+  },
+  {
+   "who": "Clerk",
+   "en": "Ten fifty. It stops at every station.",
+   "z": "十點五十分，它每一站都停。"
+  },
+  {
+   "who": "Wei",
+   "en": "Every station? How many stations are there?",
+   "z": "每一站？總共有幾站？"
+  },
+  {
+   "who": "Clerk",
+   "en": "Eleven. One of them is just a tree.",
+   "z": "十一站，其中一站只有一棵樹。"
+  },
+  {
+   "who": "Wei",
+   "en": "A tree? The train stops for a tree?",
+   "z": "一棵樹？火車為了一棵樹停車？"
+  },
+  {
+   "who": "Clerk",
+   "en": "It's a very popular tree. People take pictures of it.",
+   "z": "那棵樹很受歡迎，大家都會去拍照。"
+  },
+  {
+   "who": "Wei",
+   "en": "Right. I'm meeting a friend at eleven, so ten fifty is perfect.",
+   "z": "好。我跟朋友約十一點，所以十點五十剛好。"
+  },
+  {
+   "who": "Clerk",
+   "en": "*The ten fifteen doesn't run* on Sundays, sir.",
+   "z": "先生，十點十五分那班星期天不開。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh. But today is Saturday.",
+   "z": "喔，可是今天是星期六。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Today is Sunday.",
+   "z": "今天是星期天。"
+  },
+  {
+   "who": "Wei",
+   "en": "It's Sunday? Are you sure?",
+   "z": "今天星期天？你確定？"
+  },
+  {
+   "who": "Clerk",
+   "en": "I work here every Sunday. I'm sure.",
+   "z": "我每個星期天都在這裡上班，我很確定。"
+  },
+  {
+   "who": "Wei",
+   "en": "My friend said Saturday! No, wait. She's a day late too?",
+   "z": "我朋友說星期六！不對，等等，難道她也晚了一天？"
+  },
+  {
+   "who": "Clerk",
+   "en": "*Does your friend wear* a big blue hat?",
+   "z": "你朋友是不是戴一頂藍色大帽子？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes! How do you know?",
+   "z": "對！你怎麼知道？"
+  },
+  {
+   "who": "Clerk",
+   "en": "She asked me the same question an hour ago.",
+   "z": "她一個小時前問了我一樣的問題。"
+  },
+  {
+   "who": "Wei",
+   "en": "Where is she now?",
+   "z": "她現在在哪裡？"
+  },
+  {
+   "who": "Clerk",
+   "en": "She took the express. *It doesn't stop* at Green Lake.",
+   "z": "她上了快車，那班不停綠湖。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh no. She never reads the signs. *Where does it stop*?",
+   "z": "糟了，她從來不看標示。那它停哪裡？"
+  },
+  {
+   "who": "Clerk",
+   "en": "At the tree.",
+   "z": "停那棵樹。"
+  },
+  {
+   "who": "Wei",
+   "en": "Wait. The express stops at the tree?",
+   "z": "等等，快車會停那棵樹？"
+  },
+  {
+   "who": "Clerk",
+   "en": "I told you. It's very popular.",
+   "z": "我就說了，它很受歡迎。"
+  },
+  {
+   "who": "Wei",
+   "en": "One ticket to the tree, please.",
+   "z": "麻煩一張到那棵樹的車票。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Good choice. *It leaves in two minutes*. Run.",
+   "z": "好選擇，兩分鐘後開，快跑。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "這班車有停綠湖嗎？",
+   "en": "Does this train stop at Green Lake?",
+   "who": "Wei",
+   "why": "this train 是單數，問句用 Does，stop 就不加 s。"
+  },
+  {
+   "zh": "哪一班車有到綠湖？",
+   "en": "Which train goes to Green Lake?",
+   "who": "Wei",
+   "why": "which train 本身是主詞，不加 does，動詞直接加 s。"
+  },
+  {
+   "zh": "它幾點到？",
+   "en": "What time does it arrive?",
+   "who": "Wei",
+   "why": "要有 does；arrive 用原形，不加 s。"
+  },
+  {
+   "zh": "它每一站都停。",
+   "en": "It stops at every station.",
+   "who": "Clerk",
+   "why": "固定的行程用現在式，stop 加 s；every 後面用單數。"
+  }
+ ]
+}
