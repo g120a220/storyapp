@@ -1,0 +1,185 @@
+{
+ "n": 77,
+ "level": 1,
+ "title": "The Quiet Tape",
+ "zh": "安靜的膠帶",
+ "scene": "餐廳與購物",
+ "tags": [
+  "there is 與 have"
+ ],
+ "grammar": "Do you have…? There isn't any…",
+ "intro": "這一集，注意到店裡問有沒有賣某樣東西，還有說沒有的時候要怎麼講。",
+ "lines": [
+  {
+   "who": "Clerk",
+   "en": "Afternoon. Looking for something?",
+   "z": "午安，找什麼嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. Do you have any tape?",
+   "z": "對。你們有膠帶嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "We have forty kinds of tape. What kind?",
+   "z": "我們有四十種膠帶，你要哪一種？"
+  },
+  {
+   "who": "Wei",
+   "en": "Um, clear tape. It has to be quiet.",
+   "z": "呃，透明的，而且要很安靜。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Quiet tape?",
+   "z": "安靜的膠帶？"
+  },
+  {
+   "who": "Wei",
+   "en": "When I pull normal tape, it screams. *Do you have a quiet one*?",
+   "z": "一般膠帶拉的時候會尖叫。你們有安靜的嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "Hmm. *There isn't any clear tape* left. There's some blue tape here.",
+   "z": "嗯。透明的沒有了，這裡有一些藍色的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Is it quiet?",
+   "z": "它安靜嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "Listen.",
+   "z": "你聽。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh no. That's very loud.",
+   "z": "喔不，好大聲。"
+  },
+  {
+   "who": "Clerk",
+   "en": "How about this one? It's paper tape. *It has a soft sound*.",
+   "z": "那這個呢？紙膠帶，聲音很輕。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's better. *Do you have it* in a bigger size?",
+   "z": "好多了。有大一點的嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "*We don't have any big ones*. Why do you need it to be quiet?",
+   "z": "大的沒有了。你為什麼需要安靜的？"
+  },
+  {
+   "who": "Wei",
+   "en": "I have a new roommate. He goes to bed at nine.",
+   "z": "我有一個新室友，他九點就睡了。"
+  },
+  {
+   "who": "Clerk",
+   "en": "And you use tape at night?",
+   "z": "那你晚上用膠帶幹嘛？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's his birthday tomorrow. *I have a gift*, but I don't have time.",
+   "z": "明天是他生日。我有禮物，但沒有時間包。"
+  },
+  {
+   "who": "Clerk",
+   "en": "So you need to wrap it tonight, next to his room.",
+   "z": "所以你今晚要在他房間旁邊包禮物。"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes! And *there's no door* between us. Only a curtain.",
+   "z": "對！而且我們中間沒有門，只有一片簾子。"
+  },
+  {
+   "who": "Clerk",
+   "en": "I see. *Do you have any string*?",
+   "z": "了解。你有繩子嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "String? No. Why?",
+   "z": "繩子？沒有，怎麼了？"
+  },
+  {
+   "who": "Clerk",
+   "en": "String is quiet. You don't need tape at all.",
+   "z": "繩子很安靜，你根本不需要膠帶。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's so smart! *Do you have any red string*?",
+   "z": "好聰明！你們有紅色的繩子嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "*We have some* right here. Ten dollars. What's the gift, by the way?",
+   "z": "這裡就有，十塊錢。對了，禮物是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's a vacuum cleaner. He loves cleaning.",
+   "z": "吸塵器，他很愛打掃。"
+  },
+  {
+   "who": "Clerk",
+   "en": "That's nice. *Does it have a box*?",
+   "z": "真不錯。它有盒子嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. *It has a huge box*.",
+   "z": "有，一個超大的盒子。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Is there anything on the box?",
+   "z": "盒子上有寫什麼嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "It says, the quietest vacuum in the world.",
+   "z": "上面寫：全世界最安靜的吸塵器。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Then just turn the lights off and say happy birthday.",
+   "z": "那你關燈說生日快樂就好了。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "你們有膠帶嗎？",
+   "en": "Do you have any tape?",
+   "who": "Wei",
+   "why": "問店家有沒有賣，用 do you have any；tape 當材料不可數，不加 s。"
+  },
+  {
+   "zh": "透明膠帶沒有了。",
+   "en": "There isn't any clear tape left.",
+   "who": "Clerk",
+   "why": "賣完了用 there isn't any，left 放最後，表示剩下。"
+  },
+  {
+   "zh": "它有盒子嗎？",
+   "en": "Does it have a box?",
+   "who": "Clerk",
+   "why": "用了 does，後面回到 have，不是 has。"
+  },
+  {
+   "zh": "它有一個很大的盒子。",
+   "en": "It has a huge box.",
+   "who": "Wei",
+   "why": "it 後面用 has；box 可以數，前面要有 a。"
+  }
+ ]
+}

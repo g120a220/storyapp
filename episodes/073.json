@@ -1,0 +1,190 @@
+{
+ "n": 73,
+ "level": 3,
+ "title": "The Road Not Taken",
+ "zh": "沒走的那條路",
+ "scene": "聊家人朋友",
+ "tags": [
+  "條件句"
+ ],
+ "grammar": "would have + p.p.",
+ "intro": "這一集，注意講過去沒有發生的另一種可能，前後兩句的動詞都要往後退一步。",
+ "lines": [
+  {
+   "who": "Ben",
+   "en": "I found our old college photo under my bed. You had a ponytail, Wei.",
+   "z": "我在床底下找到我們大學的舊照片。Wei，你那時候綁馬尾耶。"
+  },
+  {
+   "who": "Wei",
+   "en": "We agreed never to speak of that. Why are you going through old photos, anyway?",
+   "z": "我們說好永遠不提這件事的。話說你幹嘛翻舊照片？"
+  },
+  {
+   "who": "Ben",
+   "en": "I'm in a funny mood. Do you ever wonder *what would've happened if you'd studied* something else?",
+   "z": "我最近心情有點怪。你會不會想過，如果當初念別的科系會怎樣？"
+  },
+  {
+   "who": "Wei",
+   "en": "Now and then. I was this close to choosing music, you know.",
+   "z": "偶爾。你知道嗎，我當初差一點就選了音樂系。"
+  },
+  {
+   "who": "Ben",
+   "en": "Music? You can't carry a tune in a bucket.",
+   "z": "音樂？你唱歌根本五音不全。"
+  },
+  {
+   "who": "Wei",
+   "en": "Which is precisely why my teacher talked me out of it. *If he'd been kinder, I'd have starved*.",
+   "z": "所以老師才勸我打消念頭。要是他人好一點，我早就餓死了。"
+  },
+  {
+   "who": "Ben",
+   "en": "*I should have done* architecture. I had the grades and everything.",
+   "z": "我當初應該念建築的，成績什麼的都夠。"
+  },
+  {
+   "who": "Wei",
+   "en": "So what held you back?",
+   "z": "那是什麼讓你沒去？"
+  },
+  {
+   "who": "Ben",
+   "en": "The building was at the top of a hill.",
+   "z": "建築系館在山坡頂上。"
+  },
+  {
+   "who": "Wei",
+   "en": "You gave up a career because of a hill?",
+   "z": "你因為一個山坡放棄了一份事業？"
+  },
+  {
+   "who": "Ben",
+   "en": "It was a steep hill, Wei. *If there'd been an escalator*, *I might have been famous* by now.",
+   "z": "那坡很陡耶，Wei。要是有手扶梯，我現在可能已經出名了。"
+  },
+  {
+   "who": "Wei",
+   "en": "You'd have designed buildings with no stairs and a bed in every room.",
+   "z": "你會設計出沒有樓梯、每間房都有床的大樓。"
+  },
+  {
+   "who": "Ben",
+   "en": "Tell me you wouldn't live in one.",
+   "z": "你敢說你不想住。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'd be first in line. What's really eating you, though? You're never this thoughtful before noon.",
+   "z": "我會第一個排隊。不過，你到底在煩什麼？你中午以前從來不會這麼有想法。"
+  },
+  {
+   "who": "Ben",
+   "en": "I ran into Peter from our year. He's got a company, a boat, and very white teeth.",
+   "z": "我碰到同屆的 Peter。他有一間公司、一艘船，還有一口很白的牙齒。"
+  },
+  {
+   "who": "Wei",
+   "en": "Ah. And suddenly your sofa didn't look quite so comfortable.",
+   "z": "啊。然後你的沙發突然看起來沒那麼舒服了。"
+  },
+  {
+   "who": "Ben",
+   "en": "Something like that. *If I'd put my mind to it*, *I could have had* a boat.",
+   "z": "差不多是這樣。我當初要是認真一點，也可以有一艘船。"
+  },
+  {
+   "who": "Wei",
+   "en": "You get seasick in the bath, Ben.",
+   "z": "你泡澡都會暈船，Ben。"
+  },
+  {
+   "who": "Ben",
+   "en": "It's the principle of the thing.",
+   "z": "這是原則問題。"
+  },
+  {
+   "who": "Wei",
+   "en": "Look, for what it's worth, Peter asked me for your number last year. He wanted some advice.",
+   "z": "聽我說，Peter 去年跟我要你的電話，他想請教你。"
+  },
+  {
+   "who": "Ben",
+   "en": "From me? On what?",
+   "z": "請教我？請教什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "On how to slow down. He hadn't taken a day off in four years. He said you were the happiest person he'd ever met.",
+   "z": "怎麼慢下來。他四年沒休過一天假，他說你是他見過最快樂的人。"
+  },
+  {
+   "who": "Ben",
+   "en": "He said that? With those teeth?",
+   "z": "他這樣說？用那口牙齒？"
+  },
+  {
+   "who": "Wei",
+   "en": "Word for word. *I should have told you* at the time.",
+   "z": "一字不差。我當時就該告訴你的。"
+  },
+  {
+   "who": "Ben",
+   "en": "Huh. So the grass is always greener, even from a boat.",
+   "z": "嗯。所以別人的草地總是比較綠，從船上看也一樣。"
+  },
+  {
+   "who": "Wei",
+   "en": "And if you'd climbed that hill, *we'd never have fought* over a seat. I'd have sat next to somebody sensible.",
+   "z": "而且你要是爬上那個坡，我們就不會為了一個位子吵架，我旁邊就會坐一個正常人。"
+  },
+  {
+   "who": "Ben",
+   "en": "You'd have been bored out of your mind.",
+   "z": "你會無聊到發瘋。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'd have been on time for everything, at least. No regrets, then?",
+   "z": "至少我什麼都會準時。所以，沒有遺憾了？"
+  },
+  {
+   "who": "Ben",
+   "en": "Just the one. *I shouldn't have thrown away* the ponytail.",
+   "z": "只有一個，我不該把那條馬尾丟掉。"
+  },
+  {
+   "who": "Wei",
+   "en": "You kept my hair? Ben. Ben, why did you have my hair?",
+   "z": "你留著我的頭髮？Ben，Ben，你為什麼會有我的頭髮？"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我當時就該告訴你的。",
+   "en": "I should have told you at the time.",
+   "who": "Wei",
+   "why": "should have 加過去分詞，是後悔當時沒做；should tell 則是現在該做。"
+  },
+  {
+   "zh": "如果他人好一點，我早就餓死了。",
+   "en": "If he'd been kinder, I'd have starved.",
+   "who": "Wei",
+   "why": "過去沒發生的假設：if 後面用 had been，結果用 would have 加過去分詞。"
+  },
+  {
+   "zh": "到底是什麼事在煩你？",
+   "en": "What's really eating you, though?",
+   "who": "Wei",
+   "why": "what's eating you 是問對方在煩什麼，不是問吃東西。"
+  },
+  {
+   "zh": "別人的草地總是比較綠。",
+   "en": "The grass is always greener.",
+   "who": "Ben",
+   "why": "後半句常省略，意思是總覺得別人過得比較好。"
+  }
+ ]
+}

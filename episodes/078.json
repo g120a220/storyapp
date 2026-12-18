@@ -1,0 +1,185 @@
+{
+ "n": 78,
+ "level": 1,
+ "title": "Three Strange Things",
+ "zh": "三件怪事",
+ "scene": "產線與實驗室",
+ "tags": [
+  "there is 與 have"
+ ],
+ "grammar": "There was… / There were…",
+ "intro": "這一集，注意說當時那裡有什麼東西，一個和好幾個，過去的說法不同。",
+ "lines": [
+  {
+   "who": "Karin",
+   "en": "Good morning, Wei. How was the night shift?",
+   "z": "早安，Wei。夜班怎麼樣？"
+  },
+  {
+   "who": "Wei",
+   "en": "Long. *There were three strange things*.",
+   "z": "很漫長，發生了三件怪事。"
+  },
+  {
+   "who": "Karin",
+   "en": "Three? Start with the first one.",
+   "z": "三件？從第一件開始。"
+  },
+  {
+   "who": "Wei",
+   "en": "At one o'clock, *there was some water* on the floor.",
+   "z": "一點的時候，地上有水。"
+  },
+  {
+   "who": "Karin",
+   "en": "How much water?",
+   "z": "多少水？"
+  },
+  {
+   "who": "Wei",
+   "en": "A little. *There was a small pool* under the window.",
+   "z": "一點點，窗戶下面有一小灘。"
+  },
+  {
+   "who": "Karin",
+   "en": "*Was there any rain* last night?",
+   "z": "昨晚有下雨嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. The sky was clear. *There were a lot of stars*.",
+   "z": "沒有，天空很清澈，有很多星星。"
+  },
+  {
+   "who": "Karin",
+   "en": "You looked at the stars.",
+   "z": "你還看星星。"
+  },
+  {
+   "who": "Wei",
+   "en": "Only for a minute! Then, at two, *there was a noise* in the lab.",
+   "z": "只看一下下！然後兩點的時候，實驗室有聲音。"
+  },
+  {
+   "who": "Karin",
+   "en": "What kind of noise?",
+   "z": "什麼聲音？"
+  },
+  {
+   "who": "Wei",
+   "en": "Like a small bell. But *there wasn't anybody* there.",
+   "z": "像小鈴鐺。可是那裡沒有人。"
+  },
+  {
+   "who": "Karin",
+   "en": "Was the door open?",
+   "z": "門是開的嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No, it was closed. I checked everything. I wasn't scared.",
+   "z": "沒有，關著的。我全部都檢查過了，我沒有害怕。"
+  },
+  {
+   "who": "Karin",
+   "en": "I didn't ask, Wei.",
+   "z": "我沒問，Wei。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. I was a little scared.",
+   "z": "好吧，有一點點怕。"
+  },
+  {
+   "who": "Karin",
+   "en": "And the third thing?",
+   "z": "那第三件事呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "At four, *there were some marks* on my desk. Small black marks.",
+   "z": "四點的時候，我桌上有一些痕跡，小小黑黑的。"
+  },
+  {
+   "who": "Karin",
+   "en": "Marks from what?",
+   "z": "什麼東西的痕跡？"
+  },
+  {
+   "who": "Wei",
+   "en": "I don't know. And *there was half a fish* next to my keyboard.",
+   "z": "我不知道。而且鍵盤旁邊有半條魚。"
+  },
+  {
+   "who": "Karin",
+   "en": "Half a fish.",
+   "z": "半條魚。"
+  },
+  {
+   "who": "Wei",
+   "en": "It wasn't there at three!",
+   "z": "三點的時候還沒有！"
+  },
+  {
+   "who": "Karin",
+   "en": "Water, a bell, small feet, and a fish. Wei, think.",
+   "z": "水、鈴鐺、小腳印、一條魚。Wei，你想想。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Was there a ghost*? A wet ghost?",
+   "z": "有鬼嗎？濕答答的鬼？"
+  },
+  {
+   "who": "Karin",
+   "en": "It's a cat. Look at your bag.",
+   "z": "是貓。看看你的包包。"
+  },
+  {
+   "who": "Wei",
+   "en": "My bag? Why is it moving? Oh. Hello.",
+   "z": "我的包包？它怎麼在動？喔，你好。"
+  },
+  {
+   "who": "Karin",
+   "en": "She has a bell. She likes you. She gave you half her dinner.",
+   "z": "牠有鈴鐺。牠喜歡你，把晚餐分你一半。"
+  },
+  {
+   "who": "Wei",
+   "en": "*There were three strange things*, and they were all you?",
+   "z": "三件怪事，全都是你？"
+  },
+  {
+   "who": "Karin",
+   "en": "Put it in the report. One visitor. Very small. No badge.",
+   "z": "寫進報告裡：訪客一名，體型很小，沒有識別證。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "昨晚有下雨嗎？",
+   "en": "Was there any rain last night?",
+   "who": "Karin",
+   "why": "問過去有沒有，把 was 移到 there 前面；rain 不可數，用 was。"
+  },
+  {
+   "zh": "有很多星星。",
+   "en": "There were a lot of stars.",
+   "who": "Wei",
+   "why": "stars 是複數，過去用 were，不用 was。"
+  },
+  {
+   "zh": "實驗室裡有聲音。",
+   "en": "There was a noise in the lab.",
+   "who": "Wei",
+   "why": "一個聲音用 was；noise 在這裡可以數，前面要有 a。"
+  },
+  {
+   "zh": "那裡沒有任何人。",
+   "en": "There wasn't anybody there.",
+   "who": "Wei",
+   "why": "否定句用 anybody，不用 nobody，不然會變成雙重否定。"
+  }
+ ]
+}

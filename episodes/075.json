@@ -1,0 +1,185 @@
+{
+ "n": 75,
+ "level": 1,
+ "title": "On My Way",
+ "zh": "馬上到",
+ "scene": "生活大小事",
+ "tags": [
+  "there is 與 have"
+ ],
+ "grammar": "There's a problem with… / It has…",
+ "intro": "這一集，注意家裡哪裡有問題，和某樣東西有什麼，兩種說法不同。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Hi, Sam? It's Wei. *There's a problem* with the kitchen ceiling.",
+   "z": "嗨，Sam？我是 Wei。廚房天花板有問題。"
+  },
+  {
+   "who": "Sam",
+   "en": "Hello, Wei! Don't worry. I'm on my way. What's the problem?",
+   "z": "哈囉，Wei！別擔心，我馬上到。什麼問題？"
+  },
+  {
+   "who": "Wei",
+   "en": "*There's water* coming down. *There's a big hole* too.",
+   "z": "有水一直滴下來，還有一個大洞。"
+  },
+  {
+   "who": "Sam",
+   "en": "How big is the hole?",
+   "z": "洞有多大？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's as big as a pizza. *It has a funny shape*.",
+   "z": "跟披薩一樣大，形狀很奇怪。"
+  },
+  {
+   "who": "Sam",
+   "en": "Okay. *Is there a bucket* under it?",
+   "z": "好。下面有放水桶嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "*There are three buckets*, two pots, and a salad bowl.",
+   "z": "有三個水桶、兩個鍋子，還有一個沙拉碗。"
+  },
+  {
+   "who": "Sam",
+   "en": "Very good. I'm almost there. Can you see the pipe?",
+   "z": "很好，我快到了。你看得到水管嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. *It has a red handle*.",
+   "z": "看得到，上面有一個紅色把手。"
+  },
+  {
+   "who": "Sam",
+   "en": "Great. Turn the handle to the right.",
+   "z": "太好了，把手往右轉。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Oh no. *There's more water* now!",
+   "z": "好。糟糕，現在水更多了！"
+  },
+  {
+   "who": "Sam",
+   "en": "The other right.",
+   "z": "另外一個右邊。"
+  },
+  {
+   "who": "Wei",
+   "en": "You mean left?",
+   "z": "你是說左邊？"
+  },
+  {
+   "who": "Sam",
+   "en": "Yes. Left.",
+   "z": "對，左邊。"
+  },
+  {
+   "who": "Wei",
+   "en": "It stopped! Sam, it stopped! *There isn't any water* now.",
+   "z": "停了！Sam，停了！現在沒有水了。"
+  },
+  {
+   "who": "Sam",
+   "en": "See? Easy. I'm just around the corner.",
+   "z": "看吧？很簡單。我就在轉角。"
+  },
+  {
+   "who": "Wei",
+   "en": "You said that twenty minutes ago.",
+   "z": "你二十分鐘前就這樣說了。"
+  },
+  {
+   "who": "Sam",
+   "en": "*There are a lot of corners* in this city.",
+   "z": "這個城市有很多轉角嘛。"
+  },
+  {
+   "who": "Wei",
+   "en": "Wait. *There's something* in the hole. It has eyes.",
+   "z": "等等，洞裡有東西，它有眼睛。"
+  },
+  {
+   "who": "Sam",
+   "en": "What kind of eyes?",
+   "z": "什麼樣的眼睛？"
+  },
+  {
+   "who": "Wei",
+   "en": "Small and yellow. Sam, it's a cat!",
+   "z": "小小黃黃的。Sam，是一隻貓！"
+  },
+  {
+   "who": "Sam",
+   "en": "Is it fat and grey? Does it look angry?",
+   "z": "是不是又胖又灰？看起來很生氣？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes! How do you know?",
+   "z": "對！你怎麼知道？"
+  },
+  {
+   "who": "Sam",
+   "en": "That's Princess! That's my cat! I lost her on Sunday!",
+   "z": "那是公主！那是我的貓！我星期天把牠弄丟了！"
+  },
+  {
+   "who": "Wei",
+   "en": "She's coming down. Now she's sitting in the salad bowl.",
+   "z": "牠下來了，現在坐在沙拉碗裡。"
+  },
+  {
+   "who": "Sam",
+   "en": "Don't let her go! I'm on my way!",
+   "z": "別讓牠跑掉！我馬上到！"
+  },
+  {
+   "who": "Wei",
+   "en": "Sure, Sam. See you tomorrow.",
+   "z": "好啦，Sam，明天見。"
+  },
+  {
+   "who": "Sam",
+   "en": "No, really! Open the door! I'm outside!",
+   "z": "不是，真的！開門！我就在門外！"
+  },
+  {
+   "who": "Wei",
+   "en": "Wow. That was four minutes. Next time, I'll say it's the cat.",
+   "z": "哇，才四分鐘。下次我就說是貓的事。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "廚房天花板有問題。",
+   "en": "There's a problem with the kitchen ceiling.",
+   "who": "Wei",
+   "why": "某處有問題用 there's a problem with，不說 the ceiling has problem。"
+  },
+  {
+   "zh": "它有一個紅色把手。",
+   "en": "It has a red handle.",
+   "who": "Wei",
+   "why": "某樣東西本身帶有什麼，用 has；a 不能漏。"
+  },
+  {
+   "zh": "下面有水桶嗎？",
+   "en": "Is there a bucket under it?",
+   "who": "Sam",
+   "why": "問有沒有，把 is 移到 there 前面。"
+  },
+  {
+   "zh": "現在沒有水了。",
+   "en": "There isn't any water now.",
+   "who": "Wei",
+   "why": "water 不可數用 isn't；否定句用 any，不用 some。"
+  }
+ ]
+}
