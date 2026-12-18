@@ -1,0 +1,180 @@
+{
+ "n": 93,
+ "level": 2,
+ "title": "Can I Take a Message?",
+ "zh": "要幫您留言嗎",
+ "scene": "電話與預約",
+ "tags": [
+  "轉述"
+ ],
+ "grammar": "幫人留言、轉達",
+ "intro": "這一集，注意接電話幫別人留話的時候，怎麼把對方的話轉述清楚。",
+ "lines": [
+  {
+   "who": "Kevin",
+   "en": "Hi, is Marco around? It's Kevin. I've been trying to get hold of him all morning.",
+   "z": "嗨，Marco 在嗎？我是 Kevin，我整個早上都在找他。"
+  },
+  {
+   "who": "Wei",
+   "en": "Hi, Kevin, it's Wei. He's stepped out for a minute. Can I take a message?",
+   "z": "嗨，Kevin，我是 Wei。他剛好離開一下，要幫你留言嗎？"
+  },
+  {
+   "who": "Kevin",
+   "en": "Please. Tell him the drawing he sent is upside down.",
+   "z": "麻煩了。跟他說他傳的圖是上下顛倒的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Upside down. Got it. Anything else?",
+   "z": "上下顛倒，記下了。還有嗎？"
+  },
+  {
+   "who": "Kevin",
+   "en": "Yes. *He said he'd call me back* yesterday, and he never did.",
+   "z": "有。他說他昨天會回我電話，結果沒有。"
+  },
+  {
+   "who": "Wei",
+   "en": "Ouch. I'll pass that on, word for word. Oh, hang on. He's just walked in. Marco, it's Kevin.",
+   "z": "唉呀。我會一字不漏轉達。喔，等等，他剛走進來。Marco，是 Kevin。"
+  },
+  {
+   "who": "Marco",
+   "en": "Kevin? I'm not here. Tell him I'm in a meeting.",
+   "z": "Kevin？我不在。跟他說我在開會。"
+  },
+  {
+   "who": "Wei",
+   "en": "Kevin? I'm afraid *he says he's in a meeting*.",
+   "z": "Kevin？不好意思，他說他在開會。"
+  },
+  {
+   "who": "Kevin",
+   "en": "He says? So he's standing right next to you.",
+   "z": "「他說」？所以他就站在你旁邊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Um. In a manner of speaking.",
+   "z": "呃，可以這麼說。"
+  },
+  {
+   "who": "Marco",
+   "en": "What's he saying? Is he angry?",
+   "z": "他說什麼？他在生氣嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "*He wants to know why you didn't call* him back. And *he says your drawing's upside down*.",
+   "z": "他想知道你為什麼沒回電，還說你的圖上下顛倒。"
+  },
+  {
+   "who": "Marco",
+   "en": "Upside down? Impossible. Ask him which way he's holding it.",
+   "z": "上下顛倒？不可能。問他是怎麼拿的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Kevin, *he's asking which way you're holding* it.",
+   "z": "Kevin，他問你是怎麼拿的。"
+  },
+  {
+   "who": "Kevin",
+   "en": "On a screen, Wei. I'm holding it on a screen.",
+   "z": "在螢幕上，Wei，我在螢幕上看。"
+  },
+  {
+   "who": "Wei",
+   "en": "*He says it's on a screen*, Marco.",
+   "z": "Marco，他說是在螢幕上。"
+  },
+  {
+   "who": "Marco",
+   "en": "Oh. Then tell him to turn his head.",
+   "z": "喔，那叫他把頭轉一下。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm not telling him that. Why are you avoiding him, anyway?",
+   "z": "我才不要跟他講這個。話說你幹嘛躲他？"
+  },
+  {
+   "who": "Marco",
+   "en": "Because I promised him something, and I can't for the life of me remember what it was.",
+   "z": "因為我答應了他一件事，可是我死都想不起來是什麼。"
+  },
+  {
+   "who": "Wei",
+   "en": "Kevin, just between us, *he told me he'd promised* you something.",
+   "z": "Kevin，私下跟你說，他告訴我他答應過你一件事。"
+  },
+  {
+   "who": "Kevin",
+   "en": "He did. *He said he'd send me* his mother's lasagna recipe. My wife's been asking for weeks.",
+   "z": "對啊，他說會把他媽媽的千層麵食譜寄給我。我太太問了好幾個禮拜。"
+  },
+  {
+   "who": "Wei",
+   "en": "*He says it's about the lasagna*!",
+   "z": "他說是千層麵的事！"
+  },
+  {
+   "who": "Marco",
+   "en": "The lasagna! Give me the phone! Why didn't you say so? Kevin, my friend!",
+   "z": "千層麵！電話給我！你怎麼不早說？Kevin，我的朋友！"
+  },
+  {
+   "who": "Kevin",
+   "en": "So the meeting's over, is it?",
+   "z": "所以你會開完了？"
+  },
+  {
+   "who": "Marco",
+   "en": "For lasagna, every meeting is over. Do you have a pen? First, you need a whole day.",
+   "z": "為了千層麵，什麼會都可以結束。你有筆嗎？首先，你需要一整天的時間。"
+  },
+  {
+   "who": "Wei",
+   "en": "And the drawing, Marco?",
+   "z": "那圖呢，Marco？"
+  },
+  {
+   "who": "Marco",
+   "en": "*Tell him I said sorry*. Later, later. Now, Kevin, listen carefully. The onions.",
+   "z": "跟他說我很抱歉。晚點再說，晚點再說。來，Kevin，仔細聽，洋蔥。"
+  },
+  {
+   "who": "Wei",
+   "en": "He's right there on the phone. I'll just turn it around myself, shall I?",
+   "z": "他人就在電話上啊。那圖我自己轉過來就好，是吧？"
+  }
+ ],
+ "review": [
+  {
+   "zh": "要幫你留言嗎？",
+   "en": "Can I take a message?",
+   "who": "Wei",
+   "why": "接電話的人幫忙記下用 take a message；自己留話是 leave a message。"
+  },
+  {
+   "zh": "他說他在開會。",
+   "en": "He says he's in a meeting.",
+   "who": "Wei",
+   "why": "即時轉達對方剛說的話，用 he says 加現在式就可以。"
+  },
+  {
+   "zh": "他說他會寄給我。",
+   "en": "He said he'd send me his mother's lasagna recipe.",
+   "who": "Kevin",
+   "why": "以前說過的承諾，will 要退成 would，也就是 he'd。"
+  },
+  {
+   "zh": "我會一字不漏地轉達。",
+   "en": "I'll pass that on, word for word.",
+   "who": "Wei",
+   "why": "pass on 是轉達；word for word 是一字不差。"
+  }
+ ]
+}

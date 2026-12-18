@@ -1,0 +1,185 @@
+{
+ "n": 96,
+ "level": 3,
+ "title": "The Next Phase",
+ "zh": "下一階段",
+ "scene": "客戶與簡報",
+ "tags": [
+  "to V 與 Ving"
+ ],
+ "grammar": "plan to / suggest + Ving / agree to",
+ "intro": "這一集，注意提議、計畫、同意，這些動詞後面接的形式不一樣，談事情的時候很容易用錯。",
+ "lines": [
+  {
+   "who": "Kevin",
+   "en": "Let's talk about phase two. I'll lay my cards on the table. I've got less money and less time than last round.",
+   "z": "我們來談第二階段。我把話攤開講，這次的錢和時間都比上一輪少。"
+  },
+  {
+   "who": "Wei",
+   "en": "I appreciate you being upfront. What *are you hoping to get* out of it?",
+   "z": "謝謝你這麼坦白。你希望從中得到什麼？"
+  },
+  {
+   "who": "Kevin",
+   "en": "Proof that it survives a real factory. Not a lab with fresh flowers in it.",
+   "z": "證明它撐得過真正的工廠，不是擺著鮮花的實驗室。"
+  },
+  {
+   "who": "Wei",
+   "en": "The flowers were Mia's idea. All right, then I'd *suggest running* it on your line from day one.",
+   "z": "鮮花是 Mia 的主意。好，那我建議從第一天就在你們的產線上跑。"
+  },
+  {
+   "who": "Kevin",
+   "en": "On my line? You're throwing me in at the deep end.",
+   "z": "在我的產線？你一下就把我丟進深水區啊。"
+  },
+  {
+   "who": "Wei",
+   "en": "We'd be right there in the water with you. I *don't mind coming* over every week, if that helps.",
+   "z": "我們會跟你一起下水。有幫助的話，我不介意每週過去一趟。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Every week? You do know we're two hours away. And the coffee's dreadful.",
+   "z": "每週？你知道我們離你們兩個小時吧，而且咖啡很難喝。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'll bring my own. What I *want to avoid is finding out* in month three that we measured the wrong thing.",
+   "z": "我自己帶。我想避免的是，到了第三個月才發現我們量錯東西。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Once bitten, twice shy.",
+   "z": "一朝被蛇咬。"
+  },
+  {
+   "who": "Wei",
+   "en": "Exactly. So before we start, let's *agree to write* down what success looks like. One sentence.",
+   "z": "沒錯。所以開始之前，我們先說好，把「成功」長什麼樣子寫下來，就一句話。"
+  },
+  {
+   "who": "Kevin",
+   "en": "One sentence. My legal team will faint.",
+   "z": "一句話，我們的法務會昏倒。"
+  },
+  {
+   "who": "Wei",
+   "en": "We'll have smelling salts on hand. How about, no complaints for thirty days?",
+   "z": "我們會準備嗅鹽。「三十天沒有客訴」怎麼樣？"
+  },
+  {
+   "who": "Kevin",
+   "en": "Thirty's a tall order. I'd *consider signing* off on twenty.",
+   "z": "三十天太難了，二十天我可以考慮簽。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'd rather aim high and miss by a day or two. Thirty, with a checkpoint at fifteen.",
+   "z": "我寧可目標訂高，差個一兩天。三十天，第十五天設一個檢查點。"
+  },
+  {
+   "who": "Kevin",
+   "en": "And if it's going south at fifteen?",
+   "z": "那如果第十五天情況不妙呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Then we *stop pretending*, pull the plug, and nobody *tries to save* face.",
+   "z": "那我們就不要再假裝了，直接喊停，誰都不要死要面子。"
+  },
+  {
+   "who": "Kevin",
+   "en": "I like that more than I thought I would. What does it cost me?",
+   "z": "比我預期的還喜歡。這要花我多少錢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Your line for two nights a week. We'll cover the material.",
+   "z": "每週兩個晚上的產線，材料我們出。"
+  },
+  {
+   "who": "Kevin",
+   "en": "You're *offering to pay* for the material? What's the catch?",
+   "z": "你們願意出材料？有什麼陷阱？"
+  },
+  {
+   "who": "Wei",
+   "en": "No catch. If it works, you'll order more. If it doesn't, we'll have learned it cheaply.",
+   "z": "沒有陷阱。成功的話你會多訂，失敗的話，我們就用很低的代價學到東西。"
+  },
+  {
+   "who": "Kevin",
+   "en": "You've thought this through. I was *planning to haggle* for an hour.",
+   "z": "你都想好了，我本來打算殺價殺一個小時。"
+  },
+  {
+   "who": "Wei",
+   "en": "We can still do that, if you'd enjoy it.",
+   "z": "你喜歡的話，還是可以殺啊。"
+  },
+  {
+   "who": "Kevin",
+   "en": "No, no. I know when to quit while I'm ahead. Who'd be running it on your side?",
+   "z": "不用不用，我知道見好就收。你們那邊誰負責？"
+  },
+  {
+   "who": "Wei",
+   "en": "I would. And Tom, who *refuses to sit* down until a line's stable.",
+   "z": "我，還有 Tom，產線沒穩定之前他都不肯坐下。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Then we have a deal. One condition.",
+   "z": "那就成交，有一個條件。"
+  },
+  {
+   "who": "Wei",
+   "en": "Here it comes.",
+   "z": "來了。"
+  },
+  {
+   "who": "Kevin",
+   "en": "You bring enough coffee for everyone.",
+   "z": "咖啡要帶夠大家喝的份。"
+  },
+  {
+   "who": "Wei",
+   "en": "You drive a hard bargain, Kevin. But I think we can *manage to squeeze* that into the budget.",
+   "z": "你真會談條件，Kevin。不過我想我們的預算擠得出來。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Put it in the contract. Right under the one sentence.",
+   "z": "寫進合約裡，就寫在那一句話下面。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我建議從第一天就在你們產線上跑。",
+   "en": "I'd suggest running it on your line from day one.",
+   "who": "Wei",
+   "why": "suggest 後面接 ing，不能說 suggest to run，也不能說 suggest you to run。"
+  },
+  {
+   "zh": "我不介意每週過去。",
+   "en": "I don't mind coming over every week.",
+   "who": "Wei",
+   "why": "mind 後面接 ing；come over 是過去對方那裡。"
+  },
+  {
+   "zh": "我把話攤開來講。",
+   "en": "I'll lay my cards on the table.",
+   "who": "Kevin",
+   "why": "像打牌時把牌攤在桌上，意思是坦白說出自己的條件和立場。"
+  },
+  {
+   "zh": "如果情況變糟呢？",
+   "en": "And if it's going south at fifteen?",
+   "who": "Kevin",
+   "why": "go south 是情況惡化，跟方向沒關係；正在變糟用 is going。"
+  }
+ ]
+}

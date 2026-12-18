@@ -1,0 +1,195 @@
+{
+ "n": 91,
+ "level": 3,
+ "title": "Pass It On",
+ "zh": "越傳越離譜",
+ "scene": "同事閒聊",
+ "tags": [
+  "轉述"
+ ],
+ "grammar": "said / told",
+ "intro": "這一集，注意轉述別人的話的時候，動詞要往過去退一步，人稱也要跟著換。",
+ "lines": [
+  {
+   "who": "Mia",
+   "en": "Wei, I'm so sorry. We're all here for you. Is there anything I can do?",
+   "z": "Wei，我很遺憾。我們都支持你。有什麼我能幫忙的嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Thanks? I only spilled my tea.",
+   "z": "謝謝？我只是打翻茶而已。"
+  },
+  {
+   "who": "Mia",
+   "en": "You don't have to put on a brave face. *Priya told me you were leaving*.",
+   "z": "你不用故作堅強，Priya 跟我說你要走了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Leaving? I'm leaving at five, like every other day. To buy a lamp.",
+   "z": "走？我五點要走，跟平常一樣，去買一盞燈。"
+  },
+  {
+   "who": "Marco",
+   "en": "Wei! My friend! Say it isn't so. *They said you were moving* to Peru!",
+   "z": "Wei！我的朋友！告訴我這不是真的。他們說你要搬去秘魯！"
+  },
+  {
+   "who": "Wei",
+   "en": "Peru? Who on earth said that?",
+   "z": "秘魯？到底是誰說的？"
+  },
+  {
+   "who": "Marco",
+   "en": "*Tom told me you'd sold your scooter* and bought a llama.",
+   "z": "Tom 跟我說你把機車賣了，買了一隻羊駝。"
+  },
+  {
+   "who": "Wei",
+   "en": "Tom hasn't said that many words since March. Let's trace this back. Mia, what exactly did Priya say?",
+   "z": "Tom 從三月到現在都沒講過這麼多字。我們往回追。Mia，Priya 確切是怎麼說的？"
+  },
+  {
+   "who": "Mia",
+   "en": "*She said you'd had enough* and you were off at the end of the day.",
+   "z": "她說你受夠了，今天結束就要走了。"
+  },
+  {
+   "who": "Wei",
+   "en": "I told her I'd had enough coffee. Enough coffee!",
+   "z": "我是跟她說我咖啡喝夠了。咖啡喝夠了！"
+  },
+  {
+   "who": "Marco",
+   "en": "That does put a different spin on things.",
+   "z": "這樣意思就完全不同了。"
+  },
+  {
+   "who": "Mia",
+   "en": "Oh. I may have filled in a few of the blanks.",
+   "z": "喔，我可能自己腦補了一點。"
+  },
+  {
+   "who": "Wei",
+   "en": "And the Peru part?",
+   "z": "那秘魯的部分呢？"
+  },
+  {
+   "who": "Marco",
+   "en": "Don't look at me. *I only said you'd mentioned* a lamp. From a shop called Peru.",
+   "z": "別看我，我只說你提到一盞燈，是一家叫「秘魯」的店。"
+  },
+  {
+   "who": "Mia",
+   "en": "You said llama!",
+   "z": "你說的是羊駝！"
+  },
+  {
+   "who": "Marco",
+   "en": "I said lamp! It's my accent! I've been a victim of my own vowels!",
+   "z": "我說的是燈！是我的口音！我被自己的母音害了！"
+  },
+  {
+   "who": "Wei",
+   "en": "So I want a lamp, and by lunchtime I've emigrated with livestock.",
+   "z": "所以我只是想買燈，到中午我就帶著牲口移民了。"
+  },
+  {
+   "who": "Mia",
+   "en": "It gets worse. *I told Anna we should throw you* a goodbye party.",
+   "z": "還有更慘的，我跟 Anna 說我們應該幫你辦一場歡送會。"
+  },
+  {
+   "who": "Wei",
+   "en": "Please tell me she took that with a grain of salt.",
+   "z": "拜託告訴我她沒有當真。"
+  },
+  {
+   "who": "Mia",
+   "en": "*She asked me how many people were coming*. I said sixty.",
+   "z": "她問我會有多少人，我說六十個。"
+  },
+  {
+   "who": "Marco",
+   "en": "There's a cake. I've seen it with my own eyes. It's shaped like a mountain.",
+   "z": "有蛋糕，我親眼看到的，做成一座山的形狀。"
+  },
+  {
+   "who": "Wei",
+   "en": "This has snowballed out of all proportion. Does Karin know?",
+   "z": "這件事已經滾雪球滾到不像話了。Karin 知道嗎？"
+  },
+  {
+   "who": "Mia",
+   "en": "*Karin said she'd seen it coming*.",
+   "z": "Karin 說她早就料到了。"
+  },
+  {
+   "who": "Wei",
+   "en": "She what? Karin, of all people?",
+   "z": "她什麼？怎麼會是 Karin？"
+  },
+  {
+   "who": "Marco",
+   "en": "*She told me she respected* a man who follows his llama.",
+   "z": "她跟我說，她尊敬一個追隨自己羊駝的男人。"
+  },
+  {
+   "who": "Wei",
+   "en": "She's pulling your leg! She knows perfectly well. She's got the same lamp.",
+   "z": "她在逗你們！她清楚得很，她有一模一樣的燈。"
+  },
+  {
+   "who": "Mia",
+   "en": "So what do we do about sixty people and a mountain?",
+   "z": "那六十個人和一座山要怎麼辦？"
+  },
+  {
+   "who": "Wei",
+   "en": "We set the record straight, and we eat the mountain.",
+   "z": "我們把事情澄清，然後把山吃掉。"
+  },
+  {
+   "who": "Marco",
+   "en": "Can I make a speech first? I've already written it. It's very moving.",
+   "z": "我可以先致詞嗎？我已經寫好了，非常感人。"
+  },
+  {
+   "who": "Wei",
+   "en": "Read it on Friday. I'll tell people I've decided to stay.",
+   "z": "星期五再唸，我會跟大家說我決定留下來。"
+  },
+  {
+   "who": "Mia",
+   "en": "Oh, that's wonderful news! Wait till I tell everyone.",
+   "z": "喔，這真是天大的好消息！我馬上去告訴大家。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "她跟我說你要走了。",
+   "en": "Priya told me you were leaving.",
+   "who": "Mia",
+   "why": "轉述過去說的話，are leaving 退成 were leaving；told 後面直接接人。"
+  },
+  {
+   "zh": "她說她早就料到了。",
+   "en": "Karin said she'd seen it coming.",
+   "who": "Mia",
+   "why": "轉述時 I've seen 變成 she'd seen；see it coming 是早就預料到。"
+  },
+  {
+   "zh": "我們把事情澄清。",
+   "en": "We set the record straight.",
+   "who": "Wei",
+   "why": "set the record straight 是更正錯誤的說法，讓大家知道真相。"
+  },
+  {
+   "zh": "這件事已經越滾越大，太誇張了。",
+   "en": "This has snowballed out of all proportion.",
+   "who": "Wei",
+   "why": "snowball 當動詞是像雪球越滾越大；out of all proportion 是誇張到不成比例。"
+  }
+ ]
+}

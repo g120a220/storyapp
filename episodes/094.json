@@ -1,0 +1,180 @@
+{
+ "n": 94,
+ "level": 2,
+ "title": "Thirty Days of Mornings",
+ "zh": "三十天早起挑戰",
+ "scene": "生活大小事",
+ "tags": [
+  "to V 與 Ving"
+ ],
+ "grammar": "want to / need to / enjoy / avoid + Ving",
+ "intro": "這一集，注意有些動詞後面要接哪一種形式，想要做和喜歡做，是不一樣的。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Good morning, Ben! Day four. Rise and shine!",
+   "z": "早安，Ben！第四天，起床囉！"
+  },
+  {
+   "who": "Ben",
+   "en": "It's still night, Wei. The birds are asleep.",
+   "z": "現在還是晚上，Wei，鳥都還在睡。"
+  },
+  {
+   "who": "Wei",
+   "en": "It's half past five, on the dot. We *agreed to do* this together, remember? Thirty days.",
+   "z": "五點半了。我們說好要一起做的，記得嗎？三十天。"
+  },
+  {
+   "who": "Ben",
+   "en": "I *remember saying* it. I don't remember meaning it.",
+   "z": "我記得說過，不記得是認真的。"
+  },
+  {
+   "who": "Wei",
+   "en": "You said you *wanted to change* your life.",
+   "z": "你說你想改變人生。"
+  },
+  {
+   "who": "Ben",
+   "en": "I wanted to change my pillow. You misheard.",
+   "z": "我是想換枕頭，你聽錯了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Come on. You can't *keep hitting* the snooze button. What did you do yesterday?",
+   "z": "拜託，你不能一直按貪睡鍵。你昨天幾點起來？"
+  },
+  {
+   "who": "Ben",
+   "en": "I got up at five thirty, just like you said. Then I sat down to tie my shoes.",
+   "z": "五點半，完全照你說的。然後我坐下來綁鞋帶。"
+  },
+  {
+   "who": "Wei",
+   "en": "And?",
+   "z": "然後呢？"
+  },
+  {
+   "who": "Ben",
+   "en": "I woke up at eleven with one shoe on and a crick in my neck.",
+   "z": "十一點醒來，腳上只有一隻鞋，脖子還落枕。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's it. From now on, I'm calling you every morning. No more excuses.",
+   "z": "夠了。從現在起我每天早上打給你，不准再有藉口。"
+  },
+  {
+   "who": "Ben",
+   "en": "Can't I *avoid moving* until it gets light, at least?",
+   "z": "至少天亮之前，我可以不要動嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. You *need to put* your feet on the floor. Both of them. Are they on the floor?",
+   "z": "不行，你要把腳放到地上，兩隻都要。放了嗎？"
+  },
+  {
+   "who": "Ben",
+   "en": "One of them's thinking about it. The other one has gone back to sleep.",
+   "z": "其中一隻還在考慮，另一隻又睡著了。"
+  },
+  {
+   "who": "Wei",
+   "en": "I know it's hard at first. But I actually *enjoy getting up* early now. It's peaceful.",
+   "z": "我知道一開始很難，但我現在還滿喜歡早起的，很寧靜。"
+  },
+  {
+   "who": "Ben",
+   "en": "You *hate getting up* early. You told Lucy so to her face.",
+   "z": "你明明討厭早起，你還當面跟 Lucy 這樣說。"
+  },
+  {
+   "who": "Wei",
+   "en": "People change, Ben. Now open the curtains.",
+   "z": "人會變的，Ben。現在打開窗簾。"
+  },
+  {
+   "who": "Ben",
+   "en": "Fine. Oh. Oh, wow. The whole sky's pink.",
+   "z": "好啦。喔，哇，整片天空都是粉紅色的。"
+  },
+  {
+   "who": "Wei",
+   "en": "See? That's what you've been missing. Isn't it worth it?",
+   "z": "看吧？你一直錯過的就是這個，是不是很值得？"
+  },
+  {
+   "who": "Ben",
+   "en": "It's not bad, I'll admit. I can even see the mountains. And some idiot doing jumping jacks in the park.",
+   "z": "還不錯啦，我承認。我還看得到山，還有一個傻瓜在公園做開合跳。"
+  },
+  {
+   "who": "Wei",
+   "en": "Is he wearing an orange jacket?",
+   "z": "他是不是穿橘色外套？"
+  },
+  {
+   "who": "Ben",
+   "en": "Yes. Oh, for crying out loud. You came all the way here?",
+   "z": "對。喔，真是的，你大老遠跑來？"
+  },
+  {
+   "who": "Wei",
+   "en": "Somebody *has to keep* you honest. Come down. I *brought breakfast*.",
+   "z": "總得有人盯著你嘛。下來，我帶了早餐。"
+  },
+  {
+   "who": "Ben",
+   "en": "You should have *started by saying* that. What kind?",
+   "z": "你應該一開始就講這個。什麼早餐？"
+  },
+  {
+   "who": "Wei",
+   "en": "Egg pancakes, still hot. I *can't promise to save* you any.",
+   "z": "蛋餅，還熱的。我可不保證會留給你。"
+  },
+  {
+   "who": "Ben",
+   "en": "I'm already on the stairs. I'm on the stairs, Wei!",
+   "z": "我已經在樓梯上了，我在樓梯上了，Wei！"
+  },
+  {
+   "who": "Wei",
+   "en": "Slow down! Are you wearing shoes this time?",
+   "z": "慢一點！你這次有穿鞋嗎？"
+  },
+  {
+   "who": "Ben",
+   "en": "One!",
+   "z": "一隻！"
+  }
+ ],
+ "review": [
+  {
+   "zh": "你說你想改變人生。",
+   "en": "You said you wanted to change your life.",
+   "who": "Wei",
+   "why": "want 後面用 to 加原形，不能說 want changing。"
+  },
+  {
+   "zh": "我現在很喜歡早起。",
+   "en": "I actually enjoy getting up early now.",
+   "who": "Wei",
+   "why": "enjoy 後面一定接 ing，不能說 enjoy to get up。"
+  },
+  {
+   "zh": "你不能一直按貪睡鍵。",
+   "en": "You can't keep hitting the snooze button.",
+   "who": "Wei",
+   "why": "keep 後面接 ing，表示一直重複做。"
+  },
+  {
+   "zh": "你還當面跟她這樣說。",
+   "en": "You told Lucy so to her face.",
+   "who": "Ben",
+   "why": "to someone's face 是當著對方的面說，常用在直接或不客氣的話。"
+  }
+ ]
+}

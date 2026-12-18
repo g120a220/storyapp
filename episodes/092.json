@@ -1,0 +1,185 @@
+{
+ "n": 92,
+ "level": 2,
+ "title": "What You Missed",
+ "zh": "你錯過的會議",
+ "scene": "開會討論",
+ "tags": [
+  "轉述"
+ ],
+ "grammar": "She asked if / He told me to",
+ "intro": "這一集，注意轉述別人的問題和要求，順序和動詞都會改變。",
+ "lines": [
+  {
+   "who": "Karin",
+   "en": "I'm back. My train was two hours late. Fill me in. What did I miss?",
+   "z": "我回來了，火車晚了兩個小時。跟我說說，我錯過了什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "Quite a lot. Do you want the short version or the long one?",
+   "z": "滿多的。你要聽短的還是長的？"
+  },
+  {
+   "who": "Karin",
+   "en": "Short.",
+   "z": "短的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Lars joined at the last minute. *He asked if we were on schedule*.",
+   "z": "好。Lars 最後一刻加入，他問我們進度有沒有照計畫。"
+  },
+  {
+   "who": "Karin",
+   "en": "And what did you say?",
+   "z": "你怎麼說？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I told him we were a week behind*, but that we'd catch up by the end of the month.",
+   "z": "我跟他說我們落後一個禮拜，但月底前會趕上。"
+  },
+  {
+   "who": "Karin",
+   "en": "Good. Honest. How did he take it?",
+   "z": "很好，誠實。他反應如何？"
+  },
+  {
+   "who": "Wei",
+   "en": "He went quiet for about ten seconds. *Then he asked me why nobody had told him* sooner.",
+   "z": "他安靜了大概十秒，然後問我為什麼沒有人早點告訴他。"
+  },
+  {
+   "who": "Karin",
+   "en": "That's a fair question.",
+   "z": "問得有道理。"
+  },
+  {
+   "who": "Wei",
+   "en": "*I said I'd sent him two emails*. He checked, and they were both in his spam folder.",
+   "z": "我說我寄了兩封信給他。他查了一下，兩封都在垃圾信匣裡。"
+  },
+  {
+   "who": "Karin",
+   "en": "Ha. I'd have paid to see his face.",
+   "z": "哈，我願意花錢看他的表情。"
+  },
+  {
+   "who": "Wei",
+   "en": "It was priceless. Anyway, *he told us to send* a weekly update. *He asked me not to use* that word in the title.",
+   "z": "太珍貴了。總之，他叫我們每週寄進度更新，還請我標題不要用「更新」這個詞。"
+  },
+  {
+   "who": "Karin",
+   "en": "Noted. What about Priya?",
+   "z": "了解。Priya 呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "*She asked if she could borrow* someone from the lab for two days. She's up to her ears in samples.",
+   "z": "她問能不能從實驗室借人兩天，她的樣品多到快滅頂了。"
+  },
+  {
+   "who": "Karin",
+   "en": "Who did you have in mind?",
+   "z": "你想派誰？"
+  },
+  {
+   "who": "Wei",
+   "en": "Leo volunteered on the spot. Then *he asked me what he'd volunteered for*.",
+   "z": "Leo 當場自願，然後問我他自願了什麼。"
+  },
+  {
+   "who": "Karin",
+   "en": "That sounds about right. And Marco?",
+   "z": "很像他會做的事。那 Marco 呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "*Marco wanted to know if we could* move the meeting to the afternoon. He says he's not a morning person.",
+   "z": "Marco 想知道會議能不能改到下午，他說他不是早起的人。"
+  },
+  {
+   "who": "Karin",
+   "en": "The meeting was at two.",
+   "z": "會議是兩點開的。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's what Lars pointed out.",
+   "z": "Lars 也是這樣說的。"
+  },
+  {
+   "who": "Karin",
+   "en": "Is there anything I should be worried about?",
+   "z": "有什麼我該擔心的嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Well, there's one small thing. *Lars asked who was running* the meeting, since you weren't there.",
+   "z": "嗯，有一件小事。因為你不在，Lars 問是誰主持會議。"
+  },
+  {
+   "who": "Karin",
+   "en": "And?",
+   "z": "然後呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Nobody said a word, so I sort of put my hand up.",
+   "z": "沒人講話，所以我就有點算是舉了手。"
+  },
+  {
+   "who": "Karin",
+   "en": "You ran the whole meeting?",
+   "z": "整場會都是你主持的？"
+  },
+  {
+   "who": "Wei",
+   "en": "I kept an eye on the clock and let people talk. We finished eleven minutes early.",
+   "z": "我就看著時間，讓大家講話。我們提早十一分鐘結束。"
+  },
+  {
+   "who": "Karin",
+   "en": "Eleven minutes early. With Marco in the room.",
+   "z": "提早十一分鐘，而且 Marco 在場。"
+  },
+  {
+   "who": "Wei",
+   "en": "I told him there was pizza at the end.",
+   "z": "我跟他說結束後有披薩。"
+  },
+  {
+   "who": "Karin",
+   "en": "Lars called me on the train, you know. *He said I should miss* more meetings.",
+   "z": "你知道嗎，Lars 在火車上打給我，他說我應該多缺席幾次會議。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "他問我們有沒有照進度。",
+   "en": "He asked if we were on schedule.",
+   "who": "Wei",
+   "why": "轉述是非問句用 asked if，順序變回 we were，動詞退成過去式。"
+  },
+  {
+   "zh": "他叫我們每週寄進度報告。",
+   "en": "He told us to send a weekly update.",
+   "who": "Wei",
+   "why": "轉述要求用 told 加人加 to 加原形，不說 told us send。"
+  },
+  {
+   "zh": "跟我說說最新狀況。",
+   "en": "Fill me in.",
+   "who": "Karin",
+   "why": "fill someone in 是把對方錯過的事補告訴他，me 放中間。"
+  },
+  {
+   "zh": "他當場就自願了。",
+   "en": "Leo volunteered on the spot.",
+   "who": "Wei",
+   "why": "on the spot 是當場、立刻，沒有多想。"
+  }
+ ]
+}
