@@ -1,0 +1,313 @@
+{
+ "n": 50,
+ "level": 1,
+ "title": "Nine Nights",
+ "zh": "九個晚上",
+ "grammar": "one night / two nights、a room with…",
+ "scene": "旅行與交通",
+ "tags": [
+  "冠詞與單複數"
+ ],
+ "ep": {
+  "dur": 84.8,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.46,
+    "who": "",
+    "en": "這一集，注意一個和兩個以上的說法，還有房間裡有什麼要怎麼講。"
+   },
+   {
+    "s": 6.46,
+    "e": 9.39,
+    "who": "Clerk",
+    "en": "Good evening, sir. Welcome. Do you have a reservation?",
+    "z": "晚安，先生，歡迎光臨。請問有訂房嗎？"
+   },
+   {
+    "s": 9.71,
+    "e": 12.7,
+    "who": "Wei",
+    "en": "Yes. It's under Wei. One room, for one night.",
+    "z": "有，名字是 Wei。一間房，一個晚上。",
+    "m": [
+     "One room"
+    ]
+   },
+   {
+    "s": 13.02,
+    "e": 15.85,
+    "who": "Clerk",
+    "en": "Let me see. Here you are. Nine rooms, for one night.",
+    "z": "我看看。有了，九間房，一個晚上。"
+   },
+   {
+    "s": 16.17,
+    "e": 18.35,
+    "who": "Wei",
+    "en": "Nine rooms? No, no. One room.",
+    "z": "九間？不不，一間。"
+   },
+   {
+    "s": 18.67,
+    "e": 21.65,
+    "who": "Clerk",
+    "en": "Sorry, my mistake. One room, for nine nights.",
+    "z": "抱歉，我看錯了。一間房，九個晚上。",
+    "m": [
+     "One room"
+    ]
+   },
+   {
+    "s": 21.97,
+    "e": 25.15,
+    "who": "Wei",
+    "en": "Just one night, please. I have a train tomorrow.",
+    "z": "一個晚上就好。我明天要搭火車。",
+    "m": [
+     "one night",
+     "a train"
+    ]
+   },
+   {
+    "s": 25.47,
+    "e": 27.22,
+    "who": "Clerk",
+    "en": "I see. And how many guests?",
+    "z": "了解。請問幾位？",
+    "m": [
+     "how many guests"
+    ]
+   },
+   {
+    "s": 27.54,
+    "e": 28.71,
+    "who": "Wei",
+    "en": "One guest. Me.",
+    "z": "一位，就我。"
+   },
+   {
+    "s": 29.03,
+    "e": 31.61,
+    "who": "Clerk",
+    "en": "It says two adults and three children here.",
+    "z": "這裡寫兩位大人、三位小孩。",
+    "m": [
+     "two adults",
+     "three children"
+    ]
+   },
+   {
+    "s": 31.93,
+    "e": 35.14,
+    "who": "Wei",
+    "en": "I don't have any children. I can't even keep a plant.",
+    "z": "我沒有小孩，我連植物都養不活。"
+   },
+   {
+    "s": 35.46,
+    "e": 38.79,
+    "who": "Clerk",
+    "en": "That's all right. I'll fix it. Would you like a room with a view?",
+    "z": "沒關係，我改一下。您想要有景觀的房間嗎？",
+    "m": [
+     "a room with a view"
+    ]
+   },
+   {
+    "s": 39.11,
+    "e": 40.2,
+    "who": "Wei",
+    "en": "A view of what?",
+    "z": "什麼景觀？"
+   },
+   {
+    "s": 40.52,
+    "e": 42.32,
+    "who": "Clerk",
+    "en": "The sea. Or the car park.",
+    "z": "海景，或是停車場。"
+   },
+   {
+    "s": 42.64,
+    "e": 45.2,
+    "who": "Wei",
+    "en": "The sea, please. Do I need to pay more?",
+    "z": "海景，謝謝。要加錢嗎？"
+   },
+   {
+    "s": 45.52,
+    "e": 48.05,
+    "who": "Clerk",
+    "en": "No, sir. You already paid for nine nights.",
+    "z": "不用，先生，您已經付了九個晚上的錢。"
+   },
+   {
+    "s": 48.37,
+    "e": 49.86,
+    "who": "Wei",
+    "en": "What? I paid for nine?",
+    "z": "什麼？我付了九晚？"
+   },
+   {
+    "s": 50.18,
+    "e": 52.9,
+    "who": "Clerk",
+    "en": "Yes. Do you want the money back, or eight more nights?",
+    "z": "對。您要退錢，還是再住八個晚上？",
+    "m": [
+     "eight more nights"
+    ]
+   },
+   {
+    "s": 53.22,
+    "e": 56.51,
+    "who": "Wei",
+    "en": "The money, please. Wait. Is breakfast included?",
+    "z": "退錢，謝謝。等等，有含早餐嗎？"
+   },
+   {
+    "s": 56.83,
+    "e": 59.33,
+    "who": "Clerk",
+    "en": "Yes. Five breakfasts, for the whole family.",
+    "z": "有，五份早餐，全家人的。",
+    "m": [
+     "Five breakfasts"
+    ]
+   },
+   {
+    "s": 59.65,
+    "e": 61.28,
+    "who": "Wei",
+    "en": "Five breakfasts. For me?",
+    "z": "五份早餐，都給我？"
+   },
+   {
+    "s": 61.6,
+    "e": 64.14,
+    "who": "Clerk",
+    "en": "The kitchen already made them, I'm afraid.",
+    "z": "廚房恐怕已經準備好了。"
+   },
+   {
+    "s": 64.46,
+    "e": 65.74,
+    "who": "Wei",
+    "en": "What's for breakfast?",
+    "z": "早餐是什麼？"
+   },
+   {
+    "s": 66.06,
+    "e": 69.47,
+    "who": "Clerk",
+    "en": "Two eggs, some toast, and a small pancake with a smile on it.",
+    "z": "兩顆蛋、一些吐司，還有一片有笑臉的小鬆餅。",
+    "m": [
+     "Two eggs",
+     "some toast"
+    ]
+   },
+   {
+    "s": 69.79,
+    "e": 71.84,
+    "who": "Wei",
+    "en": "So three pancakes with smiles?",
+    "z": "所以有三片笑臉鬆餅？"
+   },
+   {
+    "s": 72.16,
+    "e": 73.87,
+    "who": "Clerk",
+    "en": "Yes. And three balloons.",
+    "z": "對，還有三顆氣球。"
+   },
+   {
+    "s": 74.19,
+    "e": 77.19,
+    "who": "Wei",
+    "en": "Okay. Don't change anything. I'll be the family.",
+    "z": "好，什麼都別改，我來當那一家人。"
+   },
+   {
+    "s": 77.51,
+    "e": 80.35,
+    "who": "Clerk",
+    "en": "Wonderful. Here are your keys, sir. All five of them.",
+    "z": "太好了。這是您的鑰匙，先生，一共五把。"
+   },
+   {
+    "s": 80.67,
+    "e": 83.49,
+    "who": "Wei",
+    "en": "Good night. I'll tell the children to be quiet.",
+    "z": "晚安，我會叫孩子們安靜一點。"
+   }
+  ],
+  "f": "audio/ep050-39b824b0.mp3",
+  "b": 679149
+ },
+ "rv": {
+  "dur": 35.3,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.11,
+    "who": "中文",
+    "en": "一間房，一個晚上。",
+    "q": 1
+   },
+   {
+    "s": 6.11,
+    "e": 7.71,
+    "who": "Wei",
+    "en": "One room, for one night.",
+    "why": "只有一個，room 和 night 都不加 s；九個晚上才是 nine nights。"
+   },
+   {
+    "s": 9.31,
+    "e": 11.23,
+    "who": "中文",
+    "en": "你想要有景觀的房間嗎？",
+    "q": 1
+   },
+   {
+    "s": 15.23,
+    "e": 17.15,
+    "who": "Clerk",
+    "en": "Would you like a room with a view?",
+    "why": "with 是帶有；room 和 view 都可以數，前面都要有 a。"
+   },
+   {
+    "s": 18.75,
+    "e": 20.08,
+    "who": "中文",
+    "en": "請問幾位客人？",
+    "q": 1
+   },
+   {
+    "s": 24.08,
+    "e": 25.46,
+    "who": "Clerk",
+    "en": "And how many guests?",
+    "why": "可以數的用 how many，後面 guests 加 s。"
+   },
+   {
+    "s": 27.06,
+    "e": 28.24,
+    "who": "中文",
+    "en": "我沒有小孩。",
+    "q": 1
+   },
+   {
+    "s": 32.24,
+    "e": 33.72,
+    "who": "Wei",
+    "en": "I don't have any children.",
+    "why": "children 已經是複數，不再加 s；否定句用 any。"
+   }
+  ],
+  "f": "audio/rv050-f7d0584a.mp3",
+  "b": 283245
+ }
+}

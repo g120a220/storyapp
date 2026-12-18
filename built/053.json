@@ -1,0 +1,315 @@
+{
+ "n": 53,
+ "level": 1,
+ "title": "Your Morning or Mine?",
+ "zh": "你的早上還是我的早上",
+ "grammar": "in / on / at 時間",
+ "scene": "電話與預約",
+ "tags": [
+  "介系詞"
+ ],
+ "ep": {
+  "dur": 77.7,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 4.6,
+    "who": "",
+    "en": "這一集，注意幾點、星期幾、幾月，前面用的小字都不一樣。"
+   },
+   {
+    "s": 5.6,
+    "e": 8.17,
+    "who": "Wei",
+    "en": "Hi, Jake. Sorry, what time is it there?",
+    "z": "嗨，Jake。不好意思，你那邊幾點？"
+   },
+   {
+    "s": 8.49,
+    "e": 10.1,
+    "who": "Jake",
+    "en": "Hey, Wei. It's four in the morning.",
+    "z": "嘿，Wei。凌晨四點。",
+    "m": [
+     "in the morning"
+    ]
+   },
+   {
+    "s": 10.42,
+    "e": 13.11,
+    "who": "Wei",
+    "en": "Oh no! I'm so sorry. Go back to sleep.",
+    "z": "糟糕！真的很抱歉，你回去睡吧。"
+   },
+   {
+    "s": 13.43,
+    "e": 15.43,
+    "who": "Jake",
+    "en": "It's okay. I'm up now. What's going on?",
+    "z": "沒關係，我都醒了。怎麼了？"
+   },
+   {
+    "s": 15.75,
+    "e": 19.71,
+    "who": "Wei",
+    "en": "We need a video call this week. Is Thursday at nine okay?",
+    "z": "我們這週要開個視訊。星期四九點可以嗎？",
+    "m": [
+     "Thursday at nine"
+    ]
+   },
+   {
+    "s": 20.03,
+    "e": 22.4,
+    "who": "Jake",
+    "en": "Nine in the morning? Your morning or my morning?",
+    "z": "早上九點？你的早上還是我的早上？",
+    "m": [
+     "Nine in the morning"
+    ]
+   },
+   {
+    "s": 22.72,
+    "e": 23.59,
+    "who": "Wei",
+    "en": "My morning.",
+    "z": "我的早上。"
+   },
+   {
+    "s": 23.91,
+    "e": 26.23,
+    "who": "Jake",
+    "en": "That's six in the evening for me. On Wednesday.",
+    "z": "那是我的晚上六點，星期三。",
+    "m": [
+     "six in the evening"
+    ]
+   },
+   {
+    "s": 26.55,
+    "e": 28.62,
+    "who": "Wei",
+    "en": "Wednesday? So you're in yesterday.",
+    "z": "星期三？所以你活在昨天。"
+   },
+   {
+    "s": 28.94,
+    "e": 30.51,
+    "who": "Jake",
+    "en": "I'm always in yesterday, buddy.",
+    "z": "我一直都活在昨天啊，老兄。"
+   },
+   {
+    "s": 30.83,
+    "e": 32.36,
+    "who": "Wei",
+    "en": "Is six okay for you?",
+    "z": "六點你可以嗎？"
+   },
+   {
+    "s": 32.68,
+    "e": 34.49,
+    "who": "Jake",
+    "en": "On Wednesdays at six, I have bowling.",
+    "z": "我星期三晚上六點要打保齡球。",
+    "m": [
+     "On Wednesdays at six"
+    ]
+   },
+   {
+    "s": 34.81,
+    "e": 37.63,
+    "who": "Wei",
+    "en": "Okay. How about Friday at eight? My time.",
+    "z": "好。那星期五八點呢？我的時間。",
+    "m": [
+     "Friday at eight"
+    ]
+   },
+   {
+    "s": 37.95,
+    "e": 41.74,
+    "who": "Jake",
+    "en": "That's five on Thursday. My kid has a soccer game at five thirty.",
+    "z": "那是星期四五點。我小孩五點半有足球賽。",
+    "m": [
+     "five on Thursday",
+     "at five thirty"
+    ]
+   },
+   {
+    "s": 42.06,
+    "e": 44.28,
+    "who": "Wei",
+    "en": "This is hard. Let me get a pen.",
+    "z": "好難喔，我拿枝筆。"
+   },
+   {
+    "s": 44.6,
+    "e": 46.47,
+    "who": "Jake",
+    "en": "What about at night? Are you free at ten?",
+    "z": "那晚上呢？你十點有空嗎？",
+    "m": [
+     "at night",
+     "at ten"
+    ]
+   },
+   {
+    "s": 46.79,
+    "e": 48.3,
+    "who": "Wei",
+    "en": "My night or your night?",
+    "z": "我的晚上還是你的晚上？"
+   },
+   {
+    "s": 48.62,
+    "e": 51.11,
+    "who": "Jake",
+    "en": "Your night. It's seven in the morning here. Same day!",
+    "z": "你的晚上，我這裡是早上七點。而且同一天！"
+   },
+   {
+    "s": 51.43,
+    "e": 53.68,
+    "who": "Wei",
+    "en": "Same day? I love it. On Thursday?",
+    "z": "同一天？太棒了。星期四嗎？",
+    "m": [
+     "On Thursday"
+    ]
+   },
+   {
+    "s": 54.0,
+    "e": 57.39,
+    "who": "Jake",
+    "en": "Thursday it is. Ten at night for you, seven in the morning for me.",
+    "z": "就星期四。你晚上十點，我早上七點。"
+   },
+   {
+    "s": 57.71,
+    "e": 60.65,
+    "who": "Wei",
+    "en": "Perfect. I'll write it down. Thursday at ten.",
+    "z": "完美，我記下來。星期四十點。",
+    "m": [
+     "Thursday at ten"
+    ]
+   },
+   {
+    "s": 60.97,
+    "e": 62.88,
+    "who": "Jake",
+    "en": "So, do you want to tell me what it's about?",
+    "z": "那，要不要先跟我說是什麼事？"
+   },
+   {
+    "s": 63.2,
+    "e": 66.81,
+    "who": "Wei",
+    "en": "Sure. I have one question. Do you still have our blue bucket?",
+    "z": "好啊，只有一個問題。我們的藍色水桶還在你那嗎？"
+   },
+   {
+    "s": 67.13,
+    "e": 68.56,
+    "who": "Jake",
+    "en": "That's it? That's the whole meeting?",
+    "z": "就這樣？整個會就這件事？"
+   },
+   {
+    "s": 68.88,
+    "e": 69.56,
+    "who": "Wei",
+    "en": "Yes.",
+    "z": "對。"
+   },
+   {
+    "s": 69.88,
+    "e": 70.87,
+    "who": "Jake",
+    "en": "Yes, I have it.",
+    "z": "有，在我這。"
+   },
+   {
+    "s": 71.19,
+    "e": 73.5,
+    "who": "Wei",
+    "en": "Oh. Great. So we don't need the meeting.",
+    "z": "喔，太好了，那不用開會了。"
+   },
+   {
+    "s": 73.82,
+    "e": 76.39,
+    "who": "Jake",
+    "en": "Good night, Wei. Or good morning. I don't even know.",
+    "z": "晚安，Wei。還是早安？我都搞不清楚了。"
+   }
+  ],
+  "f": "audio/ep053-bce79b55.mp3",
+  "b": 622317
+ },
+ "rv": {
+  "dur": 37.9,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.18,
+    "who": "中文",
+    "en": "星期四九點可以嗎？",
+    "q": 1
+   },
+   {
+    "s": 6.18,
+    "e": 8.01,
+    "who": "Wei",
+    "en": "Is Thursday at nine okay?",
+    "why": "幾點鐘前面用 at；星期四當主詞時前面不用加 on。"
+   },
+   {
+    "s": 9.61,
+    "e": 11.26,
+    "who": "中文",
+    "en": "我這裡是凌晨四點。",
+    "q": 1
+   },
+   {
+    "s": 15.26,
+    "e": 16.38,
+    "who": "Jake",
+    "en": "It's four in the morning.",
+    "why": "在早上用 in the morning，the 不能漏；在晚上則是 at night。"
+   },
+   {
+    "s": 17.98,
+    "e": 19.99,
+    "who": "中文",
+    "en": "我小孩五點半有足球賽。",
+    "q": 1
+   },
+   {
+    "s": 23.99,
+    "e": 26.21,
+    "who": "Jake",
+    "en": "My kid has a soccer game at five thirty.",
+    "why": "時刻用 at；my kid 是一個人，have 要變 has。"
+   },
+   {
+    "s": 27.81,
+    "e": 30.44,
+    "who": "中文",
+    "en": "星期三晚上六點我要打保齡球。",
+    "q": 1
+   },
+   {
+    "s": 34.44,
+    "e": 36.29,
+    "who": "Jake",
+    "en": "On Wednesdays at six, I have bowling.",
+    "why": "星期用 on，時刻用 at；每個星期三都這樣，Wednesday 加 s。"
+   }
+  ],
+  "f": "audio/rv053-f71ff7dd.mp3",
+  "b": 303789
+ }
+}

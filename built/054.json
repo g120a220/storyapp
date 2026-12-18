@@ -1,0 +1,317 @@
+{
+ "n": 54,
+ "level": 1,
+ "title": "Behind the Big Fish",
+ "zh": "大魚後面",
+ "grammar": "next to / across from / between",
+ "scene": "旅行與交通",
+ "tags": [
+  "介系詞"
+ ],
+ "ep": {
+  "dur": 77.9,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 4.2,
+    "who": "",
+    "en": "這一集，注意說明地點在哪裡，用的都是哪些小字。"
+   },
+   {
+    "s": 5.2,
+    "e": 8.06,
+    "who": "Driver",
+    "en": "Hello, I'm your driver. I'm here, but I don't see you.",
+    "z": "喂，我是司機。我到了，但沒看到你。"
+   },
+   {
+    "s": 8.38,
+    "e": 10.97,
+    "who": "Wei",
+    "en": "Hi! I'm in front of the bank. Where are you?",
+    "z": "嗨！我在銀行前面。你在哪裡？",
+    "m": [
+     "in front of the bank"
+    ]
+   },
+   {
+    "s": 11.29,
+    "e": 12.48,
+    "who": "Driver",
+    "en": "I'm next to a fish.",
+    "z": "我在一條魚旁邊。",
+    "m": [
+     "next to a fish"
+    ]
+   },
+   {
+    "s": 12.8,
+    "e": 14.38,
+    "who": "Wei",
+    "en": "A fish? A real fish?",
+    "z": "一條魚？真的魚？"
+   },
+   {
+    "s": 14.7,
+    "e": 16.66,
+    "who": "Driver",
+    "en": "A big blue fish. It's on a roof.",
+    "z": "一條藍色大魚，在屋頂上。",
+    "m": [
+     "on a roof"
+    ]
+   },
+   {
+    "s": 16.98,
+    "e": 20.39,
+    "who": "Wei",
+    "en": "Oh, that's the seafood place. It's across from the school.",
+    "z": "喔，那是海鮮店，在學校對面。",
+    "m": [
+     "across from the school"
+    ]
+   },
+   {
+    "s": 20.71,
+    "e": 22.82,
+    "who": "Driver",
+    "en": "Yes, I see the school. Where's the bank?",
+    "z": "對，我看到學校了。銀行在哪？"
+   },
+   {
+    "s": 23.14,
+    "e": 25.86,
+    "who": "Wei",
+    "en": "It's behind the fish. Go around the corner.",
+    "z": "在魚的後面，轉個彎就到。",
+    "m": [
+     "behind the fish"
+    ]
+   },
+   {
+    "s": 26.18,
+    "e": 27.2,
+    "who": "Driver",
+    "en": "Left or right?",
+    "z": "左邊還是右邊？"
+   },
+   {
+    "s": 27.52,
+    "e": 29.79,
+    "who": "Wei",
+    "en": "Left. You'll see a tea shop on the corner.",
+    "z": "左邊。你會看到轉角有一家茶飲店。",
+    "m": [
+     "on the corner"
+    ]
+   },
+   {
+    "s": 30.11,
+    "e": 32.75,
+    "who": "Driver",
+    "en": "Okay. I'm turning. I see three tea shops.",
+    "z": "好，我在轉彎。我看到三家茶飲店。"
+   },
+   {
+    "s": 33.07,
+    "e": 36.46,
+    "who": "Wei",
+    "en": "The green one. I'm between the green one and the bank.",
+    "z": "綠色那家。我在綠色那家和銀行中間。",
+    "m": [
+     "between the green one and the bank"
+    ]
+   },
+   {
+    "s": 36.78,
+    "e": 39.38,
+    "who": "Driver",
+    "en": "I see a man with a big plant. Is that you?",
+    "z": "我看到一個拿著大盆栽的男人，是你嗎？"
+   },
+   {
+    "s": 39.7,
+    "e": 42.2,
+    "who": "Wei",
+    "en": "No. I have a fan. A big white fan.",
+    "z": "不是，我拿的是電風扇，白色大電風扇。"
+   },
+   {
+    "s": 42.52,
+    "e": 43.82,
+    "who": "Driver",
+    "en": "I don't see any fans.",
+    "z": "我沒看到什麼電風扇。"
+   },
+   {
+    "s": 44.14,
+    "e": 46.41,
+    "who": "Wei",
+    "en": "I'm waving it. Can you see me now?",
+    "z": "我在揮它了，現在看得到嗎？"
+   },
+   {
+    "s": 46.73,
+    "e": 49.16,
+    "who": "Driver",
+    "en": "No. But the man with the plant is waving too.",
+    "z": "沒有。不過拿盆栽的男人也在揮手。"
+   },
+   {
+    "s": 49.48,
+    "e": 51.04,
+    "who": "Wei",
+    "en": "Is he under a red sign?",
+    "z": "他是在紅色招牌下面嗎？",
+    "m": [
+     "under a red sign"
+    ]
+   },
+   {
+    "s": 51.36,
+    "e": 53.6,
+    "who": "Driver",
+    "en": "Yes. Under a red sign, next to a dog.",
+    "z": "對，紅色招牌下面，旁邊有一隻狗。",
+    "m": [
+     "Under a red sign",
+     "next to a dog"
+    ]
+   },
+   {
+    "s": 53.92,
+    "e": 56.92,
+    "who": "Wei",
+    "en": "Wait. I see him! He's across the street from me!",
+    "z": "等等，我看到他了！他在我對面！",
+    "m": [
+     "across the street from me"
+    ]
+   },
+   {
+    "s": 57.24,
+    "e": 59.5,
+    "who": "Driver",
+    "en": "So turn around. I'm in the white car.",
+    "z": "那你轉過來，我是白色的車。"
+   },
+   {
+    "s": 59.82,
+    "e": 61.51,
+    "who": "Wei",
+    "en": "There are four white cars.",
+    "z": "有四台白色的車。"
+   },
+   {
+    "s": 61.83,
+    "e": 63.6,
+    "who": "Driver",
+    "en": "I'm the one with a fish on the roof.",
+    "z": "我是車頂有魚的那台。"
+   },
+   {
+    "s": 63.92,
+    "e": 65.2,
+    "who": "Wei",
+    "en": "You have a fish too?",
+    "z": "你也有魚？"
+   },
+   {
+    "s": 65.52,
+    "e": 68.23,
+    "who": "Driver",
+    "en": "A small one. My daughter made it. It's for good luck.",
+    "z": "小小的，我女兒做的，帶來好運。"
+   },
+   {
+    "s": 68.55,
+    "e": 71.94,
+    "who": "Wei",
+    "en": "I see you! I love it! Can I put the fan in the back?",
+    "z": "我看到你了！我好喜歡！電風扇可以放後面嗎？",
+    "m": [
+     "in the back"
+    ]
+   },
+   {
+    "s": 72.26,
+    "e": 74.69,
+    "who": "Driver",
+    "en": "Sure. But the plant man is already in the back.",
+    "z": "可以。不過拿盆栽的男人已經坐在後面了。"
+   },
+   {
+    "s": 75.01,
+    "e": 76.57,
+    "who": "Wei",
+    "en": "Great. Now he has a fan.",
+    "z": "太好了，這下他有電風扇了。"
+   }
+  ],
+  "f": "audio/ep054-20ff5889.mp3",
+  "b": 623853
+ },
+ "rv": {
+  "dur": 36.9,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.0,
+    "who": "中文",
+    "en": "我在銀行前面。",
+    "q": 1
+   },
+   {
+    "s": 6.0,
+    "e": 7.46,
+    "who": "Wei",
+    "en": "I'm in front of the bank.",
+    "why": "在前面是 in front of，三個字都要；bank 前面用 the。"
+   },
+   {
+    "s": 9.06,
+    "e": 10.38,
+    "who": "中文",
+    "en": "它在學校對面。",
+    "q": 1
+   },
+   {
+    "s": 14.38,
+    "e": 15.97,
+    "who": "Wei",
+    "en": "It's across from the school.",
+    "why": "在對面用 across from，不能只說 across the school。"
+   },
+   {
+    "s": 17.57,
+    "e": 19.42,
+    "who": "中文",
+    "en": "他在紅色招牌下面嗎？",
+    "q": 1
+   },
+   {
+    "s": 23.42,
+    "e": 25.0,
+    "who": "Wei",
+    "en": "Is he under a red sign?",
+    "why": "在下面用 under；sign 可以數，前面要有 a。"
+   },
+   {
+    "s": 26.6,
+    "e": 28.9,
+    "who": "中文",
+    "en": "我在綠色那家和銀行中間。",
+    "q": 1
+   },
+   {
+    "s": 32.9,
+    "e": 35.31,
+    "who": "Wei",
+    "en": "I'm between the green one and the bank.",
+    "why": "在兩者之間用 between A and B，不用 among。"
+   }
+  ],
+  "f": "audio/rv054-30f42111.mp3",
+  "b": 295917
+ }
+}
