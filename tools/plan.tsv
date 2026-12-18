@@ -89,3 +89,21 @@ batch	n	level	scene	tag	focus	situation	roles
 15	100	2	面試	連接詞	first / then / after that / in the end	面試前一晚，兩分鐘自我介紹，Ben 幫忙計時練習	Wei,Ben
 15	101	2	面試	過去式	失敗經驗與學到的事	面試官 David 問 Wei 最大的失敗	Wei,David
 15	102	3	客戶與簡報	綜合複習	過去式、冠詞、第三人稱一起用	年度回顧簡報彩排，Marco 專挑小錯	Wei,Marco
+16	103	1	看醫生與健康	現在式	I have a… / it hurts when I…	Wei 喉嚨痛去看醫生，說明症狀	Wei,Doctor
+16	104	1	看醫生與健康	易混淆動詞	take / need / feel / have	在藥局買感冒藥，藥師問他一堆問題	Wei,Staff
+16	105	1	生活大小事	禮貌請求	Could you…? / Can you leave…?	理髮時說明想剪的樣子，一直講不清楚	Wei,Barber
+16	106	1	旅行與交通	介系詞	in / on / under / through 位置	機場報到和托運，行李超重	Wei,Clerk
+16	107	1	旅行與交通	未來式	be going to / I'm staying for…	入境海關問話，Wei 太緊張答錯	Wei,Officer
+16	108	1	餐廳與購物	比較級	bigger / smaller / too … / … enough	試穿外套，一直換尺寸	Wei,Staff
+17	109	2	看醫生與健康	to V 與 Ving	try to / keep + Ving / avoid + Ving	第一次上健身教練課	Wei,Trainer
+17	110	2	社交聊天	問句與間接問句	附加問句 isn't it? / don't you?	婚宴上和同桌的陌生人聊天	Wei,Stranger
+17	111	2	電話與預約	被動語態	was used / has been blocked	銀行來電說卡片有可疑交易	Wei,Agent
+17	112	2	社交聊天	禮貌請求	I'd love to, but… 婉拒	Lucy 邀他清晨四點爬山，Wei 想客氣拒絕	Wei,Lucy
+17	113	2	旅行與交通	關係子句	the one that… / a bag which…	行李沒出來，到櫃台描述行李箱	Wei,Clerk
+17	114	2	生活大小事	形容詞 -ed / -ing	disappointed / disappointing 等	陪 Ben 看出租套房，廣告和現場差很多	Wei,Ben,Agent
+18	115	2	生活大小事	推測	might be / can't be / must be	機車發不動，送到機車行	Wei,Clerk
+18	116	2	旅行與交通	現在完成式	How long have you…? 和過去式追問	計程車上和司機聊天	Wei,Driver
+18	117	2	餐廳與購物	被動語態	is made with / is served with	Jake 來台灣，Wei 帶他逛夜市介紹小吃	Wei,Jake
+18	118	3	社交聊天	條件句	if I'd known / I should have	忘了 Ben 的生日，打電話道歉	Wei,Ben
+18	119	3	社交聊天	to V 與 Ving	regret / can't help / be worth + Ving	Mia 猶豫要不要養貓，請 Wei 給意見	Wei,Mia
+18	120	3	聊家人朋友	綜合複習	各種時態和委婉說法混用	Wei 以為大家忘了他的生日，其實在準備驚喜	Wei,Emma,Ben
