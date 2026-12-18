@@ -83,7 +83,7 @@ C1–C2｜客戶與簡報｜was found / has been replaced
 
 - 密封圈已經換掉了。 → The seal's been replaced.（報告已完成的處理用 has been 加過去分詞；重點在事情，不在誰做的。）
 - 它們是在星期二被發現的。 → They were spotted on a Tuesday.（有明確時間，被動也要用過去式 were，不用 have been。）
-- 我懂你的意思了。 → Point taken.（point taken 是接受對方的批評或提醒，簡短又有風度。）
+- 我懂了，讓我再試一次。 → Point taken. Let me have another crack at it.（point taken 是接受對方的批評或提醒，簡短又有風度。）
 - 別把那些掩蓋過去。 → Let's not sweep those under the rug.（sweep under the rug 是把問題藏起來，像把灰塵掃到地毯下。）
 
 ## 第 87 集 流浪的包裹（The Traveling Package）
@@ -127,7 +127,7 @@ B2–C1｜生活大小事｜was stolen / was delivered
 
 - 它中午就送到了。 → It was delivered at noon.（包裹是被送的，用 was delivered；有明確時間用過去式。）
 - 我覺得它被偷了。 → I think it's been stolen.（現在不見了、不知道何時發生，用 it's been，也就是 it has been。）
-- 我哪知道。 → Beats me.（beats me 是我完全不知道，口語說法，比 I don't know 更輕鬆。）
+- 我哪知道，往上走吧。 → Beats me. Up we go.（beats me 是我完全不知道，口語說法，比 I don't know 更輕鬆。）
 - 所以我們白爬上來了。 → We've climbed all the way up here for nothing.（for nothing 是白費力氣、沒有結果；climb 變 climbed。）
 
 ## 第 88 集 蛋糕調查委員會（The Cake Inquiry）
