@@ -1,0 +1,185 @@
+{
+ "n": 68,
+ "level": 2,
+ "title": "Typhoon Bingo",
+ "zh": "颱風預測",
+ "scene": "生活大小事",
+ "tags": [
+  "未來式"
+ ],
+ "grammar": "might / probably will",
+ "intro": "這一集，注意講未來的事，有多少把握，用的字也不一樣。",
+ "lines": [
+  {
+   "who": "Owen",
+   "en": "The wind's picking up. I've made a list. Water, batteries, tape.",
+   "z": "風變大了。我列了清單：水、電池、膠帶。"
+  },
+  {
+   "who": "Wei",
+   "en": "You've always got a list, Owen. Do you think *we'll get the day off* tomorrow?",
+   "z": "你永遠都有清單，Owen。你覺得明天會放假嗎？"
+  },
+  {
+   "who": "Owen",
+   "en": "*We might*. They'll announce it at ten.",
+   "z": "有可能，十點會公布。"
+  },
+  {
+   "who": "Wei",
+   "en": "*It'll probably be* half a day. They love half a day. Nobody's happy with it.",
+   "z": "大概會放半天，他們最愛放半天，沒有人開心。"
+  },
+  {
+   "who": "Owen",
+   "en": "*It might not come* at all. The last one turned around at the last minute.",
+   "z": "也可能根本不會來。上一個就在最後一刻轉彎了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Don't jinx it! I've already planned my nap, down to the pillow.",
+   "z": "別烏鴉嘴！我午覺都計畫好了，連枕頭都選好了。"
+  },
+  {
+   "who": "Owen",
+   "en": "First things first. Help me bring the plants in before they fly into somebody's window.",
+   "z": "先做重要的。幫我把植物搬進來，免得飛進別人家窗戶。"
+  },
+  {
+   "who": "Wei",
+   "en": "Good idea. *That one probably won't survive*, with or without the typhoon.",
+   "z": "好主意。那盆大概活不了，有沒有颱風都一樣。"
+  },
+  {
+   "who": "Owen",
+   "en": "That's because you watered it with coffee.",
+   "z": "那是因為你用咖啡澆它。"
+  },
+  {
+   "who": "Wei",
+   "en": "It looked tired! Okay, what's next?",
+   "z": "它看起來很累啊！好，接下來呢？"
+  },
+  {
+   "who": "Owen",
+   "en": "Fill the bathtub. *The water might go off*.",
+   "z": "把浴缸裝滿，可能會停水。"
+  },
+  {
+   "who": "Wei",
+   "en": "*The power might go out* too. We should eat the ice cream, just to be safe.",
+   "z": "也可能會停電。保險起見，我們應該把冰淇淋吃掉。"
+  },
+  {
+   "who": "Owen",
+   "en": "That's the first sensible thing you've said all day.",
+   "z": "這是你今天說的第一句有道理的話。"
+  },
+  {
+   "who": "Wei",
+   "en": "I do my best work in a crisis.",
+   "z": "我在危機中表現最好。"
+  },
+  {
+   "who": "Owen",
+   "en": "Did you hear that? Somebody's knocking.",
+   "z": "你有聽到嗎？有人在敲門。"
+  },
+  {
+   "who": "Wei",
+   "en": "In this weather? *It's probably just* the wind. No, you're right. Grace! Come in, you're soaked!",
+   "z": "這種天氣？大概只是風吧。不對，你說得對。Grace！快進來，你都濕透了！"
+  },
+  {
+   "who": "Owen",
+   "en": "She's brought soup. And candles. And what is that, a radio?",
+   "z": "她帶了湯，還有蠟燭。那是什麼，收音機嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "She says her windows are shaking, and she doesn't fancy being alone.",
+   "z": "她說她家窗戶一直晃，不太想一個人待著。"
+  },
+  {
+   "who": "Owen",
+   "en": "She can have my room. I'll take the sofa.",
+   "z": "她可以睡我房間，我睡沙發。"
+  },
+  {
+   "who": "Wei",
+   "en": "Owen, you don't even let me sit on your bed.",
+   "z": "Owen，你連你的床都不讓我坐。"
+  },
+  {
+   "who": "Owen",
+   "en": "You eat crackers. Grace doesn't eat crackers.",
+   "z": "你會吃餅乾，Grace 不會。"
+  },
+  {
+   "who": "Wei",
+   "en": "Fair point. Shh, it's ten o'clock. Turn it up!",
+   "z": "有道理。噓，十點了，開大聲點！"
+  },
+  {
+   "who": "Owen",
+   "en": "Keep your fingers crossed, everybody.",
+   "z": "大家祈禱吧。"
+  },
+  {
+   "who": "Wei",
+   "en": "My toes are crossed too. I can't look.",
+   "z": "我連腳趾都交叉了，我不敢看。"
+  },
+  {
+   "who": "Owen",
+   "en": "Here we go. And the verdict is?",
+   "z": "來了。結果是？"
+  },
+  {
+   "who": "Wei",
+   "en": "No work tomorrow! The whole day!",
+   "z": "明天不用上班！放一整天！"
+  },
+  {
+   "who": "Owen",
+   "en": "That's a relief. *I'll probably get up* at five thirty anyway. Somebody has to check the windows.",
+   "z": "太好了。反正我大概還是會五點半起床，總要有人檢查窗戶。"
+  },
+  {
+   "who": "Wei",
+   "en": "*You might want to rethink* that. There's a candle, a pot of soup, and two kinds of ice cream.",
+   "z": "你可以再考慮一下。有蠟燭、一鍋湯，還有兩種口味的冰淇淋。"
+  },
+  {
+   "who": "Owen",
+   "en": "All right. Six o'clock. But that's my final offer.",
+   "z": "好吧，六點，但這是我的底線。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "可能會停電。",
+   "en": "The power might go out.",
+   "who": "Wei",
+   "why": "沒把握的事用 might 加原形；停電是 the power goes out。"
+  },
+  {
+   "zh": "那大概只是風。",
+   "en": "It's probably just the wind.",
+   "who": "Wei",
+   "why": "probably 比 might 有把握，放在 is 後面。"
+  },
+  {
+   "zh": "它可能根本不會來。",
+   "en": "It might not come at all.",
+   "who": "Owen",
+   "why": "might 的否定是 might not，後面用原形；at all 加強語氣。"
+  },
+  {
+   "zh": "先做重要的事。",
+   "en": "First things first.",
+   "who": "Owen",
+   "why": "固定說法，things 有 s；提醒大家照輕重緩急來做。"
+  }
+ ]
+}

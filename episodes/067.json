@@ -1,0 +1,185 @@
+{
+ "n": 67,
+ "level": 2,
+ "title": "The Early Flight",
+ "zh": "早班飛機",
+ "scene": "旅行與交通",
+ "tags": [
+  "未來式"
+ ],
+ "grammar": "時刻表現在式、安排好的進行式",
+ "intro": "這一集，注意講固定的時刻，和講已經安排好的行程，用的說法不一樣。",
+ "lines": [
+  {
+   "who": "Anna",
+   "en": "Hi, Wei. Let's run through your trip, so nothing falls through the cracks.",
+   "z": "嗨，Wei。我們把行程過一遍，免得漏掉什麼。"
+  },
+  {
+   "who": "Wei",
+   "en": "Please. I've been a bag of nerves all day. *My flight leaves at seven*, right?",
+   "z": "麻煩了，我緊張一整天了。我的飛機是七點起飛，對吧？"
+  },
+  {
+   "who": "Anna",
+   "en": "*It leaves at six fifty*. And *the gate closes at six thirty*, on the dot.",
+   "z": "六點五十分起飛，登機門六點半準時關。"
+  },
+  {
+   "who": "Wei",
+   "en": "Six fifty in the evening. No problem.",
+   "z": "晚上六點五十，沒問題。"
+  },
+  {
+   "who": "Anna",
+   "en": "In the morning, Wei.",
+   "z": "是早上，Wei。"
+  },
+  {
+   "who": "Wei",
+   "en": "In the morning? *I'm having dinner* with my sister tonight! She's making a farewell feast.",
+   "z": "早上？我今晚要跟我姊吃飯耶！她要做一桌送別大餐。"
+  },
+  {
+   "who": "Anna",
+   "en": "You're only going for three days.",
+   "z": "你才去三天。"
+  },
+  {
+   "who": "Wei",
+   "en": "You don't know Emma. Okay, so when do I need to get up?",
+   "z": "你不了解 Emma。好，那我要幾點起床？"
+  },
+  {
+   "who": "Anna",
+   "en": "*A car is picking you up* at four. *It takes about an hour* to get there.",
+   "z": "四點有車去接你，到那邊大概一個小時。"
+  },
+  {
+   "who": "Wei",
+   "en": "Four in the morning. I might as well not go to bed.",
+   "z": "凌晨四點，我乾脆不要睡了。"
+  },
+  {
+   "who": "Anna",
+   "en": "Please go to bed. *You're meeting the customer* at two, the same day.",
+   "z": "拜託要睡。你當天下午兩點就要見客戶。"
+  },
+  {
+   "who": "Wei",
+   "en": "The same day? Who came up with this schedule?",
+   "z": "同一天？這行程是誰排的？"
+  },
+  {
+   "who": "Anna",
+   "en": "You did. You said, and I'm reading it out, let's get it over with.",
+   "z": "你排的。你當時說，我唸給你聽：早點了結吧。"
+  },
+  {
+   "who": "Wei",
+   "en": "That does sound like me. Where am I staying?",
+   "z": "聽起來確實像我。我住哪裡？"
+  },
+  {
+   "who": "Anna",
+   "en": "At a small hotel by the station. *Breakfast starts at seven*, and it's included.",
+   "z": "車站旁邊的小飯店。早餐七點開始，有含在裡面。"
+  },
+  {
+   "who": "Wei",
+   "en": "Great. And *what time does the last train run*? Just in case.",
+   "z": "太好了。末班車是幾點？以防萬一。"
+  },
+  {
+   "who": "Anna",
+   "en": "Eleven forty. Why? Do you have a history with last trains?",
+   "z": "十一點四十。怎麼了？你跟末班車有過節嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "I'd rather not go into it. What about the way back?",
+   "z": "我不太想多談。那回程呢？"
+  },
+  {
+   "who": "Anna",
+   "en": "*You're flying home on Friday*. *The plane lands at nine* in the evening.",
+   "z": "你星期五飛回來，晚上九點降落。"
+  },
+  {
+   "who": "Wei",
+   "en": "Perfect. So all I have to do is pack.",
+   "z": "完美，所以我只剩打包了。"
+  },
+  {
+   "who": "Anna",
+   "en": "Is your passport up to date?",
+   "z": "護照沒過期吧？"
+  },
+  {
+   "who": "Wei",
+   "en": "Of course it is. It's right here in my. Hmm.",
+   "z": "當然，就在我的。嗯。"
+  },
+  {
+   "who": "Anna",
+   "en": "In your what?",
+   "z": "在你的什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "In my other jacket. Which is at the dry cleaner's.",
+   "z": "在我另一件外套裡，那件在乾洗店。"
+  },
+  {
+   "who": "Anna",
+   "en": "Wei. *The dry cleaner's closes at six*. It's a quarter to.",
+   "z": "Wei，乾洗店六點關門，現在五點四十五。"
+  },
+  {
+   "who": "Wei",
+   "en": "I've got to run! Thank you, Anna!",
+   "z": "我得快跑了！謝謝你，Anna！"
+  },
+  {
+   "who": "Anna",
+   "en": "Wait! Take this with you. They called me an hour ago, so I sent Leo to fetch it.",
+   "z": "等等！這個拿去。他們一個小時前打來，我就叫 Leo 去拿了。"
+  },
+  {
+   "who": "Wei",
+   "en": "My passport! You let me sweat like that on purpose?",
+   "z": "我的護照！你是故意讓我緊張成那樣的？"
+  },
+  {
+   "who": "Anna",
+   "en": "Just a little. Now you'll never forget it again.",
+   "z": "一點點而已。這下你再也不會忘了。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "它六點五十分起飛。",
+   "en": "It leaves at six fifty.",
+   "who": "Anna",
+   "why": "固定的時刻表用現在式，就算是未來的事也一樣；leave 要加 s。"
+  },
+  {
+   "zh": "你星期五飛回家。",
+   "en": "You're flying home on Friday.",
+   "who": "Anna",
+   "why": "已經安排好的行程用 are 加 ing；home 前面不加 to。"
+  },
+  {
+   "zh": "免得漏掉什麼事。",
+   "en": "Nothing falls through the cracks.",
+   "who": "Anna",
+   "why": "fall through the cracks 是事情被漏掉、沒人注意到。"
+  },
+  {
+   "zh": "我緊張了一整天。",
+   "en": "I've been a bag of nerves all day.",
+   "who": "Wei",
+   "why": "a bag of nerves 形容非常緊張；從早持續到現在，用 have been。"
+  }
+ ]
+}

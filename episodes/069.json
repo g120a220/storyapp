@@ -1,0 +1,190 @@
+{
+ "n": 69,
+ "level": 2,
+ "title": "The Price of a Saturday",
+ "zh": "一個星期六的價碼",
+ "scene": "請人幫忙",
+ "tags": [
+  "條件句"
+ ],
+ "grammar": "If you…, I'll…",
+ "intro": "這一集，注意談條件的時候，前半句和後半句的動詞怎麼搭配。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Leo, you know how I never ask for favors?",
+   "z": "Leo，你知道我從來不找人幫忙吧？"
+  },
+  {
+   "who": "Leo",
+   "en": "You asked me for one this morning. I carried your boxes up three floors.",
+   "z": "你今天早上才找過我，我幫你把箱子搬上三樓。"
+  },
+  {
+   "who": "Wei",
+   "en": "That one didn't count. Listen, can you cover my shift on Saturday?",
+   "z": "那個不算。聽我說，你星期六可以幫我代班嗎？"
+  },
+  {
+   "who": "Leo",
+   "en": "This Saturday? What's in it for me?",
+   "z": "這星期六？我有什麼好處？"
+  },
+  {
+   "who": "Wei",
+   "en": "Wow. You've changed. *If you take Saturday, I'll do* your Sunday.",
+   "z": "哇，你變了。你幫我上星期六，我就幫你上星期日。"
+  },
+  {
+   "who": "Leo",
+   "en": "I don't work Sundays. Nobody does. The building's locked.",
+   "z": "我星期日又不上班，沒有人上班，大樓還鎖著。"
+  },
+  {
+   "who": "Wei",
+   "en": "Right. Okay. *If you help me out, I'll clean* the mixer for a week.",
+   "z": "對喔。好，你幫我這次，我就幫你洗一個禮拜的攪拌機。"
+  },
+  {
+   "who": "Leo",
+   "en": "Two weeks.",
+   "z": "兩個禮拜。"
+  },
+  {
+   "who": "Wei",
+   "en": "Ten days. *If you push me any further, I'll have to* ask Marco.",
+   "z": "十天。你再逼我，我就只好去找 Marco 了。"
+  },
+  {
+   "who": "Leo",
+   "en": "Marco's going fishing. He's told everyone. Twice.",
+   "z": "Marco 要去釣魚，他跟所有人講了，講了兩次。"
+  },
+  {
+   "who": "Wei",
+   "en": "You drive a hard bargain, you know that?",
+   "z": "你還真會談條件，你知道嗎？"
+  },
+  {
+   "who": "Leo",
+   "en": "I learned from the best. Why do you need the day off, anyway?",
+   "z": "跟高手學的。話說你為什麼要請假？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's a bit embarrassing. I promised my neighbor I'd go to her choir concert.",
+   "z": "有點不好意思說。我答應鄰居要去聽她合唱團的表演。"
+  },
+  {
+   "who": "Leo",
+   "en": "That's not embarrassing at all. I think that's really nice of you.",
+   "z": "那一點都不丟臉，我覺得你人很好。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm in it.",
+   "z": "我有上台。"
+  },
+  {
+   "who": "Leo",
+   "en": "Hold on. You're in the choir? Since when?",
+   "z": "等一下，你有參加合唱團？什麼時候開始的？"
+  },
+  {
+   "who": "Wei",
+   "en": "Only for one song. They were short of men. *If I don't show up*, *there'll be just one* bass, and he's ninety.",
+   "z": "只唱一首。他們缺男生。我不去的話，就只剩一個低音，而且他九十歲了。"
+  },
+  {
+   "who": "Leo",
+   "en": "Okay, forget the mixer. I've got a better idea.",
+   "z": "好，攪拌機不用了，我有更好的主意。"
+  },
+  {
+   "who": "Wei",
+   "en": "I don't like that smile.",
+   "z": "你那個笑容讓我毛毛的。"
+  },
+  {
+   "who": "Leo",
+   "en": "*I'll take your shift if you send me* a video.",
+   "z": "你傳影片給我，我就幫你代班。"
+  },
+  {
+   "who": "Wei",
+   "en": "Absolutely not. I sing like a broken door. That's off the table.",
+   "z": "絕對不行，我唱歌像壞掉的門，這沒得談。"
+  },
+  {
+   "who": "Leo",
+   "en": "*Then you'll be* at the coating line, and poor Mister Ninety will sing alone.",
+   "z": "那你就在塗布線上，可憐的九十歲先生就自己一個人唱。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's low, Leo. *If I let you have* a video, *will you keep it* to yourself?",
+   "z": "你好狠，Leo。如果我給你影片，你會自己看就好嗎？"
+  },
+  {
+   "who": "Leo",
+   "en": "Cross my heart.",
+   "z": "我發誓。"
+  },
+  {
+   "who": "Wei",
+   "en": "No group chats. No big screens. No Mia.",
+   "z": "不能傳群組，不能放大螢幕，不能給 Mia。"
+  },
+  {
+   "who": "Leo",
+   "en": "*If anyone finds out, I'll clean* the mixer for a year.",
+   "z": "要是有人知道，我就洗一年的攪拌機。"
+  },
+  {
+   "who": "Wei",
+   "en": "Deal. Shake on it.",
+   "z": "成交，握手為定。"
+  },
+  {
+   "who": "Leo",
+   "en": "By the way, what time's the concert?",
+   "z": "對了，表演幾點？"
+  },
+  {
+   "who": "Wei",
+   "en": "Seven. Why?",
+   "z": "七點，怎麼了？"
+  },
+  {
+   "who": "Leo",
+   "en": "The shift ends at five. *If I hurry, I'll make it* in time. Save me a seat in the front row.",
+   "z": "代班五點結束，我趕一下就來得及。幫我留第一排的位子。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "你再逼我，我就得去找他。",
+   "en": "If you push me any further, I'll have to ask Marco.",
+   "who": "Wei",
+   "why": "if 那半句用現在式，不用 will；結果那半句才用 I'll。"
+  },
+  {
+   "zh": "我趕一下就來得及。",
+   "en": "If I hurry, I'll make it in time.",
+   "who": "Leo",
+   "why": "make it 是趕得上；if 後面用 hurry，不說 will hurry。"
+  },
+  {
+   "zh": "對我有什麼好處？",
+   "en": "What's in it for me?",
+   "who": "Leo",
+   "why": "談條件時問自己能得到什麼，語氣直接，熟人之間用。"
+  },
+  {
+   "zh": "這件事沒得談。",
+   "en": "That's off the table.",
+   "who": "Wei",
+   "why": "off the table 是不列入討論；on the table 則是還可以談。"
+  }
+ ]
+}
