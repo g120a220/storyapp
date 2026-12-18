@@ -1,0 +1,180 @@
+{
+ "n": 50,
+ "level": 1,
+ "title": "Nine Nights",
+ "zh": "九個晚上",
+ "scene": "旅行與交通",
+ "tags": [
+  "冠詞與單複數"
+ ],
+ "grammar": "one night / two nights、a room with…",
+ "intro": "這一集，注意一個和兩個以上的說法，還有房間裡有什麼要怎麼講。",
+ "lines": [
+  {
+   "who": "Clerk",
+   "en": "Good evening, sir. Welcome. Do you have a reservation?",
+   "z": "晚安，先生，歡迎光臨。請問有訂房嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. It's under Wei. *One room*, for one night.",
+   "z": "有，名字是 Wei。一間房，一個晚上。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Let me see. Here you are. Nine rooms, for one night.",
+   "z": "我看看。有了，九間房，一個晚上。"
+  },
+  {
+   "who": "Wei",
+   "en": "Nine rooms? No, no. One room.",
+   "z": "九間？不不，一間。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Sorry, my mistake. *One room*, for nine nights.",
+   "z": "抱歉，我看錯了。一間房，九個晚上。"
+  },
+  {
+   "who": "Wei",
+   "en": "Just *one night*, please. I have *a train* tomorrow.",
+   "z": "一個晚上就好。我明天要搭火車。"
+  },
+  {
+   "who": "Clerk",
+   "en": "I see. And *how many guests*?",
+   "z": "了解。請問幾位？"
+  },
+  {
+   "who": "Wei",
+   "en": "One guest. Me.",
+   "z": "一位，就我。"
+  },
+  {
+   "who": "Clerk",
+   "en": "It says *two adults* and *three children* here.",
+   "z": "這裡寫兩位大人、三位小孩。"
+  },
+  {
+   "who": "Wei",
+   "en": "I don't have any children. I can't even keep a plant.",
+   "z": "我沒有小孩，我連植物都養不活。"
+  },
+  {
+   "who": "Clerk",
+   "en": "That's all right. I'll fix it. Would you like *a room with a view*?",
+   "z": "沒關係，我改一下。您想要有景觀的房間嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "A view of what?",
+   "z": "什麼景觀？"
+  },
+  {
+   "who": "Clerk",
+   "en": "The sea. Or the car park.",
+   "z": "海景，或是停車場。"
+  },
+  {
+   "who": "Wei",
+   "en": "The sea, please. Do I need to pay more?",
+   "z": "海景，謝謝。要加錢嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "No, sir. You already paid for nine nights.",
+   "z": "不用，先生，您已經付了九個晚上的錢。"
+  },
+  {
+   "who": "Wei",
+   "en": "What? I paid for nine?",
+   "z": "什麼？我付了九晚？"
+  },
+  {
+   "who": "Clerk",
+   "en": "Yes. Do you want the money back, or *eight more nights*?",
+   "z": "對。您要退錢，還是再住八個晚上？"
+  },
+  {
+   "who": "Wei",
+   "en": "The money, please. Wait. Is breakfast included?",
+   "z": "退錢，謝謝。等等，有含早餐嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "Yes. *Five breakfasts*, for the whole family.",
+   "z": "有，五份早餐，全家人的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Five breakfasts. For me?",
+   "z": "五份早餐，都給我？"
+  },
+  {
+   "who": "Clerk",
+   "en": "The kitchen already made them, I'm afraid.",
+   "z": "廚房恐怕已經準備好了。"
+  },
+  {
+   "who": "Wei",
+   "en": "What's for breakfast?",
+   "z": "早餐是什麼？"
+  },
+  {
+   "who": "Clerk",
+   "en": "*Two eggs*, *some toast*, and a small pancake with a smile on it.",
+   "z": "兩顆蛋、一些吐司，還有一片有笑臉的小鬆餅。"
+  },
+  {
+   "who": "Wei",
+   "en": "So three pancakes with smiles?",
+   "z": "所以有三片笑臉鬆餅？"
+  },
+  {
+   "who": "Clerk",
+   "en": "Yes. And three balloons.",
+   "z": "對，還有三顆氣球。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Don't change anything. I'll be the family.",
+   "z": "好，什麼都別改，我來當那一家人。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Wonderful. Here are your keys, sir. All five of them.",
+   "z": "太好了。這是您的鑰匙，先生，一共五把。"
+  },
+  {
+   "who": "Wei",
+   "en": "Good night. I'll tell the children to be quiet.",
+   "z": "晚安，我會叫孩子們安靜一點。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "一間房，一個晚上。",
+   "en": "One room, for one night.",
+   "who": "Wei",
+   "why": "只有一個，room 和 night 都不加 s；九個晚上才是 nine nights。"
+  },
+  {
+   "zh": "你想要有景觀的房間嗎？",
+   "en": "Would you like a room with a view?",
+   "who": "Clerk",
+   "why": "with 是帶有；room 和 view 都可以數，前面都要有 a。"
+  },
+  {
+   "zh": "請問幾位客人？",
+   "en": "And how many guests?",
+   "who": "Clerk",
+   "why": "可以數的用 how many，後面 guests 加 s。"
+  },
+  {
+   "zh": "我沒有小孩。",
+   "en": "I don't have any children.",
+   "who": "Wei",
+   "why": "children 已經是複數，不再加 s；否定句用 any。"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "n": 52,
+ "level": 1,
+ "title": "Some Advice from Emma",
+ "zh": "Emma 的建議",
+ "scene": "請人幫忙",
+ "tags": [
+  "冠詞與單複數"
+ ],
+ "grammar": "a piece of advice / some feedback",
+ "intro": "這一集，注意建議、意見、消息這些字，不能直接數，要怎麼說。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Emma, do you have ten minutes? I need *some feedback*.",
+   "z": "Emma，你有十分鐘嗎？我需要一點意見。"
+  },
+  {
+   "who": "Emma",
+   "en": "On your hair?",
+   "z": "對你的髮型嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "On my slides. I have a talk next week.",
+   "z": "對我的簡報。我下星期要演講。"
+  },
+  {
+   "who": "Emma",
+   "en": "Okay. Give me *a cup of tea* and a cookie first.",
+   "z": "好。先給我一杯茶和一片餅乾。"
+  },
+  {
+   "who": "Wei",
+   "en": "Here. So, this is the first slide.",
+   "z": "來。這是第一張。"
+  },
+  {
+   "who": "Emma",
+   "en": "Where are the pictures? I only see words.",
+   "z": "圖在哪？我只看到字。"
+  },
+  {
+   "who": "Wei",
+   "en": "There's *a lot of information* on it.",
+   "z": "上面資訊很多。"
+  },
+  {
+   "who": "Emma",
+   "en": "I can see that. My eyes hurt. Is this *a slide* or *a book*?",
+   "z": "看得出來，我眼睛好痛。這是簡報還是書？"
+  },
+  {
+   "who": "Wei",
+   "en": "That isn't very nice.",
+   "z": "你這樣說很不客氣耶。"
+  },
+  {
+   "who": "Emma",
+   "en": "You asked for feedback. Next slide.",
+   "z": "是你要我給意見的。下一張。"
+  },
+  {
+   "who": "Wei",
+   "en": "This is my data. I did *a lot of work* for this.",
+   "z": "這是我的數據。我為這個花了很多工夫。"
+  },
+  {
+   "who": "Emma",
+   "en": "What's this red line?",
+   "z": "這條紅線是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's *a problem* we had in May.",
+   "z": "是我們五月遇到的一個問題。"
+  },
+  {
+   "who": "Emma",
+   "en": "And then?",
+   "z": "然後呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "And then we fixed it. The line goes down. See?",
+   "z": "然後我們解決了。線往下走，看到沒？"
+  },
+  {
+   "who": "Emma",
+   "en": "Wei, that's *a story*! Why is it on slide thirty?",
+   "z": "Wei，這是一個故事耶！怎麼放在第三十張？"
+  },
+  {
+   "who": "Wei",
+   "en": "Because it happened in May.",
+   "z": "因為是五月發生的。"
+  },
+  {
+   "who": "Emma",
+   "en": "Let me give you *a piece of advice*. Start with the problem.",
+   "z": "我給你一個建議：從問題開始講。"
+  },
+  {
+   "who": "Wei",
+   "en": "On the first slide?",
+   "z": "放在第一張？"
+  },
+  {
+   "who": "Emma",
+   "en": "Yes. One problem, one picture, one sentence.",
+   "z": "對，一個問題、一張圖、一句話。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's *good advice*. Really good advice.",
+   "z": "這建議很好，真的很好。"
+  },
+  {
+   "who": "Emma",
+   "en": "I know. I have *two more pieces of advice*.",
+   "z": "我知道。我還有兩個建議。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh no. What are they?",
+   "z": "糟了，是什麼？"
+  },
+  {
+   "who": "Emma",
+   "en": "Iron your shirt, and eat something green.",
+   "z": "把襯衫燙一燙，還有吃點綠色的東西。"
+  },
+  {
+   "who": "Wei",
+   "en": "That isn't about my slides.",
+   "z": "那跟我的簡報無關吧。"
+  },
+  {
+   "who": "Emma",
+   "en": "It's *free advice*. Now do it again, from the top.",
+   "z": "免費的建議。來，從頭再講一次。"
+  },
+  {
+   "who": "Wei",
+   "en": "We had a big problem in May.",
+   "z": "我們在五月遇到一個大問題。"
+  },
+  {
+   "who": "Emma",
+   "en": "Ooh. What happened? See? Now I want another cookie.",
+   "z": "喔，發生什麼事？你看，現在我想再來一片餅乾了。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我需要一點意見。",
+   "en": "I need some feedback.",
+   "who": "Wei",
+   "why": "feedback 不可數，用 some，不加 s，也不用 a。"
+  },
+  {
+   "zh": "我給你一個建議。",
+   "en": "Let me give you a piece of advice.",
+   "who": "Emma",
+   "why": "advice 不可數，要說 a piece of advice，不能說 an advice。"
+  },
+  {
+   "zh": "上面有很多資訊。",
+   "en": "There's a lot of information on it.",
+   "who": "Wei",
+   "why": "information 不可數，所以用 there's，也不加 s。"
+  },
+  {
+   "zh": "我們在五月遇到一個大問題。",
+   "en": "We had a big problem in May.",
+   "who": "Wei",
+   "why": "problem 可以數，前面要有 a；月份前面用 in。"
+  }
+ ]
+}

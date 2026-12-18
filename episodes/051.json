@@ -1,0 +1,190 @@
+{
+ "n": 51,
+ "level": 1,
+ "title": "Barbecue Math",
+ "zh": "烤肉數學",
+ "scene": "餐廳與購物",
+ "tags": [
+  "冠詞與單複數"
+ ],
+ "grammar": "a lot of / a few / a little",
+ "intro": "這一集，注意能數的和不能數的東西，說一些、一點點的時候用的字不同。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Okay, Ben. We have nine hundred dollars and *a lot of hungry friends*.",
+   "z": "好，Ben。我們有九百塊，和一大群餓肚子的朋友。"
+  },
+  {
+   "who": "Ben",
+   "en": "*How many friends*?",
+   "z": "幾個朋友？"
+  },
+  {
+   "who": "Wei",
+   "en": "Eight. So we need *a lot of meat*, and *a few vegetables*.",
+   "z": "八個。所以我們要很多肉，和一些青菜。"
+  },
+  {
+   "who": "Ben",
+   "en": "Why vegetables?",
+   "z": "為什麼要青菜？"
+  },
+  {
+   "who": "Wei",
+   "en": "My sister is coming.",
+   "z": "我姊要來。"
+  },
+  {
+   "who": "Ben",
+   "en": "Oh. *A lot of vegetables*, then.",
+   "z": "喔，那要很多青菜。"
+  },
+  {
+   "who": "Wei",
+   "en": "Let's start with the corn. How much is it?",
+   "z": "先從玉米開始。多少錢？"
+  },
+  {
+   "who": "Ben",
+   "en": "Fifteen each. Let's get ten.",
+   "z": "一根十五。買十根吧。"
+  },
+  {
+   "who": "Wei",
+   "en": "Ten is too many. *We only need a few*.",
+   "z": "十根太多了，我們只要幾根就好。"
+  },
+  {
+   "who": "Ben",
+   "en": "I eat four.",
+   "z": "我一個人就吃四根。"
+  },
+  {
+   "who": "Wei",
+   "en": "Fine. Ten. Now the sauce. *We need a little sauce*.",
+   "z": "好啦，十根。接著是醬料，我們需要一點醬。"
+  },
+  {
+   "who": "Ben",
+   "en": "A little? This bottle is so beautiful. Look how big it is.",
+   "z": "一點？這瓶多漂亮，你看有多大。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's five liters, Ben. Put it back.",
+   "z": "那是五公升，Ben，放回去。"
+  },
+  {
+   "who": "Ben",
+   "en": "You never let me have fun. *How much money is left*?",
+   "z": "你都不讓我開心一下。還剩多少錢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Three hundred. And we still don't have *any meat*.",
+   "z": "三百。而且我們一點肉都還沒買。"
+  },
+  {
+   "who": "Ben",
+   "en": "What did we buy?",
+   "z": "那我們買了什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "*A few drinks*, *a little ice*, ten corn, and, Ben, what's this?",
+   "z": "幾瓶飲料、一點冰塊、十根玉米，還有，Ben，這是什麼？"
+  },
+  {
+   "who": "Ben",
+   "en": "A hat. It's for the barbecue.",
+   "z": "帽子，烤肉用的。"
+  },
+  {
+   "who": "Wei",
+   "en": "It has a fan on it.",
+   "z": "上面有電風扇耶。"
+  },
+  {
+   "who": "Ben",
+   "en": "It's hot near the fire!",
+   "z": "火旁邊很熱啊！"
+  },
+  {
+   "who": "Wei",
+   "en": "The hat is three hundred dollars! That's the meat!",
+   "z": "這頂帽子三百塊！那是買肉的錢！"
+  },
+  {
+   "who": "Ben",
+   "en": "Okay, okay. I'll put it back. Can I wear it to the cashier?",
+   "z": "好啦好啦，我放回去。我可以戴到收銀台嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. Look, the pork is on sale. *There are only a few packs* left.",
+   "z": "不行。你看，豬肉在特價，只剩幾包了。"
+  },
+  {
+   "who": "Ben",
+   "en": "Run, Wei! That lady is looking at them too!",
+   "z": "快跑，Wei！那位太太也在看！"
+  },
+  {
+   "who": "Wei",
+   "en": "I got three packs! We did it!",
+   "z": "我搶到三包！成功了！"
+  },
+  {
+   "who": "Ben",
+   "en": "Great job. So how do we cook it?",
+   "z": "幹得好。那我們怎麼烤？"
+  },
+  {
+   "who": "Wei",
+   "en": "What do you mean? You have the grill.",
+   "z": "什麼意思？烤肉架在你那裡啊。"
+  },
+  {
+   "who": "Ben",
+   "en": "I thought you had the grill.",
+   "z": "我以為在你那裡。"
+  },
+  {
+   "who": "Wei",
+   "en": "Ben. How much is a grill?",
+   "z": "Ben，烤肉架多少錢？"
+  },
+  {
+   "who": "Ben",
+   "en": "More than a hat.",
+   "z": "比帽子貴。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我們需要很多肉。",
+   "en": "We need a lot of meat.",
+   "who": "Wei",
+   "why": "meat 不可數，不加 s；a lot of 可數不可數都能用。"
+  },
+  {
+   "zh": "我們需要一點醬。",
+   "en": "We need a little sauce.",
+   "who": "Wei",
+   "why": "sauce 不可數，用 a little，不用 a few。"
+  },
+  {
+   "zh": "只剩下幾包了。",
+   "en": "There are only a few packs left.",
+   "who": "Wei",
+   "why": "pack 可以數，用 a few，後面加 s。"
+  },
+  {
+   "zh": "還剩多少錢？",
+   "en": "How much money is left?",
+   "who": "Ben",
+   "why": "money 不可數，用 how much，動詞用 is。"
+  }
+ ]
+}

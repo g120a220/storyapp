@@ -1,0 +1,180 @@
+{
+ "n": 49,
+ "level": 1,
+ "title": "A Dog in the Park",
+ "zh": "公園裡的狗",
+ "scene": "生活大小事",
+ "tags": [
+  "冠詞與單複數"
+ ],
+ "grammar": "第一次提到用 a，再提到用 the",
+ "intro": "這一集，注意第一次講到一樣東西，和再講到同一樣東西，前面的小字不一樣。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Grace! Can you help me? I found a dog.",
+   "z": "Grace！可以幫我嗎？我撿到一隻狗。"
+  },
+  {
+   "who": "Grace",
+   "en": "Oh, hello there! Where did you find him?",
+   "z": "喔，你好啊！你在哪裡撿到牠的？"
+  },
+  {
+   "who": "Wei",
+   "en": "In the park. He was next to *a bench*.",
+   "z": "在公園，牠在一張長椅旁邊。"
+  },
+  {
+   "who": "Grace",
+   "en": "*The bench* by the pond?",
+   "z": "池塘邊那張嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. He had *a shoe* in his mouth.",
+   "z": "對。牠嘴裡叼著一隻鞋子。"
+  },
+  {
+   "who": "Grace",
+   "en": "A shoe? Where is *the shoe* now?",
+   "z": "鞋子？鞋子現在在哪？"
+  },
+  {
+   "who": "Wei",
+   "en": "In my bag. It's very wet.",
+   "z": "在我包包裡，濕答答的。"
+  },
+  {
+   "who": "Grace",
+   "en": "Does *the dog* have a collar?",
+   "z": "狗有戴項圈嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. There's *a name* on it. It says Boss.",
+   "z": "有，上面有名字，寫著 Boss。"
+  },
+  {
+   "who": "Grace",
+   "en": "Is there *a phone number* too?",
+   "z": "也有電話號碼嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "There is. I called *the number*. Nobody answered.",
+   "z": "有。我打了那個號碼，沒人接。"
+  },
+  {
+   "who": "Grace",
+   "en": "Hmm. Let me get him some water and a biscuit.",
+   "z": "嗯。我拿點水和一塊餅乾給牠。"
+  },
+  {
+   "who": "Wei",
+   "en": "He doesn't want *the biscuit*. He wants my bag.",
+   "z": "牠不要餅乾，牠要我的包包。"
+  },
+  {
+   "who": "Grace",
+   "en": "He wants *the shoe*, dear. Give it to him.",
+   "z": "親愛的，牠要的是鞋子，給牠吧。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Here, Boss. Hey! Where are you going?",
+   "z": "好。來，Boss。嘿！你要去哪？"
+  },
+  {
+   "who": "Grace",
+   "en": "Follow him, Wei! Go, go!",
+   "z": "跟著牠，Wei！快快快！"
+  },
+  {
+   "who": "Wei",
+   "en": "Grace, he's running back to the park!",
+   "z": "Grace，牠往公園跑回去了！"
+  },
+  {
+   "who": "Grace",
+   "en": "I'm right behind you. I have strong legs.",
+   "z": "我就在你後面，我腿力很好。"
+  },
+  {
+   "who": "Wei",
+   "en": "Look! There's *a man* on the bench.",
+   "z": "你看！長椅上有個男人。"
+  },
+  {
+   "who": "Grace",
+   "en": "*The man* only has one shoe.",
+   "z": "那個男人只穿一隻鞋。"
+  },
+  {
+   "who": "Wei",
+   "en": "Excuse me, sir. Is this your dog?",
+   "z": "不好意思，先生，這是您的狗嗎？"
+  },
+  {
+   "who": "Grace",
+   "en": "He's asleep, Wei. Boss is putting the shoe by his foot.",
+   "z": "他睡著了，Wei。Boss 把鞋子放在他腳邊。"
+  },
+  {
+   "who": "Wei",
+   "en": "So the dog wasn't lost at all.",
+   "z": "所以這隻狗根本沒走失。"
+  },
+  {
+   "who": "Grace",
+   "en": "No. And you took him home with a shoe.",
+   "z": "沒有。結果你把牠連鞋子一起帶回家了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Did I steal a dog?",
+   "z": "我是不是偷了一隻狗？"
+  },
+  {
+   "who": "Grace",
+   "en": "Only for an hour. Quick, before the man wakes up.",
+   "z": "只偷了一個小時。快走，趁那個人還沒醒。"
+  },
+  {
+   "who": "Wei",
+   "en": "Bye, Boss. Sorry about that.",
+   "z": "再見，Boss，對不起啦。"
+  },
+  {
+   "who": "Grace",
+   "en": "Look, he's waving. No, he wants the biscuit now.",
+   "z": "你看，牠在揮手。不對，牠現在想要餅乾了。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我撿到一隻狗。",
+   "en": "I found a dog.",
+   "who": "Wei",
+   "why": "第一次提到，對方還不知道是哪隻，用 a。"
+  },
+  {
+   "zh": "狗有戴項圈嗎？",
+   "en": "Does the dog have a collar?",
+   "who": "Grace",
+   "why": "剛剛說過的狗用 the，第一次提到的項圈用 a。"
+  },
+  {
+   "zh": "那個男人只穿一隻鞋。",
+   "en": "The man only has one shoe.",
+   "who": "Grace",
+   "why": "前一句說過的人用 the；一隻鞋 shoe 不加 s。"
+  },
+  {
+   "zh": "所以這隻狗根本沒走失。",
+   "en": "So the dog wasn't lost at all.",
+   "who": "Wei",
+   "why": "已經說過的狗用 the；lost 是形容詞，前面要有 was。"
+  }
+ ]
+}
