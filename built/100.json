@@ -1,0 +1,314 @@
+{
+ "n": 100,
+ "level": 2,
+ "title": "Two Minutes on the Clock",
+ "zh": "計時兩分鐘",
+ "grammar": "first / then / after that / in the end",
+ "scene": "面試",
+ "tags": [
+  "連接詞"
+ ],
+ "ep": {
+  "dur": 129.8,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.63,
+    "who": "",
+    "en": "這一集，注意自我介紹的時候，怎麼用順序的字把經歷串起來，聽起來才有條理。"
+   },
+   {
+    "s": 7.63,
+    "e": 11.59,
+    "who": "Ben",
+    "en": "All right, I've got the stopwatch. Two minutes. Tell me about yourself. Go!",
+    "z": "好，碼錶準備好了。兩分鐘，介紹一下你自己。開始！"
+   },
+   {
+    "s": 11.91,
+    "e": 18.51,
+    "who": "Wei",
+    "en": "Hi, I'm Wei. I was born in a small town, and I had a happy childhood, and my first pet was.",
+    "z": "你好，我是 Wei。我在一個小鎮出生，有個快樂的童年，我的第一隻寵物是。"
+   },
+   {
+    "s": 18.83,
+    "e": 22.3,
+    "who": "Ben",
+    "en": "Stop. I'm already asleep. They're hiring you, not adopting you.",
+    "z": "停。我已經睡著了。他們是要錄用你，不是要領養你。"
+   },
+   {
+    "s": 22.62,
+    "e": 25.2,
+    "who": "Wei",
+    "en": "Okay, okay. Where should I start, then?",
+    "z": "好啦好啦，那我該從哪裡開始？"
+   },
+   {
+    "s": 25.52,
+    "e": 30.44,
+    "who": "Ben",
+    "en": "Start with what you do. First the present, then the past, and after that, why you want the job.",
+    "z": "從你現在做什麼開始。先講現在，再講過去，然後講你為什麼想要這份工作。",
+    "m": [
+     "First the present",
+     "then the past",
+     "and after that"
+    ]
+   },
+   {
+    "s": 30.76,
+    "e": 35.52,
+    "who": "Wei",
+    "en": "Present, past, future. I like that. Since when do you know about interviews?",
+    "z": "現在、過去、未來，我喜歡。你什麼時候這麼懂面試了？"
+   },
+   {
+    "s": 35.84,
+    "e": 40.75,
+    "who": "Ben",
+    "en": "I've had nineteen jobs, Wei. I'm brilliant at getting them. It's the keeping I struggle with.",
+    "z": "我做過十九份工作，Wei。我很會找到工作，留不住才是我的問題。"
+   },
+   {
+    "s": 41.07,
+    "e": 46.44,
+    "who": "Wei",
+    "en": "Fair point. Let me have another go. Hi, I'm Wei. I'm a formulation engineer.",
+    "z": "有道理。讓我再試一次。你好，我是 Wei，我是配方工程師。"
+   },
+   {
+    "s": 46.76,
+    "e": 48.96,
+    "who": "Ben",
+    "en": "Good. Nice and short. Keep going.",
+    "z": "很好，簡短有力。繼續。"
+   },
+   {
+    "s": 49.28,
+    "e": 56.73,
+    "who": "Wei",
+    "en": "Basically, I make the thin layer that protects your screen. At first, I just mixed things and hoped for the best.",
+    "z": "簡單說，我做的是保護螢幕的那層薄膜。一開始我只是亂調，然後祈禱會成功。",
+    "m": [
+     "At first, I just mixed"
+    ]
+   },
+   {
+    "s": 57.05,
+    "e": 58.77,
+    "who": "Ben",
+    "en": "Maybe don't say that part.",
+    "z": "那段也許別講。"
+   },
+   {
+    "s": 59.09,
+    "e": 65.04,
+    "who": "Wei",
+    "en": "At first, I learned the basics in the lab. After that, I moved on to the production line.",
+    "z": "一開始，我在實驗室打好基礎。之後，我轉到產線。",
+    "m": [
+     "At first, I learned the basics",
+     "After that, I moved on"
+    ]
+   },
+   {
+    "s": 65.36,
+    "e": 67.55,
+    "who": "Ben",
+    "en": "Much better. And what did you learn there?",
+    "z": "好多了。你在那裡學到什麼？"
+   },
+   {
+    "s": 67.87,
+    "e": 72.1,
+    "who": "Wei",
+    "en": "That a good idea isn't worth much until it works at three in the morning.",
+    "z": "一個好點子，要到凌晨三點還行得通，才算有價值。",
+    "m": [
+     "until it works"
+    ]
+   },
+   {
+    "s": 72.42,
+    "e": 75.16,
+    "who": "Ben",
+    "en": "Ooh. That gave me goosebumps. Where did that come from?",
+    "z": "喔，我起雞皮疙瘩了。這句哪來的？"
+   },
+   {
+    "s": 75.48,
+    "e": 83.48,
+    "who": "Wei",
+    "en": "Experience, unfortunately. Then, two years ago, I started training new people, and I found out I really enjoy it.",
+    "z": "很不幸，是經驗。然後兩年前，我開始帶新人，發現自己很喜歡。",
+    "m": [
+     "Then, two years ago, I started"
+    ]
+   },
+   {
+    "s": 83.8,
+    "e": 86.21,
+    "who": "Ben",
+    "en": "And why us? Pretend I'm a scary boss.",
+    "z": "那為什麼選我們？假裝我是可怕的主管。"
+   },
+   {
+    "s": 86.53,
+    "e": 88.17,
+    "who": "Wei",
+    "en": "You're wearing a blanket, Ben.",
+    "z": "你身上裹著毯子耶，Ben。"
+   },
+   {
+    "s": 88.49,
+    "e": 91.42,
+    "who": "Ben",
+    "en": "A scary boss in a blanket. Answer the question.",
+    "z": "裹著毯子的可怕主管。回答問題。"
+   },
+   {
+    "s": 91.74,
+    "e": 98.79,
+    "who": "Wei",
+    "en": "Because I want to work on harder problems, with people who'll challenge me. In the end, that's what keeps me going.",
+    "z": "因為我想跟會挑戰我的人，一起解決更難的問題。說到底，這就是我的動力。",
+    "m": [
+     "In the end, that's what keeps me"
+    ]
+   },
+   {
+    "s": 99.11,
+    "e": 102.13,
+    "who": "Ben",
+    "en": "Time! One minute, fifty-eight seconds. You nailed it.",
+    "z": "時間到！一分五十八秒，你完全做到了。"
+   },
+   {
+    "s": 102.45,
+    "e": 104.29,
+    "who": "Wei",
+    "en": "Really? You're not just saying that?",
+    "z": "真的？你不是在安慰我？"
+   },
+   {
+    "s": 104.61,
+    "e": 108.39,
+    "who": "Ben",
+    "en": "I stayed awake for the whole thing. From me, that's a standing ovation.",
+    "z": "我從頭到尾都醒著。以我來說，這等於起立鼓掌。"
+   },
+   {
+    "s": 108.71,
+    "e": 113.05,
+    "who": "Wei",
+    "en": "Thanks, Ben. I feel a lot better. I might even get some sleep tonight.",
+    "z": "謝謝你，Ben，我安心多了，今晚搞不好還睡得著。"
+   },
+   {
+    "s": 113.37,
+    "e": 117.52,
+    "who": "Ben",
+    "en": "One last tip. Finally, when it's all over, shake hands, smile, and leave.",
+    "z": "最後一個提醒。最後結束的時候，握手、微笑、離開。",
+    "m": [
+     "Finally, when it's all over"
+    ]
+   },
+   {
+    "s": 117.84,
+    "e": 119.64,
+    "who": "Wei",
+    "en": "That's it? Why is that a tip?",
+    "z": "就這樣？這算什麼提醒？"
+   },
+   {
+    "s": 119.96,
+    "e": 123.45,
+    "who": "Ben",
+    "en": "Because at my last one, I fell asleep in the lobby on the way out.",
+    "z": "因為我上一次面試完，在出來的大廳睡著了。"
+   },
+   {
+    "s": 123.77,
+    "e": 125.08,
+    "who": "Wei",
+    "en": "Did you get the job?",
+    "z": "那你有錄取嗎？"
+   },
+   {
+    "s": 125.4,
+    "e": 128.44,
+    "who": "Ben",
+    "en": "They make mattresses, Wei. I started the next day.",
+    "z": "他們是做床墊的，Wei，我隔天就上班了。"
+   }
+  ],
+  "f": "audio/ep100-039c192b.mp3",
+  "b": 1038765
+ },
+ "rv": {
+  "dur": 37.5,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.78,
+    "who": "中文",
+    "en": "一開始，我在實驗室學基礎。",
+    "q": 1
+   },
+   {
+    "s": 6.78,
+    "e": 9.34,
+    "who": "Wei",
+    "en": "At first, I learned the basics in the lab.",
+    "why": "at first 是起初，暗示後來有變化；列第一點時才用 first。"
+   },
+   {
+    "s": 10.94,
+    "e": 12.57,
+    "who": "中文",
+    "en": "之後，我轉到產線。",
+    "q": 1
+   },
+   {
+    "s": 16.57,
+    "e": 19.36,
+    "who": "Wei",
+    "en": "After that, I moved on to the production line.",
+    "why": "after that 後面接完整句子；只說 after 不能單獨放句首當之後。"
+   },
+   {
+    "s": 20.96,
+    "e": 22.33,
+    "who": "中文",
+    "en": "你完全做到了。",
+    "q": 1
+   },
+   {
+    "s": 26.33,
+    "e": 27.49,
+    "who": "Ben",
+    "en": "You nailed it.",
+    "why": "nail it 是表現得非常好、一次到位，面試或表演後常用。"
+   },
+   {
+    "s": 29.09,
+    "e": 30.41,
+    "who": "中文",
+    "en": "讓我再試一次。",
+    "q": 1
+   },
+   {
+    "s": 34.41,
+    "e": 35.93,
+    "who": "Wei",
+    "en": "Let me have another go.",
+    "why": "have another go 是再試一次；go 在這裡是名詞，所以用 another。"
+   }
+  ],
+  "f": "audio/rv100-f4f6424e.mp3",
+  "b": 300909
+ }
+}

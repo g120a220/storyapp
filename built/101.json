@@ -1,0 +1,320 @@
+{
+ "n": 101,
+ "level": 2,
+ "title": "My Biggest Mistake",
+ "zh": "我最大的失敗",
+ "grammar": "失敗經驗與學到的事",
+ "scene": "面試",
+ "tags": [
+  "過去式"
+ ],
+ "ep": {
+  "dur": 127.9,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.1,
+    "who": "",
+    "en": "這一集，注意講過去的失敗，怎麼把經過和學到的事，說得誠實又有重點。"
+   },
+   {
+    "s": 7.1,
+    "e": 13.08,
+    "who": "David",
+    "en": "This next one's a classic, I'm afraid. What's the biggest mistake you've ever made at work?",
+    "z": "接下來是經典題，不好意思。你工作上犯過最大的錯是什麼？",
+    "m": [
+     "What's the biggest mistake"
+    ]
+   },
+   {
+    "s": 13.4,
+    "e": 16.18,
+    "who": "Wei",
+    "en": "Do you want the polished answer or the real one?",
+    "z": "您要漂亮的答案，還是真實的？"
+   },
+   {
+    "s": 16.5,
+    "e": 21.96,
+    "who": "David",
+    "en": "I've heard the polished one four times today. Apparently, everybody works too hard.",
+    "z": "漂亮的我今天聽了四次，看來大家的缺點都是太努力。"
+   },
+   {
+    "s": 22.28,
+    "e": 28.2,
+    "who": "Wei",
+    "en": "Okay, the real one. In my second year, I threw away a month of somebody else's work.",
+    "z": "好，真實的。我工作第二年，把別人一個月的心血丟掉了。",
+    "m": [
+     "I threw away"
+    ]
+   },
+   {
+    "s": 28.52,
+    "e": 30.36,
+    "who": "David",
+    "en": "Threw it away? Literally?",
+    "z": "丟掉？真的丟掉？"
+   },
+   {
+    "s": 30.68,
+    "e": 37.83,
+    "who": "Wei",
+    "en": "Literally. I was tidying the lab on a Friday, and I found a tray of old, dusty samples with no label.",
+    "z": "真的。某個星期五我在整理實驗室，看到一盤又舊又有灰塵的樣品，沒有標籤。",
+    "m": [
+     "I was tidying the lab"
+    ]
+   },
+   {
+    "s": 38.15,
+    "e": 39.44,
+    "who": "David",
+    "en": "And they weren't old.",
+    "z": "結果它們不是舊的。"
+   },
+   {
+    "s": 39.76,
+    "e": 43.01,
+    "who": "Wei",
+    "en": "They were supposed to be dusty. It was a dust test.",
+    "z": "它們本來就該有灰塵，那是灰塵測試。"
+   },
+   {
+    "s": 43.33,
+    "e": 44.88,
+    "who": "David",
+    "en": "Oh no. Whose was it?",
+    "z": "喔不。是誰的？"
+   },
+   {
+    "s": 45.2,
+    "e": 51.31,
+    "who": "Wei",
+    "en": "A colleague called Joan. She was on holiday, so I had the whole weekend to dread telling her.",
+    "z": "一位叫 Joan 的同事。她在休假，所以我整個週末都在怕要怎麼跟她說。",
+    "m": [
+     "I had the whole weekend"
+    ]
+   },
+   {
+    "s": 51.63,
+    "e": 55.5,
+    "who": "David",
+    "en": "Did it occur to you to keep quiet? There was no label, after all.",
+    "z": "你有想過不說嗎？畢竟沒有標籤。"
+   },
+   {
+    "s": 55.82,
+    "e": 61.54,
+    "who": "Wei",
+    "en": "It did, for about an hour. Then I pictured her looking for that tray, and I couldn't live with it.",
+    "z": "有，想了大概一個小時。然後我想像她到處找那盤樣品的樣子，就受不了了。",
+    "m": [
+     "I pictured her looking",
+     "I couldn't live with it"
+    ]
+   },
+   {
+    "s": 61.86,
+    "e": 63.34,
+    "who": "David",
+    "en": "So what did you do?",
+    "z": "所以你怎麼做？"
+   },
+   {
+    "s": 63.66,
+    "e": 70.9,
+    "who": "Wei",
+    "en": "I called her that night and came straight out with it. No excuses. Then I offered to redo the whole thing myself.",
+    "z": "我當晚就打給她，直接說了，沒找藉口。然後我提議整個由我重做。",
+    "m": [
+     "I called her that night",
+     "I offered to redo"
+    ]
+   },
+   {
+    "s": 71.22,
+    "e": 72.72,
+    "who": "David",
+    "en": "How did she take it?",
+    "z": "她的反應呢？"
+   },
+   {
+    "s": 73.04,
+    "e": 78.19,
+    "who": "Wei",
+    "en": "She didn't say anything for a while. Then she asked me if I'd kept the tray, at least.",
+    "z": "她好一陣子沒說話，然後問我至少有沒有留著那個盤子。",
+    "m": [
+     "she asked me if I'd kept"
+    ]
+   },
+   {
+    "s": 78.51,
+    "e": 79.32,
+    "who": "David",
+    "en": "Had you?",
+    "z": "你有嗎？"
+   },
+   {
+    "s": 79.64,
+    "e": 82.18,
+    "who": "Wei",
+    "en": "No. I'd washed it. I was very thorough.",
+    "z": "沒有，我洗了，我做事很徹底。"
+   },
+   {
+    "s": 82.5,
+    "e": 85.13,
+    "who": "David",
+    "en": "I shouldn't laugh. And how did it turn out?",
+    "z": "我不該笑的。後來怎麼樣了？"
+   },
+   {
+    "s": 85.45,
+    "e": 92.72,
+    "who": "Wei",
+    "en": "It took me five weeks of evenings. But by doing it all over again, we noticed something she'd missed the first time.",
+    "z": "我花了五個禮拜的晚上。但因為整個重做，我們發現了她第一次漏掉的東西。",
+    "m": [
+     "It took me five weeks",
+     "we noticed something"
+    ]
+   },
+   {
+    "s": 93.04,
+    "e": 95.17,
+    "who": "David",
+    "en": "So it was a blessing in disguise.",
+    "z": "所以是因禍得福。"
+   },
+   {
+    "s": 95.49,
+    "e": 101.04,
+    "who": "Wei",
+    "en": "I'd like to say so, but I think we just got lucky. The real lesson was much simpler.",
+    "z": "我很想這樣說，但我覺得只是運氣好。真正的教訓簡單多了。",
+    "m": [
+     "The real lesson was"
+    ]
+   },
+   {
+    "s": 101.36,
+    "e": 102.24,
+    "who": "David",
+    "en": "Which was?",
+    "z": "是什麼？"
+   },
+   {
+    "s": 102.56,
+    "e": 108.74,
+    "who": "Wei",
+    "en": "If something looks like rubbish, ask before you bin it. And label everything, even the obvious stuff.",
+    "z": "看起來像垃圾的東西，丟之前先問。還有，什麼都要貼標籤，再明顯的也要。"
+   },
+   {
+    "s": 109.06,
+    "e": 110.45,
+    "who": "David",
+    "en": "Do you still do that?",
+    "z": "你現在還這樣做嗎？"
+   },
+   {
+    "s": 110.77,
+    "e": 115.37,
+    "who": "Wei",
+    "en": "Religiously. There's a label on my lunch, my chair, and my label maker.",
+    "z": "非常虔誠。我的午餐、椅子，還有標籤機，上面都有標籤。"
+   },
+   {
+    "s": 115.69,
+    "e": 118.91,
+    "who": "David",
+    "en": "And you and Joan? Are you still on speaking terms?",
+    "z": "那你跟 Joan 呢？你們還講話嗎？"
+   },
+   {
+    "s": 119.23,
+    "e": 124.24,
+    "who": "Wei",
+    "en": "She's one of my references, actually. Her number's at the bottom of the page.",
+    "z": "其實她是我的推薦人，她的電話就在那一頁最下面。"
+   },
+   {
+    "s": 124.56,
+    "e": 126.55,
+    "who": "David",
+    "en": "I can see that. It's labeled.",
+    "z": "我看到了，有貼標籤。"
+   }
+  ],
+  "f": "audio/ep101-1a6543e3.mp3",
+  "b": 1023597
+ },
+ "rv": {
+  "dur": 35.9,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.05,
+    "who": "中文",
+    "en": "我當晚就打給她。",
+    "q": 1
+   },
+   {
+    "s": 6.05,
+    "e": 7.42,
+    "who": "Wei",
+    "en": "I called her that night.",
+    "why": "講過去的經過用過去式；that night 前面不加 on 也不加 in。"
+   },
+   {
+    "s": 9.02,
+    "e": 10.36,
+    "who": "中文",
+    "en": "我花了五個禮拜。",
+    "q": 1
+   },
+   {
+    "s": 14.36,
+    "e": 16.55,
+    "who": "Wei",
+    "en": "It took me five weeks of evenings.",
+    "why": "花時間用 it took me，過去式是 took；weeks 要加 s。"
+   },
+   {
+    "s": 18.15,
+    "e": 19.64,
+    "who": "中文",
+    "en": "所以是因禍得福。",
+    "q": 1
+   },
+   {
+    "s": 23.64,
+    "e": 25.76,
+    "who": "David",
+    "en": "It was a blessing in disguise.",
+    "why": "blessing in disguise 是看起來是壞事，後來發現是好事。"
+   },
+   {
+    "s": 27.36,
+    "e": 28.73,
+    "who": "中文",
+    "en": "她的反應怎麼樣？",
+    "q": 1
+   },
+   {
+    "s": 32.73,
+    "e": 34.29,
+    "who": "David",
+    "en": "How did she take it?",
+    "why": "take it 是面對消息時的反應；did 後面用原形 take。"
+   }
+  ],
+  "f": "audio/rv101-2162f45a.mp3",
+  "b": 287853
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "n": 99,
+ "level": 2,
+ "title": "A Very Good Reason",
+ "zh": "很充分的理由",
+ "grammar": "because / so / although / even though",
+ "scene": "請人幫忙",
+ "tags": [
+  "連接詞"
+ ],
+ "ep": {
+  "dur": 111.1,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.5,
+    "who": "",
+    "en": "這一集，注意說明原因和結果，還有「雖然」，怎麼把兩件事連在一起。"
+   },
+   {
+    "s": 6.5,
+    "e": 11.47,
+    "who": "Wei",
+    "en": "Karin, have you got a minute? I'd like to take next Thursday and Friday off.",
+    "z": "Karin，你有空嗎？我下星期四、五想請假。"
+   },
+   {
+    "s": 11.79,
+    "e": 14.56,
+    "who": "Karin",
+    "en": "Next week? That's short notice. What's the occasion?",
+    "z": "下星期？有點臨時。是什麼事？"
+   },
+   {
+    "s": 14.88,
+    "e": 20.03,
+    "who": "Wei",
+    "en": "It's a bit silly, so please don't laugh. My friend Ben is running a marathon.",
+    "z": "有點蠢，所以請不要笑。我朋友 Ben 要跑馬拉松。",
+    "m": [
+     "so please don't laugh"
+    ]
+   },
+   {
+    "s": 20.35,
+    "e": 22.13,
+    "who": "Karin",
+    "en": "The one who sleeps standing up?",
+    "z": "那個站著睡覺的？"
+   },
+   {
+    "s": 22.45,
+    "e": 28.3,
+    "who": "Wei",
+    "en": "That's him. Even though he's never run for a bus in his life, he signed up for the whole thing.",
+    "z": "就是他。雖然他這輩子連公車都沒追過，卻報了全馬。",
+    "m": [
+     "Even though he's never run"
+    ]
+   },
+   {
+    "s": 28.62,
+    "e": 30.38,
+    "who": "Karin",
+    "en": "Why on earth would he do that?",
+    "z": "他到底為什麼要這樣？"
+   },
+   {
+    "s": 30.7,
+    "e": 34.93,
+    "who": "Wei",
+    "en": "Because he thought it was a food festival. The poster had noodles on it.",
+    "z": "因為他以為是美食節，海報上有麵。",
+    "m": [
+     "Because he thought"
+    ]
+   },
+   {
+    "s": 35.25,
+    "e": 37.06,
+    "who": "Karin",
+    "en": "I see. And he can't pull out?",
+    "z": "了解。他不能退出嗎？"
+   },
+   {
+    "s": 37.38,
+    "e": 42.44,
+    "who": "Wei",
+    "en": "He could. But his nephew told his whole class, so there's no going back now.",
+    "z": "可以啊。但他姪子已經告訴全班了，所以現在沒有退路了。",
+    "m": [
+     "his nephew told his whole class"
+    ]
+   },
+   {
+    "s": 42.76,
+    "e": 44.67,
+    "who": "Karin",
+    "en": "And where exactly do you come in?",
+    "z": "那你要做什麼？"
+   },
+   {
+    "s": 44.99,
+    "e": 50.94,
+    "who": "Wei",
+    "en": "I'm the support team. I'll be at every water station with snacks because he doesn't trust bananas.",
+    "z": "我是後援隊。每個補水站我都會帶著點心等他，因為他不信任香蕉。",
+    "m": [
+     "because he doesn't trust"
+    ]
+   },
+   {
+    "s": 51.26,
+    "e": 53.5,
+    "who": "Karin",
+    "en": "That's kind of you. What about your work here?",
+    "z": "你人真好。那你這邊的工作呢？"
+   },
+   {
+    "s": 53.82,
+    "e": 58.93,
+    "who": "Wei",
+    "en": "I've got it covered. Although Thursday's busy, Leo knows the tests inside out.",
+    "z": "都安排好了。雖然星期四很忙，但 Leo 對那些測試瞭若指掌。",
+    "m": [
+     "Although Thursday's busy"
+    ]
+   },
+   {
+    "s": 59.25,
+    "e": 60.92,
+    "who": "Karin",
+    "en": "Does Leo know that he knows?",
+    "z": "Leo 知道自己很懂嗎？"
+   },
+   {
+    "s": 61.24,
+    "e": 66.87,
+    "who": "Wei",
+    "en": "We did a dry run yesterday. He only panicked once, and it was because the phone rang.",
+    "z": "我們昨天演練過一次，他只慌了一次，而且是因為電話響了。",
+    "m": [
+     "and it was because"
+    ]
+   },
+   {
+    "s": 67.19,
+    "e": 68.77,
+    "who": "Karin",
+    "en": "And the Friday report?",
+    "z": "那星期五的報告呢？"
+   },
+   {
+    "s": 69.09,
+    "e": 73.3,
+    "who": "Wei",
+    "en": "Done already. I finished it last night, so you'll have it a week early.",
+    "z": "已經做好了。我昨晚寫完的，所以你會提早一個禮拜拿到。",
+    "m": [
+     "so you'll have it"
+    ]
+   },
+   {
+    "s": 73.62,
+    "e": 75.55,
+    "who": "Karin",
+    "en": "A week early. You really want this.",
+    "z": "提早一個禮拜。你是真的很想請。"
+   },
+   {
+    "s": 75.87,
+    "e": 81.61,
+    "who": "Wei",
+    "en": "I do. Even though he'll probably come in last, I want to be there when he crosses the line.",
+    "z": "對。就算他大概會是最後一名，他跨過終點線的時候，我想在場。",
+    "m": [
+     "Even though he'll probably come in last"
+    ]
+   },
+   {
+    "s": 81.93,
+    "e": 83.8,
+    "who": "Karin",
+    "en": "Why does it matter so much to you?",
+    "z": "為什麼對你這麼重要？"
+   },
+   {
+    "s": 84.12,
+    "e": 88.32,
+    "who": "Wei",
+    "en": "Because he'd do the same for me. He already has, in his pajamas.",
+    "z": "因為換成是我，他也會這樣做。他已經做過了，穿著睡衣。",
+    "m": [
+     "Because he'd do the same"
+    ]
+   },
+   {
+    "s": 88.64,
+    "e": 91.86,
+    "who": "Karin",
+    "en": "I won't ask. Fine, take the two days. On one condition.",
+    "z": "我不問了。好，給你兩天，但有一個條件。"
+   },
+   {
+    "s": 92.18,
+    "e": 92.96,
+    "who": "Wei",
+    "en": "Name it.",
+    "z": "你說。"
+   },
+   {
+    "s": 93.28,
+    "e": 94.75,
+    "who": "Karin",
+    "en": "What time does it start?",
+    "z": "幾點起跑？"
+   },
+   {
+    "s": 95.07,
+    "e": 96.81,
+    "who": "Wei",
+    "en": "Six in the morning. Why?",
+    "z": "早上六點。怎麼了？"
+   },
+   {
+    "s": 97.13,
+    "e": 102.59,
+    "who": "Karin",
+    "en": "Although I'd deny it if anyone asked, I've run eleven of those. He's going to need better shoes.",
+    "z": "雖然有人問我一定會否認，但我跑過十一場。他需要一雙好一點的鞋。",
+    "m": [
+     "Although I'd deny it"
+    ]
+   },
+   {
+    "s": 102.91,
+    "e": 106.11,
+    "who": "Wei",
+    "en": "You? Eleven marathons? You never said a word!",
+    "z": "你？十一場馬拉松？你從來沒提過！"
+   },
+   {
+    "s": 106.43,
+    "e": 109.74,
+    "who": "Karin",
+    "en": "Nobody asked, so I didn't mention it. What size is he?",
+    "z": "沒人問，所以我就沒說。他穿幾號？",
+    "m": [
+     "Nobody asked, so I didn't mention it"
+    ]
+   }
+  ],
+  "f": "audio/ep099-9406d098.mp3",
+  "b": 889197
+ },
+ "rv": {
+  "dur": 40.2,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.63,
+    "who": "中文",
+    "en": "因為他以為那是美食節。",
+    "q": 1
+   },
+   {
+    "s": 6.63,
+    "e": 8.95,
+    "who": "Wei",
+    "en": "Because he thought it was a food festival.",
+    "why": "有 because 就不要再加 so，中文的因為所以，英文只留一個。"
+   },
+   {
+    "s": 10.55,
+    "e": 13.99,
+    "who": "中文",
+    "en": "雖然星期四很忙，但是他很熟那些測試。",
+    "q": 1
+   },
+   {
+    "s": 17.99,
+    "e": 21.91,
+    "who": "Wei",
+    "en": "Although Thursday's busy, Leo knows the tests inside out.",
+    "why": "有 although 就不要再加 but；inside out 是裡裡外外都很熟。"
+   },
+   {
+    "s": 23.51,
+    "e": 24.93,
+    "who": "中文",
+    "en": "我已經安排好了。",
+    "q": 1
+   },
+   {
+    "s": 28.93,
+    "e": 30.19,
+    "who": "Wei",
+    "en": "I've got it covered.",
+    "why": "意思是這件事我會處理、你不用擔心；請假交接時很好用。"
+   },
+   {
+    "s": 31.79,
+    "e": 33.17,
+    "who": "中文",
+    "en": "這樣有點臨時。",
+    "q": 1
+   },
+   {
+    "s": 37.17,
+    "e": 38.61,
+    "who": "Karin",
+    "en": "That's short notice.",
+    "why": "short notice 是通知得很晚、沒給多少準備時間；notice 前面不加 a。"
+   }
+  ],
+  "f": "audio/rv099-8528e873.mp3",
+  "b": 322413
+ }
+}

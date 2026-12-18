@@ -1,0 +1,330 @@
+{
+ "n": 97,
+ "level": 3,
+ "title": "That Place, You Know the One",
+ "zh": "就是那家啊",
+ "grammar": "the one who / the place that",
+ "scene": "聊影集與興趣",
+ "tags": [
+  "關係子句"
+ ],
+ "ep": {
+  "dur": 125.3,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.84,
+    "who": "",
+    "en": "這一集，注意想不起名字的時候，怎麼用一句話把人和地方描述到別人猜得出來。"
+   },
+   {
+    "s": 7.84,
+    "e": 13.75,
+    "who": "Wei",
+    "en": "Lucy, help me out. It's on the tip of my tongue. That place that does the amazing toast.",
+    "z": "Lucy，幫幫我，話就在嘴邊了。那家吐司超厲害的店。",
+    "m": [
+     "That place that does"
+    ]
+   },
+   {
+    "s": 14.07,
+    "e": 16.55,
+    "who": "Lucy",
+    "en": "You'll have to give me more than toast, Wei.",
+    "z": "只有吐司不夠啦，Wei，多講一點。"
+   },
+   {
+    "s": 16.87,
+    "e": 21.6,
+    "who": "Wei",
+    "en": "It's the one with the wobbly tables. The one where you knocked over the soy sauce.",
+    "z": "桌子會晃的那家，你打翻醬油的那家。",
+    "m": [
+     "The one where you knocked over"
+    ]
+   },
+   {
+    "s": 21.92,
+    "e": 26.47,
+    "who": "Lucy",
+    "en": "That hardly narrows it down. I've knocked over soy sauce all over this city.",
+    "z": "這根本沒縮小範圍，我在整個城市到處打翻過醬油。"
+   },
+   {
+    "s": 26.79,
+    "e": 30.81,
+    "who": "Wei",
+    "en": "There was a guy who played the accordion. Badly, but with feeling.",
+    "z": "有個拉手風琴的男人，拉得很爛，但很有感情。",
+    "m": [
+     "a guy who played"
+    ]
+   },
+   {
+    "s": 31.13,
+    "e": 34.55,
+    "who": "Lucy",
+    "en": "Was it the basement place that only opens when it rains?",
+    "z": "是只有下雨才開的那間地下室嗎？",
+    "m": [
+     "the basement place that only opens"
+    ]
+   },
+   {
+    "s": 34.87,
+    "e": 39.23,
+    "who": "Wei",
+    "en": "No, that's the one whose owner thinks he's a pirate. This was upstairs.",
+    "z": "不是，那家是老闆以為自己是海盜的。這家在樓上。",
+    "m": [
+     "the one whose owner"
+    ]
+   },
+   {
+    "s": 39.55,
+    "e": 44.5,
+    "who": "Lucy",
+    "en": "Upstairs, toast, accordion. It's ringing a very faint bell. What was the lighting like?",
+    "z": "樓上、吐司、手風琴，有一點點印象了。燈光怎麼樣？"
+   },
+   {
+    "s": 44.82,
+    "e": 49.74,
+    "who": "Wei",
+    "en": "Terrible. I remember you grumbling about it. You said it made us all look seasick.",
+    "z": "很糟，我記得你一直抱怨，說照得我們都像暈船。"
+   },
+   {
+    "s": 50.06,
+    "e": 53.88,
+    "who": "Lucy",
+    "en": "Green lamps! Of course. With the cat who sat on the cash register.",
+    "z": "綠色的燈！對了。還有那隻坐在收銀機上的貓。",
+    "m": [
+     "the cat who sat"
+    ]
+   },
+   {
+    "s": 54.2,
+    "e": 55.86,
+    "who": "Wei",
+    "en": "That's it! What was it called?",
+    "z": "就是那家！叫什麼名字？"
+   },
+   {
+    "s": 56.18,
+    "e": 60.23,
+    "who": "Lucy",
+    "en": "I haven't the foggiest. Something to do with a season. Or a vegetable.",
+    "z": "我完全沒概念。好像跟季節有關，還是蔬菜。"
+   },
+   {
+    "s": 60.55,
+    "e": 62.07,
+    "who": "Wei",
+    "en": "A seasonal vegetable?",
+    "z": "當季蔬菜？"
+   },
+   {
+    "s": 62.39,
+    "e": 65.22,
+    "who": "Lucy",
+    "en": "You're no help. Why the sudden urgency, anyway?",
+    "z": "你真是幫倒忙。話說怎麼突然這麼急？"
+   },
+   {
+    "s": 65.54,
+    "e": 71.13,
+    "who": "Wei",
+    "en": "My sister's birthday's on Saturday. She's the kind of person who says she doesn't want a fuss.",
+    "z": "我姊星期六生日。她是那種會說「不用麻煩」的人。",
+    "m": [
+     "the kind of person who says"
+    ]
+   },
+   {
+    "s": 71.45,
+    "e": 74.42,
+    "who": "Lucy",
+    "en": "And then takes it personally when there isn't one.",
+    "z": "然後真的沒人麻煩，又會往心裡去。"
+   },
+   {
+    "s": 74.74,
+    "e": 79.67,
+    "who": "Wei",
+    "en": "You've met her, then. I want somewhere that feels like nobody tried too hard.",
+    "z": "看來你很了解她。我想找個不會太刻意的地方。",
+    "m": [
+     "somewhere that feels"
+    ]
+   },
+   {
+    "s": 79.99,
+    "e": 83.52,
+    "who": "Lucy",
+    "en": "Who else was there that night? Somebody might have taken a picture.",
+    "z": "那天晚上還有誰在？可能有人拍照。"
+   },
+   {
+    "s": 83.84,
+    "e": 87.67,
+    "who": "Wei",
+    "en": "Just the two of us, and that woman who kept feeding us pickles.",
+    "z": "就我們兩個，還有那個一直塞醃菜給我們的女人。",
+    "m": [
+     "that woman who kept"
+    ]
+   },
+   {
+    "s": 87.99,
+    "e": 92.2,
+    "who": "Lucy",
+    "en": "Wait. Pictures! I'm an idiot. I photograph every door I walk through.",
+    "z": "等等，照片！我真笨，我走過的每一扇門都會拍。"
+   },
+   {
+    "s": 92.52,
+    "e": 95.49,
+    "who": "Wei",
+    "en": "All this time, we could have just looked at your phone?",
+    "z": "所以我們一直可以直接看你手機就好？"
+   },
+   {
+    "s": 95.81,
+    "e": 99.79,
+    "who": "Lucy",
+    "en": "Give me a second. Blue door, red door, the one that bit me. Don't ask. Here!",
+    "z": "等一下。藍色的門、紅色的門、咬過我的那扇，別問。找到了！",
+    "m": [
+     "the one that bit me"
+    ]
+   },
+   {
+    "s": 100.11,
+    "e": 102.62,
+    "who": "Wei",
+    "en": "The sign's too blurry. Can you zoom in?",
+    "z": "招牌太模糊了，可以放大嗎？"
+   },
+   {
+    "s": 102.94,
+    "e": 105.35,
+    "who": "Lucy",
+    "en": "It says. Oh, you're going to kick yourself.",
+    "z": "上面寫。喔，你一定會想揍自己。"
+   },
+   {
+    "s": 105.67,
+    "e": 106.93,
+    "who": "Wei",
+    "en": "What? Read it to me.",
+    "z": "什麼？唸給我聽。"
+   },
+   {
+    "s": 107.25,
+    "e": 108.9,
+    "who": "Lucy",
+    "en": "It's called You'll Remember.",
+    "z": "店名叫「你會記得的」。"
+   },
+   {
+    "s": 109.22,
+    "e": 110.46,
+    "who": "Wei",
+    "en": "You're making that up.",
+    "z": "你瞎掰的吧。"
+   },
+   {
+    "s": 110.78,
+    "e": 115.14,
+    "who": "Lucy",
+    "en": "Hand on heart. And there's a little note underneath. Closed on Saturdays.",
+    "z": "我發誓。下面還有一張紙條：星期六公休。"
+   },
+   {
+    "s": 115.46,
+    "e": 119.27,
+    "who": "Wei",
+    "en": "You have got to be kidding. So where am I supposed to take her now?",
+    "z": "不會吧。那我現在要帶她去哪？"
+   },
+   {
+    "s": 119.59,
+    "e": 123.93,
+    "who": "Lucy",
+    "en": "Well, the pirate I know does a lovely birthday cake. All we need is rain.",
+    "z": "這個嘛，我認識的那位海盜做的生日蛋糕很讚，只要下雨就行了。",
+    "m": [
+     "the pirate I know"
+    ]
+   }
+  ],
+  "f": "audio/ep097-f4a9c205.mp3",
+  "b": 1002669
+ },
+ "rv": {
+  "dur": 39.5,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.88,
+    "who": "中文",
+    "en": "只有下雨才開的那間地下室。",
+    "q": 1
+   },
+   {
+    "s": 6.88,
+    "e": 9.97,
+    "who": "Lucy",
+    "en": "The basement place that only opens when it rains.",
+    "why": "用 that 帶出一句話來描述地方；place 是單數，opens 要加 s。"
+   },
+   {
+    "s": 11.57,
+    "e": 13.46,
+    "who": "中文",
+    "en": "她是那種會說不要的人。",
+    "q": 1
+   },
+   {
+    "s": 17.46,
+    "e": 20.44,
+    "who": "Wei",
+    "en": "The kind of person who says she doesn't want a fuss.",
+    "why": "描述一類人用 the kind of person who，後面動詞照單數加 s。"
+   },
+   {
+    "s": 22.04,
+    "e": 23.39,
+    "who": "中文",
+    "en": "話就在我嘴邊。",
+    "q": 1
+   },
+   {
+    "s": 27.39,
+    "e": 29.01,
+    "who": "Wei",
+    "en": "It's on the tip of my tongue.",
+    "why": "on the tip of my tongue 是明明知道、一時說不出來。"
+   },
+   {
+    "s": 30.61,
+    "e": 32.1,
+    "who": "中文",
+    "en": "我完全沒有概念。",
+    "q": 1
+   },
+   {
+    "s": 36.1,
+    "e": 37.87,
+    "who": "Lucy",
+    "en": "I haven't the foggiest.",
+    "why": "後面省略了 idea，意思是一點頭緒都沒有，英式口語。"
+   }
+  ],
+  "f": "audio/rv097-39bf5b07.mp3",
+  "b": 316461
+ }
+}
