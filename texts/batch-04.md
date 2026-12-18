@@ -121,7 +121,7 @@ A2–B1｜同事閒聊｜everybody / nobody / each + 單數動詞
 
 **複習句**
 
-- 沒有人知道。 → Nobody knows.（nobody 當一個人，know 要加 s；也不用再加 not。）
+- 沒有人想要雞造型的燈。 → Nobody wants a chicken lamp.（nobody 當一個人，want 要加 s；已經是否定，不用再加 not。）
 - 每份禮物都有一張卡片。 → Each gift has a card.（each 後面接單數，所以是 gift has，不是 gifts have。）
 - 每個人都覺得是你。 → Everybody thinks it's you.（everybody 意思是大家，文法上卻算一個人，think 要加 s。）
 - 每個人都記得。 → Everybody remembers it.（everybody 後面動詞加 s；別漏了 it。）
