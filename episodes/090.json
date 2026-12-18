@@ -1,0 +1,195 @@
+{
+ "n": 90,
+ "level": 2,
+ "title": "Where Is Jay?",
+ "zh": "Jay 在哪裡",
+ "scene": "聊家人朋友",
+ "tags": [
+  "推測"
+ ],
+ "grammar": "might have / must have",
+ "intro": "這一集，注意猜一個人可能在做什麼、當時可能發生什麼，有把握和沒把握的說法不同。",
+ "lines": [
+  {
+   "who": "Emma",
+   "en": "It's been two days, Wei. Two days, and not a word from him.",
+   "z": "已經兩天了，Wei，兩天，他一點消息都沒有。"
+  },
+  {
+   "who": "Wei",
+   "en": "Emma, it's Jay. Two days is nothing. He once replied to a birthday message in autumn.",
+   "z": "Emma，他是 Jay，兩天不算什麼。他有一次到秋天才回生日訊息。"
+  },
+  {
+   "who": "Emma",
+   "en": "This is different. I told him I was making dumplings. *He must have seen it*.",
+   "z": "這次不一樣。我跟他說我要包水餃，他一定看到了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay, that is odd. He'd crawl over broken glass for your dumplings.",
+   "z": "好吧，那就怪了。為了你的水餃，他爬過碎玻璃都願意。"
+  },
+  {
+   "who": "Emma",
+   "en": "*He might have lost* his phone.",
+   "z": "他可能弄丟手機了。"
+  },
+  {
+   "who": "Wei",
+   "en": "*He might have*. Or *he could be* on one of those silent retreats.",
+   "z": "有可能。或者他去參加那種禁語的靜修營。"
+  },
+  {
+   "who": "Emma",
+   "en": "Jay? He hums in his sleep. What if he's had an accident?",
+   "z": "Jay？他睡覺都會哼歌。萬一他出意外了呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Let's not go there. Somebody would have called us by now.",
+   "z": "先別往那裡想，真有事早就有人打來了。"
+  },
+  {
+   "who": "Emma",
+   "en": "I rang his office. They said he'd taken the week off. He never told me that!",
+   "z": "我打去他公司，他們說他請了一個禮拜的假。他從來沒跟我說！"
+  },
+  {
+   "who": "Wei",
+   "en": "A whole week? *He must be planning something*. Has he been acting strange lately?",
+   "z": "一整個禮拜？他一定在計畫什麼。他最近有怪怪的嗎？"
+  },
+  {
+   "who": "Emma",
+   "en": "He asked me what my favorite color was.",
+   "z": "他問我最喜歡什麼顏色。"
+  },
+  {
+   "who": "Wei",
+   "en": "Out of the blue? That's not like him at all.",
+   "z": "突然問的？那一點都不像他。"
+  },
+  {
+   "who": "Emma",
+   "en": "And he wanted to know if I was still scared of heights.",
+   "z": "他還問我是不是還會怕高。"
+  },
+  {
+   "who": "Wei",
+   "en": "Colors and heights. *He can't be* buying you a balloon.",
+   "z": "顏色和高度，他總不會是要買氣球給你吧。"
+  },
+  {
+   "who": "Emma",
+   "en": "Don't joke. I've got a knot in my stomach.",
+   "z": "別開玩笑，我胃都揪在一起了。"
+  },
+  {
+   "who": "Wei",
+   "en": "All right. Let's put our heads together. When did you last hear from him?",
+   "z": "好。我們一起想想。你上次有他的消息是什麼時候？"
+  },
+  {
+   "who": "Emma",
+   "en": "Saturday. He sent me a photo of a ladder. No explanation.",
+   "z": "星期六，他傳了一張梯子的照片給我，沒有說明。"
+  },
+  {
+   "who": "Wei",
+   "en": "A ladder? Hang on. Are you at home right now?",
+   "z": "梯子？等等，你現在在家嗎？"
+  },
+  {
+   "who": "Emma",
+   "en": "No, I've been staying at Mom's since Friday. Why?",
+   "z": "沒有，我從星期五就住在媽那裡。怎麼了？"
+  },
+  {
+   "who": "Wei",
+   "en": "And who's got your spare key?",
+   "z": "那誰有你家的備用鑰匙？"
+  },
+  {
+   "who": "Emma",
+   "en": "Jay does. He waters my. Wei, you don't think *he might have moved in*?",
+   "z": "Jay 有，他會幫我澆。Wei，你該不會覺得他搬進去了吧？"
+  },
+  {
+   "who": "Wei",
+   "en": "I think you complained about your ugly kitchen at New Year, in front of everybody.",
+   "z": "我是覺得，你過年的時候當著大家的面，抱怨過你家廚房很醜。"
+  },
+  {
+   "who": "Emma",
+   "en": "*He can't have*. He can't even hang a picture straight.",
+   "z": "不可能吧，他連掛畫都掛不正。"
+  },
+  {
+   "who": "Wei",
+   "en": "Check your phone. Something just came through to the family group.",
+   "z": "看一下手機，家族群組剛剛有訊息。"
+  },
+  {
+   "who": "Emma",
+   "en": "It's a photo. It's my kitchen. It's yellow! The whole thing's yellow!",
+   "z": "是照片，是我的廚房，是黃色的！整間都是黃色的！"
+  },
+  {
+   "who": "Wei",
+   "en": "Is that paint in his hair?",
+   "z": "他頭髮上那是油漆嗎？"
+  },
+  {
+   "who": "Emma",
+   "en": "It's everywhere. It's on the cat next door. Oh, that silly, silly boy.",
+   "z": "到處都是，連隔壁的貓身上都有。喔，這個傻孩子。"
+  },
+  {
+   "who": "Wei",
+   "en": "Emma, are you crying?",
+   "z": "Emma，你在哭嗎？"
+  },
+  {
+   "who": "Emma",
+   "en": "*It must be the onions*. I'm making more dumplings. Tell him to come over.",
+   "z": "一定是洋蔥的關係。我要多包一點水餃，叫他過來。"
+  },
+  {
+   "who": "Wei",
+   "en": "You tell him. He answers you.",
+   "z": "你跟他說，他會回你。"
+  },
+  {
+   "who": "Emma",
+   "en": "No, he doesn't.",
+   "z": "他才不會。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "他一定看到了。",
+   "en": "He must have seen it.",
+   "who": "Emma",
+   "why": "對過去的事很有把握用 must have，後面用過去分詞 seen。"
+  },
+  {
+   "zh": "他可能弄丟手機了。",
+   "en": "He might have lost his phone.",
+   "who": "Emma",
+   "why": "沒把握的過去推測用 might have 加過去分詞 lost。"
+  },
+  {
+   "zh": "他一定在計畫什麼。",
+   "en": "He must be planning something.",
+   "who": "Wei",
+   "why": "推測現在正在做的事，用 must be 加 ing。"
+  },
+  {
+   "zh": "我們一起想想辦法。",
+   "en": "Let's put our heads together.",
+   "who": "Wei",
+   "why": "put our heads together 是大家一起動腦；heads 要用複數。"
+  }
+ ]
+}

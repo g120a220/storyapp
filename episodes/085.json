@@ -1,0 +1,185 @@
+{
+ "n": 85,
+ "level": 2,
+ "title": "The Grand Tour",
+ "zh": "塗布線一日遊",
+ "scene": "產線與實驗室",
+ "tags": [
+  "被動語態"
+ ],
+ "grammar": "is mixed / is coated / is cured",
+ "intro": "這一集，注意介紹製作過程的時候，重點放在東西上，動詞要怎麼變。",
+ "lines": [
+  {
+   "who": "Grace",
+   "en": "Oh, it's so clean in here! Do I get one of those funny hats?",
+   "z": "喔，這裡好乾淨！我也可以戴那種好笑的帽子嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Everybody does. *Visitors are asked* to wear the whole outfit. You look great, Grace.",
+   "z": "大家都要戴，訪客都得穿全套。你看起來很棒，Grace。"
+  },
+  {
+   "who": "Grace",
+   "en": "I look like a mushroom. Lead the way.",
+   "z": "我看起來像朵香菇。帶路吧。"
+  },
+  {
+   "who": "Wei",
+   "en": "So, this is where it all begins. *The liquid is mixed* in this tank for about two hours.",
+   "z": "一切都從這裡開始。液體會在這個槽裡攪拌大約兩個小時。"
+  },
+  {
+   "who": "Grace",
+   "en": "Like cake batter.",
+   "z": "像蛋糕麵糊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Exactly like cake batter. Then *it's filtered*, so there are no lumps.",
+   "z": "跟蛋糕麵糊一模一樣。然後會過濾，這樣就不會有結塊。"
+  },
+  {
+   "who": "Grace",
+   "en": "I wish somebody would filter mine. What happens next?",
+   "z": "真希望有人幫我的也過濾一下。接下來呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Then comes the fun part. *The film is coated* right here. The layer's thinner than a hair.",
+   "z": "接著是最有趣的部分。膜就在這裡塗布，這一層比頭髮還薄。"
+  },
+  {
+   "who": "Grace",
+   "en": "Goodness. How do you know it's even there?",
+   "z": "我的天。那你怎麼知道它真的在上面？"
+  },
+  {
+   "who": "Wei",
+   "en": "*Every roll is checked* by a machine, and then by Tom, who trusts no machine.",
+   "z": "每一卷都由機器檢查，然後再給 Tom 檢查，他不相信任何機器。"
+  },
+  {
+   "who": "Grace",
+   "en": "I like the sound of Tom.",
+   "z": "Tom 聽起來很不錯。"
+  },
+  {
+   "who": "Wei",
+   "en": "After that, *it's dried* in this long oven, and finally *it's cured* with light.",
+   "z": "之後會在這個長長的烘箱裡烘乾，最後用光固化。"
+  },
+  {
+   "who": "Grace",
+   "en": "Cured? Was it ill?",
+   "z": "治好？它生病了嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Ha! No, it just means *it's made hard*. Like when your nails are done at a salon.",
+   "z": "哈！不是，那是變硬的意思，就像你去做光療指甲那樣。"
+  },
+  {
+   "who": "Grace",
+   "en": "Why didn't you say so? I know all about that. Two minutes under the purple lamp.",
+   "z": "你怎麼不早說？這個我很懂，紫色的燈照兩分鐘。"
+  },
+  {
+   "who": "Wei",
+   "en": "Grace, you've just explained my job better than I ever have.",
+   "z": "Grace，你把我的工作解釋得比我自己還清楚。"
+  },
+  {
+   "who": "Grace",
+   "en": "And where does it all go, in the end?",
+   "z": "那最後這些都到哪裡去了？"
+  },
+  {
+   "who": "Wei",
+   "en": "*It's cut*, *it's packed*, and *it's sent* all over the world. There might be a piece of it in your phone.",
+   "z": "裁切、包裝，然後送到全世界。你的手機裡可能就有一片。"
+  },
+  {
+   "who": "Grace",
+   "en": "In my phone? This old thing?",
+   "z": "在我手機裡？這支舊手機？"
+  },
+  {
+   "who": "Wei",
+   "en": "Maybe not that one. It's got buttons.",
+   "z": "那支可能沒有，它還有按鍵。"
+  },
+  {
+   "who": "Grace",
+   "en": "Cheeky. You know, all these years, I thought you painted walls.",
+   "z": "調皮。你知道嗎，這些年我一直以為你是刷牆的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Is that why you asked me to do yours?",
+   "z": "所以你才叫我幫你刷牆？"
+  },
+  {
+   "who": "Grace",
+   "en": "Well, yes. And you were terrible at it, dear. Now I feel much better.",
+   "z": "對啊。而且親愛的，你刷得很糟。現在我安心多了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Much better? Why?",
+   "z": "安心？為什麼？"
+  },
+  {
+   "who": "Grace",
+   "en": "I was worried about your career. Can I take a souvenir?",
+   "z": "我本來很擔心你的事業。我可以帶個紀念品嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Sure. Here's a little piece of film. You can't scratch it. Go on, give it a try.",
+   "z": "當然，這裡有一小片膜，刮不壞的。來，試試看。"
+  },
+  {
+   "who": "Grace",
+   "en": "My word. Not a mark! I'm going to put this on my glasses.",
+   "z": "我的天，一點痕跡都沒有！我要把它貼在眼鏡上。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm not sure *it's designed* for that.",
+   "z": "我不確定它是不是設計來做那個的。"
+  },
+  {
+   "who": "Grace",
+   "en": "And the hat. I'm keeping the hat.",
+   "z": "還有帽子，帽子我要留著。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "每一卷都由機器檢查。",
+   "en": "Every roll is checked by a machine.",
+   "who": "Wei",
+   "why": "被做的動作用 is 加過去分詞；every 後面是單數，用 is；由誰做用 by。"
+  },
+  {
+   "zh": "膜就在這裡塗布。",
+   "en": "The film is coated right here.",
+   "who": "Wei",
+   "why": "膜是被塗的，要用 is coated，不能說 the film coats。"
+  },
+  {
+   "zh": "你怎麼不早說？",
+   "en": "Why didn't you say so?",
+   "who": "Grace",
+   "why": "say so 代替前面的內容，帶點「害我白想半天」的語氣。"
+  },
+  {
+   "zh": "我喜歡這個人聽起來的感覺。",
+   "en": "I like the sound of Tom.",
+   "who": "Grace",
+   "why": "like the sound of 是光聽描述就覺得不錯，人事物都能用。"
+  }
+ ]
+}

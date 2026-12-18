@@ -1,0 +1,195 @@
+{
+ "n": 88,
+ "level": 3,
+ "title": "The Cake Inquiry",
+ "zh": "蛋糕調查委員會",
+ "scene": "開會討論",
+ "tags": [
+  "推測"
+ ],
+ "grammar": "must / might / can't",
+ "intro": "這一集，注意從證據推測的時候，很確定、不太確定、不可能，各用哪個字。",
+ "lines": [
+  {
+   "who": "Priya",
+   "en": "Thank you both for coming. As you know, a grave injustice took place in this kitchen last night.",
+   "z": "謝謝兩位出席。如各位所知，昨晚這間廚房發生了一件極不公義的事。"
+  },
+  {
+   "who": "Marco",
+   "en": "Is this about the cake?",
+   "z": "是蛋糕的事嗎？"
+  },
+  {
+   "who": "Priya",
+   "en": "It is about my birthday cake, Marco. One slice left. With a bite taken out of it.",
+   "z": "是我的生日蛋糕，Marco。只剩一片，還被咬了一口。"
+  },
+  {
+   "who": "Wei",
+   "en": "A bite? Who does that? *It must have been* somebody with no conscience whatsoever.",
+   "z": "咬一口？誰會做這種事？一定是個毫無良心的人。"
+  },
+  {
+   "who": "Priya",
+   "en": "Interesting choice of words. Where were you at six o'clock?",
+   "z": "這用詞很有意思。六點的時候你在哪裡？"
+  },
+  {
+   "who": "Wei",
+   "en": "*You can't be serious*. I was at the dentist. I've got a numb face to prove it.",
+   "z": "你不是認真的吧。我在看牙醫，我麻掉的臉可以證明。"
+  },
+  {
+   "who": "Marco",
+   "en": "*It can't have been Wei*. He'd have left a thank-you note.",
+   "z": "不可能是 Wei，他一定會留張感謝卡。"
+  },
+  {
+   "who": "Priya",
+   "en": "Noted. Marco, there's icing on your sleeve.",
+   "z": "記下來了。Marco，你袖子上有糖霜。"
+  },
+  {
+   "who": "Marco",
+   "en": "This? *This might be* toothpaste.",
+   "z": "這個？這可能是牙膏吧。"
+  },
+  {
+   "who": "Wei",
+   "en": "Pink toothpaste. With sprinkles.",
+   "z": "粉紅色的牙膏，還有彩色糖粒。"
+  },
+  {
+   "who": "Marco",
+   "en": "All right, I had one slice! One! At four o'clock, with permission. I'm being framed.",
+   "z": "好啦，我吃了一片！一片！四點的時候，有經過同意。我被陷害了。"
+  },
+  {
+   "who": "Priya",
+   "en": "He's right, I gave it to him. So *somebody else must have come in* after that.",
+   "z": "他說得對，是我給他的。所以之後一定有別人進來過。"
+  },
+  {
+   "who": "Wei",
+   "en": "Let's look at the evidence. It's a small bite. Very neat. *It could be* a child.",
+   "z": "我們來看證據。咬痕很小，很整齊，有可能是小孩。"
+  },
+  {
+   "who": "Marco",
+   "en": "There are no children here, Wei. Unless you count me.",
+   "z": "這裡沒有小孩，Wei，除非你把我算進去。"
+  },
+  {
+   "who": "Priya",
+   "en": "Nobody's ruling that out.",
+   "z": "沒有人排除這個可能。"
+  },
+  {
+   "who": "Wei",
+   "en": "What about the fork? It's been washed, dried, and put back in the drawer, facing left.",
+   "z": "那叉子呢？被洗乾淨、擦乾、放回抽屜，還朝左擺。"
+  },
+  {
+   "who": "Marco",
+   "en": "So we're dealing with a professional.",
+   "z": "所以我們面對的是專業人士。"
+  },
+  {
+   "who": "Priya",
+   "en": "Who around here is that organized? *It can't be Leo*. He'd have confessed by now.",
+   "z": "我們這裡誰這麼有條理？不可能是 Leo，他早就自首了。"
+  },
+  {
+   "who": "Wei",
+   "en": "He confessed this morning. To something else entirely. He thinks he broke the printer.",
+   "z": "他今天早上自首了，不過是完全不同的事，他以為他弄壞了印表機。"
+  },
+  {
+   "who": "Marco",
+   "en": "Hold on. There's a napkin in the bin, folded into a perfect square. Who folds a used napkin?",
+   "z": "等等，垃圾桶裡有一張紙巾，摺成完美的正方形。誰會把用過的紙巾摺好？"
+  },
+  {
+   "who": "Priya",
+   "en": "Oh no.",
+   "z": "喔不。"
+  },
+  {
+   "who": "Wei",
+   "en": "You don't think.",
+   "z": "你該不會覺得是。"
+  },
+  {
+   "who": "Priya",
+   "en": "She sent me a message at seven. It just said, happy birthday, excellent sponge.",
+   "z": "她七點傳了訊息給我，只寫了：生日快樂，海綿蛋糕很棒。"
+  },
+  {
+   "who": "Wei",
+   "en": "*It must have been Karin*. She wasn't even trying to hide it.",
+   "z": "一定是 Karin，她根本沒打算隱瞞。"
+  },
+  {
+   "who": "Marco",
+   "en": "So what do we do? We can't put the boss on trial.",
+   "z": "那怎麼辦？我們總不能審判老闆吧。"
+  },
+  {
+   "who": "Priya",
+   "en": "*There may be* a way around it. Is she in her office?",
+   "z": "可能有辦法。她在辦公室嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "The door's closed. And *that must be* a delivery guy outside it. With a very large box.",
+   "z": "門關著。外面那個一定是送貨員，抱著一個很大的盒子。"
+  },
+  {
+   "who": "Marco",
+   "en": "It says bakery on the side. Two layers. No, three!",
+   "z": "側面寫著烘焙坊。兩層，不對，三層！"
+  },
+  {
+   "who": "Priya",
+   "en": "There's a card. It says, the evidence has been replaced. Case closed.",
+   "z": "有一張卡片，寫著：證物已更換，本案終結。"
+  },
+  {
+   "who": "Wei",
+   "en": "All in favor of dropping the charges?",
+   "z": "贊成撤銷告訴的請舉手？"
+  },
+  {
+   "who": "Marco",
+   "en": "My hand's been up since I saw the box.",
+   "z": "我從看到盒子就舉手到現在了。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "一定是她。",
+   "en": "It must have been Karin.",
+   "who": "Wei",
+   "why": "對過去的事很有把握，用 must have 加過去分詞；不能說 must was。"
+  },
+  {
+   "zh": "不可能是他。",
+   "en": "It can't have been Wei.",
+   "who": "Marco",
+   "why": "不可能的否定推測用 can't，不用 mustn't，mustn't 是禁止。"
+  },
+  {
+   "zh": "我被陷害了。",
+   "en": "I'm being framed.",
+   "who": "Marco",
+   "why": "frame 當動詞是栽贓；正在被做的事用 being 加過去分詞。"
+  },
+  {
+   "zh": "沒有人排除這個可能。",
+   "en": "Nobody's ruling that out.",
+   "who": "Priya",
+   "why": "rule out 是排除可能性；nobody 算單數，所以用 is。"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "n": 89,
+ "level": 2,
+ "title": "Every Ninety Four",
+ "zh": "每隔九十四公分",
+ "scene": "產線與實驗室",
+ "tags": [
+  "推測"
+ ],
+ "grammar": "could be / must have + p.p.",
+ "intro": "這一集，注意根據痕跡推測原因，講現在的可能和講過去的可能，說法不同。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Tom, have you got a second? There's a mark on this roll, and it keeps coming back.",
+   "z": "Tom，你有空嗎？這卷上面有一個痕跡，而且一直重複出現。"
+  },
+  {
+   "who": "Tom",
+   "en": "Keeps coming back how?",
+   "z": "怎麼個重複法？"
+  },
+  {
+   "who": "Wei",
+   "en": "Like clockwork. Every ninety-four centimeters. Same shape, same spot.",
+   "z": "準得像時鐘，每隔九十四公分，一樣的形狀，一樣的位置。"
+  },
+  {
+   "who": "Tom",
+   "en": "Then it's not the liquid. Liquid's never that tidy.",
+   "z": "那就不是液體的問題，液體沒這麼守規矩。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's what I figured. *It must be* something that turns.",
+   "z": "我也這麼想，一定是會轉的東西。"
+  },
+  {
+   "who": "Tom",
+   "en": "*It could be* any one of nine rollers. Got a tape measure?",
+   "z": "九根滾輪都有可能。有捲尺嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Right here. How do I work it out? Remind me.",
+   "z": "在這裡。怎麼算來著？提醒我一下。"
+  },
+  {
+   "who": "Tom",
+   "en": "One turn, one mark. So you want the roller that's ninety-four around.",
+   "z": "轉一圈，留一個痕跡。所以要找周長九十四的滾輪。"
+  },
+  {
+   "who": "Wei",
+   "en": "So about thirty across. That narrows it down nicely. *It can't be* the big ones, then.",
+   "z": "那直徑大約三十，範圍一下就縮小了。那就不可能是大的那幾根。"
+  },
+  {
+   "who": "Tom",
+   "en": "Nor the little ones. Leaves you with three and seven.",
+   "z": "小的也不是。剩下三號和七號。"
+  },
+  {
+   "who": "Wei",
+   "en": "Three's brand new. *It might be* seven. Let me shine a light on it.",
+   "z": "三號是全新的，可能是七號。我拿燈照一下。"
+  },
+  {
+   "who": "Tom",
+   "en": "Take your time. Run your finger along the edge. Gently.",
+   "z": "慢慢來。用手指沿著邊緣摸，輕一點。"
+  },
+  {
+   "who": "Wei",
+   "en": "Got it! There's a tiny dent. *Somebody must have hit it* with something.",
+   "z": "找到了！有一個小凹痕。一定是有人用東西敲到它。"
+  },
+  {
+   "who": "Tom",
+   "en": "Hm.",
+   "z": "嗯。"
+  },
+  {
+   "who": "Wei",
+   "en": "Something hard, and round. *It could have been* a wrench, or a cup.",
+   "z": "硬硬的、圓圓的東西，可能是扳手，或是杯子。"
+  },
+  {
+   "who": "Tom",
+   "en": "Could've been. Hard to say, really.",
+   "z": "有可能，說真的很難講。"
+  },
+  {
+   "who": "Wei",
+   "en": "You've gone very quiet, Tom. Even for you.",
+   "z": "Tom，你突然變得好安靜，以你來說都算安靜了。"
+  },
+  {
+   "who": "Tom",
+   "en": "When was seven last cleaned?",
+   "z": "七號上次清潔是什麼時候？"
+  },
+  {
+   "who": "Wei",
+   "en": "Monday night. *It must have happened* around then. Who was on shift?",
+   "z": "星期一晚上，應該就是那時候發生的。那天誰值班？"
+  },
+  {
+   "who": "Tom",
+   "en": "I was, as it happens. All night.",
+   "z": "剛好是我，一整晚。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh. Well, *you can't have done it*. You treat these things like babies.",
+   "z": "喔。嗯，不可能是你，你對這些東西像在照顧小嬰兒。"
+  },
+  {
+   "who": "Tom",
+   "en": "I had my coffee with me. Metal cup. My grandson gave it to me. I might have set it down there.",
+   "z": "我那天帶了咖啡，金屬杯，我孫子送的。我可能把它放在那裡過。"
+  },
+  {
+   "who": "Wei",
+   "en": "It could happen to anyone, honestly.",
+   "z": "老實說，誰都有可能。"
+  },
+  {
+   "who": "Tom",
+   "en": "Thirty-one years. Never dropped so much as a screw.",
+   "z": "三十一年，我連一顆螺絲都沒掉過。"
+  },
+  {
+   "who": "Wei",
+   "en": "Then you were overdue. Come on, let's swap it out and call it a day.",
+   "z": "那也該輪到一次了。來，我們把它換掉，今天就收工。"
+  },
+  {
+   "who": "Tom",
+   "en": "Aren't you going to write my name down?",
+   "z": "你不把我的名字寫下來嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "I'll write, cup found near roller. New rule, no cups past the yellow line.",
+   "z": "我會寫：滾輪旁發現杯子。新規定，杯子不可以超過黃線。"
+  },
+  {
+   "who": "Tom",
+   "en": "And who's going to enforce it?",
+   "z": "那誰來執行？"
+  },
+  {
+   "who": "Wei",
+   "en": "I know just the man. He's got thirty-one years of experience.",
+   "z": "我有一個完美人選，他有三十一年的經驗。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "一定是有人敲到它。",
+   "en": "Somebody must have hit it with something.",
+   "who": "Wei",
+   "why": "對過去的推測用 must have 加過去分詞；hit 的過去分詞還是 hit。"
+  },
+  {
+   "zh": "可能是扳手，或是杯子。",
+   "en": "It could have been a wrench, or a cup.",
+   "who": "Wei",
+   "why": "過去的可能性用 could have been，現在的才用 could be。"
+  },
+  {
+   "zh": "這樣範圍一下就縮小了。",
+   "en": "That narrows it down nicely.",
+   "who": "Wei",
+   "why": "narrow down 是縮小範圍；that 當主詞，動詞加 s。"
+  },
+  {
+   "zh": "今天就到這裡收工吧。",
+   "en": "Let's swap it out and call it a day.",
+   "who": "Wei",
+   "why": "call it a day 是今天到此為止；swap out 是換掉。"
+  }
+ ]
+}
