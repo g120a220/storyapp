@@ -3,7 +3,7 @@ import sys,re
 from common import *
 P={int(r['n']):r for r in plan()};SC={r['scene'] for r in P.values()}|{'面試','同事閒聊','開會討論','客戶與簡報','請人幫忙'}
 # level: most words in a Wei line, most in anyone's line, total words
-LV={1:(11,15,(190,300)),2:(18,26,(270,380)),3:(24,26,(320,430))}
+LV={1:(14,20,(210,320)),2:(22,30,(300,420)),3:(28,34,(330,450))}
 bad=0
 for n in map(int,sys.argv[1:]):
     E=[];W=[];e=load(src(n));L=e['lines'];R=e['review'];words=0;marks=0

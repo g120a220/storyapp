@@ -46,7 +46,7 @@ mark{background:#ffe58a;color:#2b2200;border-radius:3px;padding:0 2px}@media(pre
 
 <section id="test"><h2>播放方式</h2>
 <div class="f2"><label>場景<select id="fs"></select></label><label>文法<select id="fg"></select></label></div>
-<div class="seg s4" id="lvs" role="radiogroup" aria-label="難度" style="margin-bottom:12px"><button role="radio" data-l="0">全部</button><button role="radio" data-l="1">1 基礎</button><button role="radio" data-l="2">2 標準</button><button role="radio" data-l="3">3 挑戰</button></div>
+<div class="seg s4" id="lvs" role="radiogroup" aria-label="難度" style="margin-bottom:12px"><button role="radio" data-l="0">全部</button><button role="radio" data-l="1">A2–B1</button><button role="radio" data-l="2">B2–C1</button><button role="radio" data-l="3">C1–C2</button></div>
 <div class="seg" id="ord" role="radiogroup" aria-label="播放順序"><button role="radio" data-o="seq">照順序</button><button role="radio" data-o="rnd">隨機</button></div>
 <p class="mut" id="od" style="margin:8px 0 10px"></p>
 <label for="rt">速度 <b id="rv"></b></label><input type="range" id="rt" min="0.8" max="2" step="0.1">
@@ -75,12 +75,12 @@ mark{background:#ffe58a;color:#2b2200;border-radius:3px;padding:0 2px}@media(pre
 <div id="bt"><button id="bk">倒退 10 秒</button><button id="pp" class="pri">播放</button><button id="nx">下一段</button></div></div></div>
 <audio id="a" playsinline preload="auto"></audio>
 <script>
-const VER='0.4.0',$=i=>document.getElementById(i),a=$('a');
+const VER='0.4.1',$=i=>document.getElementById(i),a=$('a');
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const mm=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const SIZE=3;let D=[],list=[],nextG=[],idx=-1,seeking=false,stopAt=null,loading=0;
-let order=store.get('order','seq'),heard=new Set(store.get('heard',[])),pos=store.get('pos',1),fs=store.get('fs',''),fg=store.get('fg',''),rate=store.get('rate',1),lv=store.get('lv',0);const LV=['','基礎','標準','挑戰'],lvl=e=>e.level||2;
+let order=store.get('order','seq'),heard=new Set(store.get('heard',[])),pos=store.get('pos',1),fs=store.get('fs',''),fg=store.get('fg',''),rate=store.get('rate',1),lv=store.get('lv',0);const LV=['','A2–B1','B2–C1','C1–C2'],lvl=e=>e.level||2;
 const T=x=>x.k==='ep'?x.e.ep:x.e.rv,name=x=>(x.k==='rv'?'複習：':'')+`第 ${x.e.n} 集 ${x.e.zh}`;
 
 /* ---- audio: files are kept in a cache; only this group and the next one are held in memory, so 100+ episodes stay light ---- */

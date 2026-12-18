@@ -52,4 +52,4 @@ for n in map(int,sys.argv[1:]):
     for r in e['review']:
         z=cn(r['zh']);check(n,r['zh'],z,'zh');R.add(z,who='中文',en=r['zh'],q=1);R.add(sil(4));R.add(en(r['en'],r['who'],.92),who=r['who'],en=r['en'],why=r['why']);R.add(sil(1.6))
     dump(dict(n=n,level=e['level'],title=e['title'],zh=e['zh'],grammar=e['grammar'],scene=e['scene'],tags=e['tags'],ep=ep,rv=R.save(f'rv{n:03d}')),blt(n))
-    print(f"{n} done: {ep['dur']/60:.1f} min"+('  TOO LONG, cut some lines' if ep['dur']>170 else ''),flush=True)
+    print(f"{n} done: {ep['dur']/60:.1f} min"+('  TOO LONG, cut some lines' if ep['dur']>185 else ''),flush=True)
