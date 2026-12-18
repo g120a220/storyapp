@@ -1,0 +1,185 @@
+{
+ "n": 103,
+ "level": 1,
+ "title": "Say Ah",
+ "zh": "嘴巴張開",
+ "scene": "看醫生與健康",
+ "tags": [
+  "現在式"
+ ],
+ "grammar": "I have a… / it hurts when I…",
+ "intro": "這一集，注意跟醫生說哪裡不舒服、什麼時候會痛，要怎麼講。",
+ "lines": [
+  {
+   "who": "Doctor",
+   "en": "Good morning. What's the problem today?",
+   "z": "早安，今天哪裡不舒服？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I have a sore throat*. And *I have a headache*.",
+   "z": "我喉嚨痛，還有頭痛。"
+  },
+  {
+   "who": "Doctor",
+   "en": "I see. When did it start?",
+   "z": "了解。什麼時候開始的？"
+  },
+  {
+   "who": "Wei",
+   "en": "Two days ago. *It hurts when I swallow*.",
+   "z": "兩天前。我吞東西的時候會痛。"
+  },
+  {
+   "who": "Doctor",
+   "en": "Do you have a fever?",
+   "z": "有發燒嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "I don't think so. But *I feel tired* all day.",
+   "z": "應該沒有，但我整天都覺得累。"
+  },
+  {
+   "who": "Doctor",
+   "en": "*Does it hurt* when you talk?",
+   "z": "講話的時候會痛嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. *It hurts when I talk*, and it hurts when I laugh.",
+   "z": "會。講話會痛，笑也會痛。"
+  },
+  {
+   "who": "Doctor",
+   "en": "Okay. Open your mouth and say ah.",
+   "z": "好，嘴巴張開，說啊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Ah.",
+   "z": "啊。"
+  },
+  {
+   "who": "Doctor",
+   "en": "Your throat is very red. Do you use your voice a lot?",
+   "z": "你的喉嚨很紅。你很常用嗓子嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Not at work. I sit in a lab. It's very quiet.",
+   "z": "上班不會，我坐在實驗室，很安靜。"
+  },
+  {
+   "who": "Doctor",
+   "en": "And in the evening?",
+   "z": "那晚上呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Well, *I sing in the shower*. Every night.",
+   "z": "嗯，我洗澡會唱歌，每天晚上。"
+  },
+  {
+   "who": "Doctor",
+   "en": "How long are your showers?",
+   "z": "你都洗多久？"
+  },
+  {
+   "who": "Wei",
+   "en": "About an hour. I know a lot of songs.",
+   "z": "大概一個小時，我會很多歌。"
+  },
+  {
+   "who": "Doctor",
+   "en": "Sir, you don't have a cold. *You have a tired voice*.",
+   "z": "先生，你不是感冒，是嗓子太累了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Really? So *I don't need any medicine*?",
+   "z": "真的？所以不用吃藥？"
+  },
+  {
+   "who": "Doctor",
+   "en": "No. You need rest. Please don't sing for one week.",
+   "z": "不用，你需要休息。一個禮拜不要唱歌。"
+  },
+  {
+   "who": "Wei",
+   "en": "One week? My roommate is going to be so happy.",
+   "z": "一個禮拜？我室友一定會很開心。"
+  },
+  {
+   "who": "Doctor",
+   "en": "Drink warm water, and come back if it gets worse.",
+   "z": "喝溫水，如果變嚴重再回來看。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Can I hum?",
+   "z": "好。那可以哼歌嗎？"
+  },
+  {
+   "who": "Doctor",
+   "en": "No.",
+   "z": "不行。"
+  },
+  {
+   "who": "Wei",
+   "en": "Can I whistle?",
+   "z": "可以吹口哨嗎？"
+  },
+  {
+   "who": "Doctor",
+   "en": "Yes. You can whistle.",
+   "z": "可以，可以吹口哨。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thank you, doctor. You're very kind.",
+   "z": "謝謝醫生，你人真好。"
+  },
+  {
+   "who": "Doctor",
+   "en": "Wait. Do you live on Park Street? On the third floor?",
+   "z": "等等，你住公園街嗎？三樓？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes! How do you know?",
+   "z": "對！你怎麼知道？"
+  },
+  {
+   "who": "Doctor",
+   "en": "I live on the fourth floor. Please don't whistle.",
+   "z": "我住四樓。拜託也不要吹口哨。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我喉嚨痛。",
+   "en": "I have a sore throat.",
+   "who": "Wei",
+   "why": "說症狀用 have，前面要有 a，不說 my throat is sore pain。"
+  },
+  {
+   "zh": "我吞東西的時候會痛。",
+   "en": "It hurts when I swallow.",
+   "who": "Wei",
+   "why": "it 後面的 hurt 要加 s；when 後面接完整句子。"
+  },
+  {
+   "zh": "講話的時候會痛嗎？",
+   "en": "Does it hurt when you talk?",
+   "who": "Doctor",
+   "why": "用了 does，hurt 就不加 s。"
+  },
+  {
+   "zh": "你需要休息。",
+   "en": "You need rest.",
+   "who": "Doctor",
+   "why": "rest 在這裡不可數，前面不加 a；need 是一般動詞，不加 are。"
+  }
+ ]
+}

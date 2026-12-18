@@ -1,0 +1,185 @@
+{
+ "n": 105,
+ "level": 1,
+ "title": "Just a Little Shorter",
+ "zh": "剪短一點點",
+ "scene": "生活大小事",
+ "tags": [
+  "禮貌請求"
+ ],
+ "grammar": "Could you…? / Can you leave…?",
+ "intro": "這一集，注意請別人照你的意思做事的時候，怎麼問得客氣又清楚。",
+ "lines": [
+  {
+   "who": "Barber",
+   "en": "Hi, have a seat. What are we doing today?",
+   "z": "嗨，請坐。今天想怎麼剪？"
+  },
+  {
+   "who": "Wei",
+   "en": "*Could you cut it* a little shorter, please?",
+   "z": "可以幫我剪短一點點嗎？"
+  },
+  {
+   "who": "Barber",
+   "en": "Sure. How short is a little?",
+   "z": "好啊，一點點是多短？"
+  },
+  {
+   "who": "Wei",
+   "en": "Like this. Two centimeters.",
+   "z": "像這樣，兩公分。"
+  },
+  {
+   "who": "Barber",
+   "en": "Two centimeters off, or two centimeters left?",
+   "z": "剪掉兩公分，還是剩下兩公分？"
+  },
+  {
+   "who": "Wei",
+   "en": "Off! Off! Please don't leave two centimeters.",
+   "z": "剪掉！剪掉！拜託不要只剩兩公分。"
+  },
+  {
+   "who": "Barber",
+   "en": "Good thing I asked. And the sides?",
+   "z": "還好我有問。那兩邊呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "*Can you make them* shorter than the top?",
+   "z": "可以剪得比上面短嗎？"
+  },
+  {
+   "who": "Barber",
+   "en": "No problem. What about the front?",
+   "z": "沒問題。前面呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "*Can you leave the front* long? I have a big forehead.",
+   "z": "前面可以留長嗎？我額頭很高。"
+  },
+  {
+   "who": "Barber",
+   "en": "You have a great forehead.",
+   "z": "你的額頭很好看啊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thank you. *Could you hide it*, please?",
+   "z": "謝謝，可以幫我遮起來嗎？"
+  },
+  {
+   "who": "Barber",
+   "en": "Ha! Okay. Is this for a special day?",
+   "z": "哈！好。是為了什麼特別的日子嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "My sister says I look like a mop.",
+   "z": "我姊說我看起來像拖把。"
+  },
+  {
+   "who": "Barber",
+   "en": "A nice, friendly mop. Please look down for me.",
+   "z": "是很好看的拖把。麻煩頭低一點。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Could I see a photo* of this style first?",
+   "z": "我可以先看這種髮型的照片嗎？"
+  },
+  {
+   "who": "Barber",
+   "en": "Sure. It's that one on the wall.",
+   "z": "可以啊，牆上那張就是。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's a photo of you.",
+   "z": "那是你的照片耶。"
+  },
+  {
+   "who": "Barber",
+   "en": "I know. I look great, right?",
+   "z": "我知道，我很帥吧？"
+  },
+  {
+   "who": "Wei",
+   "en": "You do. But *could you make me* look like me?",
+   "z": "很帥。但可以把我剪得像我自己嗎？"
+  },
+  {
+   "who": "Barber",
+   "en": "That's harder. Okay, don't move. Almost done.",
+   "z": "那比較難。好，不要動，快好了。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Can you take a little more* off here?",
+   "z": "這裡可以再剪掉一點嗎？"
+  },
+  {
+   "who": "Barber",
+   "en": "Here? Are you sure?",
+   "z": "這裡？你確定？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. Just a little. Oh. That was a lot.",
+   "z": "對，一點點就好。喔，剪好多。"
+  },
+  {
+   "who": "Barber",
+   "en": "You moved.",
+   "z": "你動了。"
+  },
+  {
+   "who": "Wei",
+   "en": "I was pointing! *Can you fix it*?",
+   "z": "我是在指位置！可以補救嗎？"
+  },
+  {
+   "who": "Barber",
+   "en": "Of course. Now we do the other side, and the top, and the front.",
+   "z": "當然。現在要修另一邊，還有上面，還有前面。"
+  },
+  {
+   "who": "Wei",
+   "en": "So now it's two centimeters.",
+   "z": "所以現在變兩公分了。"
+  },
+  {
+   "who": "Barber",
+   "en": "Yes. But look! No more mop. Your sister will love it.",
+   "z": "對。不過你看！不是拖把了，你姊一定會喜歡。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "可以幫我剪短一點點嗎？",
+   "en": "Could you cut it a little shorter, please?",
+   "who": "Wei",
+   "why": "could you 後面用原形 cut；短一點用 shorter。"
+  },
+  {
+   "zh": "前面可以留長嗎？",
+   "en": "Can you leave the front long?",
+   "who": "Wei",
+   "why": "維持某個樣子用 leave，後面直接接形容詞 long。"
+  },
+  {
+   "zh": "我可以先看照片嗎？",
+   "en": "Could I see a photo of this style first?",
+   "who": "Wei",
+   "why": "要求自己做某事用 could I；photo 前面要有 a。"
+  },
+  {
+   "zh": "可以補救嗎？",
+   "en": "Can you fix it?",
+   "who": "Wei",
+   "why": "請別人修好、補救用 fix；後面的 it 不能漏。"
+  }
+ ]
+}

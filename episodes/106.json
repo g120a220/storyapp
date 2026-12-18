@@ -1,0 +1,180 @@
+{
+ "n": 106,
+ "level": 1,
+ "title": "Three Kilos Too Many",
+ "zh": "超重三公斤",
+ "scene": "旅行與交通",
+ "tags": [
+  "介系詞"
+ ],
+ "grammar": "in / on / under / through 位置",
+ "intro": "這一集，注意東西放在裡面、上面、下面，還有通過某個地方，用的小字都不同。",
+ "lines": [
+  {
+   "who": "Clerk",
+   "en": "Good morning. Passport, please. Put your bag on the belt.",
+   "z": "早安，護照麻煩一下。行李請放在輸送帶上。"
+  },
+  {
+   "who": "Wei",
+   "en": "Sure. Here's my passport. It's *in this pocket*. No, in the other one.",
+   "z": "好。這是我的護照，在這個口袋。不對，在另一個。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Take your time. Any batteries *in your bag*?",
+   "z": "慢慢來。行李裡面有電池嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No, they're *in my backpack*.",
+   "z": "沒有，在我的背包裡。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Good. Oh. Your bag is three kilos too heavy.",
+   "z": "很好。喔，您的行李超重三公斤。"
+  },
+  {
+   "who": "Wei",
+   "en": "Three kilos? What can I do?",
+   "z": "三公斤？那怎麼辦？"
+  },
+  {
+   "who": "Clerk",
+   "en": "You can pay, or you can take something out.",
+   "z": "可以付錢，或是拿一些東西出來。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'll take something out. Can I open it here, *on the floor*?",
+   "z": "我拿東西出來。我可以在這裡的地上打開嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "Yes, but please be quick. There are people *behind you*.",
+   "z": "可以，但請快一點，後面有人在排隊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Shoes, books, a jacket. I can put the jacket on.",
+   "z": "好。鞋子、書、外套。外套我可以穿上。"
+  },
+  {
+   "who": "Clerk",
+   "en": "That's one kilo.",
+   "z": "這樣一公斤。"
+  },
+  {
+   "who": "Wei",
+   "en": "Another jacket. I'll put it *on top of the first one*.",
+   "z": "還有一件外套，我套在第一件上面。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Two kilos. One more.",
+   "z": "兩公斤了，再一公斤。"
+  },
+  {
+   "who": "Wei",
+   "en": "What's this *under my shirts*?",
+   "z": "我襯衫下面這是什麼？"
+  },
+  {
+   "who": "Clerk",
+   "en": "It looks like a pineapple.",
+   "z": "看起來像鳳梨。"
+  },
+  {
+   "who": "Wei",
+   "en": "My sister! She put a pineapple *in my bag*!",
+   "z": "我姊！她把鳳梨放進我的行李！"
+  },
+  {
+   "who": "Clerk",
+   "en": "I'm sorry, you can't take that *on the plane*.",
+   "z": "不好意思，那個不能帶上飛機。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh. Do you like pineapple?",
+   "z": "喔。那你喜歡鳳梨嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "I can't take gifts, sir.",
+   "z": "先生，我不能收禮物。"
+  },
+  {
+   "who": "Wei",
+   "en": "It's not a gift. It's a problem.",
+   "z": "這不是禮物，是個麻煩。"
+  },
+  {
+   "who": "Clerk",
+   "en": "There's a table *next to the door*. People leave food there.",
+   "z": "門旁邊有一張桌子，大家會把食物留在那裡。"
+  },
+  {
+   "who": "Wei",
+   "en": "Perfect. Goodbye, pineapple. How's the bag now?",
+   "z": "太好了。鳳梨再見。現在行李怎麼樣？"
+  },
+  {
+   "who": "Clerk",
+   "en": "Just right. Here's your boarding pass. Gate nine.",
+   "z": "剛剛好。這是您的登機證，九號登機門。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thank you. How do I get there?",
+   "z": "謝謝。要怎麼走？"
+  },
+  {
+   "who": "Clerk",
+   "en": "Go *through security*, turn left, and walk past the shops.",
+   "z": "通過安檢，左轉，再走過商店區。"
+  },
+  {
+   "who": "Wei",
+   "en": "Great. I'm really hot now.",
+   "z": "好。我現在好熱。"
+  },
+  {
+   "who": "Clerk",
+   "en": "You're wearing two jackets, sir.",
+   "z": "先生，您穿了兩件外套。"
+  },
+  {
+   "who": "Wei",
+   "en": "And a hat. The hat was *in my shoe*.",
+   "z": "還有一頂帽子，帽子原本塞在鞋子裡。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "它們在我的背包裡。",
+   "en": "They're in my backpack.",
+   "who": "Wei",
+   "why": "在裡面用 in；電池是複數，用 they're。"
+  },
+  {
+   "zh": "請把行李放在輸送帶上。",
+   "en": "Put your bag on the belt.",
+   "who": "Clerk",
+   "why": "放在表面上用 on，不用 in；belt 前面用 the。"
+  },
+  {
+   "zh": "通過安檢。",
+   "en": "Go through security.",
+   "who": "Clerk",
+   "why": "從中間穿過用 through；security 前面不加 the。"
+  },
+  {
+   "zh": "那個不能帶上飛機。",
+   "en": "You can't take that on the plane.",
+   "who": "Clerk",
+   "why": "在飛機上用 on the plane，不用 in；can't 後面用原形。"
+  }
+ ]
+}

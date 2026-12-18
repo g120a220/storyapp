@@ -1,0 +1,185 @@
+{
+ "n": 108,
+ "level": 1,
+ "title": "The Goldilocks Jacket",
+ "zh": "剛剛好的外套",
+ "scene": "餐廳與購物",
+ "tags": [
+  "比較級"
+ ],
+ "grammar": "bigger / smaller / too … / … enough",
+ "intro": "這一集，注意買衣服試穿的時候，太大、太小、不夠長，要怎麼說。",
+ "lines": [
+  {
+   "who": "Staff",
+   "en": "Hi! Do you need any help?",
+   "z": "嗨！需要幫忙嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. Can I try this jacket on?",
+   "z": "對，我可以試穿這件外套嗎？"
+  },
+  {
+   "who": "Staff",
+   "en": "Of course. The mirror is over there.",
+   "z": "當然，鏡子在那邊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Hmm. It's too small. I can't move my arms.",
+   "z": "嗯，太小了，我手臂動不了。"
+  },
+  {
+   "who": "Staff",
+   "en": "You look like a penguin. Let me get *a bigger one*.",
+   "z": "你看起來像企鵝，我拿大一點的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thanks. Okay. Now *it's too big*. Where are my hands?",
+   "z": "謝謝。好，現在太大了。我的手呢？"
+  },
+  {
+   "who": "Staff",
+   "en": "Very far away. How about this one? *It's smaller than that one*.",
+   "z": "在很遠的地方。這件呢？比那件小。"
+  },
+  {
+   "who": "Wei",
+   "en": "The size is good. But *it isn't long enough*.",
+   "z": "大小可以，但不夠長。"
+  },
+  {
+   "who": "Staff",
+   "en": "*Is this one longer*?",
+   "z": "這件比較長嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes, but *it's too heavy*. I feel like I'm carrying a person.",
+   "z": "對，但太重了，感覺像背著一個人。"
+  },
+  {
+   "who": "Staff",
+   "en": "Okay. Light, long, and not too big. What color?",
+   "z": "好。要輕、要長、不要太大。什麼顏色？"
+  },
+  {
+   "who": "Wei",
+   "en": "Something dark. This yellow is *too bright* for me.",
+   "z": "深色的，這個黃色對我來說太亮了。"
+  },
+  {
+   "who": "Staff",
+   "en": "Really? Yellow makes you look *younger*.",
+   "z": "真的嗎？黃色讓你看起來比較年輕。"
+  },
+  {
+   "who": "Wei",
+   "en": "It does? How much younger?",
+   "z": "真的？年輕多少？"
+  },
+  {
+   "who": "Staff",
+   "en": "Two or three years.",
+   "z": "兩三歲。"
+  },
+  {
+   "who": "Wei",
+   "en": "Hmm. Is it expensive?",
+   "z": "嗯。會很貴嗎？"
+  },
+  {
+   "who": "Staff",
+   "en": "It's *cheaper than the blue one*. It's on sale.",
+   "z": "比藍色那件便宜，現在在特價。"
+  },
+  {
+   "who": "Wei",
+   "en": "Why is it on sale?",
+   "z": "為什麼特價？"
+  },
+  {
+   "who": "Staff",
+   "en": "Nobody is *brave enough* to buy it.",
+   "z": "因為沒有人有勇氣買。"
+  },
+  {
+   "who": "Wei",
+   "en": "Are you telling me to buy it, or not?",
+   "z": "你到底是叫我買還是不要買？"
+  },
+  {
+   "who": "Staff",
+   "en": "I'm telling you the truth. I'm new here.",
+   "z": "我只是說實話，我是新來的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Let me look again. It's light. *It's long enough*. It's warm.",
+   "z": "我再看一下。很輕、夠長、又暖。"
+  },
+  {
+   "who": "Staff",
+   "en": "And nobody will ever lose you in a crowd.",
+   "z": "而且在人群裡絕對不會跟丟你。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's true. My friends always lose me. Okay, I'll take it!",
+   "z": "也對，我朋友老是找不到我。好，我買了！"
+  },
+  {
+   "who": "Staff",
+   "en": "Great! Do you want a bag?",
+   "z": "太好了！要袋子嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No, I'll wear it. Does it really look good?",
+   "z": "不用，我直接穿。真的好看嗎？"
+  },
+  {
+   "who": "Staff",
+   "en": "It looks amazing. From far away, it looks *even better*.",
+   "z": "超好看的。從遠一點看，更好看。"
+  },
+  {
+   "who": "Wei",
+   "en": "How far away?",
+   "z": "多遠？"
+  },
+  {
+   "who": "Staff",
+   "en": "Across the street, maybe. Have a nice day!",
+   "z": "大概對街吧。祝你有美好的一天！"
+  }
+ ],
+ "review": [
+  {
+   "zh": "它太小了。",
+   "en": "It's too small.",
+   "who": "Wei",
+   "why": "太怎樣用 too 加形容詞原形，不用 smaller；is 不能漏。"
+  },
+  {
+   "zh": "它不夠長。",
+   "en": "It isn't long enough.",
+   "who": "Wei",
+   "why": "enough 放在形容詞後面，不能說 enough long。"
+  },
+  {
+   "zh": "它比藍色那件便宜。",
+   "en": "It's cheaper than the blue one.",
+   "who": "Staff",
+   "why": "比較用 cheaper than；one 代替外套，不用重複說。"
+  },
+  {
+   "zh": "黃色讓你看起來比較年輕。",
+   "en": "Yellow makes you look younger.",
+   "who": "Staff",
+   "why": "make 後面接人加原形 look；yellow 是單數，makes 要加 s。"
+  }
+ ]
+}

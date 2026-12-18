@@ -1,0 +1,185 @@
+{
+ "n": 107,
+ "level": 1,
+ "title": "Nothing to Declare",
+ "zh": "入境海關",
+ "scene": "旅行與交通",
+ "tags": [
+  "未來式"
+ ],
+ "grammar": "be going to / I'm staying for…",
+ "intro": "這一集，注意入境的時候，怎麼說明你要待多久、要做什麼。",
+ "lines": [
+  {
+   "who": "Officer",
+   "en": "Next, please. Passport.",
+   "z": "下一位，護照。"
+  },
+  {
+   "who": "Wei",
+   "en": "Good morning. I mean, good evening. Hello.",
+   "z": "早安。我是說，晚安。你好。"
+  },
+  {
+   "who": "Officer",
+   "en": "What's the purpose of your visit?",
+   "z": "此行的目的是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "Work. No, holiday! *I'm going to visit* a friend.",
+   "z": "工作。不對，度假！我要去找朋友。"
+  },
+  {
+   "who": "Officer",
+   "en": "Work or holiday, sir?",
+   "z": "先生，是工作還是度假？"
+  },
+  {
+   "who": "Wei",
+   "en": "Holiday. Sorry. I'm a little nervous.",
+   "z": "度假。不好意思，我有點緊張。"
+  },
+  {
+   "who": "Officer",
+   "en": "How long *are you going to stay*?",
+   "z": "你打算待多久？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'm staying for seven years*. Days! Seven days!",
+   "z": "我要待七年。天！是七天！"
+  },
+  {
+   "who": "Officer",
+   "en": "Seven days. Where *are you staying*?",
+   "z": "七天。你住哪裡？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'm staying with my friend*. He has a house near the desert.",
+   "z": "我住朋友家，他在沙漠附近有一間房子。"
+  },
+  {
+   "who": "Officer",
+   "en": "What does your friend do?",
+   "z": "你朋友是做什麼的？"
+  },
+  {
+   "who": "Wei",
+   "en": "He's an engineer. *He's going to pick me up*.",
+   "z": "他是工程師，他會來接我。"
+  },
+  {
+   "who": "Officer",
+   "en": "And what *are you going to do* for seven days?",
+   "z": "那這七天你要做什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "*We're going to see the stars*. And *we're going to eat* a lot.",
+   "z": "我們要去看星星，還要吃很多東西。"
+  },
+  {
+   "who": "Officer",
+   "en": "Do you have a return ticket?",
+   "z": "你有回程機票嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. *I'm flying home* next Friday. Here it is.",
+   "z": "有，我下星期五飛回家。在這裡。"
+  },
+  {
+   "who": "Officer",
+   "en": "This is a library card, sir.",
+   "z": "這是借書證。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh! Sorry. This one. No, that's my gym card.",
+   "z": "喔！抱歉，這張。不對，那是健身房的卡。"
+  },
+  {
+   "who": "Officer",
+   "en": "Take a deep breath, sir.",
+   "z": "先生，深呼吸。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Here. This is the ticket.",
+   "z": "好。來，這才是機票。"
+  },
+  {
+   "who": "Officer",
+   "en": "Thank you. Do you have any food with you?",
+   "z": "謝謝。你有帶食物嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. My sister tried, but I left it at the airport.",
+   "z": "沒有，我姊有試過，但我留在機場了。"
+  },
+  {
+   "who": "Officer",
+   "en": "What was it? Meat? Fruit?",
+   "z": "是什麼？肉？水果？"
+  },
+  {
+   "who": "Wei",
+   "en": "A pineapple.",
+   "z": "一顆鳳梨。"
+  },
+  {
+   "who": "Officer",
+   "en": "Why are you wearing two jackets?",
+   "z": "你為什麼穿兩件外套？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's a long story. It's about the pineapple.",
+   "z": "說來話長，跟那顆鳳梨有關。"
+  },
+  {
+   "who": "Officer",
+   "en": "You know what? I believe you. Nobody makes that up.",
+   "z": "你知道嗎？我相信你，沒有人會編這種故事。"
+  },
+  {
+   "who": "Wei",
+   "en": "So I can go?",
+   "z": "所以我可以走了嗎？"
+  },
+  {
+   "who": "Officer",
+   "en": "Yes. Welcome. And take off one jacket. It's forty degrees.",
+   "z": "可以，歡迎。還有，脫掉一件外套吧，外面四十度。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我要去拜訪一個朋友。",
+   "en": "I'm going to visit a friend.",
+   "who": "Wei",
+   "why": "說明計畫用 be going to，前面的 I'm 不能漏；friend 前面要有 a。"
+  },
+  {
+   "zh": "你打算待多久？",
+   "en": "How long are you going to stay?",
+   "who": "Officer",
+   "why": "問打算用 are you going to，後面接原形 stay。"
+  },
+  {
+   "zh": "我住在朋友家。",
+   "en": "I'm staying with my friend.",
+   "who": "Wei",
+   "why": "旅行時暫住用 staying，不用 living；住某人家用 with。"
+  },
+  {
+   "zh": "我下星期五飛回家。",
+   "en": "I'm flying home next Friday.",
+   "who": "Wei",
+   "why": "安排好的行程用 I'm 加 ing；next Friday 前面不加 on。"
+  }
+ ]
+}
