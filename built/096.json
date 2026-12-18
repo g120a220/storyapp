@@ -1,0 +1,324 @@
+{
+ "n": 96,
+ "level": 3,
+ "title": "The Next Phase",
+ "zh": "下一階段",
+ "grammar": "plan to / suggest + Ving / agree to",
+ "scene": "客戶與簡報",
+ "tags": [
+  "to V 與 Ving"
+ ],
+ "ep": {
+  "dur": 126.6,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 7.29,
+    "who": "",
+    "en": "這一集，注意提議、計畫、同意，這些動詞後面接的形式不一樣，談事情的時候很容易用錯。"
+   },
+   {
+    "s": 8.29,
+    "e": 13.91,
+    "who": "Kevin",
+    "en": "Let's talk about phase two. I'll lay my cards on the table. I've got less money and less time than last round.",
+    "z": "我們來談第二階段。我把話攤開講，這次的錢和時間都比上一輪少。"
+   },
+   {
+    "s": 14.23,
+    "e": 18.39,
+    "who": "Wei",
+    "en": "I appreciate you being upfront. What are you hoping to get out of it?",
+    "z": "謝謝你這麼坦白。你希望從中得到什麼？",
+    "m": [
+     "are you hoping to get"
+    ]
+   },
+   {
+    "s": 18.71,
+    "e": 22.62,
+    "who": "Kevin",
+    "en": "Proof that it survives a real factory. Not a lab with fresh flowers in it.",
+    "z": "證明它撐得過真正的工廠，不是擺著鮮花的實驗室。"
+   },
+   {
+    "s": 22.94,
+    "e": 29.03,
+    "who": "Wei",
+    "en": "The flowers were Mia's idea. All right, then I'd suggest running it on your line from day one.",
+    "z": "鮮花是 Mia 的主意。好，那我建議從第一天就在你們的產線上跑。",
+    "m": [
+     "suggest running"
+    ]
+   },
+   {
+    "s": 29.35,
+    "e": 31.76,
+    "who": "Kevin",
+    "en": "On my line? You're throwing me in at the deep end.",
+    "z": "在我的產線？你一下就把我丟進深水區啊。"
+   },
+   {
+    "s": 32.08,
+    "e": 37.43,
+    "who": "Wei",
+    "en": "We'd be right there in the water with you. I don't mind coming over every week, if that helps.",
+    "z": "我們會跟你一起下水。有幫助的話，我不介意每週過去一趟。",
+    "m": [
+     "don't mind coming"
+    ]
+   },
+   {
+    "s": 37.75,
+    "e": 41.05,
+    "who": "Kevin",
+    "en": "Every week? You do know we're two hours away. And the coffee's dreadful.",
+    "z": "每週？你知道我們離你們兩個小時吧，而且咖啡很難喝。"
+   },
+   {
+    "s": 41.37,
+    "e": 47.85,
+    "who": "Wei",
+    "en": "I'll bring my own. What I want to avoid is finding out in month three that we measured the wrong thing.",
+    "z": "我自己帶。我想避免的是，到了第三個月才發現我們量錯東西。",
+    "m": [
+     "want to avoid is finding out"
+    ]
+   },
+   {
+    "s": 48.17,
+    "e": 49.83,
+    "who": "Kevin",
+    "en": "Once bitten, twice shy.",
+    "z": "一朝被蛇咬。"
+   },
+   {
+    "s": 50.15,
+    "e": 56.43,
+    "who": "Wei",
+    "en": "Exactly. So before we start, let's agree to write down what success looks like. One sentence.",
+    "z": "沒錯。所以開始之前，我們先說好，把「成功」長什麼樣子寫下來，就一句話。",
+    "m": [
+     "agree to write"
+    ]
+   },
+   {
+    "s": 56.75,
+    "e": 59.02,
+    "who": "Kevin",
+    "en": "One sentence. My legal team will faint.",
+    "z": "一句話，我們的法務會昏倒。"
+   },
+   {
+    "s": 59.34,
+    "e": 64.21,
+    "who": "Wei",
+    "en": "We'll have smelling salts on hand. How about, no complaints for thirty days?",
+    "z": "我們會準備嗅鹽。「三十天沒有客訴」怎麼樣？"
+   },
+   {
+    "s": 64.53,
+    "e": 67.69,
+    "who": "Kevin",
+    "en": "Thirty's a tall order. I'd consider signing off on twenty.",
+    "z": "三十天太難了，二十天我可以考慮簽。",
+    "m": [
+     "consider signing"
+    ]
+   },
+   {
+    "s": 68.01,
+    "e": 73.56,
+    "who": "Wei",
+    "en": "I'd rather aim high and miss by a day or two. Thirty, with a checkpoint at fifteen.",
+    "z": "我寧可目標訂高，差個一兩天。三十天，第十五天設一個檢查點。"
+   },
+   {
+    "s": 73.88,
+    "e": 75.84,
+    "who": "Kevin",
+    "en": "And if it's going south at fifteen?",
+    "z": "那如果第十五天情況不妙呢？"
+   },
+   {
+    "s": 76.16,
+    "e": 80.9,
+    "who": "Wei",
+    "en": "Then we stop pretending, pull the plug, and nobody tries to save face.",
+    "z": "那我們就不要再假裝了，直接喊停，誰都不要死要面子。",
+    "m": [
+     "stop pretending",
+     "tries to save"
+    ]
+   },
+   {
+    "s": 81.22,
+    "e": 84.07,
+    "who": "Kevin",
+    "en": "I like that more than I thought I would. What does it cost me?",
+    "z": "比我預期的還喜歡。這要花我多少錢？"
+   },
+   {
+    "s": 84.39,
+    "e": 88.01,
+    "who": "Wei",
+    "en": "Your line for two nights a week. We'll cover the material.",
+    "z": "每週兩個晚上的產線，材料我們出。"
+   },
+   {
+    "s": 88.33,
+    "e": 90.88,
+    "who": "Kevin",
+    "en": "You're offering to pay for the material? What's the catch?",
+    "z": "你們願意出材料？有什麼陷阱？",
+    "m": [
+     "offering to pay"
+    ]
+   },
+   {
+    "s": 91.2,
+    "e": 96.04,
+    "who": "Wei",
+    "en": "No catch. If it works, you'll order more. If it doesn't, we'll have learned it cheaply.",
+    "z": "沒有陷阱。成功的話你會多訂，失敗的話，我們就用很低的代價學到東西。"
+   },
+   {
+    "s": 96.36,
+    "e": 99.22,
+    "who": "Kevin",
+    "en": "You've thought this through. I was planning to haggle for an hour.",
+    "z": "你都想好了，我本來打算殺價殺一個小時。",
+    "m": [
+     "planning to haggle"
+    ]
+   },
+   {
+    "s": 99.54,
+    "e": 101.8,
+    "who": "Wei",
+    "en": "We can still do that, if you'd enjoy it.",
+    "z": "你喜歡的話，還是可以殺啊。"
+   },
+   {
+    "s": 102.12,
+    "e": 105.66,
+    "who": "Kevin",
+    "en": "No, no. I know when to quit while I'm ahead. Who'd be running it on your side?",
+    "z": "不用不用，我知道見好就收。你們那邊誰負責？"
+   },
+   {
+    "s": 105.98,
+    "e": 110.7,
+    "who": "Wei",
+    "en": "I would. And Tom, who refuses to sit down until a line's stable.",
+    "z": "我，還有 Tom，產線沒穩定之前他都不肯坐下。",
+    "m": [
+     "refuses to sit"
+    ]
+   },
+   {
+    "s": 111.02,
+    "e": 112.89,
+    "who": "Kevin",
+    "en": "Then we have a deal. One condition.",
+    "z": "那就成交，有一個條件。"
+   },
+   {
+    "s": 113.21,
+    "e": 114.25,
+    "who": "Wei",
+    "en": "Here it comes.",
+    "z": "來了。"
+   },
+   {
+    "s": 114.57,
+    "e": 116.53,
+    "who": "Kevin",
+    "en": "You bring enough coffee for everyone.",
+    "z": "咖啡要帶夠大家喝的份。"
+   },
+   {
+    "s": 116.85,
+    "e": 122.39,
+    "who": "Wei",
+    "en": "You drive a hard bargain, Kevin. But I think we can manage to squeeze that into the budget.",
+    "z": "你真會談條件，Kevin。不過我想我們的預算擠得出來。",
+    "m": [
+     "manage to squeeze"
+    ]
+   },
+   {
+    "s": 122.71,
+    "e": 125.3,
+    "who": "Kevin",
+    "en": "Put it in the contract. Right under the one sentence.",
+    "z": "寫進合約裡，就寫在那一句話下面。"
+   }
+  ],
+  "f": "audio/ep096-c4a984a0.mp3",
+  "b": 1013613
+ },
+ "rv": {
+  "dur": 39.9,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 3.61,
+    "who": "中文",
+    "en": "我建議從第一天就在你們產線上跑。",
+    "q": 1
+   },
+   {
+    "s": 7.61,
+    "e": 10.58,
+    "who": "Wei",
+    "en": "I'd suggest running it on your line from day one.",
+    "why": "suggest 後面接 ing，不能說 suggest to run，也不能說 suggest you to run。"
+   },
+   {
+    "s": 12.18,
+    "e": 13.91,
+    "who": "中文",
+    "en": "我不介意每週過去。",
+    "q": 1
+   },
+   {
+    "s": 17.91,
+    "e": 20.18,
+    "who": "Wei",
+    "en": "I don't mind coming over every week.",
+    "why": "mind 後面接 ing；come over 是過去對方那裡。"
+   },
+   {
+    "s": 21.78,
+    "e": 23.3,
+    "who": "中文",
+    "en": "我把話攤開來講。",
+    "q": 1
+   },
+   {
+    "s": 27.3,
+    "e": 29.12,
+    "who": "Kevin",
+    "en": "I'll lay my cards on the table.",
+    "why": "像打牌時把牌攤在桌上，意思是坦白說出自己的條件和立場。"
+   },
+   {
+    "s": 30.72,
+    "e": 32.3,
+    "who": "中文",
+    "en": "如果情況變糟呢？",
+    "q": 1
+   },
+   {
+    "s": 36.3,
+    "e": 38.31,
+    "who": "Kevin",
+    "en": "And if it's going south at fifteen?",
+    "why": "go south 是情況惡化，跟方向沒關係；正在變糟用 is going。"
+   }
+  ],
+  "f": "audio/rv096-79450345.mp3",
+  "b": 319917
+ }
+}

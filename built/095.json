@@ -1,0 +1,317 @@
+{
+ "n": 95,
+ "level": 2,
+ "title": "The Bubble Tea Intervention",
+ "zh": "戒手搖飲大作戰",
+ "grammar": "stop to / stop doing、remember to",
+ "scene": "同事閒聊",
+ "tags": [
+  "to V 與 Ving"
+ ],
+ "ep": {
+  "dur": 111.8,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.43,
+    "who": "",
+    "en": "這一集，注意同一個動詞，後面接的形式不同，意思就完全不一樣。"
+   },
+   {
+    "s": 6.43,
+    "e": 11.04,
+    "who": "Priya",
+    "en": "Wei, I need you to be strict with me. I've decided to stop drinking bubble tea.",
+    "z": "Wei，我需要你對我嚴格一點。我決定戒掉珍珠奶茶。",
+    "m": [
+     "to stop drinking"
+    ]
+   },
+   {
+    "s": 11.36,
+    "e": 14.91,
+    "who": "Wei",
+    "en": "Again? You gave it up in spring. It lasted a weekend.",
+    "z": "又來？你春天就戒過了，撐了一個週末。"
+   },
+   {
+    "s": 15.23,
+    "e": 19.91,
+    "who": "Priya",
+    "en": "This time I mean business. I added it up. I've spent more on tea than on my phone.",
+    "z": "這次我是認真的。我算過了，我花在手搖飲上的錢比手機還多。"
+   },
+   {
+    "s": 20.23,
+    "e": 22.82,
+    "who": "Wei",
+    "en": "Okay, I'm in. What do you want me to do?",
+    "z": "好，算我一份。你要我做什麼？"
+   },
+   {
+    "s": 23.14,
+    "e": 26.43,
+    "who": "Priya",
+    "en": "If you see me near the tea shop, stop me. Whatever I say.",
+    "z": "如果你看到我靠近飲料店，就攔住我，不管我說什麼。"
+   },
+   {
+    "s": 26.75,
+    "e": 29.69,
+    "who": "Wei",
+    "en": "Whatever you say. Got it. Where are you going now?",
+    "z": "不管你說什麼，了解。那你現在要去哪？"
+   },
+   {
+    "s": 30.01,
+    "e": 32.23,
+    "who": "Priya",
+    "en": "Nowhere. I just stopped to look at the menu.",
+    "z": "沒去哪，我只是停下來看一下菜單。",
+    "m": [
+     "stopped to look"
+    ]
+   },
+   {
+    "s": 32.55,
+    "e": 34.51,
+    "who": "Wei",
+    "en": "Priya! It's been forty seconds!",
+    "z": "Priya！才過了四十秒！"
+   },
+   {
+    "s": 34.83,
+    "e": 38.2,
+    "who": "Priya",
+    "en": "I remember seeing a new flavor, that's all. I was curious.",
+    "z": "我只是記得看過一個新口味，好奇而已。",
+    "m": [
+     "remember seeing"
+    ]
+   },
+   {
+    "s": 38.52,
+    "e": 41.43,
+    "who": "Wei",
+    "en": "Walk away. Slowly. Remember to breathe.",
+    "z": "走開，慢慢地，記得呼吸。",
+    "m": [
+     "Remember to breathe"
+    ]
+   },
+   {
+    "s": 41.75,
+    "e": 45.65,
+    "who": "Priya",
+    "en": "It's brown sugar with sea salt, Wei. They're doing it to spite me.",
+    "z": "是黑糖海鹽耶，Wei，他們是故意跟我作對。"
+   },
+   {
+    "s": 45.97,
+    "e": 49.33,
+    "who": "Wei",
+    "en": "Try thinking about something else. How's your drama going?",
+    "z": "試著想想別的事。你的韓劇追得怎麼樣？",
+    "m": [
+     "Try thinking"
+    ]
+   },
+   {
+    "s": 49.65,
+    "e": 52.1,
+    "who": "Priya",
+    "en": "The main character just opened a tea shop.",
+    "z": "主角剛開了一家飲料店。"
+   },
+   {
+    "s": 52.42,
+    "e": 57.34,
+    "who": "Wei",
+    "en": "Of course she did. Okay, plan B. What do you love about it, exactly?",
+    "z": "想也知道。好，B 計畫。你到底喜歡它哪一點？"
+   },
+   {
+    "s": 57.66,
+    "e": 64.66,
+    "who": "Priya",
+    "en": "It's not really the sugar. It's the walk. At three o'clock, I stop working, I get some sun, and I chat with the lady.",
+    "z": "其實不是糖，是走那段路。三點的時候我停下工作，曬曬太陽，跟老闆娘聊天。",
+    "m": [
+     "stop working"
+    ]
+   },
+   {
+    "s": 64.98,
+    "e": 67.59,
+    "who": "Wei",
+    "en": "So it's the break you're hooked on, not the tea.",
+    "z": "所以你上癮的是休息，不是茶。"
+   },
+   {
+    "s": 67.91,
+    "e": 69.88,
+    "who": "Priya",
+    "en": "Huh. I've never looked at it that way.",
+    "z": "嗯，我從來沒這樣想過。"
+   },
+   {
+    "s": 70.2,
+    "e": 74.63,
+    "who": "Wei",
+    "en": "Then keep the walk and cut the sugar. I'll come with you, so you don't slip up.",
+    "z": "那就保留散步，把糖戒掉。我陪你去，免得你破戒。"
+   },
+   {
+    "s": 74.95,
+    "e": 76.44,
+    "who": "Priya",
+    "en": "You'd do that? Every day?",
+    "z": "你願意？每天？"
+   },
+   {
+    "s": 76.76,
+    "e": 81.22,
+    "who": "Wei",
+    "en": "Sure. I forgot to take a break all last week, so I could use one too.",
+    "z": "當然。我上個禮拜整週都忘了休息，我也需要。",
+    "m": [
+     "forgot to take"
+    ]
+   },
+   {
+    "s": 81.54,
+    "e": 85.8,
+    "who": "Priya",
+    "en": "All right. Day one. Hi! Just water for me, please. No, really. Water.",
+    "z": "好，第一天。你好！我只要水，謝謝。不，真的，水就好。"
+   },
+   {
+    "s": 86.12,
+    "e": 88.34,
+    "who": "Wei",
+    "en": "Look at her face. She thinks you're ill.",
+    "z": "你看她的表情，她以為你生病了。"
+   },
+   {
+    "s": 88.66,
+    "e": 91.87,
+    "who": "Priya",
+    "en": "I'm so proud of myself. Aren't you going to order anything?",
+    "z": "我好驕傲。你不點東西嗎？"
+   },
+   {
+    "s": 92.19,
+    "e": 94.79,
+    "who": "Wei",
+    "en": "Me? Well, just a small one. To be polite.",
+    "z": "我？嗯，小杯的就好，基於禮貌。"
+   },
+   {
+    "s": 95.11,
+    "e": 96.05,
+    "who": "Priya",
+    "en": "What did you get?",
+    "z": "你點了什麼？"
+   },
+   {
+    "s": 96.37,
+    "e": 102.06,
+    "who": "Wei",
+    "en": "Brown sugar with sea salt. I regret telling you that. Why are you looking at me like that?",
+    "z": "黑糖海鹽。我後悔告訴你了。你幹嘛那樣看我？",
+    "m": [
+     "regret telling"
+    ]
+   },
+   {
+    "s": 102.38,
+    "e": 105.28,
+    "who": "Priya",
+    "en": "Wei, I need you to share. Whatever I said before.",
+    "z": "Wei，我需要你分我喝，不管我之前說過什麼。"
+   },
+   {
+    "s": 105.6,
+    "e": 108.81,
+    "who": "Wei",
+    "en": "I'll never forget seeing somebody finish a cup that fast.",
+    "z": "我永遠忘不了有人一杯可以喝得那麼快。",
+    "m": [
+     "forget seeing"
+    ]
+   },
+   {
+    "s": 109.13,
+    "e": 110.52,
+    "who": "Priya",
+    "en": "Day one starts tomorrow.",
+    "z": "第一天從明天開始算。"
+   }
+  ],
+  "f": "audio/ep095-520d0899.mp3",
+  "b": 895533
+ },
+ "rv": {
+  "dur": 36.6,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.56,
+    "who": "中文",
+    "en": "我決定戒掉珍珠奶茶。",
+    "q": 1
+   },
+   {
+    "s": 6.56,
+    "e": 8.89,
+    "who": "Priya",
+    "en": "I've decided to stop drinking bubble tea.",
+    "why": "stop 加 ing 是不再做；stop to drink 則是停下來去喝，意思相反。"
+   },
+   {
+    "s": 10.49,
+    "e": 12.79,
+    "who": "中文",
+    "en": "我只是停下來看一下菜單。",
+    "q": 1
+   },
+   {
+    "s": 16.79,
+    "e": 18.52,
+    "who": "Priya",
+    "en": "I just stopped to look at the menu.",
+    "why": "stop 加 to 是停下手邊的事，為了去做另一件事。"
+   },
+   {
+    "s": 20.12,
+    "e": 21.07,
+    "who": "中文",
+    "en": "記得呼吸。",
+    "q": 1
+   },
+   {
+    "s": 25.07,
+    "e": 26.48,
+    "who": "Wei",
+    "en": "Remember to breathe.",
+    "why": "remember to 是別忘了去做；remember 加 ing 是記得做過。"
+   },
+   {
+    "s": 28.08,
+    "e": 29.53,
+    "who": "中文",
+    "en": "這次我是認真的。",
+    "q": 1
+   },
+   {
+    "s": 33.53,
+    "e": 35.04,
+    "who": "Priya",
+    "en": "This time I mean business.",
+    "why": "mean business 是來真的、不是開玩笑，跟生意沒關係。"
+   }
+  ],
+  "f": "audio/rv095-1544c9dd.mp3",
+  "b": 293805
+ }
+}
