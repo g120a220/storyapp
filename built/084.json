@@ -1,0 +1,314 @@
+{
+ "n": 84,
+ "level": 2,
+ "title": "Sixty Minutes to Escape",
+ "zh": "六十分鐘逃出去",
+ "grammar": "scared / scary、excited / exciting",
+ "scene": "聊影集與興趣",
+ "tags": [
+  "形容詞 -ed / -ing"
+ ],
+ "ep": {
+  "dur": 128.0,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.82,
+    "who": "",
+    "en": "這一集，注意自己覺得怎麼樣，和那件事讓人覺得怎麼樣，兩個字要分清楚。"
+   },
+   {
+    "s": 6.82,
+    "e": 12.78,
+    "who": "Mia",
+    "en": "I can't feel my legs. That was the scariest thing I've ever done!",
+    "z": "我的腿沒感覺了。那是我做過最可怕的事！",
+    "m": [
+     "the scariest thing"
+    ]
+   },
+   {
+    "s": 13.1,
+    "e": 16.51,
+    "who": "Wei",
+    "en": "Mia, it was an escape room. For ages eight and up.",
+    "z": "Mia，那是密室逃脫，八歲以上就可以玩的。"
+   },
+   {
+    "s": 16.83,
+    "e": 20.6,
+    "who": "Mia",
+    "en": "There was a hand, Wei! Coming out of the wall!",
+    "z": "有一隻手耶，Wei！從牆壁裡伸出來！"
+   },
+   {
+    "s": 20.92,
+    "e": 23.88,
+    "who": "Wei",
+    "en": "It was holding the key. It was trying to help us.",
+    "z": "它是拿著鑰匙，它是要幫我們。"
+   },
+   {
+    "s": 24.2,
+    "e": 29.24,
+    "who": "Mia",
+    "en": "Well, it was a terrifying way to help. Did I scream much?",
+    "z": "那這種幫法也太嚇人了。我有叫很多次嗎？",
+    "m": [
+     "terrifying"
+    ]
+   },
+   {
+    "s": 29.56,
+    "e": 31.19,
+    "who": "Wei",
+    "en": "On and off. Mostly on.",
+    "z": "斷斷續續，大部分是「續」。"
+   },
+   {
+    "s": 31.51,
+    "e": 35.19,
+    "who": "Mia",
+    "en": "You looked so calm. Weren't you scared at all?",
+    "z": "你看起來好冷靜。你都不怕嗎？",
+    "m": [
+     "scared"
+    ]
+   },
+   {
+    "s": 35.51,
+    "e": 41.29,
+    "who": "Wei",
+    "en": "I was terrified. I just freeze when I'm frightened. It looks a lot like being calm.",
+    "z": "我嚇死了。我害怕的時候只會僵住，看起來很像冷靜。",
+    "m": [
+     "I was terrified",
+     "frightened"
+    ]
+   },
+   {
+    "s": 41.61,
+    "e": 45.31,
+    "who": "Mia",
+    "en": "That explains why you didn't move for ten minutes.",
+    "z": "難怪你十分鐘都沒動。"
+   },
+   {
+    "s": 45.63,
+    "e": 49.46,
+    "who": "Wei",
+    "en": "I was thinking! Those number puzzles were really confusing.",
+    "z": "我在思考！那些數字謎題真的很難懂。",
+    "m": [
+     "confusing"
+    ]
+   },
+   {
+    "s": 49.78,
+    "e": 56.72,
+    "who": "Mia",
+    "en": "I loved them. I got so excited when the safe opened that I hugged the wall.",
+    "z": "我超愛。保險箱打開的時候，我興奮到去抱牆壁。",
+    "m": [
+     "excited"
+    ]
+   },
+   {
+    "s": 57.04,
+    "e": 58.88,
+    "who": "Wei",
+    "en": "You hugged the man in the costume.",
+    "z": "你抱的是那個扮鬼的人。"
+   },
+   {
+    "s": 59.2,
+    "e": 63.44,
+    "who": "Mia",
+    "en": "That wasn't the wall? No wonder it hugged me back.",
+    "z": "那不是牆？難怪它也抱了我。"
+   },
+   {
+    "s": 63.76,
+    "e": 68.86,
+    "who": "Wei",
+    "en": "The poor guy. He was supposed to be the ghost, and you told him he smelled lovely.",
+    "z": "那個可憐的人。他明明是鬼，你還跟他說他好香。"
+   },
+   {
+    "s": 69.18,
+    "e": 74.53,
+    "who": "Mia",
+    "en": "He did! Like fresh laundry. It was surprising, for a ghost.",
+    "z": "他真的很香啊！像剛洗好的衣服。以鬼來說，滿讓人意外的。",
+    "m": [
+     "surprising"
+    ]
+   },
+   {
+    "s": 74.85,
+    "e": 80.3,
+    "who": "Wei",
+    "en": "And then you figured out the final code in five seconds flat. How did you pull that off?",
+    "z": "然後你五秒鐘就解出最後的密碼。你怎麼辦到的？"
+   },
+   {
+    "s": 80.62,
+    "e": 86.94,
+    "who": "Mia",
+    "en": "It was the number on his name tag. I noticed it while I was hugging him.",
+    "z": "就是他名牌上的號碼，我抱他的時候看到的。"
+   },
+   {
+    "s": 87.26,
+    "e": 88.9,
+    "who": "Wei",
+    "en": "So your screaming got us out.",
+    "z": "所以是你的尖叫讓我們逃出來的。"
+   },
+   {
+    "s": 89.22,
+    "e": 93.29,
+    "who": "Mia",
+    "en": "I prefer to call it teamwork. What was our time?",
+    "z": "我比較喜歡稱之為團隊合作。我們花了多久？"
+   },
+   {
+    "s": 93.61,
+    "e": 97.03,
+    "who": "Wei",
+    "en": "Fifty-nine minutes. It was exciting, I'll give you that.",
+    "z": "五十九分鐘。很刺激，這點我承認。",
+    "m": [
+     "exciting"
+    ]
+   },
+   {
+    "s": 97.35,
+    "e": 101.03,
+    "who": "Mia",
+    "en": "What's that photo on the wall? Is that us?",
+    "z": "牆上那張照片是什麼？是我們嗎？"
+   },
+   {
+    "s": 101.35,
+    "e": 105.27,
+    "who": "Wei",
+    "en": "They take one at the end. Oh dear. That's slightly embarrassing.",
+    "z": "他們最後會拍一張。唉呀，有點丟臉。",
+    "m": [
+     "embarrassing"
+    ]
+   },
+   {
+    "s": 105.59,
+    "e": 108.76,
+    "who": "Mia",
+    "en": "Why are we both hiding behind the ghost?",
+    "z": "為什麼我們兩個都躲在鬼後面？"
+   },
+   {
+    "s": 109.08,
+    "e": 112.54,
+    "who": "Wei",
+    "en": "I think the lights went out, and we grabbed the nearest person.",
+    "z": "我想是燈熄了，我們就抓住離最近的人。"
+   },
+   {
+    "s": 112.86,
+    "e": 115.28,
+    "who": "Mia",
+    "en": "Even he looks scared, poor thing.",
+    "z": "連他看起來都很害怕，可憐的傢伙。",
+    "m": [
+     "scared"
+    ]
+   },
+   {
+    "s": 115.6,
+    "e": 117.7,
+    "who": "Wei",
+    "en": "He told me it was his first day.",
+    "z": "他跟我說今天是他第一天上班。"
+   },
+   {
+    "s": 118.02,
+    "e": 123.4,
+    "who": "Mia",
+    "en": "Well, I'm hooked. There's a harder one next door. With a basement.",
+    "z": "總之我迷上了。隔壁有一個更難的，有地下室。"
+   },
+   {
+    "s": 123.72,
+    "e": 126.68,
+    "who": "Wei",
+    "en": "I'd love to, but I can't feel my legs either.",
+    "z": "我很想，但我的腿也沒感覺了。"
+   }
+  ],
+  "f": "audio/ep084-0f394eef.mp3",
+  "b": 1024749
+ },
+ "rv": {
+  "dur": 38.2,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.77,
+    "who": "中文",
+    "en": "你都不害怕嗎？",
+    "q": 1
+   },
+   {
+    "s": 5.77,
+    "e": 7.33,
+    "who": "Mia",
+    "en": "Weren't you scared at all?",
+    "why": "人害怕用 scared；恐怖的東西才用 scary。"
+   },
+   {
+    "s": 8.93,
+    "e": 10.57,
+    "who": "中文",
+    "en": "很刺激，這點我承認。",
+    "q": 1
+   },
+   {
+    "s": 14.57,
+    "e": 16.67,
+    "who": "Wei",
+    "en": "It was exciting, I'll give you that.",
+    "why": "事情讓人興奮用 exciting；I'll give you that 是承認對方有道理。"
+   },
+   {
+    "s": 18.27,
+    "e": 19.54,
+    "who": "中文",
+    "en": "你怎麼辦到的？",
+    "q": 1
+   },
+   {
+    "s": 23.54,
+    "e": 25.03,
+    "who": "Wei",
+    "en": "How did you pull that off?",
+    "why": "pull off 是成功做到很難的事；that 放在中間。"
+   },
+   {
+    "s": 26.63,
+    "e": 28.78,
+    "who": "中文",
+    "en": "我迷上了，隔壁有一個更難的。",
+    "q": 1
+   },
+   {
+    "s": 32.78,
+    "e": 36.65,
+    "who": "Mia",
+    "en": "Well, I'm hooked. There's a harder one next door.",
+    "why": "hooked 是像被鉤住一樣著迷，可以用在影集、遊戲、嗜好。"
+   }
+  ],
+  "f": "audio/rv084-8f5ad622.mp3",
+  "b": 306669
+ }
+}

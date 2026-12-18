@@ -1,0 +1,316 @@
+{
+ "n": 83,
+ "level": 2,
+ "title": "A Long Two Hours",
+ "zh": "漫長的兩小時",
+ "grammar": "interested / interesting、bored / boring",
+ "scene": "同事閒聊",
+ "tags": [
+  "形容詞 -ed / -ing"
+ ],
+ "ep": {
+  "dur": 111.9,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.35,
+    "who": "",
+    "en": "這一集，注意形容人的感覺，和形容讓人有感覺的東西，字尾不一樣。"
+   },
+   {
+    "s": 6.35,
+    "e": 10.4,
+    "who": "Priya",
+    "en": "Finally, fresh air. Was it just me, or was that painfully boring?",
+    "z": "終於有新鮮空氣了。是只有我這樣覺得，還是那真的無聊到痛苦？",
+    "m": [
+     "was that painfully boring"
+    ]
+   },
+   {
+    "s": 10.72,
+    "e": 15.89,
+    "who": "Wei",
+    "en": "I was so bored that I counted the ceiling tiles. There are three hundred and twelve.",
+    "z": "我無聊到去數天花板，一共三百一十二格。",
+    "m": [
+     "I was so bored"
+    ]
+   },
+   {
+    "s": 16.21,
+    "e": 19.09,
+    "who": "Priya",
+    "en": "Three hundred and eleven. One of them's a light.",
+    "z": "三百一十一格，有一格是燈。"
+   },
+   {
+    "s": 19.41,
+    "e": 23.52,
+    "who": "Wei",
+    "en": "The title sounded interesting, though. The secret life of glue.",
+    "z": "不過標題聽起來很有趣：膠水的祕密生活。",
+    "m": [
+     "interesting"
+    ]
+   },
+   {
+    "s": 23.84,
+    "e": 26.71,
+    "who": "Priya",
+    "en": "I was really interested until he opened his mouth.",
+    "z": "在他開口之前，我真的很有興趣。",
+    "m": [
+     "I was really interested"
+    ]
+   },
+   {
+    "s": 27.03,
+    "e": 31.67,
+    "who": "Wei",
+    "en": "He read every single word on every single slide. It was exhausting.",
+    "z": "他把每一張投影片的每一個字都唸出來，聽得好累。",
+    "m": [
+     "exhausting"
+    ]
+   },
+   {
+    "s": 31.99,
+    "e": 34.34,
+    "who": "Priya",
+    "en": "At one point, he read out the page number.",
+    "z": "有一度他連頁碼都唸了。"
+   },
+   {
+    "s": 34.66,
+    "e": 40.27,
+    "who": "Wei",
+    "en": "What I found confusing was the part about his dog. What did that have to do with anything?",
+    "z": "讓我搞不懂的是他講狗的那段。那跟主題有什麼關係？",
+    "m": [
+     "confusing"
+    ]
+   },
+   {
+    "s": 40.59,
+    "e": 43.21,
+    "who": "Priya",
+    "en": "I think the dog was the glue. Like a metaphor.",
+    "z": "我覺得狗就是膠水，是一種比喻。"
+   },
+   {
+    "s": 43.53,
+    "e": 45.49,
+    "who": "Wei",
+    "en": "Now I'm even more confused.",
+    "z": "現在我更困惑了。",
+    "m": [
+     "I'm even more confused"
+    ]
+   },
+   {
+    "s": 45.81,
+    "e": 49.7,
+    "who": "Priya",
+    "en": "The man next to me was snoring. I kept poking him, and he thanked me.",
+    "z": "我旁邊的男生在打呼。我一直戳他，他還跟我道謝。"
+   },
+   {
+    "s": 50.02,
+    "e": 51.77,
+    "who": "Wei",
+    "en": "That was probably his brother.",
+    "z": "那可能是他弟弟。"
+   },
+   {
+    "s": 52.09,
+    "e": 55.09,
+    "who": "Priya",
+    "en": "You asked a question at the end, though! I was impressed.",
+    "z": "不過你最後有問問題耶！我好佩服。",
+    "m": [
+     "impressed"
+    ]
+   },
+   {
+    "s": 55.41,
+    "e": 60.31,
+    "who": "Wei",
+    "en": "I panicked. He looked so lonely up there, and nobody was raising a hand.",
+    "z": "我是一時慌了。他站在上面看起來好孤單，又沒有人舉手。"
+   },
+   {
+    "s": 60.63,
+    "e": 63.4,
+    "who": "Priya",
+    "en": "What did you ask him, again? I'd zoned out by then.",
+    "z": "你問他什麼？我那時候已經放空了。"
+   },
+   {
+    "s": 63.72,
+    "e": 66.03,
+    "who": "Wei",
+    "en": "I asked him what his favorite glue was.",
+    "z": "我問他最喜歡哪一種膠水。"
+   },
+   {
+    "s": 66.35,
+    "e": 67.88,
+    "who": "Priya",
+    "en": "And his whole face lit up!",
+    "z": "然後他整張臉都亮了！"
+   },
+   {
+    "s": 68.2,
+    "e": 74.38,
+    "who": "Wei",
+    "en": "It was actually the only fascinating part. He used to repair old violins with his dad.",
+    "z": "那其實是唯一迷人的部分。他以前跟他爸一起修老小提琴。",
+    "m": [
+     "fascinating"
+    ]
+   },
+   {
+    "s": 74.7,
+    "e": 78.25,
+    "who": "Priya",
+    "en": "See, that's the talk he should have given. I'd have stayed awake for that.",
+    "z": "看吧，他該講的是這個，那我一定不會睡著。"
+   },
+   {
+    "s": 78.57,
+    "e": 84.39,
+    "who": "Wei",
+    "en": "I told him so, when I was getting my coat. He seemed surprised. Then he got a bit teary.",
+    "z": "我拿外套的時候跟他說了。他好像很驚訝，然後眼眶有點紅。",
+    "m": [
+     "surprised"
+    ]
+   },
+   {
+    "s": 84.71,
+    "e": 86.18,
+    "who": "Priya",
+    "en": "You made a glue expert cry?",
+    "z": "你把膠水專家弄哭了？"
+   },
+   {
+    "s": 86.5,
+    "e": 91.91,
+    "who": "Wei",
+    "en": "In a good way. He's giving another talk in March, and he's starting with the violins.",
+    "z": "是感動的哭。他三月還有一場演講，他要從小提琴開始講。"
+   },
+   {
+    "s": 92.23,
+    "e": 94.26,
+    "who": "Priya",
+    "en": "That's touching. Good for you, Wei.",
+    "z": "好感人。做得好，Wei。",
+    "m": [
+     "touching"
+    ]
+   },
+   {
+    "s": 94.58,
+    "e": 99.98,
+    "who": "Wei",
+    "en": "There's just one small catch. He was so grateful that he gave me two front-row seats.",
+    "z": "只有一個小問題。他太感激了，送我兩個第一排的位子。"
+   },
+   {
+    "s": 100.3,
+    "e": 101.94,
+    "who": "Priya",
+    "en": "Two? Who's the other one for?",
+    "z": "兩個？另一個是給誰的？"
+   },
+   {
+    "s": 102.26,
+    "e": 105.28,
+    "who": "Wei",
+    "en": "I'll give you a hint. She's good at poking people.",
+    "z": "給你一個提示，她很會戳人。"
+   },
+   {
+    "s": 105.6,
+    "e": 108.44,
+    "who": "Priya",
+    "en": "Oh no. No, no. I'm washing my hair that day.",
+    "z": "喔不，不要，我那天要洗頭。"
+   },
+   {
+    "s": 108.76,
+    "e": 110.56,
+    "who": "Wei",
+    "en": "I haven't told you the date yet.",
+    "z": "我還沒跟你說是哪天。"
+   }
+  ],
+  "f": "audio/ep083-b3cf30f6.mp3",
+  "b": 895725
+ },
+ "rv": {
+  "dur": 39.9,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.53,
+    "who": "中文",
+    "en": "我無聊到去數天花板。",
+    "q": 1
+   },
+   {
+    "s": 6.53,
+    "e": 9.58,
+    "who": "Wei",
+    "en": "I was so bored that I counted the ceiling tiles.",
+    "why": "人覺得無聊用 bored；如果說 I was boring，意思是我這個人很無趣。"
+   },
+   {
+    "s": 11.18,
+    "e": 13.78,
+    "who": "中文",
+    "en": "在他開口之前，我真的很有興趣。",
+    "q": 1
+   },
+   {
+    "s": 17.78,
+    "e": 20.7,
+    "who": "Priya",
+    "en": "I was really interested until he opened his mouth.",
+    "why": "人有興趣用 interested，東西有趣用 interesting。"
+   },
+   {
+    "s": 22.3,
+    "e": 24.1,
+    "who": "中文",
+    "en": "我那時候已經放空了。",
+    "q": 1
+   },
+   {
+    "s": 28.1,
+    "e": 29.5,
+    "who": "Priya",
+    "en": "I'd zoned out by then.",
+    "why": "zone out 是恍神、沒在聽；by then 前的動作用 had。"
+   },
+   {
+    "s": 31.1,
+    "e": 32.51,
+    "who": "中文",
+    "en": "只有一個小問題。",
+    "q": 1
+   },
+   {
+    "s": 36.51,
+    "e": 38.26,
+    "who": "Wei",
+    "en": "There's just one small catch.",
+    "why": "catch 在這裡是隱藏的缺點或條件，聽起來很好的事常接這句。"
+   }
+  ],
+  "f": "audio/rv083-d8ce54c2.mp3",
+  "b": 319533
+ }
+}

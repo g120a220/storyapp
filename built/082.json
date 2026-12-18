@@ -1,0 +1,317 @@
+{
+ "n": 82,
+ "level": 1,
+ "title": "Measure Twice",
+ "zh": "量兩次",
+ "grammar": "check / test / measure / confirm",
+ "scene": "產線與實驗室",
+ "tags": [
+  "易混淆動詞"
+ ],
+ "ep": {
+  "dur": 86.4,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.11,
+    "who": "",
+    "en": "這一集，注意檢查、測試、測量、確認，四個字的用法有什麼不同。"
+   },
+   {
+    "s": 6.11,
+    "e": 9.26,
+    "who": "Wei",
+    "en": "Okay, Leo. Today you're going to measure the film.",
+    "z": "好，Leo，今天你要量膜厚。",
+    "m": [
+     "measure the film"
+    ]
+   },
+   {
+    "s": 9.58,
+    "e": 11.27,
+    "who": "Leo",
+    "en": "I'm ready. Is it difficult?",
+    "z": "我準備好了。很難嗎？"
+   },
+   {
+    "s": 11.59,
+    "e": 14.82,
+    "who": "Wei",
+    "en": "Not at all. First, check the machine. Is it on zero?",
+    "z": "一點都不難。首先檢查機器，有歸零嗎？",
+    "m": [
+     "check the machine"
+    ]
+   },
+   {
+    "s": 15.14,
+    "e": 16.91,
+    "who": "Leo",
+    "en": "It says zero point two.",
+    "z": "上面顯示零點二。"
+   },
+   {
+    "s": 17.23,
+    "e": 19.82,
+    "who": "Wei",
+    "en": "Then press the white button. Check it again.",
+    "z": "那按白色按鈕，再檢查一次。",
+    "m": [
+     "Check it again"
+    ]
+   },
+   {
+    "s": 20.14,
+    "e": 21.98,
+    "who": "Leo",
+    "en": "Now it's zero. What's next?",
+    "z": "現在是零了。接下來呢？"
+   },
+   {
+    "s": 22.3,
+    "e": 25.39,
+    "who": "Wei",
+    "en": "Put the film here. It has to be flat. Now measure it.",
+    "z": "把膜放這裡，要放平。現在量。",
+    "m": [
+     "measure it"
+    ]
+   },
+   {
+    "s": 25.71,
+    "e": 27.27,
+    "who": "Leo",
+    "en": "Fifty. Is that good?",
+    "z": "五十。這樣好嗎？"
+   },
+   {
+    "s": 27.59,
+    "e": 30.79,
+    "who": "Wei",
+    "en": "It's one number. We measure five places, not one.",
+    "z": "這只是一個數字。我們要量五個地方，不是一個。",
+    "m": [
+     "We measure five places"
+    ]
+   },
+   {
+    "s": 31.11,
+    "e": 32.15,
+    "who": "Leo",
+    "en": "Why five?",
+    "z": "為什麼要五個？"
+   },
+   {
+    "s": 32.47,
+    "e": 35.85,
+    "who": "Wei",
+    "en": "Because the middle can be good, and the sides can be bad.",
+    "z": "因為中間可能是好的，旁邊是不好的。"
+   },
+   {
+    "s": 36.17,
+    "e": 39.76,
+    "who": "Leo",
+    "en": "Like my mother's cake. It's good in the middle and black on the sides.",
+    "z": "像我媽做的蛋糕，中間好吃，旁邊是焦的。"
+   },
+   {
+    "s": 40.08,
+    "e": 42.94,
+    "who": "Wei",
+    "en": "Exactly. Write down all five numbers.",
+    "z": "沒錯。把五個數字都寫下來。"
+   },
+   {
+    "s": 43.26,
+    "e": 46.42,
+    "who": "Leo",
+    "en": "Fifty, fifty-one, fifty, forty-nine, and three hundred.",
+    "z": "五十、五十一、五十、四十九，和三百。"
+   },
+   {
+    "s": 46.74,
+    "e": 50.06,
+    "who": "Wei",
+    "en": "Three hundred? That can't be right. Measure that one again.",
+    "z": "三百？不可能。那個再量一次。",
+    "m": [
+     "Measure that one again"
+    ]
+   },
+   {
+    "s": 50.38,
+    "e": 51.97,
+    "who": "Leo",
+    "en": "Three hundred and two.",
+    "z": "三百零二。"
+   },
+   {
+    "s": 52.29,
+    "e": 56.36,
+    "who": "Wei",
+    "en": "Hmm. Let's test the machine. Use this sample. We know it's fifty.",
+    "z": "嗯。我們來測試機器。用這片樣品，我們知道它是五十。",
+    "m": [
+     "test the machine"
+    ]
+   },
+   {
+    "s": 56.68,
+    "e": 58.01,
+    "who": "Leo",
+    "en": "It says fifty.",
+    "z": "顯示五十。"
+   },
+   {
+    "s": 58.33,
+    "e": 62.18,
+    "who": "Wei",
+    "en": "So the machine is fine. Then we need to confirm it with Priya.",
+    "z": "那機器沒問題。這樣要跟 Priya 確認一下。",
+    "m": [
+     "we need to confirm it"
+    ]
+   },
+   {
+    "s": 62.5,
+    "e": 64.83,
+    "who": "Leo",
+    "en": "Before we call her, can I check one thing?",
+    "z": "打給她之前，我可以先檢查一件事嗎？"
+   },
+   {
+    "s": 65.15,
+    "e": 66.23,
+    "who": "Wei",
+    "en": "Sure. What is it?",
+    "z": "可以，什麼事？"
+   },
+   {
+    "s": 66.55,
+    "e": 69.77,
+    "who": "Leo",
+    "en": "I had a sticker on my glove this morning. Now it's gone.",
+    "z": "我早上手套上有一張貼紙，現在不見了。"
+   },
+   {
+    "s": 70.09,
+    "e": 71.28,
+    "who": "Wei",
+    "en": "What kind of sticker?",
+    "z": "什麼樣的貼紙？"
+   },
+   {
+    "s": 71.6,
+    "e": 73.46,
+    "who": "Leo",
+    "en": "A little frog. For good luck.",
+    "z": "一隻小青蛙，帶來好運的。"
+   },
+   {
+    "s": 73.78,
+    "e": 75.32,
+    "who": "Wei",
+    "en": "Turn the film over, Leo.",
+    "z": "Leo，把膜翻過來。"
+   },
+   {
+    "s": 75.64,
+    "e": 77.17,
+    "who": "Leo",
+    "en": "Oh. Hello, frog.",
+    "z": "喔，青蛙你好。"
+   },
+   {
+    "s": 77.49,
+    "e": 79.7,
+    "who": "Wei",
+    "en": "Well, now we can confirm one thing.",
+    "z": "好吧，現在我們可以確認一件事。",
+    "m": [
+     "we can confirm"
+    ]
+   },
+   {
+    "s": 80.02,
+    "e": 80.92,
+    "who": "Leo",
+    "en": "What's that?",
+    "z": "什麼事？"
+   },
+   {
+    "s": 81.24,
+    "e": 85.05,
+    "who": "Wei",
+    "en": "The film is fifty. And the frog is two hundred and fifty.",
+    "z": "膜是五十，青蛙是兩百五十。"
+   }
+  ],
+  "f": "audio/ep082-edb70273.mp3",
+  "b": 691629
+ },
+ "rv": {
+  "dur": 36.8,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.15,
+    "who": "中文",
+    "en": "首先，檢查機器。",
+    "q": 1
+   },
+   {
+    "s": 6.15,
+    "e": 7.63,
+    "who": "Wei",
+    "en": "First, check the machine.",
+    "why": "看看有沒有問題用 check；試試看能不能正常運作用 test。"
+   },
+   {
+    "s": 9.23,
+    "e": 11.27,
+    "who": "中文",
+    "en": "我們量五個地方，不是一個。",
+    "q": 1
+   },
+   {
+    "s": 15.27,
+    "e": 17.5,
+    "who": "Wei",
+    "en": "We measure five places, not one.",
+    "why": "得到數字的動作用 measure；places 是複數要加 s。"
+   },
+   {
+    "s": 19.1,
+    "e": 20.42,
+    "who": "中文",
+    "en": "那個再量一次。",
+    "q": 1
+   },
+   {
+    "s": 24.42,
+    "e": 25.92,
+    "who": "Wei",
+    "en": "Measure that one again.",
+    "why": "重做一次用 again 放句尾；one 代替剛剛那個點。"
+   },
+   {
+    "s": 27.52,
+    "e": 29.11,
+    "who": "中文",
+    "en": "我們需要跟她確認。",
+    "q": 1
+   },
+   {
+    "s": 33.11,
+    "e": 35.16,
+    "who": "Wei",
+    "en": "We need to confirm it with Priya.",
+    "why": "跟某人確認是 confirm it with，with 不能漏。"
+   }
+  ],
+  "f": "audio/rv082-a1c343ce.mp3",
+  "b": 294765
+ }
+}

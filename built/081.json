@@ -1,0 +1,326 @@
+{
+ "n": 81,
+ "level": 1,
+ "title": "Something Is Out There",
+ "zh": "外面有東西",
+ "grammar": "look / see / watch、hear / listen",
+ "scene": "聊影集與興趣",
+ "tags": [
+  "易混淆動詞"
+ ],
+ "ep": {
+  "dur": 83.6,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.8,
+    "who": "",
+    "en": "這一集，注意看和聽，是特地去做，還是不小心看到聽到，用的字不同。"
+   },
+   {
+    "s": 6.8,
+    "e": 9.3,
+    "who": "Lucy",
+    "en": "Look up, Wei. Can you see all those stars?",
+    "z": "抬頭看，Wei。你看得到那些星星嗎？"
+   },
+   {
+    "s": 9.62,
+    "e": 13.08,
+    "who": "Wei",
+    "en": "Wow. I can see thousands of them. It's so quiet here.",
+    "z": "哇，我看到好幾千顆。這裡好安靜。"
+   },
+   {
+    "s": 13.4,
+    "e": 16.08,
+    "who": "Lucy",
+    "en": "I love it. We can watch the sky all night.",
+    "z": "我超愛。我們可以看一整晚的天空。"
+   },
+   {
+    "s": 16.4,
+    "e": 17.81,
+    "who": "Wei",
+    "en": "Wait. Did you hear that?",
+    "z": "等等，你有聽到嗎？",
+    "m": [
+     "Did you hear that"
+    ]
+   },
+   {
+    "s": 18.13,
+    "e": 19.18,
+    "who": "Lucy",
+    "en": "Hear what?",
+    "z": "聽到什麼？"
+   },
+   {
+    "s": 19.5,
+    "e": 21.93,
+    "who": "Wei",
+    "en": "That sound. Listen. There it is again.",
+    "z": "那個聲音。你聽，又來了。",
+    "m": [
+     "Listen"
+    ]
+   },
+   {
+    "s": 22.25,
+    "e": 23.48,
+    "who": "Lucy",
+    "en": "That's the river.",
+    "z": "那是河流。"
+   },
+   {
+    "s": 23.8,
+    "e": 25.85,
+    "who": "Wei",
+    "en": "The river doesn't go crunch, crunch.",
+    "z": "河流不會喀滋喀滋叫。"
+   },
+   {
+    "s": 26.17,
+    "e": 28.41,
+    "who": "Lucy",
+    "en": "Maybe it's an animal. A small one.",
+    "z": "可能是動物吧，小小的。"
+   },
+   {
+    "s": 28.73,
+    "e": 32.3,
+    "who": "Wei",
+    "en": "How small? I'm looking for my flashlight. I can't find it.",
+    "z": "多小？我在找手電筒，找不到。",
+    "m": [
+     "I'm looking"
+    ]
+   },
+   {
+    "s": 32.62,
+    "e": 34.11,
+    "who": "Lucy",
+    "en": "It's in your hand.",
+    "z": "在你手上。"
+   },
+   {
+    "s": 34.43,
+    "e": 36.99,
+    "who": "Wei",
+    "en": "Oh. Thanks. I don't see anything out there.",
+    "z": "喔，謝謝。外面什麼都沒看到。",
+    "m": [
+     "I don't see anything"
+    ]
+   },
+   {
+    "s": 37.31,
+    "e": 40.03,
+    "who": "Lucy",
+    "en": "Then relax. Look at that big star over there.",
+    "z": "那就放輕鬆。你看那邊那顆大星星。",
+    "m": [
+     "Look at"
+    ]
+   },
+   {
+    "s": 40.35,
+    "e": 43.77,
+    "who": "Wei",
+    "en": "I'm listening, Lucy. I can't look and listen together.",
+    "z": "我在聽啦，Lucy，我沒辦法一邊看一邊聽。",
+    "m": [
+     "I'm listening"
+    ]
+   },
+   {
+    "s": 44.09,
+    "e": 46.05,
+    "who": "Lucy",
+    "en": "You're funny. Do you want some tea?",
+    "z": "你好好笑。要喝茶嗎？"
+   },
+   {
+    "s": 46.37,
+    "e": 48.79,
+    "who": "Wei",
+    "en": "Look! Something moved! Behind your bag!",
+    "z": "你看！有東西在動！在你包包後面！",
+    "m": [
+     "Look"
+    ]
+   },
+   {
+    "s": 49.11,
+    "e": 50.69,
+    "who": "Lucy",
+    "en": "Where? I can't see it.",
+    "z": "哪裡？我看不到。",
+    "m": [
+     "I can't see it"
+    ]
+   },
+   {
+    "s": 51.01,
+    "e": 54.53,
+    "who": "Wei",
+    "en": "It's right there. It's watching us. It has two big eyes.",
+    "z": "就在那裡，它在盯著我們，有兩顆大眼睛。",
+    "m": [
+     "watching us"
+    ]
+   },
+   {
+    "s": 54.85,
+    "e": 57.76,
+    "who": "Lucy",
+    "en": "Okay. Now I'm a little scared too. What do we do?",
+    "z": "好，現在我也有點怕了。怎麼辦？"
+   },
+   {
+    "s": 58.08,
+    "e": 61.07,
+    "who": "Wei",
+    "en": "I'm going to turn on the light. One, two, three.",
+    "z": "我要開燈了。一、二、三。"
+   },
+   {
+    "s": 61.39,
+    "e": 63.07,
+    "who": "Lucy",
+    "en": "Wei, that's my camera.",
+    "z": "Wei，那是我的相機。"
+   },
+   {
+    "s": 63.39,
+    "e": 64.47,
+    "who": "Wei",
+    "en": "It has eyes!",
+    "z": "它有眼睛！"
+   },
+   {
+    "s": 64.79,
+    "e": 67.42,
+    "who": "Lucy",
+    "en": "Those are two lenses. And the crunch, crunch?",
+    "z": "那是兩個鏡頭。那喀滋喀滋呢？"
+   },
+   {
+    "s": 67.74,
+    "e": 69.7,
+    "who": "Wei",
+    "en": "I don't know. I can still hear it.",
+    "z": "不知道，我還聽得到。"
+   },
+   {
+    "s": 70.02,
+    "e": 71.48,
+    "who": "Lucy",
+    "en": "Look at your feet.",
+    "z": "看看你的腳。",
+    "m": [
+     "Look at your feet"
+    ]
+   },
+   {
+    "s": 71.8,
+    "e": 74.5,
+    "who": "Wei",
+    "en": "My feet? Oh. I'm standing on the chips.",
+    "z": "我的腳？喔，我踩在洋芋片上。"
+   },
+   {
+    "s": 74.82,
+    "e": 77.25,
+    "who": "Lucy",
+    "en": "So all night, we were listening to our dinner.",
+    "z": "所以我們整晚都在聽我們的晚餐。"
+   },
+   {
+    "s": 77.57,
+    "e": 79.17,
+    "who": "Wei",
+    "en": "At least nobody saw us.",
+    "z": "至少沒有人看到。",
+    "m": [
+     "nobody saw us"
+    ]
+   },
+   {
+    "s": 79.49,
+    "e": 82.3,
+    "who": "Lucy",
+    "en": "The camera was on, Wei. I can't wait to watch it.",
+    "z": "相機是開著的，Wei，我等不及要看了。",
+    "m": [
+     "I can't wait to watch"
+    ]
+   }
+  ],
+  "f": "audio/ep081-5af76b1c.mp3",
+  "b": 669741
+ },
+ "rv": {
+  "dur": 35.7,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.69,
+    "who": "中文",
+    "en": "你有聽到嗎？",
+    "q": 1
+   },
+   {
+    "s": 5.69,
+    "e": 6.89,
+    "who": "Wei",
+    "en": "Did you hear that?",
+    "why": "聲音自己傳進耳朵用 hear；特地去聽才用 listen。"
+   },
+   {
+    "s": 8.49,
+    "e": 10.29,
+    "who": "中文",
+    "en": "我外面什麼都沒看到。",
+    "q": 1
+   },
+   {
+    "s": 14.29,
+    "e": 16.08,
+    "who": "Wei",
+    "en": "I don't see anything out there.",
+    "why": "有沒有看到是 see；特地去看某個方向才用 look。"
+   },
+   {
+    "s": 17.68,
+    "e": 18.9,
+    "who": "中文",
+    "en": "看看你的腳。",
+    "q": 1
+   },
+   {
+    "s": 22.9,
+    "e": 24.4,
+    "who": "Lucy",
+    "en": "Look at your feet.",
+    "why": "look 後面接東西要加 at，不能說 look your feet。"
+   },
+   {
+    "s": 26.0,
+    "e": 27.99,
+    "who": "中文",
+    "en": "我們可以看一整晚的天空。",
+    "q": 1
+   },
+   {
+    "s": 31.99,
+    "e": 34.12,
+    "who": "Lucy",
+    "en": "We can watch the sky all night.",
+    "why": "盯著看一段時間會變化的東西用 watch。"
+   }
+  ],
+  "f": "audio/rv081-853eeb43.mp3",
+  "b": 286509
+ }
+}

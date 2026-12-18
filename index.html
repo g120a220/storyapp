@@ -91,7 +91,7 @@ mark{background:#ffe58a;color:#2b2200;border-radius:3px;padding:0 2px}@media(pre
 <div id="bt"><button id="bk">倒退 10 秒</button><button id="pp" class="pri">播放</button><button id="nx">下一段</button></div></div></div>
 <audio id="a" playsinline preload="auto"></audio><audio id="me" playsinline></audio>
 <script>
-const VER='0.6.9',$=i=>document.getElementById(i),a=$('a');
+const VER='0.6.10',$=i=>document.getElementById(i),a=$('a');
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const mm=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
