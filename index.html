@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>故事耳機</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="故事耳機">
+<meta name="theme-color" content="#f3f5f1" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#14201d" media="(prefers-color-scheme:dark)">
+<style>
+:root{--bg:#f3f5f1;--card:#fff;--ink:#182622;--mut:#5c6b65;--line:#d6ddd7;--ac:#0f6b57;--on:#fff;--soft:#dcebe4;--rv:#8a4b08;--rvs:#f7e6cf;--bad:#a3271b}
+@media(prefers-color-scheme:dark){:root{--bg:#14201d;--card:#1d2c28;--ink:#e9f0ec;--mut:#9db0a8;--line:#33453f;--ac:#6fd0b4;--on:#0d1b17;--soft:#264339;--rv:#f2bd78;--rvs:#43331d;--bad:#ff9b8e}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,"PingFang TC","Noto Sans CJK TC",sans-serif;padding:max(16px,env(safe-area-inset-top)) 16px calc(150px + env(safe-area-inset-bottom));max-width:640px;margin:auto}
+h1{font-size:22px;margin:4px 0}h2{font-size:17px;margin:0 0 8px}p{margin:0 0 10px}.mut{color:var(--mut);font-size:15px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 14px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}button:disabled{opacity:.5}
+.pri{background:var(--ac);color:var(--on);border-color:var(--ac);font-weight:600}
+.two{display:grid;gap:10px}.two button{text-align:left;width:100%}.two small{display:block;font-weight:400}
+.q{display:flex;gap:6px;margin:10px 0 2px}.q i{flex:1;height:6px;border-radius:3px;background:var(--line)}.q i.r{flex:.5}.q i.on{background:var(--ac)}.q i.r.on{background:var(--rv)}
+#subs{max-height:46vh;overflow-y:auto;margin:10px -8px 0;-webkit-overflow-scrolling:touch}
+.ln{display:block;width:100%;text-align:left;border:0;border-radius:8px;padding:8px;min-height:0;color:var(--mut)}.ln b{font-size:13px;display:block;font-weight:600}
+.ln.cur{background:var(--soft);color:var(--ink)}.rv .ln.cur{background:var(--rvs)}
+.g{border-top:1px solid var(--line);padding:10px 0}.g:first-of-type{border:0}.g strong{display:block}
+#res{font-variant-numeric:tabular-nums}.ok{color:var(--ac);font-weight:700}.ng{color:var(--bad);font-weight:700}
+#log{font-size:14px;color:var(--mut);margin:8px 0;padding-left:20px}
+ol.how{padding-left:22px;margin:0 0 12px}
+#bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:8px 16px calc(10px + env(safe-area-inset-bottom))}
+#bar>div{max-width:608px;margin:auto}#bt{display:flex;gap:10px}#bt button{flex:1;font-size:15px;padding:6px;min-height:50px}#bt #pp{flex:1.3}
+input[type=range]{width:100%;accent-color:var(--ac);height:28px;margin:0}
+.tm{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}[hidden]{display:none!important}
+</style></head><body>
+<header><h1>故事耳機</h1><p class="mut">測試版：先確認 iPhone 鎖屏時會不會自動接下一段</p></header>
+
+<section id="test"><h2>鎖屏測試</h2>
+<ol class="how"><li>戴上耳機，按下面其中一個測試</li><li>馬上鎖屏，聽到換段為止</li><li>解鎖回來看結果</li></ol>
+<div class="two"><button class="pri" id="quick" disabled>快速測試<small>3 段聲音複習，約 2 分鐘，會換段 2 次</small></button>
+<button id="full" disabled>正式播放<small>隨機 3 集，再複習這 3 集，播完自動換下一組</small></button></div>
+<p class="mut" id="dl" role="status" style="margin:10px 0 0">準備音檔中…</p></section>
+
+<section id="result" hidden><h2>測試結果</h2><div id="res" role="status"></div><ol id="log"></ol>
+<div class="row"><button id="copy">複製結果</button><button id="clr">清除</button></div></section>
+
+<section id="now" hidden><h2 id="ti"></h2><p class="mut" id="gr"></p><div class="q" id="q" aria-hidden="true"></div><div id="subs"></div></section>
+<section id="gram" hidden><h2>文法重點</h2><p class="mut">點一句可以重聽。</p><div id="gl"></div></section>
+
+<section><h2>版本</h2><p id="ver"></p><p class="mut" id="vmsg" role="status"></p><div id="vlog"></div>
+<div class="row"><button id="chk">檢查更新</button><button class="pri" id="upd" hidden>立即更新</button></div></section>
+
+<div id="bar" hidden><div><input type="range" id="sk" min="0" max="1" step="0.001" value="0" aria-label="播放進度"><div class="tm"><span id="t0">0:00</span><span id="t1">0:00</span></div>
+<div id="bt"><button id="bk">倒退 10 秒</button><button id="pp" class="pri">播放</button><button id="nx">下一段</button></div></div></div>
+<audio id="a" playsinline preload="auto"></audio>
+<script>
+const VER='0.1.0',$=i=>document.getElementById(i),a=$('a');
+let D=[],urls={},list=[],idx=-1,mode='',seeking=false,stopAt=null;
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const mm=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* ---- audio files: kept in a cache, played from memory so no network is needed while locked ---- */
+async function blobOf(u){let c=null,r=null;try{c=await caches.open('audio');r=await c.match(u)}catch(e){}
+  if(!r){r=await fetch(u);if(!r.ok)throw Error(r.status);if(c)try{await c.put(u,r.clone())}catch(e){}}
+  return URL.createObjectURL(new Blob([await r.arrayBuffer()],{type:'audio/mpeg'}))}
+async function load(){
+  try{D=await (await fetch('data.json')).json();const fs=D.flatMap(e=>[e.ep.f,e.rv.f]);let n=0;
+    for(const f of fs){if(!urls[f])urls[f]=await blobOf(f);$('dl').textContent=`準備音檔中… ${++n}/${fs.length}`}
+    $('dl').textContent='音檔已存在手機裡，沒有網路也能聽。';$('quick').disabled=$('full').disabled=false;
+    try{const c=await caches.open('audio');for(const q of await c.keys())if(!fs.some(f=>q.url.endsWith(f)))c.delete(q)}catch(e){}
+  }catch(e){$('dl').innerHTML='音檔下載失敗，請確認有網路。 <button id="re">重試</button>';$('re').onclick=load}}
+
+/* ---- queue ---- */
+const shuf=x=>{x=[...x];for(let i=x.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[x[i],x[j]]=[x[j],x[i]]}return x};
+function group(){const g=shuf(D).slice(0,3);return [...g.map(e=>({e,k:'ep'})),...g.map(e=>({e,k:'rv'}))]}
+function start(m){mode=m;list=m==='quick'?D.map(e=>({e,k:'rv'})):group();log=[];saveLog();go(0)}
+const T=x=>x.k==='ep'?x.e.ep:x.e.rv;
+const name=x=>(x.k==='rv'?'複習：':'')+`第 ${x.e.n} 集 ${x.e.zh}`;
+function go(i){
+  if(i>=list.length){if(mode==='quick'){idx=list.length-1;ui();return}list=group();i=0}
+  idx=i;stopAt=null;a.src=urls[T(list[i]).f];play();meta();draw()}
+function play(){const p=a.play();if(p)p.catch(e=>{if(e.name!=='AbortError'&&trans)trans.err=e.name;ui()})}
+function next(){const x=list[idx];if(!x)return;trans=null;
+  if(mode==='full'&&x.k==='rv')go(list.length);else go(idx+1)}
+function back(){a.currentTime=Math.max(0,a.currentTime-10)}
+
+/* ---- transition measuring: did the next part start on time while the screen was off? ---- */
+let log=store.get('log',[]),trans=null,due=0,hid=[];
+const hiddenAt=t=>hid.some(h=>h[0]<=t&&(h[1]===null||h[1]>=t));
+if(document.hidden)hid.push([Date.now(),null]);
+document.addEventListener('visibilitychange',()=>{const n=Date.now();if(document.hidden)hid.push([n,null]);else{const h=hid[hid.length-1];if(h&&h[1]===null)h[1]=n;
+  setTimeout(()=>{if(trans&&a.paused)fail();draw();showLog()},1500)}});
+const mark=()=>{if(!a.paused&&isFinite(a.duration))due=Date.now()+(a.duration-a.currentTime)*1000/a.playbackRate};
+a.addEventListener('timeupdate',()=>{mark();if(stopAt!==null&&a.currentTime>=stopAt){stopAt=null;a.pause()}tick()});
+a.addEventListener('ended',()=>{if(idx>=list.length-1&&mode==='quick'){ui();return}
+  trans={due:due||Date.now(),from:name(list[idx])};go(idx+1);if(trans)trans.to=name(list[idx])});
+a.addEventListener('playing',()=>{mark();if(trans){const late=(Date.now()-trans.due)/1000;add(late<5,late)}ui()});
+function add(ok,late){log.push({ok,late:Math.max(0,late),lock:hiddenAt(trans.due),to:name(list[idx]),err:trans.err||''});trans=null;saveLog()}
+function fail(){add(false,(Date.now()-trans.due)/1000)}
+function saveLog(){store.set('log',log);showLog()}
+function summary(){const L=log.filter(x=>x.lock),ok=L.filter(x=>x.ok).length;return {L,ok}}
+function showLog(){$('result').hidden=!log.length;if(!log.length)return;const {L,ok}=summary();
+  $('res').innerHTML=!L.length?'目前的換段都發生在螢幕亮著的時候，還沒測到鎖屏。請按下播放後馬上鎖屏。':
+   ok===L.length?`<span class="ok">成功</span>：鎖屏時換段 ${L.length} 次，全部自動接上。`:
+   `<span class="ng">有失敗</span>：鎖屏時換段 ${L.length} 次，接上 ${ok} 次。`;
+  $('log').innerHTML=log.map(x=>`<li>${x.lock?'鎖屏':'螢幕亮'}｜接到「${esc(x.to)}」｜${x.ok?'成功':'沒接上'}，慢 ${x.late.toFixed(1)} 秒${x.err?'｜'+esc(x.err):''}</li>`).join('')}
+$('copy').onclick=async()=>{const {L,ok}=summary();const t=`故事耳機 v${VER}\n鎖屏換段 ${ok}/${L.length} 成功\n`+log.map(x=>`${x.lock?'鎖屏':'亮'} ${x.ok?'OK':'NG'} ${x.late.toFixed(1)}s ${x.err}`).join('\n')+`\n主畫面開啟：${navigator.standalone?'是':'否'}\n${navigator.userAgent}`;
+  try{await navigator.clipboard.writeText(t);$('copy').textContent='已複製'}catch(e){prompt('長按複製',t)}setTimeout(()=>$('copy').textContent='複製結果',2000)};
+$('clr').onclick=()=>{log=[];saveLog()};
+
+/* ---- lock screen and earphone controls ---- */
+function meta(){const x=list[idx];if(!('mediaSession'in navigator)||!x)return;
+  navigator.mediaSession.metadata=new MediaMetadata({title:name(x),artist:'The Formula',album:'故事耳機',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]})}
+if('mediaSession'in navigator){const h=(k,f)=>{try{navigator.mediaSession.setActionHandler(k,f)}catch(e){}};
+  h('play',play);h('pause',()=>a.pause());h('nexttrack',next);h('previoustrack',back);h('seekto',d=>{a.currentTime=d.seekTime})}
+try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+
+/* ---- drawing ---- */
+let cur=-1;
+function draw(){const x=list[idx];if(!x)return;$('now').hidden=$('bar').hidden=false;const t=T(x);
+  $('ti').textContent=name(x);$('gr').textContent=x.k==='ep'?'這集注意：'+x.e.grammar:'聽到中文後，先在心裡講出英文';
+  $('q').innerHTML=list.map((y,i)=>`<i class="${y.k==='rv'?'r ':''}${i<=idx?'on':''}"></i>`).join('');
+  $('subs').className=x.k==='rv'?'rv':'';$('subs').innerHTML=t.lines.map((l,i)=>`<button class="ln" data-i="${i}"><b>${esc(l.who)}</b><span>${esc(l.en)}</span></button>`).join('');
+  $('gram').hidden=false;const es=[...new Set(list.map(y=>y.e))];
+  $('gl').innerHTML=es.map(e=>`<p style="margin:14px 0 0"><b>第 ${e.n} 集</b> <span class="mut">${esc(e.grammar)}</span></p>`+e.rv.lines.map((l,i)=>l.why?`<div class="g"><button style="width:100%;text-align:left" data-e="${e.n}" data-i="${i}"><strong>${esc(l.en)}</strong><span class="mut">${esc(e.rv.lines[i-1].en)}</span></button><p class="mut" style="margin:6px 2px 0">${esc(l.why)}</p></div>`:'').join('')).join('');
+  cur=-1;tick();ui()}
+function tick(){const x=list[idx];if(!x||document.hidden)return;const t=T(x),s=a.currentTime;
+  if(!seeking&&isFinite(a.duration)&&a.duration)$('sk').value=s/a.duration;$('t0').textContent=mm(s);$('t1').textContent=mm(a.duration||t.dur);
+  const b=$('subs').children;let i=-1;t.lines.forEach((l,j)=>{if(s>=l.s-.05)i=j});
+  if(x.k==='rv')for(let j=0;j<b.length;j++)if(t.lines[j].why)b[j].lastChild.textContent=j<=i?t.lines[j].en:'……';
+  if(i!==cur){if(b[cur])b[cur].classList.remove('cur');cur=i;const el=b[i];if(el){el.classList.add('cur');const p=$('subs');p.scrollTop=el.offsetTop-p.offsetTop-p.clientHeight/2+el.clientHeight/2}}}
+function ui(){$('pp').textContent=a.paused?'播放':'暫停'}
+a.addEventListener('pause',ui);
+$('subs').onclick=e=>{const b=e.target.closest('.ln');if(!b)return;a.currentTime=T(list[idx]).lines[b.dataset.i].s;play()};
+$('gl').onclick=e=>{const b=e.target.closest('[data-e]');if(!b)return;const ep=D.find(x=>x.n==b.dataset.e),l=ep.rv.lines[b.dataset.i];
+  let i=list.findIndex(x=>x.e===ep&&x.k==='rv');trans=null;if(i!==idx)go(i);const f=()=>{a.currentTime=l.s;stopAt=l.e+.2;play()};a.readyState?f():a.addEventListener('loadedmetadata',f,{once:true})};
+$('pp').onclick=()=>a.paused?play():a.pause();$('bk').onclick=back;$('nx').onclick=next;
+$('sk').oninput=()=>{seeking=true};$('sk').onchange=()=>{a.currentTime=$('sk').value*a.duration;seeking=false};
+$('quick').onclick=()=>start('quick');$('full').onclick=()=>start('full');
+
+/* ---- version + update button ---- */
+const SHELL=['index.html','data.json','manifest.json','icon-180.png','icon-512.png'];
+const newer=(x,y)=>{x=x.split('.').map(Number);y=y.split('.').map(Number);for(let i=0;i<3;i++)if(x[i]!==y[i])return x[i]>y[i];return false};
+let nv=null;
+async function check(quiet){if(!quiet)$('vmsg').textContent='檢查中…';
+  try{const v=await (await fetch('version.json?t='+Date.now(),{cache:'no-store'})).json();
+    if(newer(v.ver,VER)){nv=v;$('vmsg').textContent=`有新版本 v${v.ver}`;$('vlog').innerHTML='<ul>'+v.log.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>';$('upd').hidden=false}
+    else $('vmsg').textContent='已經是最新版。'}catch(e){$('vmsg').textContent=quiet?'':'連不上網路，請稍後再試。'}}
+async function update(){$('upd').disabled=true;$('vmsg').textContent='更新中…';
+  try{const got=[];for(const f of SHELL){const r=await fetch(f+'?v='+nv.ver+'&t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;
+      if(f==='index.html'&&!(await r.clone().text()).includes(`VER='${nv.ver}'`))throw 1;got.push([f,r])}
+    const c=await caches.open('shell');for(const [f,r] of got)await c.put(new URL(f,location.href).href,r);
+    location.replace('./?u='+Date.now())}
+  catch(e){$('vmsg').textContent=e===1?'新版還在上架，過幾分鐘再按一次。':'更新失敗，舊版仍可使用，請再試一次。';$('upd').disabled=false}}
+$('ver').textContent='目前版本 v'+VER;$('chk').onclick=()=>check(false);$('upd').onclick=update;
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+showLog();load();check(true);
+</script></body></html>
