@@ -132,13 +132,8 @@
   },
   {
    "who": "Wei",
-   "en": "Time management, believe it or not.",
-   "z": "你可能不信，是時間管理。"
-  },
-  {
-   "who": "Wei",
-   "en": "I've been to it three times. It always runs over.",
-   "z": "我已經去過三次了，每次都超時。"
+   "en": "Time management, believe it or not. I've been to it three times, and it always runs over.",
+   "z": "你可能不信，是時間管理。我去過三次了，每次都超時。"
   },
   {
    "who": "Leo",

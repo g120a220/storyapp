@@ -30,8 +30,7 @@ B2–C1｜請人幫忙｜Could you…? / Would you mind + Ving
 | Leo | My mother is making dumplings tonight. | 我媽今晚包水餃。 |
 | Wei | Say no more. Go home. I'll skip the meeting. | 別說了，回家吧。我不去開會了。 |
 | Leo | What's the meeting about? | 那是什麼會？ |
-| Wei | Time management, believe it or not. | 你可能不信，是時間管理。 |
-| Wei | I've been to it three times. It always runs over. | 我已經去過三次了，每次都超時。 |
+| Wei | Time management, believe it or not. I've been to it three times, and it always runs over. | 你可能不信，是時間管理。我去過三次了，每次都超時。 |
 | Leo | You know what? Let's meet in the middle. I'll put them in at six, and **could you take them out** at eight? | 不然這樣，我們各退一步。我六點放進去，你八點拿出來好嗎？ |
 | Wei | Deal. That's a much better plan. You should run that meeting. | 成交，這計畫好多了。那個會應該由你來主持。 |
 | Leo | Thanks. And **would you mind lending me** an umbrella? It's raining cats and dogs out there. | 謝謝。那可以借我一把雨傘嗎？外面下超大。 |
