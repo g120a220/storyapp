@@ -1,0 +1,330 @@
+{
+ "n": 13,
+ "title": "The Wrong Ticket",
+ "zh": "買錯車票",
+ "grammar": "過去式：went / had / took / saw",
+ "scene": "同事閒聊",
+ "tags": [
+  "過去式"
+ ],
+ "ep": {
+  "dur": 108.7,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 2.98,
+    "who": "",
+    "en": "這一集，注意過去式，動詞都要變。"
+   },
+   {
+    "s": 3.98,
+    "e": 8.23,
+    "who": "Mia",
+    "en": "Morning, Wei. You look tired. How was your weekend?",
+    "z": "早，Wei。你看起來很累，週末過得怎樣？"
+   },
+   {
+    "s": 8.55,
+    "e": 11.1,
+    "who": "Wei",
+    "en": "It was fun, but it was also a disaster.",
+    "z": "很好玩，但也是一場災難。"
+   },
+   {
+    "s": 11.42,
+    "e": 12.93,
+    "who": "Mia",
+    "en": "Oh no. What happened?",
+    "z": "糟糕，發生什麼事？"
+   },
+   {
+    "s": 13.25,
+    "e": 15.41,
+    "who": "Wei",
+    "en": "I went to the beach with my friend Ben.",
+    "z": "我跟我朋友 Ben 去了海邊。",
+    "m": [
+     "I went to the beach"
+    ]
+   },
+   {
+    "s": 15.73,
+    "e": 19.0,
+    "who": "Mia",
+    "en": "That sounds nice. Where's the disaster?",
+    "z": "聽起來不錯啊，災難在哪？"
+   },
+   {
+    "s": 19.32,
+    "e": 23.98,
+    "who": "Wei",
+    "en": "We took the train at eight in the morning. We found our seats, and we sat down.",
+    "z": "我們搭早上八點的火車，找到座位就坐下了。",
+    "m": [
+     "We took the train",
+     "We found our seats",
+     "we sat down"
+    ]
+   },
+   {
+    "s": 24.3,
+    "e": 25.63,
+    "who": "Mia",
+    "en": "Okay. And then?",
+    "z": "好，然後呢？"
+   },
+   {
+    "s": 25.95,
+    "e": 29.61,
+    "who": "Wei",
+    "en": "Then a woman came and said, excuse me, these are my seats.",
+    "z": "然後一位女士走過來說，不好意思，這是我的位子。"
+   },
+   {
+    "s": 29.93,
+    "e": 31.58,
+    "who": "Mia",
+    "en": "Did you check your tickets?",
+    "z": "你有看一下車票嗎？"
+   },
+   {
+    "s": 31.9,
+    "e": 34.69,
+    "who": "Wei",
+    "en": "I did. They were the right seats, but the wrong day.",
+    "z": "有啊。座位是對的，但日期錯了。"
+   },
+   {
+    "s": 35.01,
+    "e": 37.34,
+    "who": "Mia",
+    "en": "No way. Who bought the tickets?",
+    "z": "不會吧。車票誰買的？",
+    "m": [
+     "Who bought the tickets"
+    ]
+   },
+   {
+    "s": 37.66,
+    "e": 40.66,
+    "who": "Wei",
+    "en": "I bought them. I chose Sunday, not Saturday.",
+    "z": "我買的。我選到星期日，不是星期六。",
+    "m": [
+     "I bought them"
+    ]
+   },
+   {
+    "s": 40.98,
+    "e": 43.51,
+    "who": "Mia",
+    "en": "Oh, Wei. So what did you do?",
+    "z": "唉，Wei。那你們怎麼辦？"
+   },
+   {
+    "s": 43.83,
+    "e": 47.84,
+    "who": "Wei",
+    "en": "We stood by the door for two hours. Ben didn't say a word.",
+    "z": "我們在車門邊站了兩個小時，Ben 一句話都沒說。"
+   },
+   {
+    "s": 48.16,
+    "e": 49.34,
+    "who": "Mia",
+    "en": "He was angry?",
+    "z": "他生氣了？"
+   },
+   {
+    "s": 49.66,
+    "e": 53.18,
+    "who": "Wei",
+    "en": "No, he was asleep. He slept on his feet the whole way.",
+    "z": "沒有，他睡著了。他整路站著睡。"
+   },
+   {
+    "s": 53.5,
+    "e": 57.34,
+    "who": "Mia",
+    "en": "That's amazing. Was the beach good, at least?",
+    "z": "太厲害了。至少海邊好玩吧？"
+   },
+   {
+    "s": 57.66,
+    "e": 63.33,
+    "who": "Wei",
+    "en": "It was beautiful. We swam for an hour, and then we ate some grilled squid at a small shop.",
+    "z": "很漂亮。我們游了一小時，然後在一家小店吃了烤魷魚。",
+    "m": [
+     "We swam",
+     "we ate some grilled squid"
+    ]
+   },
+   {
+    "s": 63.65,
+    "e": 67.36,
+    "who": "Mia",
+    "en": "Now I'm jealous. Did you take any pictures?",
+    "z": "現在換我羨慕了。你有拍照嗎？"
+   },
+   {
+    "s": 67.68,
+    "e": 71.38,
+    "who": "Wei",
+    "en": "I took about fifty. Then I dropped my phone in the water.",
+    "z": "拍了大概五十張，然後手機掉進水裡。",
+    "m": [
+     "I dropped my phone"
+    ]
+   },
+   {
+    "s": 71.7,
+    "e": 73.17,
+    "who": "Mia",
+    "en": "Stop it. You didn't.",
+    "z": "少來，不會吧。"
+   },
+   {
+    "s": 73.49,
+    "e": 76.41,
+    "who": "Wei",
+    "en": "I did. Ben saw it, and he jumped in after it.",
+    "z": "真的。Ben 看到，就跳下去撿。"
+   },
+   {
+    "s": 76.73,
+    "e": 80.97,
+    "who": "Mia",
+    "en": "He jumped into the sea for your phone? Did he get it?",
+    "z": "他為了你的手機跳進海裡？有撿到嗎？"
+   },
+   {
+    "s": 81.29,
+    "e": 84.67,
+    "who": "Wei",
+    "en": "He did. The phone was fine, but he lost his glasses.",
+    "z": "有。手機沒事，但他眼鏡不見了。",
+    "m": [
+     "he lost his glasses"
+    ]
+   },
+   {
+    "s": 84.99,
+    "e": 88.1,
+    "who": "Mia",
+    "en": "Poor Ben. So how did you get home?",
+    "z": "可憐的 Ben。那你們怎麼回家的？"
+   },
+   {
+    "s": 88.42,
+    "e": 92.26,
+    "who": "Wei",
+    "en": "We had tickets for Sunday, right? So we stayed one more night.",
+    "z": "我們的票是星期日的，對吧？所以就多住了一晚。"
+   },
+   {
+    "s": 92.58,
+    "e": 95.79,
+    "who": "Mia",
+    "en": "So the wrong tickets were the right tickets.",
+    "z": "所以買錯的票，變成買對了。"
+   },
+   {
+    "s": 96.11,
+    "e": 98.35,
+    "who": "Wei",
+    "en": "Exactly. That's what I told Ben.",
+    "z": "沒錯，我就是這樣跟 Ben 說的。",
+    "m": [
+     "I told Ben"
+    ]
+   },
+   {
+    "s": 98.67,
+    "e": 100.0,
+    "who": "Mia",
+    "en": "And what did he say?",
+    "z": "那他怎麼說？"
+   },
+   {
+    "s": 100.32,
+    "e": 103.14,
+    "who": "Wei",
+    "en": "He said, next time, I'm buying the tickets.",
+    "z": "他說，下次車票我來買。"
+   },
+   {
+    "s": 103.46,
+    "e": 107.38,
+    "who": "Mia",
+    "en": "Smart man. Come on, let's get some coffee.",
+    "z": "聰明人。走吧，去喝杯咖啡。"
+   }
+  ],
+  "f": "audio/ep013-9e5a4aef.mp3",
+  "b": 870381
+ },
+ "rv": {
+  "dur": 39.2,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.29,
+    "who": "中文",
+    "en": "我跟我朋友去了海邊。",
+    "q": 1
+   },
+   {
+    "s": 6.29,
+    "e": 8.45,
+    "who": "Wei",
+    "en": "I went to the beach with my friend Ben.",
+    "why": "go 的過去式是 went；beach 前面要有 the。"
+   },
+   {
+    "s": 10.05,
+    "e": 12.05,
+    "who": "中文",
+    "en": "我們搭早上八點的火車。",
+    "q": 1
+   },
+   {
+    "s": 16.05,
+    "e": 18.24,
+    "who": "Wei",
+    "en": "We took the train at eight in the morning.",
+    "why": "take 變 took；搭火車要說 the train。"
+   },
+   {
+    "s": 19.84,
+    "e": 20.91,
+    "who": "中文",
+    "en": "你有拍照嗎？",
+    "q": 1
+   },
+   {
+    "s": 24.91,
+    "e": 26.77,
+    "who": "Mia",
+    "en": "Did you take any pictures?",
+    "why": "已經用 Did，動詞就回到原形 take；pictures 加 s。"
+   },
+   {
+    "s": 28.37,
+    "e": 30.73,
+    "who": "中文",
+    "en": "手機沒事，但他的眼鏡不見了。",
+    "q": 1
+   },
+   {
+    "s": 34.73,
+    "e": 37.6,
+    "who": "Wei",
+    "en": "The phone was fine, but he lost his glasses.",
+    "why": "fine 是形容詞，前面要有 was；lose 變 lost。"
+   }
+  ],
+  "f": "audio/rv013-5630abc2.mp3",
+  "b": 314349
+ }
+}
