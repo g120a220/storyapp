@@ -256,4 +256,4 @@ C1–C2｜客戶與簡報｜過去式、冠詞、第三人稱一起用
 - 三月的時候，一位客戶打給我們。 → In March, a customer called us.（第一次提到的人用 a；月份前用 in；過去的事 call 加 ed。）
 - 每個樣品她都檢查兩次。 → She checks every sample twice.（she 後面的 check 加 s；every 後面用單數 sample。）
 - 讓大家慢慢消化。 → Let it sink in.（sink in 是讓話或事實慢慢被理解、感受到，演講停頓時常說。）
-- 沒有人歡呼。 → Nobody cheered.（過去式 cheer 要加 ed；nobody 已經是否定，不用 didn't。）
+- 沒有人歡呼，我們只是站在那裡。 → Nobody cheered. We just stood there.（過去式 cheer 要加 ed；nobody 已經是否定，不用 didn't。）
