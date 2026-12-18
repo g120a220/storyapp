@@ -1,0 +1,345 @@
+{
+ "n": 120,
+ "level": 3,
+ "title": "Nobody Remembered",
+ "zh": "沒有人記得",
+ "grammar": "各種時態和委婉說法混用",
+ "scene": "聊家人朋友",
+ "tags": [
+  "綜合複習"
+ ],
+ "ep": {
+  "dur": 125.1,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.32,
+    "who": "",
+    "en": "最後一集，把前面學過的時態、推測和委婉的說法，全部放在一起聽一遍。"
+   },
+   {
+    "s": 7.32,
+    "e": 10.27,
+    "who": "Emma",
+    "en": "Wei! What a surprise. You should have called before coming over.",
+    "z": "Wei！真意外。你過來之前應該先打個電話。"
+   },
+   {
+    "s": 10.59,
+    "e": 15.06,
+    "who": "Wei",
+    "en": "I was in the neighborhood. Are you busy? You've got flour on your nose.",
+    "z": "我剛好在附近。你在忙嗎？你鼻子上有麵粉。"
+   },
+   {
+    "s": 15.38,
+    "e": 18.05,
+    "who": "Emma",
+    "en": "Do I? I've been cleaning. With flour. It's a new method.",
+    "z": "有嗎？我在打掃，用麵粉，是新的方法。",
+    "m": [
+     "I've been cleaning"
+    ]
+   },
+   {
+    "s": 18.37,
+    "e": 21.87,
+    "who": "Wei",
+    "en": "Right. So, um, do you happen to know what day it is today?",
+    "z": "好。那個，你知道今天是什麼日子嗎？",
+    "m": [
+     "do you happen to know"
+    ]
+   },
+   {
+    "s": 22.19,
+    "e": 25.02,
+    "who": "Emma",
+    "en": "It's Wednesday. Bin day. Why, is something on your mind?",
+    "z": "星期三，收垃圾的日子。怎麼了，你有心事嗎？"
+   },
+   {
+    "s": 25.34,
+    "e": 29.35,
+    "who": "Wei",
+    "en": "No, no. It's nothing. I just thought somebody might have mentioned it.",
+    "z": "沒有沒有，沒事。我只是以為會有人提到。",
+    "m": [
+     "I just thought somebody might have"
+    ]
+   },
+   {
+    "s": 29.67,
+    "e": 33.5,
+    "who": "Ben",
+    "en": "Emma, where do you want the balloons? Oh. Hi, Wei. I didn't see you there.",
+    "z": "Emma，氣球要放哪裡？喔，嗨，Wei，我沒看到你在那裡。"
+   },
+   {
+    "s": 33.82,
+    "e": 37.72,
+    "who": "Wei",
+    "en": "Ben? What are you doing at my sister's place? And what balloons?",
+    "z": "Ben？你在我姊家做什麼？什麼氣球？"
+   },
+   {
+    "s": 38.04,
+    "e": 40.72,
+    "who": "Ben",
+    "en": "Balloons? I said bathroom. Where's the bathroom?",
+    "z": "氣球？我說的是「盥洗室」，盥洗室在哪裡？"
+   },
+   {
+    "s": 41.04,
+    "e": 43.83,
+    "who": "Emma",
+    "en": "He came to fix the sink. He's very handy, apparently.",
+    "z": "他來修水槽，聽說他手很巧。",
+    "m": [
+     "He came to fix"
+    ]
+   },
+   {
+    "s": 44.15,
+    "e": 47.45,
+    "who": "Wei",
+    "en": "Ben once called me because he couldn't open a window.",
+    "z": "Ben 有一次打電話給我，因為他打不開窗戶。",
+    "m": [
+     "because he couldn't open"
+    ]
+   },
+   {
+    "s": 47.77,
+    "e": 49.99,
+    "who": "Ben",
+    "en": "I've grown as a person since then.",
+    "z": "我從那之後成長了很多。"
+   },
+   {
+    "s": 50.31,
+    "e": 56.2,
+    "who": "Wei",
+    "en": "You two are acting very strange. If I didn't know better, I'd say you were hiding something.",
+    "z": "你們兩個怪怪的。要不是我了解你們，我會說你們在隱瞞什麼。",
+    "m": [
+     "If I didn't know better",
+     "I'd say"
+    ]
+   },
+   {
+    "s": 56.52,
+    "e": 58.78,
+    "who": "Emma",
+    "en": "Hiding something? Us? Perish the thought.",
+    "z": "隱瞞？我們？怎麼可能。"
+   },
+   {
+    "s": 59.1,
+    "e": 62.67,
+    "who": "Wei",
+    "en": "Then why is there a trail of glitter leading to the kitchen?",
+    "z": "那為什麼有一排亮粉一路通到廚房？"
+   },
+   {
+    "s": 62.99,
+    "e": 65.06,
+    "who": "Ben",
+    "en": "Emma's had a glittery sort of day.",
+    "z": "Emma 今天過得比較閃亮。"
+   },
+   {
+    "s": 65.38,
+    "e": 68.62,
+    "who": "Emma",
+    "en": "Wei, would you mind going to the shop for me? We've run out of milk.",
+    "z": "Wei，可以幫我去一趟商店嗎？牛奶沒了。",
+    "m": [
+     "would you mind going"
+    ]
+   },
+   {
+    "s": 68.94,
+    "e": 71.97,
+    "who": "Wei",
+    "en": "There are four cartons on the table behind you.",
+    "z": "你後面桌上有四盒。"
+   },
+   {
+    "s": 72.29,
+    "e": 75.81,
+    "who": "Emma",
+    "en": "We've run out of room for them, then. Off you go. Take your time. An hour, say.",
+    "z": "那就是沒地方放了。快去吧，慢慢來，大概一個小時。"
+   },
+   {
+    "s": 76.13,
+    "e": 80.03,
+    "who": "Wei",
+    "en": "An hour to buy milk you already have. I can take a hint.",
+    "z": "花一個小時去買你已經有的牛奶。我聽得懂暗示。"
+   },
+   {
+    "s": 80.35,
+    "e": 84.22,
+    "who": "Ben",
+    "en": "Oh, for goodness' sake, look at his little face. I can't do this, Emma.",
+    "z": "喔，真是的，你看他那張臉。Emma，我演不下去了。"
+   },
+   {
+    "s": 84.54,
+    "e": 87.32,
+    "who": "Emma",
+    "en": "Ben, don't you dare. We've kept this quiet for three weeks.",
+    "z": "Ben，你敢。我們已經保密三個禮拜了。"
+   },
+   {
+    "s": 87.64,
+    "e": 92.16,
+    "who": "Ben",
+    "en": "He thinks we've forgotten! Wei, it's your birthday. We know. Everybody's coming at six.",
+    "z": "他以為我們忘了！Wei，今天是你生日，我們知道，大家六點要來。",
+    "m": [
+     "He thinks we've forgotten"
+    ]
+   },
+   {
+    "s": 92.48,
+    "e": 94.58,
+    "who": "Wei",
+    "en": "Everybody? Who's everybody?",
+    "z": "大家？大家是誰？"
+   },
+   {
+    "s": 94.9,
+    "e": 99.63,
+    "who": "Emma",
+    "en": "Your whole team, your neighbor, your roommate with his own cleaning kit. And Jay, believe it or not.",
+    "z": "你整組同事、你的鄰居、你那個自備清潔用品的室友。還有 Jay，信不信由你。"
+   },
+   {
+    "s": 99.95,
+    "e": 101.76,
+    "who": "Wei",
+    "en": "Jay? He actually replied?",
+    "z": "Jay？他真的回訊息了？"
+   },
+   {
+    "s": 102.08,
+    "e": 103.99,
+    "who": "Emma",
+    "en": "One word. Yes. I've framed it.",
+    "z": "一個字：好。我把它裱起來了。"
+   },
+   {
+    "s": 104.31,
+    "e": 108.76,
+    "who": "Wei",
+    "en": "I don't know what to say. I'd convinced myself that nobody remembered.",
+    "z": "我不知道該說什麼。我本來已經說服自己，沒有人記得了。",
+    "m": [
+     "I'd convinced myself"
+    ]
+   },
+   {
+    "s": 109.08,
+    "e": 114.48,
+    "who": "Ben",
+    "en": "You daft thing. You've spent all year looking after everybody else. It was bound to come back around.",
+    "z": "傻瓜。你整年都在照顧別人，總會輪到你的。",
+    "m": [
+     "You've spent all year"
+    ]
+   },
+   {
+    "s": 114.8,
+    "e": 119.56,
+    "who": "Emma",
+    "en": "Now, act surprised at six, or I'll never forgive either of you. Let's see your surprised face.",
+    "z": "好了，六點的時候要裝得很驚訝，不然我不會原諒你們兩個。來，驚訝的表情做給我看。"
+   },
+   {
+    "s": 119.88,
+    "e": 120.8,
+    "who": "Wei",
+    "en": "How's this?",
+    "z": "這樣呢？"
+   },
+   {
+    "s": 121.12,
+    "e": 123.73,
+    "who": "Ben",
+    "en": "You look like you've swallowed a bee. It's perfect.",
+    "z": "你看起來像吞了一隻蜜蜂，完美。",
+    "m": [
+     "You look like you've swallowed"
+    ]
+   }
+  ],
+  "f": "audio/ep120-2effcf1e.mp3",
+  "b": 1001133
+ },
+ "rv": {
+  "dur": 37.6,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.61,
+    "who": "中文",
+    "en": "我會說你們在隱瞞什麼。",
+    "q": 1
+   },
+   {
+    "s": 6.61,
+    "e": 8.45,
+    "who": "Wei",
+    "en": "I'd say you were hiding something.",
+    "why": "假設語氣用 I'd，後面退成 were；這樣說比直接指控委婉。"
+   },
+   {
+    "s": 10.05,
+    "e": 11.83,
+    "who": "中文",
+    "en": "可以幫我去一趟商店嗎？",
+    "q": 1
+   },
+   {
+    "s": 15.83,
+    "e": 18.13,
+    "who": "Emma",
+    "en": "Would you mind going to the shop for me?",
+    "why": "would you mind 後面接 ing，是很客氣的請求。"
+   },
+   {
+    "s": 19.73,
+    "e": 21.0,
+    "who": "中文",
+    "en": "我聽得懂暗示。",
+    "q": 1
+   },
+   {
+    "s": 25.0,
+    "e": 26.32,
+    "who": "Wei",
+    "en": "I can take a hint.",
+    "why": "take a hint 是聽懂別人沒明說的意思，常在被委婉趕走時說。"
+   },
+   {
+    "s": 27.92,
+    "e": 29.83,
+    "who": "中文",
+    "en": "這總會回到你身上的。",
+    "q": 1
+   },
+   {
+    "s": 33.83,
+    "e": 35.98,
+    "who": "Ben",
+    "en": "It was bound to come back around.",
+    "why": "be bound to 是一定會、註定會，後面用原形。"
+   }
+  ],
+  "f": "audio/rv120-b941faf2.mp3",
+  "b": 301293
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "n": 116,
+ "level": 2,
+ "title": "The Long Way Round",
+ "zh": "繞一點路",
+ "grammar": "How long have you…? 和過去式追問",
+ "scene": "旅行與交通",
+ "tags": [
+  "現在完成式"
+ ],
+ "ep": {
+  "dur": 111.1,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.56,
+    "who": "",
+    "en": "這一集，注意聊對方做了多久、去過哪裡，和問當時的細節，時態要換。"
+   },
+   {
+    "s": 6.56,
+    "e": 7.77,
+    "who": "Driver",
+    "en": "Evening. Where to?",
+    "z": "晚安，去哪裡？"
+   },
+   {
+    "s": 8.09,
+    "e": 12.4,
+    "who": "Wei",
+    "en": "The train station, please. I've got forty minutes, so there's no rush.",
+    "z": "火車站，麻煩了。我還有四十分鐘，不趕。"
+   },
+   {
+    "s": 12.72,
+    "e": 16.44,
+    "who": "Driver",
+    "en": "Music to my ears. Usually people jump in and shout, hurry.",
+    "z": "真是好消息。平常大家都是跳上車就喊快一點。"
+   },
+   {
+    "s": 16.76,
+    "e": 19.02,
+    "who": "Wei",
+    "en": "How long have you been driving a taxi?",
+    "z": "你開計程車多久了？",
+    "m": [
+     "How long have you been driving"
+    ]
+   },
+   {
+    "s": 19.34,
+    "e": 22.9,
+    "who": "Driver",
+    "en": "I've been driving for twenty-two years. Same seat. Third car.",
+    "z": "二十二年了。同一個座位，第三台車。",
+    "m": [
+     "I've been driving for twenty-two years"
+    ]
+   },
+   {
+    "s": 23.22,
+    "e": 25.43,
+    "who": "Wei",
+    "en": "Wow. You must have met some characters.",
+    "z": "哇，你一定遇過不少怪人。",
+    "m": [
+     "You must have met"
+    ]
+   },
+   {
+    "s": 25.75,
+    "e": 30.1,
+    "who": "Driver",
+    "en": "You have no idea. I've had a bride, a goat, and a man dressed as a banana.",
+    "z": "你想像不到。我載過新娘、羊，還有一個扮成香蕉的男人。",
+    "m": [
+     "I've had a bride"
+    ]
+   },
+   {
+    "s": 30.42,
+    "e": 31.98,
+    "who": "Wei",
+    "en": "Not all at once, I hope.",
+    "z": "希望不是同一趟。"
+   },
+   {
+    "s": 32.3,
+    "e": 36.12,
+    "who": "Driver",
+    "en": "The goat and the bride were together. Family farm. Very happy couple.",
+    "z": "羊跟新娘是一起的，家裡開農場，很幸福的一對。"
+   },
+   {
+    "s": 36.44,
+    "e": 39.43,
+    "who": "Wei",
+    "en": "Has anyone ever left something strange behind?",
+    "z": "有沒有人忘了什麼奇怪的東西？",
+    "m": [
+     "Has anyone ever left"
+    ]
+   },
+   {
+    "s": 39.75,
+    "e": 44.92,
+    "who": "Driver",
+    "en": "False teeth, twice. And once, a cello. I drove around for an hour looking for the owner.",
+    "z": "假牙，兩次。還有一次是大提琴，我開車繞了一小時找失主。",
+    "m": [
+     "I drove around for an hour"
+    ]
+   },
+   {
+    "s": 45.24,
+    "e": 46.44,
+    "who": "Wei",
+    "en": "Did you find him?",
+    "z": "有找到嗎？",
+    "m": [
+     "Did you find him"
+    ]
+   },
+   {
+    "s": 46.76,
+    "e": 52.23,
+    "who": "Driver",
+    "en": "Her. She was sitting on the steps of the concert hall, in tears. She played for me right there on the pavement.",
+    "z": "是她。她坐在音樂廳的階梯上哭，後來就在人行道上拉琴給我聽。"
+   },
+   {
+    "s": 52.55,
+    "e": 55.01,
+    "who": "Wei",
+    "en": "That gives me chills. What did she play?",
+    "z": "聽得我起雞皮疙瘩。她拉了什麼？",
+    "m": [
+     "What did she play"
+    ]
+   },
+   {
+    "s": 55.33,
+    "e": 60.3,
+    "who": "Driver",
+    "en": "No clue. I've never heard it since. I've been trying to hum it to passengers for nine years.",
+    "z": "不知道，之後再也沒聽過。九年來我一直哼給乘客聽。",
+    "m": [
+     "I've never heard it since"
+    ]
+   },
+   {
+    "s": 60.62,
+    "e": 62.84,
+    "who": "Wei",
+    "en": "Try me. I'm pretty good with tunes.",
+    "z": "哼給我聽聽，我對旋律滿在行的。"
+   },
+   {
+    "s": 63.16,
+    "e": 66.38,
+    "who": "Driver",
+    "en": "You sure? It goes up, up, and then slowly down, like a leaf.",
+    "z": "你確定？它往上、往上，然後慢慢落下，像葉子一樣。"
+   },
+   {
+    "s": 66.7,
+    "e": 70.49,
+    "who": "Wei",
+    "en": "Hm. I don't recognize it, I'm afraid. But it's beautiful.",
+    "z": "嗯，抱歉我聽不出來，但很美。"
+   },
+   {
+    "s": 70.81,
+    "e": 74.37,
+    "who": "Driver",
+    "en": "That's what everybody says. I've asked about ten thousand people.",
+    "z": "大家都這樣說，我問過大概一萬個人了。",
+    "m": [
+     "I've asked about ten thousand people"
+    ]
+   },
+   {
+    "s": 74.69,
+    "e": 77.6,
+    "who": "Wei",
+    "en": "Have you ever thought of going back to the concert hall?",
+    "z": "你有想過回那個音樂廳看看嗎？",
+    "m": [
+     "Have you ever thought of"
+    ]
+   },
+   {
+    "s": 77.92,
+    "e": 80.83,
+    "who": "Driver",
+    "en": "And say what? You cried in my cab nine years ago?",
+    "z": "然後說什麼？你九年前在我車上哭過？"
+   },
+   {
+    "s": 81.15,
+    "e": 85.84,
+    "who": "Wei",
+    "en": "Why not? Wait, slow down. Look at that poster, by the traffic light.",
+    "z": "有何不可？等等，慢一點。你看那張海報，紅綠燈旁邊。"
+   },
+   {
+    "s": 86.16,
+    "e": 89.71,
+    "who": "Driver",
+    "en": "Well, I'll be. That's her. That's the cello. Tonight, at half past seven.",
+    "z": "不會吧。是她，就是那把大提琴。今天晚上七點半。"
+   },
+   {
+    "s": 90.03,
+    "e": 93.18,
+    "who": "Wei",
+    "en": "That's in fifteen minutes. And it's on the way, isn't it?",
+    "z": "再十五分鐘就開始了，而且順路，對吧？"
+   },
+   {
+    "s": 93.5,
+    "e": 96.1,
+    "who": "Driver",
+    "en": "It's the long way round. You'd miss your train.",
+    "z": "要繞路，你會錯過火車。"
+   },
+   {
+    "s": 96.42,
+    "e": 100.8,
+    "who": "Wei",
+    "en": "There's another one at ten. Besides, now I need to know how it ends.",
+    "z": "十點還有一班。再說，我現在一定要知道結局。"
+   },
+   {
+    "s": 101.12,
+    "e": 104.09,
+    "who": "Driver",
+    "en": "In that case, the ride's on me. Seat belt, please.",
+    "z": "那這趟我請客。安全帶繫好。"
+   },
+   {
+    "s": 104.41,
+    "e": 107.33,
+    "who": "Wei",
+    "en": "You've waited nine years. You're allowed to hurry.",
+    "z": "你都等九年了，可以開快一點點。"
+   },
+   {
+    "s": 107.65,
+    "e": 109.78,
+    "who": "Driver",
+    "en": "Not a chance. I've never had a ticket.",
+    "z": "想得美，我從來沒被開過罰單。",
+    "m": [
+     "I've never had a ticket"
+    ]
+   }
+  ],
+  "f": "audio/ep116-e7d5fac9.mp3",
+  "b": 889581
+ },
+ "rv": {
+  "dur": 34.9,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.33,
+    "who": "中文",
+    "en": "你開計程車多久了？",
+    "q": 1
+   },
+   {
+    "s": 6.33,
+    "e": 8.63,
+    "who": "Wei",
+    "en": "How long have you been driving a taxi?",
+    "why": "從以前開到現在，用 have been 加 ing；不能說 how long do you drive。"
+   },
+   {
+    "s": 10.23,
+    "e": 11.33,
+    "who": "中文",
+    "en": "有找到他嗎？",
+    "q": 1
+   },
+   {
+    "s": 15.33,
+    "e": 16.57,
+    "who": "Wei",
+    "en": "Did you find him?",
+    "why": "追問當時的細節改用過去式，did 後面用原形 find。"
+   },
+   {
+    "s": 18.17,
+    "e": 19.83,
+    "who": "中文",
+    "en": "聽得我起雞皮疙瘩。",
+    "q": 1
+   },
+   {
+    "s": 23.83,
+    "e": 25.19,
+    "who": "Wei",
+    "en": "That gives me chills.",
+    "why": "give me chills 是感動或震撼到起雞皮疙瘩；that 是單數，gives 要加 s。"
+   },
+   {
+    "s": 26.79,
+    "e": 28.07,
+    "who": "中文",
+    "en": "這趟我請客。",
+    "q": 1
+   },
+   {
+    "s": 32.07,
+    "e": 33.28,
+    "who": "Driver",
+    "en": "The ride's on me.",
+    "why": "on me 是我請客，吃飯時常說 it's on me。"
+   }
+  ],
+  "f": "audio/rv116-539124a7.mp3",
+  "b": 279789
+ }
+}

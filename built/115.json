@@ -1,0 +1,310 @@
+{
+ "n": 115,
+ "level": 2,
+ "title": "She Won't Start",
+ "zh": "發不動",
+ "grammar": "might be / can't be / must be",
+ "scene": "生活大小事",
+ "tags": [
+  "推測"
+ ],
+ "ep": {
+  "dur": 103.3,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.05,
+    "who": "",
+    "en": "這一集，注意一起猜故障原因的時候，有把握和沒把握的說法，用的字不同。"
+   },
+   {
+    "s": 7.05,
+    "e": 9.37,
+    "who": "Clerk",
+    "en": "Morning. You walked that thing all the way here?",
+    "z": "早。你一路把它牽過來的？"
+   },
+   {
+    "s": 9.69,
+    "e": 13.94,
+    "who": "Wei",
+    "en": "Two kilometers, uphill. She won't start. She just coughs at me.",
+    "z": "兩公里，上坡。它發不動，只會對我咳嗽。"
+   },
+   {
+    "s": 14.26,
+    "e": 16.86,
+    "who": "Clerk",
+    "en": "It might be the battery. When did you last change it?",
+    "z": "可能是電池。你上次換是什麼時候？",
+    "m": [
+     "It might be the battery"
+    ]
+   },
+   {
+    "s": 17.18,
+    "e": 21.06,
+    "who": "Wei",
+    "en": "In spring, so it can't be that. The lights come on just fine.",
+    "z": "春天，所以不可能是電池，燈都會亮。",
+    "m": [
+     "it can't be that"
+    ]
+   },
+   {
+    "s": 21.38,
+    "e": 24.94,
+    "who": "Clerk",
+    "en": "Fair enough. Then it could be the spark plug. How old is this girl?",
+    "z": "有道理。那可能是火星塞。這位小姐幾歲了？",
+    "m": [
+     "it could be the spark plug"
+    ]
+   },
+   {
+    "s": 25.26,
+    "e": 27.05,
+    "who": "Wei",
+    "en": "Eleven. But she's young at heart.",
+    "z": "十一歲，但她有顆年輕的心。"
+   },
+   {
+    "s": 27.37,
+    "e": 29.79,
+    "who": "Clerk",
+    "en": "I can hear that. When did it start acting up?",
+    "z": "聽得出來。什麼時候開始出問題的？"
+   },
+   {
+    "s": 30.11,
+    "e": 34.33,
+    "who": "Wei",
+    "en": "This morning, out of nowhere. She was running like a dream last night.",
+    "z": "今天早上，突然就這樣。昨晚還跑得很順。"
+   },
+   {
+    "s": 34.65,
+    "e": 36.34,
+    "who": "Clerk",
+    "en": "Did you leave it out in the rain?",
+    "z": "你有讓它淋雨嗎？"
+   },
+   {
+    "s": 36.66,
+    "e": 41.05,
+    "who": "Wei",
+    "en": "It did rain. I parked under a tree, though, so she can't have got that wet.",
+    "z": "是有下雨，不過我停在樹下，應該不會太濕。",
+    "m": [
+     "she can't have got"
+    ]
+   },
+   {
+    "s": 41.37,
+    "e": 45.02,
+    "who": "Clerk",
+    "en": "Let's have a look. Well, the plug's clean. It must be something with the air.",
+    "z": "我來看看。嗯，火星塞是乾淨的，那一定是進氣的問題。",
+    "m": [
+     "It must be something"
+    ]
+   },
+   {
+    "s": 45.34,
+    "e": 48.48,
+    "who": "Wei",
+    "en": "Is that expensive? Please break it to me gently.",
+    "z": "那很貴嗎？請委婉地告訴我。"
+   },
+   {
+    "s": 48.8,
+    "e": 52.71,
+    "who": "Clerk",
+    "en": "Depends. Was there anything odd this morning? Any smells, any noises?",
+    "z": "看情況。今天早上有什麼奇怪的嗎？味道或聲音？"
+   },
+   {
+    "s": 53.03,
+    "e": 56.7,
+    "who": "Wei",
+    "en": "It might be nothing, but I found some peanut shells on the seat.",
+    "z": "可能沒什麼，但我在坐墊上看到一些花生殼。",
+    "m": [
+     "It might be nothing"
+    ]
+   },
+   {
+    "s": 57.02,
+    "e": 59.39,
+    "who": "Clerk",
+    "en": "Peanut shells. And you parked under a tree.",
+    "z": "花生殼，而且你停在樹下。"
+   },
+   {
+    "s": 59.71,
+    "e": 61.41,
+    "who": "Wei",
+    "en": "Why are you smiling like that?",
+    "z": "你幹嘛那樣笑？"
+   },
+   {
+    "s": 61.73,
+    "e": 65.35,
+    "who": "Clerk",
+    "en": "Hand me that flashlight. Yep. Thought so. Come and see for yourself.",
+    "z": "手電筒拿給我。對，果然，你自己過來看。"
+   },
+   {
+    "s": 65.67,
+    "e": 67.62,
+    "who": "Wei",
+    "en": "Is that a nest? In my scooter?",
+    "z": "那是窩嗎？在我的機車裡？"
+   },
+   {
+    "s": 67.94,
+    "e": 72.74,
+    "who": "Clerk",
+    "en": "Must be a squirrel. He's filled your air box with peanuts. There's got to be a hundred in here.",
+    "z": "一定是松鼠，牠把你的空氣濾清器塞滿花生，這裡少說有一百顆。",
+    "m": [
+     "Must be a squirrel"
+    ]
+   },
+   {
+    "s": 73.06,
+    "e": 75.52,
+    "who": "Wei",
+    "en": "So she isn't broken. She's a pantry.",
+    "z": "所以她沒壞，她是儲藏室。"
+   },
+   {
+    "s": 75.84,
+    "e": 79.37,
+    "who": "Clerk",
+    "en": "He must have been busy all night. Look how neatly he's packed them.",
+    "z": "牠一定忙了一整晚，你看排得多整齊。",
+    "m": [
+     "He must have been busy"
+    ]
+   },
+   {
+    "s": 79.69,
+    "e": 82.33,
+    "who": "Wei",
+    "en": "I feel bad now. That's his whole winter.",
+    "z": "我突然覺得很過意不去，那是牠整個冬天的糧食。"
+   },
+   {
+    "s": 82.65,
+    "e": 86.33,
+    "who": "Clerk",
+    "en": "Tell you what. I'll put them in a bag, and you can leave them by the tree.",
+    "z": "不然這樣，我裝成一袋，你放回樹下給牠。"
+   },
+   {
+    "s": 86.65,
+    "e": 88.64,
+    "who": "Wei",
+    "en": "Good idea. What do I owe you?",
+    "z": "好主意。我該付多少？"
+   },
+   {
+    "s": 88.96,
+    "e": 92.84,
+    "who": "Clerk",
+    "en": "Forget it. It took me five minutes, and I haven't laughed like that in ages.",
+    "z": "不用了。才花我五分鐘，而且我好久沒笑成這樣了。"
+   },
+   {
+    "s": 93.16,
+    "e": 96.23,
+    "who": "Wei",
+    "en": "Are you sure? At least take a handful of peanuts.",
+    "z": "你確定？至少拿一把花生吧。"
+   },
+   {
+    "s": 96.55,
+    "e": 98.96,
+    "who": "Clerk",
+    "en": "I wouldn't dare. He might know where I work.",
+    "z": "我可不敢，牠說不定知道我在哪裡上班。",
+    "m": [
+     "He might know"
+    ]
+   },
+   {
+    "s": 99.28,
+    "e": 102.0,
+    "who": "Wei",
+    "en": "She started! Listen to that! Good as new.",
+    "z": "發動了！你聽！跟新的一樣。"
+   }
+  ],
+  "f": "audio/ep115-e2401825.mp3",
+  "b": 827373
+ },
+ "rv": {
+  "dur": 36.2,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.84,
+    "who": "中文",
+    "en": "可能是電池。",
+    "q": 1
+   },
+   {
+    "s": 5.84,
+    "e": 7.44,
+    "who": "Clerk",
+    "en": "It might be the battery.",
+    "why": "沒把握的推測用 might be；不是 maybe be，maybe 要放句首。"
+   },
+   {
+    "s": 9.04,
+    "e": 10.75,
+    "who": "中文",
+    "en": "所以不可能是那個。",
+    "q": 1
+   },
+   {
+    "s": 14.75,
+    "e": 15.9,
+    "who": "Wei",
+    "en": "It can't be that.",
+    "why": "有證據可以排除時用 can't be，不用 mustn't be。"
+   },
+   {
+    "s": 17.5,
+    "e": 19.33,
+    "who": "中文",
+    "en": "她昨晚還跑得很順。",
+    "q": 1
+   },
+   {
+    "s": 23.33,
+    "e": 25.73,
+    "who": "Wei",
+    "en": "She was running like a dream last night.",
+    "why": "run like a dream 是機器運轉得非常順；很多人會用 she 稱呼愛車。"
+   },
+   {
+    "s": 27.33,
+    "e": 28.82,
+    "who": "中文",
+    "en": "請委婉地告訴我。",
+    "q": 1
+   },
+   {
+    "s": 32.82,
+    "e": 34.62,
+    "who": "Wei",
+    "en": "Please break it to me gently.",
+    "why": "break it to someone 是告訴對方壞消息；gently 是溫和地。"
+   }
+  ],
+  "f": "audio/rv115-6ba4debd.mp3",
+  "b": 290541
+ }
+}

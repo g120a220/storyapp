@@ -1,0 +1,307 @@
+{
+ "n": 118,
+ "level": 3,
+ "title": "A Week Late",
+ "zh": "晚了一個禮拜",
+ "grammar": "if I'd known / I should have",
+ "scene": "社交聊天",
+ "tags": [
+  "條件句"
+ ],
+ "ep": {
+  "dur": 118.5,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.44,
+    "who": "",
+    "en": "這一集，注意道歉的時候，怎麼說當時應該做卻沒做的事，才誠懇又不像藉口。"
+   },
+   {
+    "s": 7.44,
+    "e": 11.31,
+    "who": "Wei",
+    "en": "Ben, before you say anything, I'm the worst friend in the world.",
+    "z": "Ben，你先別說話，我是全世界最爛的朋友。"
+   },
+   {
+    "s": 11.63,
+    "e": 14.08,
+    "who": "Ben",
+    "en": "That's a strong opening. What have you done?",
+    "z": "開場很強。你做了什麼？"
+   },
+   {
+    "s": 14.4,
+    "e": 19.13,
+    "who": "Wei",
+    "en": "It was your birthday last Tuesday. I completely forgot, and I should have called.",
+    "z": "上星期二是你生日。我完全忘了，我應該打給你的。",
+    "m": [
+     "I should have called"
+    ]
+   },
+   {
+    "s": 19.45,
+    "e": 20.44,
+    "who": "Ben",
+    "en": "Ah. That.",
+    "z": "啊，那個啊。"
+   },
+   {
+    "s": 20.76,
+    "e": 28.16,
+    "who": "Wei",
+    "en": "I've got no excuse. I could say work was crazy, but if I'd put it in my calendar, it wouldn't have slipped my mind.",
+    "z": "我沒有藉口。我可以說工作很忙，但如果我有記在行事曆上，就不會忘了。",
+    "m": [
+     "if I'd put it in my calendar",
+     "it wouldn't have slipped my mind"
+    ]
+   },
+   {
+    "s": 28.48,
+    "e": 30.64,
+    "who": "Ben",
+    "en": "Well, I won't lie. I did notice.",
+    "z": "嗯，我不騙你，我是有注意到。"
+   },
+   {
+    "s": 30.96,
+    "e": 34.98,
+    "who": "Wei",
+    "en": "I feel terrible. You must have sat there waiting for the phone to ring.",
+    "z": "我覺得好糟。你一定坐在那裡等電話響。",
+    "m": [
+     "You must have sat there"
+    ]
+   },
+   {
+    "s": 35.3,
+    "e": 37.85,
+    "who": "Ben",
+    "en": "I wouldn't go that far. I was lying down.",
+    "z": "沒那麼誇張，我是躺著的。"
+   },
+   {
+    "s": 38.17,
+    "e": 44.78,
+    "who": "Wei",
+    "en": "Ten years, and I've never missed one. If Emma hadn't asked me what I got you, I'd still be in the dark.",
+    "z": "十年了，我從來沒錯過一次。要不是 Emma 問我送你什麼，我到現在還蒙在鼓裡。",
+    "m": [
+     "If Emma hadn't asked me",
+     "I'd still be in the dark"
+    ]
+   },
+   {
+    "s": 45.1,
+    "e": 47.59,
+    "who": "Ben",
+    "en": "So it's your sister I should be thanking.",
+    "z": "所以我該謝的是你姊。"
+   },
+   {
+    "s": 47.91,
+    "e": 52.18,
+    "who": "Wei",
+    "en": "Probably. Let me make it up to you. Dinner, anywhere you like. My treat.",
+    "z": "大概是。讓我補償你，晚餐，地方你選，我請客。"
+   },
+   {
+    "s": 52.5,
+    "e": 54.47,
+    "who": "Ben",
+    "en": "Anywhere? You might regret that.",
+    "z": "哪裡都行？你可能會後悔。"
+   },
+   {
+    "s": 54.79,
+    "e": 58.55,
+    "who": "Wei",
+    "en": "I already regret the last seven days. Name your price.",
+    "z": "我已經後悔七天了，你開價吧。"
+   },
+   {
+    "s": 58.87,
+    "e": 62.91,
+    "who": "Ben",
+    "en": "Hmm. Let me milk this for a moment. I'd like you to sound a little more broken.",
+    "z": "嗯，讓我好好利用一下這個機會。我希望你聽起來再心碎一點。"
+   },
+   {
+    "s": 63.23,
+    "e": 68.6,
+    "who": "Wei",
+    "en": "I've let you down, and I've hardly slept. I bought a cake, and then I ate it out of guilt.",
+    "z": "我讓你失望了，我幾乎沒睡。我買了蛋糕，然後因為內疚把它吃掉了。"
+   },
+   {
+    "s": 68.92,
+    "e": 70.73,
+    "who": "Ben",
+    "en": "You ate my birthday cake?",
+    "z": "你吃了我的生日蛋糕？"
+   },
+   {
+    "s": 71.05,
+    "e": 75.76,
+    "who": "Wei",
+    "en": "I should have stopped after the first slice. I'm digging myself deeper, aren't I?",
+    "z": "我應該吃一片就停的。我是不是越描越黑？",
+    "m": [
+     "I should have stopped"
+    ]
+   },
+   {
+    "s": 76.08,
+    "e": 80.83,
+    "who": "Ben",
+    "en": "You really are. All right, I'll put you out of your misery. I've got a confession of my own.",
+    "z": "真的是。好啦，我不折磨你了。我自己也有事要坦白。"
+   },
+   {
+    "s": 81.15,
+    "e": 82.51,
+    "who": "Wei",
+    "en": "What kind of confession?",
+    "z": "坦白什麼？"
+   },
+   {
+    "s": 82.83,
+    "e": 86.43,
+    "who": "Ben",
+    "en": "Cast your mind back to your last birthday. Notice anything odd?",
+    "z": "你回想一下你上次生日，有沒有發現什麼怪怪的？"
+   },
+   {
+    "s": 86.75,
+    "e": 92.66,
+    "who": "Wei",
+    "en": "Not really. You sent me a lovely long message. At eleven at night, now that I think of it.",
+    "z": "沒有啊，你傳了一封很溫馨的長訊息給我。現在想想，是晚上十一點傳的。"
+   },
+   {
+    "s": 92.98,
+    "e": 98.13,
+    "who": "Ben",
+    "en": "I'd forgotten. If my phone hadn't reminded me, you'd have got nothing. I typed it in the bath.",
+    "z": "我忘了。要不是手機提醒，你什麼都不會收到，我是泡澡的時候打的。",
+    "m": [
+     "If my phone hadn't reminded me",
+     "you'd have got nothing"
+    ]
+   },
+   {
+    "s": 98.45,
+    "e": 100.73,
+    "who": "Wei",
+    "en": "You said you'd been thinking of me all day!",
+    "z": "你說你想了我一整天耶！"
+   },
+   {
+    "s": 101.05,
+    "e": 103.21,
+    "who": "Ben",
+    "en": "All day is a flexible term.",
+    "z": "「一整天」是個很有彈性的說法。"
+   },
+   {
+    "s": 103.53,
+    "e": 106.03,
+    "who": "Wei",
+    "en": "So I've been beating myself up for nothing?",
+    "z": "所以我白白自責了？"
+   },
+   {
+    "s": 106.35,
+    "e": 108.64,
+    "who": "Ben",
+    "en": "Not for nothing. You're still buying dinner.",
+    "z": "沒有白費，晚餐還是你請。"
+   },
+   {
+    "s": 108.96,
+    "e": 113.42,
+    "who": "Wei",
+    "en": "Fair's fair. Happy birthday, Ben. A week late, and I mean every word.",
+    "z": "公平。生日快樂，Ben。晚了一個禮拜，但每個字都是真心的。"
+   },
+   {
+    "s": 113.74,
+    "e": 117.18,
+    "who": "Ben",
+    "en": "Thanks. For the record, I'd have forgiven you for half a pizza.",
+    "z": "謝啦。順帶一提，其實半個披薩我就會原諒你了。",
+    "m": [
+     "I'd have forgiven you"
+    ]
+   }
+  ],
+  "f": "audio/ep118-508dd9a0.mp3",
+  "b": 948717
+ },
+ "rv": {
+  "dur": 38.3,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.35,
+    "who": "中文",
+    "en": "我當時應該打給你的。",
+    "q": 1
+   },
+   {
+    "s": 6.35,
+    "e": 7.48,
+    "who": "Wei",
+    "en": "I should have called.",
+    "why": "道歉時承認該做卻沒做，用 should have 加過去分詞，比找藉口誠懇。"
+   },
+   {
+    "s": 9.08,
+    "e": 12.23,
+    "who": "中文",
+    "en": "要不是手機提醒我，你什麼都不會收到。",
+    "q": 1
+   },
+   {
+    "s": 16.23,
+    "e": 19.34,
+    "who": "Ben",
+    "en": "If my phone hadn't reminded me, you'd have got nothing.",
+    "why": "過去沒發生的假設：if 用 hadn't 加過去分詞，結果用 would have。"
+   },
+   {
+    "s": 20.94,
+    "e": 22.12,
+    "who": "中文",
+    "en": "讓我補償你。",
+    "q": 1
+   },
+   {
+    "s": 26.12,
+    "e": 27.63,
+    "who": "Wei",
+    "en": "Let me make it up to you.",
+    "why": "make it up to someone 是做點什麼來彌補，道歉時很實用。"
+   },
+   {
+    "s": 29.23,
+    "e": 30.5,
+    "who": "中文",
+    "en": "我白白自責了。",
+    "q": 1
+   },
+   {
+    "s": 34.5,
+    "e": 36.73,
+    "who": "Wei",
+    "en": "I've been beating myself up for nothing.",
+    "why": "beat oneself up 是一直責怪自己，不是真的打自己。"
+   }
+  ],
+  "f": "audio/rv118-3cf354d8.mp3",
+  "b": 307437
+ }
+}
