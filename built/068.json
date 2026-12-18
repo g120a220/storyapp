@@ -1,0 +1,320 @@
+{
+ "n": 68,
+ "level": 2,
+ "title": "Typhoon Bingo",
+ "zh": "颱風預測",
+ "grammar": "might / probably will",
+ "scene": "生活大小事",
+ "tags": [
+  "未來式"
+ ],
+ "ep": {
+  "dur": 122.4,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 4.37,
+    "who": "",
+    "en": "這一集，注意講未來的事，有多少把握，用的字也不一樣。"
+   },
+   {
+    "s": 5.37,
+    "e": 9.68,
+    "who": "Owen",
+    "en": "The wind's picking up. I've made a list. Water, batteries, tape.",
+    "z": "風變大了。我列了清單：水、電池、膠帶。"
+   },
+   {
+    "s": 10.0,
+    "e": 14.47,
+    "who": "Wei",
+    "en": "You've always got a list, Owen. Do you think we'll get the day off tomorrow?",
+    "z": "你永遠都有清單，Owen。你覺得明天會放假嗎？",
+    "m": [
+     "we'll get the day off"
+    ]
+   },
+   {
+    "s": 14.79,
+    "e": 17.49,
+    "who": "Owen",
+    "en": "We might. They'll announce it at ten.",
+    "z": "有可能，十點會公布。",
+    "m": [
+     "We might"
+    ]
+   },
+   {
+    "s": 17.81,
+    "e": 22.8,
+    "who": "Wei",
+    "en": "It'll probably be half a day. They love half a day. Nobody's happy with it.",
+    "z": "大概會放半天，他們最愛放半天，沒有人開心。",
+    "m": [
+     "It'll probably be"
+    ]
+   },
+   {
+    "s": 23.12,
+    "e": 27.34,
+    "who": "Owen",
+    "en": "It might not come at all. The last one turned around at the last minute.",
+    "z": "也可能根本不會來。上一個就在最後一刻轉彎了。",
+    "m": [
+     "It might not come"
+    ]
+   },
+   {
+    "s": 27.66,
+    "e": 31.47,
+    "who": "Wei",
+    "en": "Don't jinx it! I've already planned my nap, down to the pillow.",
+    "z": "別烏鴉嘴！我午覺都計畫好了，連枕頭都選好了。"
+   },
+   {
+    "s": 31.79,
+    "e": 37.03,
+    "who": "Owen",
+    "en": "First things first. Help me bring the plants in before they fly into somebody's window.",
+    "z": "先做重要的。幫我把植物搬進來，免得飛進別人家窗戶。"
+   },
+   {
+    "s": 37.35,
+    "e": 42.13,
+    "who": "Wei",
+    "en": "Good idea. That one probably won't survive, with or without the typhoon.",
+    "z": "好主意。那盆大概活不了，有沒有颱風都一樣。",
+    "m": [
+     "That one probably won't survive"
+    ]
+   },
+   {
+    "s": 42.45,
+    "e": 45.15,
+    "who": "Owen",
+    "en": "That's because you watered it with coffee.",
+    "z": "那是因為你用咖啡澆它。"
+   },
+   {
+    "s": 45.47,
+    "e": 47.74,
+    "who": "Wei",
+    "en": "It looked tired! Okay, what's next?",
+    "z": "它看起來很累啊！好，接下來呢？"
+   },
+   {
+    "s": 48.06,
+    "e": 51.09,
+    "who": "Owen",
+    "en": "Fill the bathtub. The water might go off.",
+    "z": "把浴缸裝滿，可能會停水。",
+    "m": [
+     "The water might go off"
+    ]
+   },
+   {
+    "s": 51.41,
+    "e": 56.12,
+    "who": "Wei",
+    "en": "The power might go out too. We should eat the ice cream, just to be safe.",
+    "z": "也可能會停電。保險起見，我們應該把冰淇淋吃掉。",
+    "m": [
+     "The power might go out"
+    ]
+   },
+   {
+    "s": 56.44,
+    "e": 59.78,
+    "who": "Owen",
+    "en": "That's the first sensible thing you've said all day.",
+    "z": "這是你今天說的第一句有道理的話。"
+   },
+   {
+    "s": 60.1,
+    "e": 62.07,
+    "who": "Wei",
+    "en": "I do my best work in a crisis.",
+    "z": "我在危機中表現最好。"
+   },
+   {
+    "s": 62.39,
+    "e": 65.11,
+    "who": "Owen",
+    "en": "Did you hear that? Somebody's knocking.",
+    "z": "你有聽到嗎？有人在敲門。"
+   },
+   {
+    "s": 65.43,
+    "e": 71.04,
+    "who": "Wei",
+    "en": "In this weather? It's probably just the wind. No, you're right. Grace! Come in, you're soaked!",
+    "z": "這種天氣？大概只是風吧。不對，你說得對。Grace！快進來，你都濕透了！",
+    "m": [
+     "It's probably just"
+    ]
+   },
+   {
+    "s": 71.36,
+    "e": 75.41,
+    "who": "Owen",
+    "en": "She's brought soup. And candles. And what is that, a radio?",
+    "z": "她帶了湯，還有蠟燭。那是什麼，收音機嗎？"
+   },
+   {
+    "s": 75.73,
+    "e": 80.0,
+    "who": "Wei",
+    "en": "She says her windows are shaking, and she doesn't fancy being alone.",
+    "z": "她說她家窗戶一直晃，不太想一個人待著。"
+   },
+   {
+    "s": 80.32,
+    "e": 83.4,
+    "who": "Owen",
+    "en": "She can have my room. I'll take the sofa.",
+    "z": "她可以睡我房間，我睡沙發。"
+   },
+   {
+    "s": 83.72,
+    "e": 86.11,
+    "who": "Wei",
+    "en": "Owen, you don't even let me sit on your bed.",
+    "z": "Owen，你連你的床都不讓我坐。"
+   },
+   {
+    "s": 86.43,
+    "e": 89.71,
+    "who": "Owen",
+    "en": "You eat crackers. Grace doesn't eat crackers.",
+    "z": "你會吃餅乾，Grace 不會。"
+   },
+   {
+    "s": 90.03,
+    "e": 93.46,
+    "who": "Wei",
+    "en": "Fair point. Shh, it's ten o'clock. Turn it up!",
+    "z": "有道理。噓，十點了，開大聲點！"
+   },
+   {
+    "s": 93.78,
+    "e": 96.76,
+    "who": "Owen",
+    "en": "Keep your fingers crossed, everybody.",
+    "z": "大家祈禱吧。"
+   },
+   {
+    "s": 97.08,
+    "e": 99.69,
+    "who": "Wei",
+    "en": "My toes are crossed too. I can't look.",
+    "z": "我連腳趾都交叉了，我不敢看。"
+   },
+   {
+    "s": 100.01,
+    "e": 102.57,
+    "who": "Owen",
+    "en": "Here we go. And the verdict is?",
+    "z": "來了。結果是？"
+   },
+   {
+    "s": 102.89,
+    "e": 105.01,
+    "who": "Wei",
+    "en": "No work tomorrow! The whole day!",
+    "z": "明天不用上班！放一整天！"
+   },
+   {
+    "s": 105.33,
+    "e": 111.23,
+    "who": "Owen",
+    "en": "That's a relief. I'll probably get up at five thirty anyway. Somebody has to check the windows.",
+    "z": "太好了。反正我大概還是會五點半起床，總要有人檢查窗戶。",
+    "m": [
+     "I'll probably get up"
+    ]
+   },
+   {
+    "s": 111.55,
+    "e": 116.96,
+    "who": "Wei",
+    "en": "You might want to rethink that. There's a candle, a pot of soup, and two kinds of ice cream.",
+    "z": "你可以再考慮一下。有蠟燭、一鍋湯，還有兩種口味的冰淇淋。",
+    "m": [
+     "You might want to rethink"
+    ]
+   },
+   {
+    "s": 117.28,
+    "e": 121.08,
+    "who": "Owen",
+    "en": "All right. Six o'clock. But that's my final offer.",
+    "z": "好吧，六點，但這是我的底線。"
+   }
+  ],
+  "f": "audio/ep068-ac903d49.mp3",
+  "b": 979821
+ },
+ "rv": {
+  "dur": 35.9,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.78,
+    "who": "中文",
+    "en": "可能會停電。",
+    "q": 1
+   },
+   {
+    "s": 5.78,
+    "e": 7.36,
+    "who": "Wei",
+    "en": "The power might go out.",
+    "why": "沒把握的事用 might 加原形；停電是 the power goes out。"
+   },
+   {
+    "s": 8.96,
+    "e": 10.3,
+    "who": "中文",
+    "en": "那大概只是風。",
+    "q": 1
+   },
+   {
+    "s": 14.3,
+    "e": 16.12,
+    "who": "Wei",
+    "en": "It's probably just the wind.",
+    "why": "probably 比 might 有把握，放在 is 後面。"
+   },
+   {
+    "s": 17.72,
+    "e": 19.25,
+    "who": "中文",
+    "en": "它可能根本不會來。",
+    "q": 1
+   },
+   {
+    "s": 23.25,
+    "e": 25.4,
+    "who": "Owen",
+    "en": "It might not come at all.",
+    "why": "might 的否定是 might not，後面用原形；at all 加強語氣。"
+   },
+   {
+    "s": 27.0,
+    "e": 28.38,
+    "who": "中文",
+    "en": "先做重要的事。",
+    "q": 1
+   },
+   {
+    "s": 32.38,
+    "e": 34.34,
+    "who": "Owen",
+    "en": "First things first.",
+    "why": "固定說法，things 有 s；提醒大家照輕重緩急來做。"
+   }
+  ],
+  "f": "audio/rv068-58dfea3d.mp3",
+  "b": 288237
+ }
+}

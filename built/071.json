@@ -1,0 +1,324 @@
+{
+ "n": 71,
+ "level": 3,
+ "title": "If I Won the Lottery",
+ "zh": "如果我中樂透",
+ "grammar": "If I had…, I would…",
+ "scene": "同事閒聊",
+ "tags": [
+  "條件句"
+ ],
+ "ep": {
+  "dur": 150.3,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.72,
+    "who": "",
+    "en": "這一集，注意講不太可能發生的假設，前後兩句的動詞要怎麼搭配。"
+   },
+   {
+    "s": 6.72,
+    "e": 14.13,
+    "who": "Mia",
+    "en": "Don't laugh, but I bought a lottery ticket this morning. The jackpot's obscene.",
+    "z": "別笑，我今天早上買了一張樂透，頭獎高得離譜。"
+   },
+   {
+    "s": 14.45,
+    "e": 17.98,
+    "who": "Wei",
+    "en": "You do realize you're more likely to be struck by lightning.",
+    "z": "你知道被雷打到的機率還比較高吧。"
+   },
+   {
+    "s": 18.3,
+    "e": 22.16,
+    "who": "Mia",
+    "en": "Humor me. If you won, what would you do first?",
+    "z": "陪我玩一下嘛。如果你中了，你第一件事會做什麼？",
+    "m": [
+     "If you won, what would you do"
+    ]
+   },
+   {
+    "s": 22.48,
+    "e": 24.36,
+    "who": "Wei",
+    "en": "I'd sit in my car and scream.",
+    "z": "我會坐在車上尖叫。",
+    "m": [
+     "I'd sit in my car"
+    ]
+   },
+   {
+    "s": 24.68,
+    "e": 26.19,
+    "who": "Mia",
+    "en": "You don't have a car.",
+    "z": "你又沒有車。"
+   },
+   {
+    "s": 26.51,
+    "e": 28.95,
+    "who": "Wei",
+    "en": "I'd buy one, sit in it, and then scream.",
+    "z": "我會買一台，坐進去，然後尖叫。",
+    "m": [
+     "I'd buy one"
+    ]
+   },
+   {
+    "s": 29.27,
+    "e": 34.64,
+    "who": "Mia",
+    "en": "Would you quit? Be honest. I won't breathe a word to Karin.",
+    "z": "你會辭職嗎？老實說，我不會跟 Karin 透露半個字。",
+    "m": [
+     "Would you quit"
+    ]
+   },
+   {
+    "s": 34.96,
+    "e": 41.32,
+    "who": "Wei",
+    "en": "You know, I'm not sure I would. If I stayed home all day, I'd drive my roommate round the bend.",
+    "z": "老實說，我不確定會。如果我整天待在家，我會把室友逼瘋。",
+    "m": [
+     "If I stayed home all day"
+    ]
+   },
+   {
+    "s": 41.64,
+    "e": 49.2,
+    "who": "Mia",
+    "en": "Oh, come off it. Nobody turns down early retirement out of love for coating.",
+    "z": "少來了，沒有人會因為熱愛塗布而拒絕提早退休。"
+   },
+   {
+    "s": 49.52,
+    "e": 54.26,
+    "who": "Wei",
+    "en": "I'd come in on Wednesdays. Strictly as a hobby. I'd wear a silk lab coat.",
+    "z": "我每個星期三會來，純粹當興趣，穿絲質的實驗衣。",
+    "m": [
+     "I'd come in on Wednesdays"
+    ]
+   },
+   {
+    "s": 54.58,
+    "e": 60.45,
+    "who": "Mia",
+    "en": "Now you're talking. I'd open a bakery that only sells one thing.",
+    "z": "這還差不多。我會開一家只賣一樣東西的麵包店。"
+   },
+   {
+    "s": 60.77,
+    "e": 61.61,
+    "who": "Wei",
+    "en": "Which is?",
+    "z": "賣什麼？"
+   },
+   {
+    "s": 61.93,
+    "e": 70.66,
+    "who": "Mia",
+    "en": "I'd change my mind every day, on a whim. If you didn't like it, you'd have to come back tomorrow.",
+    "z": "我每天都看心情換。你不喜歡的話，就得明天再來。",
+    "m": [
+     "If you didn't like it",
+     "you'd have to come back"
+    ]
+   },
+   {
+    "s": 70.98,
+    "e": 76.32,
+    "who": "Wei",
+    "en": "That's a terrible business model. You'd go under in a month, and I'd be your best customer.",
+    "z": "這商業模式爛透了，你一個月就會倒，不過我會當你最忠實的客人。"
+   },
+   {
+    "s": 76.64,
+    "e": 82.79,
+    "who": "Mia",
+    "en": "What about your family? Would you tell them, or just turn up in a helicopter?",
+    "z": "那你的家人呢？你會跟他們說，還是直接搭直升機出現？",
+    "m": [
+     "Would you tell them"
+    ]
+   },
+   {
+    "s": 83.11,
+    "e": 87.88,
+    "who": "Wei",
+    "en": "I'd have to tread carefully. If Emma knew, she'd have a spreadsheet by lunchtime.",
+    "z": "我得小心處理。如果 Emma 知道，午餐前她就會做好試算表。",
+    "m": [
+     "If Emma knew"
+    ]
+   },
+   {
+    "s": 88.2,
+    "e": 89.21,
+    "who": "Mia",
+    "en": "And your brother?",
+    "z": "那你弟弟呢？"
+   },
+   {
+    "s": 89.53,
+    "e": 93.4,
+    "who": "Wei",
+    "en": "If I sent Jay a million dollars, he still wouldn't reply.",
+    "z": "就算我匯一百萬給 Jay，他還是不會回我。",
+    "m": [
+     "If I sent Jay a million dollars"
+    ]
+   },
+   {
+    "s": 93.72,
+    "e": 95.91,
+    "who": "Mia",
+    "en": "Ha! So you'd keep it under wraps?",
+    "z": "哈！所以你會保密？"
+   },
+   {
+    "s": 96.23,
+    "e": 103.17,
+    "who": "Wei",
+    "en": "For about a day. I've got a terrible poker face. I'd probably start tipping people for saying good morning.",
+    "z": "大概一天吧。我很藏不住事情，大概會開始給跟我說早安的人小費。"
+   },
+   {
+    "s": 103.49,
+    "e": 109.76,
+    "who": "Mia",
+    "en": "You know what I think? I think you'd be exactly the same, with better shoes.",
+    "z": "你知道我怎麼想嗎？我覺得你會一模一樣，只是鞋子比較好。"
+   },
+   {
+    "s": 110.08,
+    "e": 115.68,
+    "who": "Wei",
+    "en": "I'll take that as a compliment. Go on, then. Check your numbers. The suspense is killing me.",
+    "z": "我當作是稱讚。快啦，對一下號碼，我快被吊死了。"
+   },
+   {
+    "s": 116.0,
+    "e": 121.75,
+    "who": "Mia",
+    "en": "Okay. Seven. Yes! Nineteen. Yes! Wei, hold my hand.",
+    "z": "好。七，有！十九，有！Wei，握住我的手。"
+   },
+   {
+    "s": 122.07,
+    "e": 125.05,
+    "who": "Wei",
+    "en": "You're cutting off my circulation. Keep going!",
+    "z": "你握到我血液不循環了，繼續！"
+   },
+   {
+    "s": 125.37,
+    "e": 129.98,
+    "who": "Mia",
+    "en": "Thirty-one. Yes! Forty. Forty. No. Forty-one.",
+    "z": "三十一，有！四十，四十。不對，是四十一。"
+   },
+   {
+    "s": 130.3,
+    "e": 133.01,
+    "who": "Wei",
+    "en": "So close! What does three numbers get you?",
+    "z": "就差一點！中三個號碼有多少？"
+   },
+   {
+    "s": 133.33,
+    "e": 138.83,
+    "who": "Mia",
+    "en": "Two hundred dollars. Minus the hundred I spent on tickets.",
+    "z": "兩百塊，再扣掉我買彩券的一百。"
+   },
+   {
+    "s": 139.15,
+    "e": 142.12,
+    "who": "Wei",
+    "en": "After all that? Well, don't let it go to your head.",
+    "z": "搞了半天？嗯，別得意忘形喔。"
+   },
+   {
+    "s": 142.44,
+    "e": 149.0,
+    "who": "Mia",
+    "en": "Come on, moneybags. Coffee's on me. If I were rich, I'd get you a large.",
+    "z": "走吧，大富翁，咖啡我請。如果我有錢，就請你喝大杯的。",
+    "m": [
+     "If I were rich"
+    ]
+   }
+  ],
+  "f": "audio/ep071-3ea06592.mp3",
+  "b": 1203309
+ },
+ "rv": {
+  "dur": 40.4,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 3.31,
+    "who": "中文",
+    "en": "如果你中了，你第一件事會做什麼？",
+    "q": 1
+   },
+   {
+    "s": 7.31,
+    "e": 10.2,
+    "who": "Mia",
+    "en": "If you won, what would you do first?",
+    "why": "不太可能的假設，if 後面用過去式 won，結果用 would 加原形。"
+   },
+   {
+    "s": 11.8,
+    "e": 14.34,
+    "who": "中文",
+    "en": "如果我有錢，我會請你喝大杯的。",
+    "q": 1
+   },
+   {
+    "s": 18.34,
+    "e": 21.62,
+    "who": "Mia",
+    "en": "If I were rich, I'd get you a large.",
+    "why": "和現實相反的假設，be 動詞一律用 were；I'd 是 I would。"
+   },
+   {
+    "s": 23.22,
+    "e": 24.1,
+    "who": "中文",
+    "en": "少來了。",
+    "q": 1
+   },
+   {
+    "s": 28.1,
+    "e": 29.44,
+    "who": "Mia",
+    "en": "Oh, come off it.",
+    "why": "覺得對方在胡扯或太誇張時說，語氣熟，朋友之間用。"
+   },
+   {
+    "s": 31.04,
+    "e": 32.49,
+    "who": "中文",
+    "en": "我會把室友逼瘋。",
+    "q": 1
+   },
+   {
+    "s": 36.49,
+    "e": 38.77,
+    "who": "Wei",
+    "en": "I'd drive my roommate round the bend.",
+    "why": "drive someone round the bend 是把人煩到受不了，英式口語常用。"
+   }
+  ],
+  "f": "audio/rv071-248bf921.mp3",
+  "b": 323757
+ }
+}

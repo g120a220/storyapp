@@ -1,0 +1,307 @@
+{
+ "n": 72,
+ "level": 3,
+ "title": "Two Weeks Early",
+ "zh": "提早兩週",
+ "grammar": "如果規格改變會怎樣",
+ "scene": "客戶與簡報",
+ "tags": [
+  "條件句"
+ ],
+ "ep": {
+  "dur": 118.6,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.65,
+    "who": "",
+    "en": "這一集，注意跟客戶解釋代價的時候，怎麼用假設句把話說得清楚又不傷感情。"
+   },
+   {
+    "s": 7.65,
+    "e": 10.8,
+    "who": "Kevin",
+    "en": "I'll cut to the chase, Wei. I need that order two weeks earlier.",
+    "z": "我直接說重點，Wei。那批貨我需要提早兩個禮拜。"
+   },
+   {
+    "s": 11.12,
+    "e": 15.32,
+    "who": "Wei",
+    "en": "Two weeks. Right. Before I say anything, what's behind the rush?",
+    "z": "兩個禮拜。好。我先不回答，是什麼原因這麼趕？"
+   },
+   {
+    "s": 15.64,
+    "e": 18.46,
+    "who": "Kevin",
+    "en": "My boss promised it to somebody at a golf course.",
+    "z": "我老闆在高爾夫球場答應人家了。"
+   },
+   {
+    "s": 18.78,
+    "e": 21.36,
+    "who": "Wei",
+    "en": "Ah. The most expensive sport in the world.",
+    "z": "啊，世界上最貴的運動。"
+   },
+   {
+    "s": 21.68,
+    "e": 23.67,
+    "who": "Kevin",
+    "en": "You have no idea. So, can it be done?",
+    "z": "你不懂那有多貴。所以，做得到嗎？"
+   },
+   {
+    "s": 23.99,
+    "e": 29.32,
+    "who": "Wei",
+    "en": "It can, but there's no free lunch. If we brought it forward, something else would have to give.",
+    "z": "可以，但天下沒有白吃的午餐。如果提前，別的地方就得讓步。",
+    "m": [
+     "If we brought it forward",
+     "something else would have to give"
+    ]
+   },
+   {
+    "s": 29.64,
+    "e": 30.41,
+    "who": "Kevin",
+    "en": "Such as?",
+    "z": "例如？"
+   },
+   {
+    "s": 30.73,
+    "e": 38.3,
+    "who": "Wei",
+    "en": "Testing, mainly. If we skipped the aging test, we'd save ten days. But I wouldn't sleep at night, and neither should you.",
+    "z": "主要是測試。如果跳過老化測試，可以省十天。但我晚上會睡不著，你也不該睡得著。",
+    "m": [
+     "If we skipped the aging test",
+     "we'd save ten days"
+    ]
+   },
+   {
+    "s": 38.62,
+    "e": 40.49,
+    "who": "Kevin",
+    "en": "What exactly would we be risking?",
+    "z": "我們冒的險到底是什麼？"
+   },
+   {
+    "s": 40.81,
+    "e": 46.91,
+    "who": "Wei",
+    "en": "If something went wrong in the summer heat, we wouldn't find out until it was in people's living rooms.",
+    "z": "如果夏天高溫出問題，我們要等到產品進了別人家客廳才會知道。",
+    "m": [
+     "If something went wrong",
+     "we wouldn't find out"
+    ]
+   },
+   {
+    "s": 47.23,
+    "e": 49.73,
+    "who": "Kevin",
+    "en": "That's a vivid picture. I wish you hadn't painted it.",
+    "z": "很有畫面，真希望你沒講。"
+   },
+   {
+    "s": 50.05,
+    "e": 53.15,
+    "who": "Wei",
+    "en": "I'd be doing you a disservice if I glossed over it.",
+    "z": "我輕描淡寫帶過，才是害了你。"
+   },
+   {
+    "s": 53.47,
+    "e": 55.51,
+    "who": "Kevin",
+    "en": "What if we split the difference? One week?",
+    "z": "那各退一步呢？提早一個禮拜？"
+   },
+   {
+    "s": 55.83,
+    "e": 61.47,
+    "who": "Wei",
+    "en": "If you could live with half the order, I could get you that much in two weeks, fully tested.",
+    "z": "如果你能接受先交一半，我兩週內可以給你，而且測試完整。",
+    "m": [
+     "If you could live with half the order",
+     "I could get you that much"
+    ]
+   },
+   {
+    "s": 61.79,
+    "e": 65.35,
+    "who": "Kevin",
+    "en": "Half. He'll hit the roof. He doesn't do things by halves, not even lunch.",
+    "z": "一半？他會氣炸的。他這個人做事不做一半，連午餐都是。"
+   },
+   {
+    "s": 65.67,
+    "e": 70.36,
+    "who": "Wei",
+    "en": "Would he, though? How many pieces does the golf friend actually need up front?",
+    "z": "真的會嗎？那位球友一開始到底需要多少片？"
+   },
+   {
+    "s": 70.68,
+    "e": 72.55,
+    "who": "Kevin",
+    "en": "You know, nobody's thought to ask.",
+    "z": "這個嘛，沒有人想到要問。"
+   },
+   {
+    "s": 72.87,
+    "e": 78.79,
+    "who": "Wei",
+    "en": "It might be worth a phone call. If it turned out he only needed a few, we'd all be fretting over nothing.",
+    "z": "也許值得打通電話。如果他其實只要幾片，我們就是白擔心一場了。",
+    "m": [
+     "If it turned out he only needed a few",
+     "we'd all be fretting"
+    ]
+   },
+   {
+    "s": 79.11,
+    "e": 82.37,
+    "who": "Kevin",
+    "en": "Give me a minute. I'll text my boss. He's on the green as we speak.",
+    "z": "給我一分鐘，我傳訊息給老闆，他現在就在果嶺上。"
+   },
+   {
+    "s": 82.69,
+    "e": 85.2,
+    "who": "Wei",
+    "en": "Take your time. I'm not going anywhere.",
+    "z": "慢慢來，我哪也不去。"
+   },
+   {
+    "s": 85.52,
+    "e": 88.38,
+    "who": "Kevin",
+    "en": "Okay. He says, and I quote, forty pieces. Forty!",
+    "z": "好。他說，我照唸：四十片。四十！"
+   },
+   {
+    "s": 88.7,
+    "e": 90.03,
+    "who": "Wei",
+    "en": "Out of ten thousand?",
+    "z": "一萬片裡面的四十片？"
+   },
+   {
+    "s": 90.35,
+    "e": 93.73,
+    "who": "Kevin",
+    "en": "They're for a trade show. He just wanted something shiny on the table.",
+    "z": "是展覽要用的，他只是想在桌上擺點亮亮的東西。"
+   },
+   {
+    "s": 94.05,
+    "e": 99.53,
+    "who": "Wei",
+    "en": "Kevin, I've got forty on the shelf behind me. Fully tested. I could send them tonight.",
+    "z": "Kevin，我後面架子上就有四十片，測試都做完了，今晚就能寄。"
+   },
+   {
+    "s": 99.85,
+    "e": 101.26,
+    "who": "Kevin",
+    "en": "You're pulling my leg.",
+    "z": "你在開我玩笑吧。"
+   },
+   {
+    "s": 101.58,
+    "e": 107.97,
+    "who": "Wei",
+    "en": "I'd never joke about inventory. If you'd asked me for forty, this would've been a ten-second call.",
+    "z": "我從不拿庫存開玩笑。如果你一開始說要四十片，這通電話十秒就講完了。",
+    "m": [
+     "If you'd asked me for forty",
+     "this would've been"
+    ]
+   },
+   {
+    "s": 108.29,
+    "e": 111.21,
+    "who": "Kevin",
+    "en": "I was this close to ruining your month over a centerpiece.",
+    "z": "我差一點就為了一個桌上擺飾，毀了你的一整個月。"
+   },
+   {
+    "s": 111.53,
+    "e": 117.29,
+    "who": "Wei",
+    "en": "Let's call it a lucky escape. But do me a favor. Next time he plays golf, go with him.",
+    "z": "就當逃過一劫吧。不過幫我個忙，下次他去打球，你跟著去。"
+   }
+  ],
+  "f": "audio/ep072-8b38b7ce.mp3",
+  "b": 949485
+ },
+ "rv": {
+  "dur": 40.8,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 3.01,
+    "who": "中文",
+    "en": "如果提前，別的地方就得讓步。",
+    "q": 1
+   },
+   {
+    "s": 7.01,
+    "e": 10.31,
+    "who": "Wei",
+    "en": "If we brought it forward, something else would have to give.",
+    "why": "委婉說明代價時，if 用過去式，結果用 would；give 在這裡是讓步。"
+   },
+   {
+    "s": 11.91,
+    "e": 14.65,
+    "who": "中文",
+    "en": "如果我們跳過測試，會省下十天。",
+    "q": 1
+   },
+   {
+    "s": 18.65,
+    "e": 22.11,
+    "who": "Wei",
+    "en": "If we skipped the aging test, we'd save ten days.",
+    "why": "不建議的選項用過去式假設，聽起來就只是假設，不是計畫。"
+   },
+   {
+    "s": 23.71,
+    "e": 25.48,
+    "who": "中文",
+    "en": "天下沒有白吃的午餐。",
+    "q": 1
+   },
+   {
+    "s": 29.48,
+    "e": 30.92,
+    "who": "Wei",
+    "en": "There's no free lunch.",
+    "why": "提醒對方每個好處都有代價，談條件時很好用。"
+   },
+   {
+    "s": 32.52,
+    "e": 33.82,
+    "who": "中文",
+    "en": "你在開我玩笑吧。",
+    "q": 1
+   },
+   {
+    "s": 37.82,
+    "e": 39.24,
+    "who": "Kevin",
+    "en": "You're pulling my leg.",
+    "why": "pull someone's leg 是開玩笑騙人，不是扯後腿。"
+   }
+  ],
+  "f": "audio/rv072-9e122c5f.mp3",
+  "b": 327405
+ }
+}

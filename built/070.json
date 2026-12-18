@@ -1,0 +1,313 @@
+{
+ "n": 70,
+ "level": 2,
+ "title": "Stop or Keep Going",
+ "zh": "停還是不停",
+ "grammar": "if / unless 第一條件",
+ "scene": "產線與實驗室",
+ "tags": [
+  "條件句"
+ ],
+ "ep": {
+  "dur": 103.9,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.41,
+    "who": "",
+    "en": "這一集，注意如果怎樣，和除非怎樣，兩種說法的意思剛好相反。"
+   },
+   {
+    "s": 6.41,
+    "e": 10.13,
+    "who": "Marco",
+    "en": "We've got a problem. There's a speck on the roller. Tiny, but it's there.",
+    "z": "我們有麻煩了。滾輪上有一個小點，很小，但就是在那裡。"
+   },
+   {
+    "s": 10.45,
+    "e": 14.47,
+    "who": "Wei",
+    "en": "Let me have a look. Hmm. If we stop now, we'll lose two hours.",
+    "z": "我看看。嗯。現在停的話，我們會損失兩個小時。",
+    "m": [
+     "If we stop now, we'll lose"
+    ]
+   },
+   {
+    "s": 14.79,
+    "e": 18.59,
+    "who": "Marco",
+    "en": "And if we don't stop, we'll have a dot every meter for the rest of the roll.",
+    "z": "不停的話，剩下的整卷每公尺都會有一個點。",
+    "m": [
+     "if we don't stop, we'll have"
+    ]
+   },
+   {
+    "s": 18.91,
+    "e": 21.02,
+    "who": "Wei",
+    "en": "How much of the roll is left to run?",
+    "z": "這卷還剩多少要跑？"
+   },
+   {
+    "s": 21.34,
+    "e": 25.4,
+    "who": "Marco",
+    "en": "About a third. Unless it falls off by itself, we're in for a long night.",
+    "z": "大概三分之一。除非它自己掉下來，不然今晚有得忙了。",
+    "m": [
+     "Unless it falls off by itself"
+    ]
+   },
+   {
+    "s": 25.72,
+    "e": 29.86,
+    "who": "Wei",
+    "en": "Things don't fall off by themselves, Marco. That's wishful thinking.",
+    "z": "東西不會自己掉下來，Marco，那是一廂情願。"
+   },
+   {
+    "s": 30.18,
+    "e": 32.69,
+    "who": "Marco",
+    "en": "It happened once. In two thousand and nine.",
+    "z": "發生過一次，二〇〇九年。"
+   },
+   {
+    "s": 33.01,
+    "e": 35.25,
+    "who": "Wei",
+    "en": "What does the customer need by tomorrow?",
+    "z": "客戶明天要多少？"
+   },
+   {
+    "s": 35.57,
+    "e": 38.69,
+    "who": "Marco",
+    "en": "One full roll. If we stop and clean, we'll just make it.",
+    "z": "一整卷。停下來清的話，剛好來得及。",
+    "m": [
+     "If we stop and clean, we'll just make it"
+    ]
+   },
+   {
+    "s": 39.01,
+    "e": 40.86,
+    "who": "Wei",
+    "en": "And if something else goes wrong?",
+    "z": "那如果又出別的狀況呢？",
+    "m": [
+     "if something else goes wrong"
+    ]
+   },
+   {
+    "s": 41.18,
+    "e": 43.76,
+    "who": "Marco",
+    "en": "Then we won't make it, and Karin will look at us.",
+    "z": "那就來不及了，而且 Karin 會看著我們。",
+    "m": [
+     "we won't make it"
+    ]
+   },
+   {
+    "s": 44.08,
+    "e": 47.56,
+    "who": "Wei",
+    "en": "Please, not the look. I'm still getting over the last one.",
+    "z": "拜託不要那個眼神，上一次的我還沒恢復。"
+   },
+   {
+    "s": 47.88,
+    "e": 52.71,
+    "who": "Marco",
+    "en": "The look. The one that makes you want to apologize for everything. So, it's your call.",
+    "z": "就是那個眼神，會讓你想為所有事情道歉的那種。所以，由你決定。"
+   },
+   {
+    "s": 53.03,
+    "e": 59.52,
+    "who": "Wei",
+    "en": "Let me think out loud. If we keep going, we'll save two hours, but we'll ship something we're not proud of.",
+    "z": "我邊想邊說。繼續跑的話省兩個小時，但會交出自己都不滿意的東西。",
+    "m": [
+     "If we keep going, we'll save"
+    ]
+   },
+   {
+    "s": 59.84,
+    "e": 63.29,
+    "who": "Marco",
+    "en": "They might not even notice. It's smaller than a grain of sand.",
+    "z": "他們搞不好根本不會發現，它比沙子還小。"
+   },
+   {
+    "s": 63.61,
+    "e": 68.1,
+    "who": "Wei",
+    "en": "They always notice. Unless we tell them first, it'll come back to bite us.",
+    "z": "他們一定會發現。除非我們先講，不然之後會自食惡果。",
+    "m": [
+     "Unless we tell them first"
+    ]
+   },
+   {
+    "s": 68.42,
+    "e": 70.89,
+    "who": "Marco",
+    "en": "You're right. I hate it when you're right before dinner.",
+    "z": "你說得對。我最討厭你在晚餐前說對。"
+   },
+   {
+    "s": 71.21,
+    "e": 74.03,
+    "who": "Wei",
+    "en": "Okay, let's bite the bullet. Stop the line.",
+    "z": "好，那就狠下心，停線。"
+   },
+   {
+    "s": 74.35,
+    "e": 76.65,
+    "who": "Marco",
+    "en": "Stopping. Get me a cloth and the soft brush.",
+    "z": "停了。幫我拿布和軟刷。"
+   },
+   {
+    "s": 76.97,
+    "e": 78.69,
+    "who": "Wei",
+    "en": "Here. Careful. Don't scratch it.",
+    "z": "來，小心，別刮到。"
+   },
+   {
+    "s": 79.01,
+    "e": 81.34,
+    "who": "Marco",
+    "en": "Got it! It came right off. What is this thing?",
+    "z": "弄下來了！一下就掉了。這是什麼東西？"
+   },
+   {
+    "s": 81.66,
+    "e": 85.72,
+    "who": "Wei",
+    "en": "Let me see it under the light. It's green. It smells of basil.",
+    "z": "我用燈照照看。綠色的，有羅勒的味道。"
+   },
+   {
+    "s": 86.04,
+    "e": 88.5,
+    "who": "Marco",
+    "en": "Basil? Who brings basil to a coating line?",
+    "z": "羅勒？誰會把羅勒帶到塗布線？"
+   },
+   {
+    "s": 88.82,
+    "e": 92.61,
+    "who": "Wei",
+    "en": "Just out of curiosity, what did you have for lunch, Marco?",
+    "z": "我只是好奇，Marco，你午餐吃什麼？"
+   },
+   {
+    "s": 92.93,
+    "e": 94.15,
+    "who": "Marco",
+    "en": "Pesto. Oh. Oh no.",
+    "z": "青醬。喔，喔不。"
+   },
+   {
+    "s": 94.47,
+    "e": 96.63,
+    "who": "Wei",
+    "en": "You shut down the line with a sandwich.",
+    "z": "你用一個三明治把產線搞停了。"
+   },
+   {
+    "s": 96.95,
+    "e": 99.78,
+    "who": "Marco",
+    "en": "If you don't tell Karin, I'll make you lunch for a month.",
+    "z": "你不跟 Karin 說，我就幫你做一個月的午餐。",
+    "m": [
+     "If you don't tell Karin, I'll make you lunch"
+    ]
+   },
+   {
+    "s": 100.1,
+    "e": 102.53,
+    "who": "Wei",
+    "en": "Unless it has basil in it, I'm listening.",
+    "z": "只要裡面沒有羅勒，我願意聽聽。",
+    "m": [
+     "Unless it has basil in it"
+    ]
+   }
+  ],
+  "f": "audio/ep070-d5d7fc69.mp3",
+  "b": 831597
+ },
+ "rv": {
+  "dur": 36.7,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 3.37,
+    "who": "中文",
+    "en": "現在停的話，我們會損失兩個小時。",
+    "q": 1
+   },
+   {
+    "s": 7.37,
+    "e": 9.78,
+    "who": "Wei",
+    "en": "If we stop now, we'll lose two hours.",
+    "why": "if 那半句用現在式，結果用 we'll，不能兩邊都用 will。"
+   },
+   {
+    "s": 11.38,
+    "e": 13.11,
+    "who": "中文",
+    "en": "除非它自己掉下來。",
+    "q": 1
+   },
+   {
+    "s": 17.11,
+    "e": 18.87,
+    "who": "Marco",
+    "en": "Unless it falls off by itself.",
+    "why": "unless 就是 if not，後面用肯定句，不要再加 not。"
+   },
+   {
+    "s": 20.47,
+    "e": 22.03,
+    "who": "中文",
+    "en": "那只是一廂情願。",
+    "q": 1
+   },
+   {
+    "s": 26.03,
+    "e": 27.51,
+    "who": "Wei",
+    "en": "That's wishful thinking.",
+    "why": "wishful thinking 是把希望當成事實，提醒別人別太樂觀。"
+   },
+   {
+    "s": 29.11,
+    "e": 30.18,
+    "who": "中文",
+    "en": "由你決定。",
+    "q": 1
+   },
+   {
+    "s": 34.18,
+    "e": 35.07,
+    "who": "Marco",
+    "en": "It's your call.",
+    "why": "call 在這裡是決定；把決定權交給對方時用。"
+   }
+  ],
+  "f": "audio/rv070-48d1dffd.mp3",
+  "b": 293997
+ }
+}
