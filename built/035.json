@@ -1,0 +1,310 @@
+{
+ "n": 35,
+ "level": 1,
+ "title": "Photo Club",
+ "zh": "攝影社",
+ "grammar": "like / enjoy + Ving、what kind of",
+ "scene": "聊影集與興趣",
+ "tags": [
+  "現在式"
+ ],
+ "ep": {
+  "dur": 91.6,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.2,
+    "who": "",
+    "en": "這一集，注意喜歡做某件事的時候，後面的動詞要加上正在做的那個尾巴。"
+   },
+   {
+    "s": 7.2,
+    "e": 8.95,
+    "who": "Lucy",
+    "en": "Hi! Is this seat free?",
+    "z": "嗨！這個位子有人坐嗎？"
+   },
+   {
+    "s": 9.27,
+    "e": 12.3,
+    "who": "Wei",
+    "en": "Yes, please. Is this your first time here too?",
+    "z": "沒有，請坐。你也是第一次來嗎？"
+   },
+   {
+    "s": 12.62,
+    "e": 16.55,
+    "who": "Lucy",
+    "en": "Third time. I'm Lucy. I like taking pictures of old doors.",
+    "z": "第三次了。我是 Lucy，我喜歡拍老舊的門。",
+    "m": [
+     "I like taking pictures"
+    ]
+   },
+   {
+    "s": 16.87,
+    "e": 19.4,
+    "who": "Wei",
+    "en": "I'm Wei. Old doors? Just doors?",
+    "z": "我是 Wei。老舊的門？只拍門？"
+   },
+   {
+    "s": 19.72,
+    "e": 22.35,
+    "who": "Lucy",
+    "en": "Just doors. What kind of photos do you take?",
+    "z": "只拍門。你都拍哪一種照片？",
+    "m": [
+     "What kind of photos do you take"
+    ]
+   },
+   {
+    "s": 22.67,
+    "e": 26.05,
+    "who": "Wei",
+    "en": "People, mostly. But I don't like asking them to smile.",
+    "z": "大部分是人像。但我不喜歡叫人家笑。",
+    "m": [
+     "I don't like asking them"
+    ]
+   },
+   {
+    "s": 26.37,
+    "e": 27.32,
+    "who": "Lucy",
+    "en": "Why not?",
+    "z": "為什麼？"
+   },
+   {
+    "s": 27.64,
+    "e": 30.51,
+    "who": "Wei",
+    "en": "They stop looking real. And I get nervous.",
+    "z": "那樣看起來就不自然了，而且我會緊張。"
+   },
+   {
+    "s": 30.83,
+    "e": 33.08,
+    "who": "Lucy",
+    "en": "Ha. Doors never make me nervous.",
+    "z": "哈，門從來不會讓我緊張。"
+   },
+   {
+    "s": 33.4,
+    "e": 35.29,
+    "who": "Wei",
+    "en": "Do you enjoy working alone, then?",
+    "z": "那你喜歡一個人拍嗎？",
+    "m": [
+     "Do you enjoy working alone"
+    ]
+   },
+   {
+    "s": 35.61,
+    "e": 39.76,
+    "who": "Lucy",
+    "en": "Yes, but I love walking with other people. What about early mornings?",
+    "z": "喜歡，但我也很愛跟別人一起走走拍拍。早起你可以嗎？",
+    "m": [
+     "I love walking with other people"
+    ]
+   },
+   {
+    "s": 40.08,
+    "e": 42.25,
+    "who": "Wei",
+    "en": "I hate getting up early. Why?",
+    "z": "我討厭早起。怎麼了？",
+    "m": [
+     "I hate getting up early"
+    ]
+   },
+   {
+    "s": 42.57,
+    "e": 45.8,
+    "who": "Lucy",
+    "en": "The light is best at five. I go out every Saturday.",
+    "z": "五點的光線最好，我每個星期六都出門拍。"
+   },
+   {
+    "s": 46.12,
+    "e": 48.43,
+    "who": "Wei",
+    "en": "Five in the morning? On a Saturday?",
+    "z": "早上五點？星期六？"
+   },
+   {
+    "s": 48.75,
+    "e": 51.58,
+    "who": "Lucy",
+    "en": "I enjoy seeing the city before it wakes up.",
+    "z": "我喜歡在城市醒來之前看看它。",
+    "m": [
+     "I enjoy seeing the city"
+    ]
+   },
+   {
+    "s": 51.9,
+    "e": 54.18,
+    "who": "Wei",
+    "en": "That sounds beautiful. And terrible.",
+    "z": "聽起來很美，也很可怕。"
+   },
+   {
+    "s": 54.5,
+    "e": 56.32,
+    "who": "Lucy",
+    "en": "Show me one of your photos.",
+    "z": "給我看一張你拍的照片。"
+   },
+   {
+    "s": 56.64,
+    "e": 60.55,
+    "who": "Wei",
+    "en": "Okay. This one is my friend Ben. He's asleep on a bus.",
+    "z": "好。這張是我朋友 Ben，他在公車上睡著了。"
+   },
+   {
+    "s": 60.87,
+    "e": 63.86,
+    "who": "Lucy",
+    "en": "He looks so peaceful. This is really good, Wei!",
+    "z": "他看起來好安詳。Wei，這張真的很棒！"
+   },
+   {
+    "s": 64.18,
+    "e": 67.47,
+    "who": "Wei",
+    "en": "Thanks. He likes sleeping. I have two hundred of these.",
+    "z": "謝謝。他喜歡睡覺，這種照片我有兩百張。",
+    "m": [
+     "He likes sleeping"
+    ]
+   },
+   {
+    "s": 67.79,
+    "e": 70.31,
+    "who": "Lucy",
+    "en": "Two hundred photos of a sleeping man?",
+    "z": "兩百張睡覺男人的照片？"
+   },
+   {
+    "s": 70.63,
+    "e": 72.42,
+    "who": "Wei",
+    "en": "It sounds strange when you say it.",
+    "z": "你這樣一講，聽起來好奇怪。"
+   },
+   {
+    "s": 72.74,
+    "e": 75.53,
+    "who": "Lucy",
+    "en": "No, I like it. I have three hundred doors.",
+    "z": "不會，我喜歡。我有三百張門。"
+   },
+   {
+    "s": 75.85,
+    "e": 77.95,
+    "who": "Wei",
+    "en": "So, what kind of camera do you use?",
+    "z": "那你用哪一種相機？",
+    "m": [
+     "what kind of camera do you use"
+    ]
+   },
+   {
+    "s": 78.27,
+    "e": 81.89,
+    "who": "Lucy",
+    "en": "This old one. It was my aunt's. It only works when it's happy.",
+    "z": "這台舊的，是我阿姨的。它心情好才會動。"
+   },
+   {
+    "s": 82.21,
+    "e": 83.62,
+    "who": "Wei",
+    "en": "I know people like that.",
+    "z": "我也認識這種人。"
+   },
+   {
+    "s": 83.94,
+    "e": 87.45,
+    "who": "Lucy",
+    "en": "So, Saturday at five? Bring Ben. He can sleep by a door.",
+    "z": "那星期六五點？帶 Ben 來，他可以睡在門邊。"
+   },
+   {
+    "s": 87.77,
+    "e": 90.27,
+    "who": "Wei",
+    "en": "Perfect. That's a photo for both of us.",
+    "z": "完美，這樣我們兩個都有得拍。"
+   }
+  ],
+  "f": "audio/ep035-6d4ac7cc.mp3",
+  "b": 733485
+ },
+ "rv": {
+  "dur": 36.6,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.34,
+    "who": "中文",
+    "en": "我喜歡拍老舊的門。",
+    "q": 1
+   },
+   {
+    "s": 6.34,
+    "e": 9.02,
+    "who": "Lucy",
+    "en": "I like taking pictures of old doors.",
+    "why": "like 後面的動詞加 ing；拍照是 take pictures，pictures 加 s。"
+   },
+   {
+    "s": 10.62,
+    "e": 12.26,
+    "who": "中文",
+    "en": "你都拍哪一種照片？",
+    "q": 1
+   },
+   {
+    "s": 16.26,
+    "e": 18.4,
+    "who": "Lucy",
+    "en": "What kind of photos do you take?",
+    "why": "問種類用 what kind of，後面還要有 do you，不能直接接動詞。"
+   },
+   {
+    "s": 20.0,
+    "e": 21.25,
+    "who": "中文",
+    "en": "我討厭早起。",
+    "q": 1
+   },
+   {
+    "s": 25.25,
+    "e": 26.89,
+    "who": "Wei",
+    "en": "I hate getting up early.",
+    "why": "hate 後面用 getting；起床是 get up，up 不能漏。"
+   },
+   {
+    "s": 28.49,
+    "e": 29.76,
+    "who": "中文",
+    "en": "他喜歡睡覺。",
+    "q": 1
+   },
+   {
+    "s": 33.76,
+    "e": 35.0,
+    "who": "Wei",
+    "en": "He likes sleeping.",
+    "why": "he 後面的 like 加 s，再接 sleeping。"
+   }
+  ],
+  "f": "audio/rv035-3daaeece.mp3",
+  "b": 293613
+ }
+}

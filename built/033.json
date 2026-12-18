@@ -1,0 +1,313 @@
+{
+ "n": 33,
+ "level": 1,
+ "title": "Secret Gift",
+ "zh": "神祕禮物",
+ "grammar": "everybody / nobody / each + 單數動詞",
+ "scene": "同事閒聊",
+ "tags": [
+  "第三人稱與 he/she"
+ ],
+ "ep": {
+  "dur": 83.3,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.03,
+    "who": "",
+    "en": "這一集，注意「每個人」和「沒有人」都算一個人，後面的動詞字尾要變。"
+   },
+   {
+    "s": 6.03,
+    "e": 9.53,
+    "who": "Marco",
+    "en": "Wei, look. I have my gift. It's a lamp. It looks like a chicken.",
+    "z": "Wei，你看，我拿到禮物了。是一盞燈，長得像雞。"
+   },
+   {
+    "s": 9.85,
+    "e": 12.86,
+    "who": "Wei",
+    "en": "Wow. Everybody has a normal gift except you.",
+    "z": "哇。除了你，每個人的禮物都很正常。",
+    "m": [
+     "Everybody has a normal gift"
+    ]
+   },
+   {
+    "s": 13.18,
+    "e": 14.87,
+    "who": "Marco",
+    "en": "I need to know. Who gave me this?",
+    "z": "我一定要知道，這是誰送我的？"
+   },
+   {
+    "s": 15.19,
+    "e": 18.73,
+    "who": "Wei",
+    "en": "It's a secret, Marco. Nobody knows. That's the game.",
+    "z": "這是祕密，Marco。沒有人知道，這就是遊戲規則。",
+    "m": [
+     "Nobody knows"
+    ]
+   },
+   {
+    "s": 19.05,
+    "e": 21.27,
+    "who": "Marco",
+    "en": "Somebody knows. Let's think. Is it Karin?",
+    "z": "一定有人知道。我們來想想。是 Karin 嗎？",
+    "m": [
+     "Somebody knows"
+    ]
+   },
+   {
+    "s": 21.59,
+    "e": 25.03,
+    "who": "Wei",
+    "en": "No. Karin gives everybody the same thing. Socks.",
+    "z": "不是。Karin 送大家的都一樣，襪子。"
+   },
+   {
+    "s": 25.35,
+    "e": 28.08,
+    "who": "Marco",
+    "en": "True. Everybody has her socks. What about Priya?",
+    "z": "沒錯，每個人都有她送的襪子。那 Priya 呢？",
+    "m": [
+     "Everybody has her socks"
+    ]
+   },
+   {
+    "s": 28.4,
+    "e": 30.48,
+    "who": "Wei",
+    "en": "Priya likes you. She doesn't hate you.",
+    "z": "Priya 喜歡你，她又不討厭你。"
+   },
+   {
+    "s": 30.8,
+    "e": 31.9,
+    "who": "Marco",
+    "en": "Is the chicken bad?",
+    "z": "這隻雞很糟嗎？"
+   },
+   {
+    "s": 32.22,
+    "e": 34.5,
+    "who": "Wei",
+    "en": "Nobody wants a chicken lamp, Marco.",
+    "z": "沒有人想要雞造型的燈，Marco。",
+    "m": [
+     "Nobody wants a chicken lamp"
+    ]
+   },
+   {
+    "s": 34.82,
+    "e": 36.56,
+    "who": "Marco",
+    "en": "But it works! Look. Its eyes are red.",
+    "z": "可是它會亮耶！你看，眼睛是紅的。"
+   },
+   {
+    "s": 36.88,
+    "e": 38.13,
+    "who": "Wei",
+    "en": "Please turn it off.",
+    "z": "拜託關掉。"
+   },
+   {
+    "s": 38.45,
+    "e": 42.08,
+    "who": "Marco",
+    "en": "Okay, detective time. Each gift has a card. Read mine.",
+    "z": "好，偵探時間。每份禮物都有卡片，你唸我的。",
+    "m": [
+     "Each gift has a card"
+    ]
+   },
+   {
+    "s": 42.4,
+    "e": 45.18,
+    "who": "Wei",
+    "en": "It says, for the loudest man on the third floor.",
+    "z": "上面寫：送給三樓嗓門最大的男人。"
+   },
+   {
+    "s": 45.5,
+    "e": 47.82,
+    "who": "Marco",
+    "en": "That's not me. I'm a very quiet person.",
+    "z": "那不是我，我很安靜的。"
+   },
+   {
+    "s": 48.14,
+    "e": 51.58,
+    "who": "Wei",
+    "en": "Everybody thinks it's you. I can hear you from the street.",
+    "z": "每個人都覺得是你。我在馬路上都聽得到你。",
+    "m": [
+     "Everybody thinks it's you"
+    ]
+   },
+   {
+    "s": 51.9,
+    "e": 54.35,
+    "who": "Marco",
+    "en": "Look at the writing. It's very small and clean.",
+    "z": "你看這筆跡，很小，又很工整。"
+   },
+   {
+    "s": 54.67,
+    "e": 57.92,
+    "who": "Wei",
+    "en": "Hmm. Everyone writes like that here. We're engineers.",
+    "z": "嗯。這裡每個人寫字都這樣，我們是工程師。",
+    "m": [
+     "Everyone writes like that"
+    ]
+   },
+   {
+    "s": 58.24,
+    "e": 61.71,
+    "who": "Marco",
+    "en": "Nobody writes the letter g like this. Only one person.",
+    "z": "沒有人的字母 g 是這樣寫的，只有一個人。",
+    "m": [
+     "Nobody writes the letter g"
+    ]
+   },
+   {
+    "s": 62.03,
+    "e": 62.9,
+    "who": "Wei",
+    "en": "Oh? Who?",
+    "z": "喔？誰？"
+   },
+   {
+    "s": 63.22,
+    "e": 65.83,
+    "who": "Marco",
+    "en": "The man who writes my sample labels every day.",
+    "z": "那個每天幫我寫樣品標籤的男人。"
+   },
+   {
+    "s": 66.15,
+    "e": 68.08,
+    "who": "Wei",
+    "en": "I don't know what you're talking about.",
+    "z": "我不知道你在說什麼。"
+   },
+   {
+    "s": 68.4,
+    "e": 69.84,
+    "who": "Marco",
+    "en": "Wei! You gave me the chicken!",
+    "z": "Wei！這隻雞是你送的！"
+   },
+   {
+    "s": 70.16,
+    "e": 73.54,
+    "who": "Wei",
+    "en": "And your first pet was a chicken. You told us, remember?",
+    "z": "而且你的第一隻寵物就是雞。你跟我們說過，記得嗎？"
+   },
+   {
+    "s": 73.86,
+    "e": 74.95,
+    "who": "Marco",
+    "en": "You remembered that?",
+    "z": "你還記得這件事？"
+   },
+   {
+    "s": 75.27,
+    "e": 78.46,
+    "who": "Wei",
+    "en": "Everybody remembers it. You tell us every Monday.",
+    "z": "每個人都記得，你每個星期一都在講。",
+    "m": [
+     "Everybody remembers it"
+    ]
+   },
+   {
+    "s": 78.78,
+    "e": 80.72,
+    "who": "Marco",
+    "en": "I love it. I'm going to call her Wei.",
+    "z": "我好喜歡。我要把她取名叫 Wei。"
+   },
+   {
+    "s": 81.04,
+    "e": 82.02,
+    "who": "Wei",
+    "en": "Please don't.",
+    "z": "拜託不要。"
+   }
+  ],
+  "f": "audio/ep033-c349b2ab.mp3",
+  "b": 667437
+ },
+ "rv": {
+  "dur": 36.1,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.47,
+    "who": "中文",
+    "en": "沒有人想要雞造型的燈。",
+    "q": 1
+   },
+   {
+    "s": 6.47,
+    "e": 8.3,
+    "who": "Wei",
+    "en": "Nobody wants a chicken lamp.",
+    "why": "nobody 當一個人，want 要加 s；已經是否定，不用再加 not。"
+   },
+   {
+    "s": 9.9,
+    "e": 11.96,
+    "who": "中文",
+    "en": "每份禮物都有一張卡片。",
+    "q": 1
+   },
+   {
+    "s": 15.96,
+    "e": 17.23,
+    "who": "Marco",
+    "en": "Each gift has a card.",
+    "why": "each 後面接單數，所以是 gift has，不是 gifts have。"
+   },
+   {
+    "s": 18.83,
+    "e": 20.51,
+    "who": "中文",
+    "en": "每個人都覺得是你。",
+    "q": 1
+   },
+   {
+    "s": 24.51,
+    "e": 26.11,
+    "who": "Wei",
+    "en": "Everybody thinks it's you.",
+    "why": "everybody 意思是大家，文法上卻算一個人，think 要加 s。"
+   },
+   {
+    "s": 27.71,
+    "e": 29.04,
+    "who": "中文",
+    "en": "每個人都記得。",
+    "q": 1
+   },
+   {
+    "s": 33.04,
+    "e": 34.52,
+    "who": "Wei",
+    "en": "Everybody remembers it.",
+    "why": "everybody 後面動詞加 s；別漏了 it。"
+   }
+  ],
+  "f": "audio/rv033-474af5d0.mp3",
+  "b": 289581
+ }
+}

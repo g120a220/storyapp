@@ -1,0 +1,314 @@
+{
+ "n": 31,
+ "level": 1,
+ "title": "The Umbrella",
+ "zh": "那把雨傘",
+ "grammar": "過去式的 he / she 故事",
+ "scene": "聊家人朋友",
+ "tags": [
+  "第三人稱與 he/she"
+ ],
+ "ep": {
+  "dur": 80.9,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.3,
+    "who": "",
+    "en": "這一集，注意講他和她以前的故事，人不要講反，動詞用過去式。"
+   },
+   {
+    "s": 6.3,
+    "e": 8.31,
+    "who": "Priya",
+    "en": "What's that old umbrella on your desk?",
+    "z": "你桌上那把舊雨傘是什麼？"
+   },
+   {
+    "s": 8.63,
+    "e": 12.77,
+    "who": "Wei",
+    "en": "It was my grandfather's. He gave it to my grandmother in the rain.",
+    "z": "那是我爺爺的。他在下雨天把它送給我奶奶。",
+    "m": [
+     "He gave it to my grandmother"
+    ]
+   },
+   {
+    "s": 13.09,
+    "e": 15.78,
+    "who": "Priya",
+    "en": "Stop. I love this already. Tell me everything.",
+    "z": "等等，我已經愛上這故事了。全部告訴我。"
+   },
+   {
+    "s": 16.1,
+    "e": 19.89,
+    "who": "Wei",
+    "en": "Okay. She worked in a bookshop. He walked past it every day.",
+    "z": "好。她在書店上班，他每天都從那裡經過。",
+    "m": [
+     "She worked in a bookshop"
+    ]
+   },
+   {
+    "s": 20.21,
+    "e": 21.26,
+    "who": "Priya",
+    "en": "Did he like books?",
+    "z": "他喜歡看書嗎？"
+   },
+   {
+    "s": 21.58,
+    "e": 24.25,
+    "who": "Wei",
+    "en": "No. He didn't like books at all. He liked her.",
+    "z": "不喜歡，一點都不喜歡。他喜歡的是她。",
+    "m": [
+     "He didn't like books"
+    ]
+   },
+   {
+    "s": 24.57,
+    "e": 25.92,
+    "who": "Priya",
+    "en": "Aw! So what did he do?",
+    "z": "喔！那他怎麼做？"
+   },
+   {
+    "s": 26.24,
+    "e": 28.39,
+    "who": "Wei",
+    "en": "One day, he went in and bought a cookbook.",
+    "z": "有一天，他走進去買了一本食譜。",
+    "m": [
+     "he went in and bought a cookbook"
+    ]
+   },
+   {
+    "s": 28.71,
+    "e": 29.51,
+    "who": "Priya",
+    "en": "Could he cook?",
+    "z": "他會做菜嗎？"
+   },
+   {
+    "s": 29.83,
+    "e": 33.23,
+    "who": "Wei",
+    "en": "No. The next day he bought another one. And another one.",
+    "z": "不會。隔天他又買一本，然後再一本。"
+   },
+   {
+    "s": 33.55,
+    "e": 34.76,
+    "who": "Priya",
+    "en": "How many did he buy?",
+    "z": "他總共買了幾本？"
+   },
+   {
+    "s": 35.08,
+    "e": 37.11,
+    "who": "Wei",
+    "en": "Nineteen. She thought he was a chef.",
+    "z": "十九本。她以為他是廚師。",
+    "m": [
+     "She thought he was a chef"
+    ]
+   },
+   {
+    "s": 37.43,
+    "e": 40.03,
+    "who": "Priya",
+    "en": "That's so cute. Where does the umbrella come in?",
+    "z": "太可愛了。那雨傘是什麼時候出現的？"
+   },
+   {
+    "s": 40.35,
+    "e": 43.89,
+    "who": "Wei",
+    "en": "One evening it rained hard. She didn't have an umbrella.",
+    "z": "有天晚上雨下得很大，她沒帶雨傘。",
+    "m": [
+     "She didn't have an umbrella"
+    ]
+   },
+   {
+    "s": 44.21,
+    "e": 45.02,
+    "who": "Priya",
+    "en": "And he did!",
+    "z": "但他有帶！"
+   },
+   {
+    "s": 45.34,
+    "e": 49.45,
+    "who": "Wei",
+    "en": "Yes. He gave her his umbrella, and then he ran home in the rain.",
+    "z": "對。他把雨傘給了她，然後自己淋雨跑回家。",
+    "m": [
+     "He gave her his umbrella",
+     "he ran home"
+    ]
+   },
+   {
+    "s": 49.77,
+    "e": 51.28,
+    "who": "Priya",
+    "en": "Like a hero in a drama.",
+    "z": "好像韓劇男主角。"
+   },
+   {
+    "s": 51.6,
+    "e": 55.38,
+    "who": "Wei",
+    "en": "Not really. He caught a cold. He stayed in bed for a week.",
+    "z": "也沒有啦。他感冒了，在床上躺了一個禮拜。",
+    "m": [
+     "He caught a cold"
+    ]
+   },
+   {
+    "s": 55.7,
+    "e": 56.9,
+    "who": "Priya",
+    "en": "Oh no! Did she know?",
+    "z": "糟了！她知道嗎？"
+   },
+   {
+    "s": 57.22,
+    "e": 59.78,
+    "who": "Wei",
+    "en": "He didn't come to the shop, so she looked for him.",
+    "z": "他沒去書店，所以她就去找他。",
+    "m": [
+     "she looked for him"
+    ]
+   },
+   {
+    "s": 60.1,
+    "e": 61.28,
+    "who": "Priya",
+    "en": "She found his house?",
+    "z": "她找到他家？"
+   },
+   {
+    "s": 61.6,
+    "e": 64.33,
+    "who": "Wei",
+    "en": "Yes. And she said, you're a chef. Where's your soup?",
+    "z": "對。然後她說，你不是廚師嗎？你的湯呢？"
+   },
+   {
+    "s": 64.65,
+    "e": 65.59,
+    "who": "Priya",
+    "en": "What did he say?",
+    "z": "他怎麼說？"
+   },
+   {
+    "s": 65.91,
+    "e": 68.89,
+    "who": "Wei",
+    "en": "He told her the truth. He couldn't even cook rice.",
+    "z": "他跟她說了實話，他連飯都不會煮。",
+    "m": [
+     "He told her the truth"
+    ]
+   },
+   {
+    "s": 69.21,
+    "e": 70.09,
+    "who": "Priya",
+    "en": "And she laughed?",
+    "z": "然後她笑了？"
+   },
+   {
+    "s": 70.41,
+    "e": 73.81,
+    "who": "Wei",
+    "en": "She laughed, and then she made the soup. For fifty years.",
+    "z": "她笑了，然後煮了湯，一煮就是五十年。"
+   },
+   {
+    "s": 74.13,
+    "e": 75.87,
+    "who": "Priya",
+    "en": "I'm not crying. You're crying.",
+    "z": "我沒有哭，是你在哭。"
+   },
+   {
+    "s": 76.19,
+    "e": 79.58,
+    "who": "Wei",
+    "en": "Take the umbrella, Priya. It's raining on your face.",
+    "z": "雨傘拿去，Priya，你臉上在下雨。"
+   }
+  ],
+  "f": "audio/ep031-f8195f88.mp3",
+  "b": 647853
+ },
+ "rv": {
+  "dur": 34.7,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.92,
+    "who": "中文",
+    "en": "她在書店上班。",
+    "q": 1
+   },
+   {
+    "s": 5.92,
+    "e": 7.33,
+    "who": "Wei",
+    "en": "She worked in a bookshop.",
+    "why": "講以前的工作，work 要加 ed；bookshop 前面要有 a。"
+   },
+   {
+    "s": 8.93,
+    "e": 10.59,
+    "who": "中文",
+    "en": "他一點都不喜歡書。",
+    "q": 1
+   },
+   {
+    "s": 14.59,
+    "e": 16.21,
+    "who": "Wei",
+    "en": "He didn't like books at all.",
+    "why": "didn't 後面的 like 用原形；books 要加 s。"
+   },
+   {
+    "s": 17.81,
+    "e": 18.92,
+    "who": "中文",
+    "en": "她沒有雨傘。",
+    "q": 1
+   },
+   {
+    "s": 22.92,
+    "e": 24.58,
+    "who": "Wei",
+    "en": "She didn't have an umbrella.",
+    "why": "didn't 後面用 have，不是 had；umbrella 前面用 an。"
+   },
+   {
+    "s": 26.18,
+    "e": 27.69,
+    "who": "中文",
+    "en": "他跟她說了實話。",
+    "q": 1
+   },
+   {
+    "s": 31.69,
+    "e": 33.12,
+    "who": "Wei",
+    "en": "He told her the truth.",
+    "why": "tell 的過去式是 told，後面直接接 her；實話是 the truth。"
+   }
+  ],
+  "f": "audio/rv031-92f84fe2.mp3",
+  "b": 278445
+ }
+}
