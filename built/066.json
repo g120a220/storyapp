@@ -1,0 +1,320 @@
+{
+ "n": 66,
+ "level": 2,
+ "title": "By Friday",
+ "zh": "星期五之前",
+ "grammar": "I'll… by Friday",
+ "scene": "開會討論",
+ "tags": [
+  "未來式"
+ ],
+ "ep": {
+  "dur": 110.7,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.84,
+    "who": "",
+    "en": "這一集，注意答應別人什麼時候做好，要怎麼說，還有期限前面用哪個字。"
+   },
+   {
+    "s": 6.84,
+    "e": 10.45,
+    "who": "Karin",
+    "en": "Before everyone runs off, let's go over who's doing what. Wei?",
+    "z": "大家跑掉之前，我們確認一下誰負責什麼。Wei？"
+   },
+   {
+    "s": 10.77,
+    "e": 14.66,
+    "who": "Wei",
+    "en": "I'll finish the test report by Friday. That should be doable.",
+    "z": "我星期五之前會完成測試報告，應該做得到。",
+    "m": [
+     "I'll finish the test report by Friday"
+    ]
+   },
+   {
+    "s": 14.98,
+    "e": 16.45,
+    "who": "Karin",
+    "en": "Should be, or will be?",
+    "z": "「應該」還是「會」？"
+   },
+   {
+    "s": 16.77,
+    "e": 20.1,
+    "who": "Wei",
+    "en": "Will be. I'll have it on your desk by noon on Friday.",
+    "z": "會。星期五中午前會放到你桌上。",
+    "m": [
+     "I'll have it on your desk"
+    ]
+   },
+   {
+    "s": 20.42,
+    "e": 24.17,
+    "who": "Priya",
+    "en": "I can't do my part until I get the samples. When will they be ready?",
+    "z": "我要拿到樣品才能做我的部分。什麼時候會好？"
+   },
+   {
+    "s": 24.49,
+    "e": 26.66,
+    "who": "Wei",
+    "en": "I'll drop them off tomorrow, first thing.",
+    "z": "我明天一早就拿過去。",
+    "m": [
+     "I'll drop them off"
+    ]
+   },
+   {
+    "s": 26.98,
+    "e": 29.97,
+    "who": "Priya",
+    "en": "First thing for you, or first thing for normal people?",
+    "z": "是你的「一早」，還是正常人的「一早」？"
+   },
+   {
+    "s": 30.29,
+    "e": 32.33,
+    "who": "Wei",
+    "en": "Nine sharp. You have my word.",
+    "z": "九點整，我跟你保證。"
+   },
+   {
+    "s": 32.65,
+    "e": 35.03,
+    "who": "Karin",
+    "en": "Priya, how long will it take you after that?",
+    "z": "Priya，拿到之後你要多久？"
+   },
+   {
+    "s": 35.35,
+    "e": 40.12,
+    "who": "Priya",
+    "en": "A day and a half, if nothing goes wrong. I'll send you the numbers by Thursday evening.",
+    "z": "順利的話一天半。我星期四晚上前把數字寄給你。",
+    "m": [
+     "I'll send you the numbers"
+    ]
+   },
+   {
+    "s": 40.44,
+    "e": 44.43,
+    "who": "Wei",
+    "en": "That's cutting it close. My report depends on those numbers.",
+    "z": "有點趕耶，我的報告要靠那些數字。"
+   },
+   {
+    "s": 44.75,
+    "e": 46.44,
+    "who": "Priya",
+    "en": "Then bring me the samples today.",
+    "z": "那你今天就把樣品拿來。"
+   },
+   {
+    "s": 46.76,
+    "e": 49.83,
+    "who": "Wei",
+    "en": "Today? I've got back-to-back meetings until five.",
+    "z": "今天？我的會一個接一個，排到五點。"
+   },
+   {
+    "s": 50.15,
+    "e": 52.8,
+    "who": "Priya",
+    "en": "I'll be here till six. The ball's in your court.",
+    "z": "我會待到六點，就看你了。",
+    "m": [
+     "I'll be here till six"
+    ]
+   },
+   {
+    "s": 53.12,
+    "e": 57.5,
+    "who": "Wei",
+    "en": "Okay, okay. I'll bring them over at half past five. With a snack.",
+    "z": "好啦好啦，我五點半拿過去，附點心。",
+    "m": [
+     "I'll bring them over"
+    ]
+   },
+   {
+    "s": 57.82,
+    "e": 64.19,
+    "who": "Karin",
+    "en": "I'm writing down the snack, so there's no getting out of it. What about the customer? Someone needs to let Kevin know.",
+    "z": "點心我也記下來了，賴不掉的。那客戶呢？要有人通知 Kevin。"
+   },
+   {
+    "s": 64.51,
+    "e": 68.06,
+    "who": "Wei",
+    "en": "I'll take care of it. I'll give him a heads-up this afternoon.",
+    "z": "我來處理，今天下午先跟他說一聲。",
+    "m": [
+     "I'll take care of it"
+    ]
+   },
+   {
+    "s": 68.38,
+    "e": 70.55,
+    "who": "Priya",
+    "en": "And who's going to book the room for Monday?",
+    "z": "那誰要訂星期一的會議室？"
+   },
+   {
+    "s": 70.87,
+    "e": 73.16,
+    "who": "Karin",
+    "en": "I will. Is there anything we're forgetting?",
+    "z": "我來訂。還有什麼漏掉的嗎？"
+   },
+   {
+    "s": 73.48,
+    "e": 76.18,
+    "who": "Wei",
+    "en": "What happens if somebody misses the deadline?",
+    "z": "如果有人沒趕上期限會怎樣？"
+   },
+   {
+    "s": 76.5,
+    "e": 81.66,
+    "who": "Karin",
+    "en": "Nothing dramatic. I'll just stand by their desk and say nothing. For as long as it takes.",
+    "z": "不會怎樣。我只會站在他桌子旁邊，一句話都不說，站到他做完為止。",
+    "m": [
+     "I'll just stand by their desk"
+    ]
+   },
+   {
+    "s": 81.98,
+    "e": 86.82,
+    "who": "Priya",
+    "en": "She did that to Marco once. He broke out in a sweat and finished in eleven minutes.",
+    "z": "她對 Marco 做過一次，他冷汗直流，十一分鐘就做完了。"
+   },
+   {
+    "s": 87.14,
+    "e": 89.84,
+    "who": "Wei",
+    "en": "On second thought, I'll finish by Thursday.",
+    "z": "我重新想了一下，我星期四就會完成。",
+    "m": [
+     "I'll finish by Thursday"
+    ]
+   },
+   {
+    "s": 90.16,
+    "e": 91.93,
+    "who": "Karin",
+    "en": "That's the spirit. Anything else?",
+    "z": "就是要有這種精神。還有嗎？"
+   },
+   {
+    "s": 92.25,
+    "e": 97.18,
+    "who": "Priya",
+    "en": "Yes, as a matter of fact. Karin, you didn't give yourself a deadline. For the budget.",
+    "z": "其實有。Karin，你沒給自己訂期限，預算那件事。"
+   },
+   {
+    "s": 97.5,
+    "e": 99.91,
+    "who": "Karin",
+    "en": "Ah. I was hoping nobody would bring that up.",
+    "z": "啊，我本來希望沒有人會提。"
+   },
+   {
+    "s": 100.23,
+    "e": 103.89,
+    "who": "Wei",
+    "en": "So, Friday by noon? We'll come and stand by your desk.",
+    "z": "那，星期五中午前？我們會去站在你桌子旁邊。"
+   },
+   {
+    "s": 104.21,
+    "e": 107.73,
+    "who": "Priya",
+    "en": "Very quietly. We'll bring our own chairs, so take your time.",
+    "z": "非常安靜地。我們會自己帶椅子，你慢慢來。",
+    "m": [
+     "We'll bring our own chairs"
+    ]
+   },
+   {
+    "s": 108.05,
+    "e": 109.33,
+    "who": "Karin",
+    "en": "Meeting adjourned.",
+    "z": "散會。"
+   }
+  ],
+  "f": "audio/ep066-36242733.mp3",
+  "b": 885933
+ },
+ "rv": {
+  "dur": 36.7,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 3.37,
+    "who": "中文",
+    "en": "我星期五之前會完成測試報告。",
+    "q": 1
+   },
+   {
+    "s": 7.37,
+    "e": 9.83,
+    "who": "Wei",
+    "en": "I'll finish the test report by Friday.",
+    "why": "期限用 by，不用 until；答應別人的事用 I'll。"
+   },
+   {
+    "s": 11.43,
+    "e": 13.02,
+    "who": "中文",
+    "en": "我會處理這件事。",
+    "q": 1
+   },
+   {
+    "s": 17.02,
+    "e": 18.28,
+    "who": "Wei",
+    "en": "I'll take care of it.",
+    "why": "take care of 在工作上是負責處理；主動接下任務時很好用。"
+   },
+   {
+    "s": 19.88,
+    "e": 21.37,
+    "who": "中文",
+    "en": "這樣時間有點趕。",
+    "q": 1
+   },
+   {
+    "s": 25.37,
+    "e": 26.78,
+    "who": "Wei",
+    "en": "That's cutting it close.",
+    "why": "cut it close 是時間抓得很緊，差點來不及。"
+   },
+   {
+    "s": 28.38,
+    "e": 29.76,
+    "who": "中文",
+    "en": "現在就看你了。",
+    "q": 1
+   },
+   {
+    "s": 33.76,
+    "e": 35.11,
+    "who": "Priya",
+    "en": "The ball's in your court.",
+    "why": "球在你那邊，意思是輪到對方決定或行動。"
+   }
+  ],
+  "f": "audio/rv066-9e8998a1.mp3",
+  "b": 294381
+ }
+}

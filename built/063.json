@@ -1,0 +1,305 @@
+{
+ "n": 63,
+ "level": 2,
+ "title": "Train or Car",
+ "zh": "火車還是開車",
+ "grammar": "faster / more convenient than",
+ "scene": "旅行與交通",
+ "tags": [
+  "比較級"
+ ],
+ "ep": {
+  "dur": 105.9,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.75,
+    "who": "",
+    "en": "這一集，注意比較兩種交通方式，誰比較快、誰比較方便，要怎麼說。"
+   },
+   {
+    "s": 6.75,
+    "e": 11.56,
+    "who": "Emma",
+    "en": "So, are we taking the train or driving down to the beach? I need to make up my mind today.",
+    "z": "那我們去海邊是搭高鐵還是開車？我今天就要決定。"
+   },
+   {
+    "s": 11.88,
+    "e": 15.86,
+    "who": "Wei",
+    "en": "The train, obviously. It's twice as fast, and I can sleep.",
+    "z": "當然是高鐵，快一倍，我還可以睡覺。",
+    "m": [
+     "It's twice as fast"
+    ]
+   },
+   {
+    "s": 16.18,
+    "e": 19.18,
+    "who": "Emma",
+    "en": "It's also twice as expensive. And what about my bags?",
+    "z": "也貴一倍。那我的行李怎麼辦？",
+    "m": [
+     "It's also twice as expensive"
+    ]
+   },
+   {
+    "s": 19.5,
+    "e": 22.95,
+    "who": "Wei",
+    "en": "How many bags are we talking about? It's a two-day trip.",
+    "z": "你說的是幾件行李？我們只去兩天。"
+   },
+   {
+    "s": 23.27,
+    "e": 25.36,
+    "who": "Emma",
+    "en": "Four. Five, if you count the cooler.",
+    "z": "四件。冰桶算進去的話五件。"
+   },
+   {
+    "s": 25.68,
+    "e": 26.98,
+    "who": "Wei",
+    "en": "You're bringing a cooler?",
+    "z": "你要帶冰桶？"
+   },
+   {
+    "s": 27.3,
+    "e": 31.53,
+    "who": "Emma",
+    "en": "The fish down there is fresher than anything up here. I'm not coming home empty-handed.",
+    "z": "那邊的魚比這裡的都新鮮，我才不要空手回家。",
+    "m": [
+     "The fish down there is fresher"
+    ]
+   },
+   {
+    "s": 31.85,
+    "e": 36.42,
+    "who": "Wei",
+    "en": "You can't bring raw fish on a high-speed train, Emma. People will talk.",
+    "z": "你不能帶生魚上高鐵啦，Emma，會被人家講話的。"
+   },
+   {
+    "s": 36.74,
+    "e": 40.72,
+    "who": "Emma",
+    "en": "Which is why driving is more convenient. We can stop whenever we like.",
+    "z": "所以開車比較方便啊，想停就停。",
+    "m": [
+     "driving is more convenient"
+    ]
+   },
+   {
+    "s": 41.04,
+    "e": 45.7,
+    "who": "Wei",
+    "en": "We'd be stuck in traffic for hours. It's the busiest weekend of the year.",
+    "z": "我們會塞好幾個小時，那是一年裡最多人的週末。",
+    "m": [
+     "It's the busiest weekend"
+    ]
+   },
+   {
+    "s": 46.02,
+    "e": 48.72,
+    "who": "Emma",
+    "en": "Not if we leave early. The earlier we leave, the better.",
+    "z": "早點出發就不會。越早走越好。",
+    "m": [
+     "The earlier we leave",
+     "the better"
+    ]
+   },
+   {
+    "s": 49.04,
+    "e": 50.46,
+    "who": "Wei",
+    "en": "How early is early?",
+    "z": "多早叫早？"
+   },
+   {
+    "s": 50.78,
+    "e": 53.99,
+    "who": "Emma",
+    "en": "Four. I'll bring coffee and those little egg sandwiches you like.",
+    "z": "四點。我會帶咖啡，還有你愛吃的雞蛋小三明治。"
+   },
+   {
+    "s": 54.31,
+    "e": 60.36,
+    "who": "Wei",
+    "en": "In the morning? That's even worse than the traffic! I'm not getting up at four for an egg sandwich.",
+    "z": "早上四點？那比塞車還糟！我才不要為了雞蛋三明治四點起床。",
+    "m": [
+     "That's even worse than"
+    ]
+   },
+   {
+    "s": 60.68,
+    "e": 62.59,
+    "who": "Emma",
+    "en": "You can always sleep in the car.",
+    "z": "你可以在車上睡。"
+   },
+   {
+    "s": 62.91,
+    "e": 66.79,
+    "who": "Wei",
+    "en": "With you driving? I'd sooner sleep on the roof. No offense.",
+    "z": "你開車的時候？我寧可睡在車頂上。沒有冒犯的意思。"
+   },
+   {
+    "s": 67.11,
+    "e": 69.49,
+    "who": "Emma",
+    "en": "None taken. I've never had an accident.",
+    "z": "沒關係。我從來沒出過車禍。"
+   },
+   {
+    "s": 69.81,
+    "e": 72.25,
+    "who": "Wei",
+    "en": "You've seen quite a few of them in the mirror, though.",
+    "z": "不過你在後照鏡裡看過幾次。"
+   },
+   {
+    "s": 72.57,
+    "e": 75.58,
+    "who": "Emma",
+    "en": "Very funny. Give me one good reason to take the train.",
+    "z": "很好笑。給我一個搭高鐵的好理由。"
+   },
+   {
+    "s": 75.9,
+    "e": 80.16,
+    "who": "Wei",
+    "en": "It's more relaxing, it's safer, and you can finally finish that book.",
+    "z": "比較輕鬆、比較安全，而且你終於可以把那本書看完。",
+    "m": [
+     "It's more relaxing",
+     "it's safer"
+    ]
+   },
+   {
+    "s": 80.48,
+    "e": 82.54,
+    "who": "Emma",
+    "en": "What book? I don't remember any book.",
+    "z": "什麼書？我不記得有什麼書。"
+   },
+   {
+    "s": 82.86,
+    "e": 85.67,
+    "who": "Wei",
+    "en": "The one you've been reading since my graduation.",
+    "z": "你從我畢業看到現在的那本。"
+   },
+   {
+    "s": 85.99,
+    "e": 89.49,
+    "who": "Emma",
+    "en": "All right, let's meet halfway. We take the train down and rent a car there.",
+    "z": "好吧，各退一步。我們搭高鐵下去，到那邊再租車。"
+   },
+   {
+    "s": 89.81,
+    "e": 93.72,
+    "who": "Wei",
+    "en": "That's smarter than both of our ideas. But what about the fish?",
+    "z": "這比我們兩個的主意都聰明。可是魚怎麼辦？",
+    "m": [
+     "That's smarter than"
+    ]
+   },
+   {
+    "s": 94.04,
+    "e": 96.69,
+    "who": "Emma",
+    "en": "I'll have it delivered. It'll get home before we do.",
+    "z": "我叫人家宅配，會比我們還早到家。"
+   },
+   {
+    "s": 97.01,
+    "e": 101.23,
+    "who": "Wei",
+    "en": "So the fish is taking the fast way, and we're paying for the slow one?",
+    "z": "所以魚走快的，我們付錢走慢的？"
+   },
+   {
+    "s": 101.55,
+    "e": 104.62,
+    "who": "Emma",
+    "en": "Book the tickets, Wei. Window seat. And don't tell the fish.",
+    "z": "去訂票，Wei，我要靠窗。還有，別告訴魚。"
+   }
+  ],
+  "f": "audio/ep063-4579b86d.mp3",
+  "b": 848301
+ },
+ "rv": {
+  "dur": 35.6,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.03,
+    "who": "中文",
+    "en": "開車比較方便。",
+    "q": 1
+   },
+   {
+    "s": 6.03,
+    "e": 7.91,
+    "who": "Emma",
+    "en": "Driving is more convenient.",
+    "why": "動作當主詞要加 ing；convenient 比較長，前面用 more。"
+   },
+   {
+    "s": 9.51,
+    "e": 10.89,
+    "who": "中文",
+    "en": "越早出發越好。",
+    "q": 1
+   },
+   {
+    "s": 14.89,
+    "e": 16.78,
+    "who": "Emma",
+    "en": "The earlier we leave, the better.",
+    "why": "越怎樣就越怎樣，兩邊都用 the 加比較級。"
+   },
+   {
+    "s": 18.38,
+    "e": 19.81,
+    "who": "中文",
+    "en": "那比塞車還糟！",
+    "q": 1
+   },
+   {
+    "s": 23.81,
+    "e": 25.76,
+    "who": "Wei",
+    "en": "That's even worse than the traffic!",
+    "why": "bad 的比較級是 worse，不說 more bad；even 用來加強。"
+   },
+   {
+    "s": 27.36,
+    "e": 28.64,
+    "who": "中文",
+    "en": "我們各退一步吧。",
+    "q": 1
+   },
+   {
+    "s": 32.64,
+    "e": 34.03,
+    "who": "Emma",
+    "en": "Let's meet halfway.",
+    "why": "meet halfway 是雙方都讓步，找出中間的做法。"
+   }
+  ],
+  "f": "audio/rv063-176712c4.mp3",
+  "b": 285741
+ }
+}
