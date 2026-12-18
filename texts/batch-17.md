@@ -82,7 +82,7 @@ B2–C1｜社交聊天｜附加問句：isn't it? / don't you?
 - 好美的婚禮，對不對？ → Lovely wedding, isn't it?（附加問句讓對方容易接話；前面肯定，後面就用否定的 isn't it。）
 - 他一次都沒提到新人，對吧？ → He hasn't mentioned the couple once, has he?（前面是否定 hasn't，後面就用肯定的 has he。）
 - 我們認識很久了。 → We go way back.（go way back 是認識很多年的老交情，用現在式。）
-- 虛驚一場。 → False alarm.（原本指假警報，以為要發生什麼，結果沒事時說的。）
+- 虛驚一場，只是蛋糕。 → False alarm. It's just the cake.（原本指假警報，以為要發生什麼，結果沒事時說的。）
 
 ## 第 111 集 四十七個茶壺（Forty Seven Teapots）
 
@@ -249,6 +249,6 @@ B2–C1｜生活大小事｜disappointed / disappointing 等
 **複習句**
 
 - 真讓人失望。 → Well, that's disappointing.（東西讓人失望用 disappointing；人感到失望用 disappointed。）
-- 我搞糊塗了。 → I'm confused.（人覺得困惑用 confused；說 I'm confusing 會變成我讓別人搞不懂。）
+- 我搞糊塗了，那是廚房的水槽嗎？ → I'm confused. Is that the kitchen sink?（人覺得困惑用 confused；說 I'm confusing 會變成我讓別人搞不懂。）
 - 根本是坑人。 → That's a total rip-off.（rip-off 是價格離譜、被敲竹槓，口語用，前面要有 a。）
 - 我想我們還是算了。 → I think we'll pass.（pass 是婉拒、不要了；用 we'll 表示當下決定，比 no 客氣。）
