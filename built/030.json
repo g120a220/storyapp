@@ -1,0 +1,324 @@
+{
+ "n": 30,
+ "level": 2,
+ "title": "The Man in the Hallway",
+ "zh": "走廊上的男人",
+ "grammar": "比較級與最高級",
+ "scene": "面試",
+ "tags": [
+  "比較級"
+ ],
+ "ep": {
+  "dur": 127.9,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.32,
+    "who": "",
+    "en": "這一集，注意比較兩個人用比較級，三個以上選一個用最高級。"
+   },
+   {
+    "s": 6.32,
+    "e": 12.59,
+    "who": "David",
+    "en": "Let me be blunt, Wei. We've seen five people this week, and some of them are more experienced than you.",
+    "z": "我就直說了，Wei。這週我們看了五個人，有幾位比你更有經驗。",
+    "m": [
+     "more experienced than you"
+    ]
+   },
+   {
+    "s": 12.91,
+    "e": 16.9,
+    "who": "Wei",
+    "en": "I'm not surprised. There's always someone with more experience.",
+    "z": "我不意外，總會有人經驗更多。"
+   },
+   {
+    "s": 17.22,
+    "e": 18.74,
+    "who": "David",
+    "en": "So why should I pick you?",
+    "z": "那我為什麼要選你？"
+   },
+   {
+    "s": 19.06,
+    "e": 24.37,
+    "who": "Wei",
+    "en": "I can't speak for the others. But I'm better at listening than most engineers I've met.",
+    "z": "我不能評論其他人。但跟我遇過的大多數工程師比，我比較擅長傾聽。",
+    "m": [
+     "better at listening"
+    ]
+   },
+   {
+    "s": 24.69,
+    "e": 27.97,
+    "who": "David",
+    "en": "Listening? That's not what people usually bring to the table.",
+    "z": "傾聽？一般人不會拿這個當賣點。"
+   },
+   {
+    "s": 28.29,
+    "e": 34.7,
+    "who": "Wei",
+    "en": "That's why it stands out. The most important clue usually comes from the quietest person in the room.",
+    "z": "所以才特別。最重要的線索，通常來自全場最安靜的那個人。",
+    "m": [
+     "The most important clue",
+     "the quietest person"
+    ]
+   },
+   {
+    "s": 35.02,
+    "e": 36.36,
+    "who": "David",
+    "en": "Can you back that up?",
+    "z": "你能舉例證明嗎？"
+   },
+   {
+    "s": 36.68,
+    "e": 43.06,
+    "who": "Wei",
+    "en": "Last year we had a leak nobody could find. Three experts looked at it. Then I asked the cleaner.",
+    "z": "去年我們有個漏水點，沒人找得到，三位專家都看過。後來我去問清潔人員。"
+   },
+   {
+    "s": 43.38,
+    "e": 44.6,
+    "who": "David",
+    "en": "And the cleaner knew?",
+    "z": "清潔人員知道？"
+   },
+   {
+    "s": 44.92,
+    "e": 51.44,
+    "who": "Wei",
+    "en": "She'd been mopping the same spot for weeks. Nobody had asked her. She was more observant than any of us.",
+    "z": "同一個地方她已經拖了好幾個星期，只是沒人問她。她比我們所有人都更敏銳。",
+    "m": [
+     "more observant than any of us"
+    ]
+   },
+   {
+    "s": 51.76,
+    "e": 54.89,
+    "who": "David",
+    "en": "I like that. Now, where do the others beat you?",
+    "z": "我喜歡這個例子。那其他人哪裡贏過你？"
+   },
+   {
+    "s": 55.21,
+    "e": 61.68,
+    "who": "Wei",
+    "en": "Probably in management. I've led small teams, so I'm less experienced there. But I'm a quick study.",
+    "z": "大概是管理吧。我帶過的團隊都不大，這方面經驗比較少，但我學得很快。",
+    "m": [
+     "less experienced"
+    ]
+   },
+   {
+    "s": 62.0,
+    "e": 66.05,
+    "who": "David",
+    "en": "Don't sell yourself short. Small teams can be harder than big ones.",
+    "z": "別小看自己。小團隊有時候比大團隊更難帶。",
+    "m": [
+     "harder than big ones"
+    ]
+   },
+   {
+    "s": 66.37,
+    "e": 68.3,
+    "who": "Wei",
+    "en": "That's true. There's nowhere to hide.",
+    "z": "沒錯，沒有地方可以躲。"
+   },
+   {
+    "s": 68.62,
+    "e": 72.32,
+    "who": "David",
+    "en": "Did you see the man in the hallway, by the way? Grey jacket?",
+    "z": "對了，你有看到走廊上那個人嗎？穿灰外套的？"
+   },
+   {
+    "s": 72.64,
+    "e": 78.03,
+    "who": "Wei",
+    "en": "Yes, we talked for a while. He looked even more nervous than me, so I gave him a mint.",
+    "z": "有，我們聊了一下。他看起來比我還緊張，所以我給他一顆薄荷糖。",
+    "m": [
+     "more nervous than me"
+    ]
+   },
+   {
+    "s": 78.35,
+    "e": 81.42,
+    "who": "David",
+    "en": "You helped him? Didn't you think he was your competition?",
+    "z": "你幫他？你沒想過他是你的競爭對手嗎？"
+   },
+   {
+    "s": 81.74,
+    "e": 85.37,
+    "who": "Wei",
+    "en": "I did. But a mint isn't going to change the bigger picture.",
+    "z": "有想過。但一顆薄荷糖改變不了大局。"
+   },
+   {
+    "s": 85.69,
+    "e": 87.19,
+    "who": "David",
+    "en": "What did you talk about?",
+    "z": "你們聊了什麼？"
+   },
+   {
+    "s": 87.51,
+    "e": 94.74,
+    "who": "Wei",
+    "en": "He asked what I'd change about your lobby. I said the chairs are lower than the table, so everyone looks tiny.",
+    "z": "他問我會怎麼改你們的大廳。我說椅子比桌子矮，大家看起來都變得好小一隻。",
+    "m": [
+     "the chairs are lower than the table"
+    ]
+   },
+   {
+    "s": 95.06,
+    "e": 96.59,
+    "who": "David",
+    "en": "You said that to him?",
+    "z": "你這樣跟他說？"
+   },
+   {
+    "s": 96.91,
+    "e": 100.76,
+    "who": "Wei",
+    "en": "Was that a mistake? He laughed. He seemed friendlier after that.",
+    "z": "我說錯話了嗎？他笑了，之後變得更親切了。",
+    "m": [
+     "friendlier after that"
+    ]
+   },
+   {
+    "s": 101.08,
+    "e": 106.26,
+    "who": "David",
+    "en": "Wei, he isn't a candidate. He runs this factory. He also chose the chairs.",
+    "z": "Wei，他不是來面試的。這間工廠歸他管，椅子也是他挑的。"
+   },
+   {
+    "s": 106.58,
+    "e": 109.4,
+    "who": "Wei",
+    "en": "Oh. Well, that's the worst news I've had all week.",
+    "z": "喔。這是我這星期聽過最糟的消息。",
+    "m": [
+     "the worst news"
+    ]
+   },
+   {
+    "s": 109.72,
+    "e": 114.24,
+    "who": "David",
+    "en": "He sits out there every time. He says it tells him more than my questions do.",
+    "z": "他每次都坐在那裡。他說這樣比我的問題更能看出一個人。"
+   },
+   {
+    "s": 114.56,
+    "e": 116.27,
+    "who": "Wei",
+    "en": "And what did it tell him about me?",
+    "z": "那他看出我什麼了？"
+   },
+   {
+    "s": 116.59,
+    "e": 121.68,
+    "who": "David",
+    "en": "He sent me a message just now. It says, hire him, and order taller chairs.",
+    "z": "他剛剛傳訊息給我，上面寫：錄用他，然後訂高一點的椅子。",
+    "m": [
+     "taller chairs"
+    ]
+   },
+   {
+    "s": 122.0,
+    "e": 123.03,
+    "who": "Wei",
+    "en": "In that order?",
+    "z": "照這個順序嗎？"
+   },
+   {
+    "s": 123.35,
+    "e": 126.56,
+    "who": "David",
+    "en": "Actually, the chairs came first. Welcome aboard.",
+    "z": "其實椅子排在前面。歡迎加入。"
+   }
+  ],
+  "f": "audio/ep030-47ed128e.mp3",
+  "b": 1023789
+ },
+ "rv": {
+  "dur": 40.2,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.65,
+    "who": "中文",
+    "en": "他們有些人比你更有經驗。",
+    "q": 1
+   },
+   {
+    "s": 6.65,
+    "e": 8.96,
+    "who": "David",
+    "en": "Some of them are more experienced than you.",
+    "why": "experienced 比較長，前面加 more，後面用 than；are 不能漏。"
+   },
+   {
+    "s": 10.56,
+    "e": 11.99,
+    "who": "中文",
+    "en": "我學東西很快。",
+    "q": 1
+   },
+   {
+    "s": 15.99,
+    "e": 17.15,
+    "who": "Wei",
+    "en": "I'm a quick study.",
+    "why": "quick study 指學得很快的人，這裡的 study 是名詞，前面要有 a。"
+   },
+   {
+    "s": 18.75,
+    "e": 19.94,
+    "who": "中文",
+    "en": "別小看自己。",
+    "q": 1
+   },
+   {
+    "s": 23.94,
+    "e": 25.5,
+    "who": "David",
+    "en": "Don't sell yourself short.",
+    "why": "sell short 是低估價值；朋友太謙虛時，也可以這樣鼓勵他。"
+   },
+   {
+    "s": 27.1,
+    "e": 30.23,
+    "who": "中文",
+    "en": "最重要的線索通常來自最安靜的人。",
+    "q": 1
+   },
+   {
+    "s": 34.23,
+    "e": 38.59,
+    "who": "Wei",
+    "en": "The most important clue usually comes from the quietest person.",
+    "why": "長的字用 the most，短的字加 est；clue 是單數，comes 要加 s。"
+   }
+  ],
+  "f": "audio/rv030-1957e12b.mp3",
+  "b": 322221
+ }
+}

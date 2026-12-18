@@ -1,0 +1,318 @@
+{
+ "n": 29,
+ "level": 2,
+ "title": "Why Is This Job Open?",
+ "zh": "這個職缺為什麼空著",
+ "grammar": "間接問句：Could you tell me what… is",
+ "scene": "面試",
+ "tags": [
+  "問句與間接問句"
+ ],
+ "ep": {
+  "dur": 117.7,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.56,
+    "who": "",
+    "en": "這一集，注意問句包在另一句裡面的時候，裡面的順序要變回直述句。"
+   },
+   {
+    "s": 6.56,
+    "e": 10.22,
+    "who": "Helen",
+    "en": "That's everything from me. Now it's your turn. What would you like to know?",
+    "z": "我的問題都問完了。換你了，你想知道什麼？"
+   },
+   {
+    "s": 10.54,
+    "e": 15.21,
+    "who": "Wei",
+    "en": "Thanks. I made a list. First, could you tell me what a normal week looks like?",
+    "z": "謝謝，我列了清單。首先，可以告訴我平常的一週是什麼樣子嗎？",
+    "m": [
+     "could you tell me what a normal week looks like"
+    ]
+   },
+   {
+    "s": 15.53,
+    "e": 18.84,
+    "who": "Helen",
+    "en": "Honestly? There's no such thing. You'd wear a lot of hats here.",
+    "z": "老實說，沒有所謂的平常。你在這裡會身兼很多角色。"
+   },
+   {
+    "s": 19.16,
+    "e": 22.76,
+    "who": "Wei",
+    "en": "I don't mind hats. Do you know which one I'd wear the most?",
+    "z": "身兼多職我不介意。您知道我最常做的會是哪一個嗎？",
+    "m": [
+     "Do you know which one I'd wear"
+    ]
+   },
+   {
+    "s": 23.08,
+    "e": 27.09,
+    "who": "Helen",
+    "en": "Problem solver, probably. Something breaks, and everybody looks at you.",
+    "z": "大概是解決問題的人吧。東西一壞，大家都看著你。"
+   },
+   {
+    "s": 27.41,
+    "e": 31.61,
+    "who": "Wei",
+    "en": "That sounds familiar. I was also wondering how big the team is.",
+    "z": "聽起來很熟悉。我也想知道團隊有多大。",
+    "m": [
+     "I was also wondering how big the team is"
+    ]
+   },
+   {
+    "s": 31.93,
+    "e": 34.61,
+    "who": "Helen",
+    "en": "Six people. Seven, if you count the robot.",
+    "z": "六個人。把機器人算進去就七個。"
+   },
+   {
+    "s": 34.93,
+    "e": 36.97,
+    "who": "Wei",
+    "en": "Does the robot come to meetings?",
+    "z": "機器人會來開會嗎？"
+   },
+   {
+    "s": 37.29,
+    "e": 40.2,
+    "who": "Helen",
+    "en": "No, and it's the most productive one we have.",
+    "z": "不會，而且它是我們產能最高的一位。"
+   },
+   {
+    "s": 40.52,
+    "e": 44.46,
+    "who": "Wei",
+    "en": "Makes sense. Can you tell me how long it takes to get up to speed?",
+    "z": "有道理。可以告訴我大概要多久才能上手嗎？",
+    "m": [
+     "Can you tell me how long it takes"
+    ]
+   },
+   {
+    "s": 44.78,
+    "e": 49.25,
+    "who": "Helen",
+    "en": "There's a steep learning curve. I'd say three months before you stop feeling lost.",
+    "z": "一開始要學的很多。我會說三個月，才不會覺得自己在狀況外。"
+   },
+   {
+    "s": 49.57,
+    "e": 54.91,
+    "who": "Wei",
+    "en": "That's good to know. I'd want to hit the ground running, but three months sounds realistic.",
+    "z": "知道這點很好。我會想一來就馬上進入狀況，但三個月聽起來比較實際。"
+   },
+   {
+    "s": 55.23,
+    "e": 57.6,
+    "who": "Helen",
+    "en": "You've got more questions, I can tell.",
+    "z": "看得出來你還有問題。"
+   },
+   {
+    "s": 57.92,
+    "e": 61.02,
+    "who": "Wei",
+    "en": "Just a few. Do you mind if I ask a direct one?",
+    "z": "還有幾個。您介意我問一個直接一點的嗎？"
+   },
+   {
+    "s": 61.34,
+    "e": 64.37,
+    "who": "Helen",
+    "en": "Please. I've been asking you direct ones all morning.",
+    "z": "請問。我整個早上都在問你直接的問題。"
+   },
+   {
+    "s": 64.69,
+    "e": 67.28,
+    "who": "Wei",
+    "en": "Could you tell me why this position is open?",
+    "z": "可以告訴我，這個職缺為什麼會空出來嗎？",
+    "m": [
+     "Could you tell me why this position is open"
+    ]
+   },
+   {
+    "s": 67.6,
+    "e": 69.51,
+    "who": "Helen",
+    "en": "The last person moved on.",
+    "z": "上一個人離開這個位子了。"
+   },
+   {
+    "s": 69.83,
+    "e": 75.66,
+    "who": "Wei",
+    "en": "I see. May I ask what made them leave? If people keep leaving, that's a bit of a red flag.",
+    "z": "了解。我可以問是什麼讓他離開的嗎？如果大家一直走，那就有點像警訊了。",
+    "m": [
+     "May I ask what made them leave"
+    ]
+   },
+   {
+    "s": 75.98,
+    "e": 81.64,
+    "who": "Helen",
+    "en": "She was tired of fixing the same machine every night. She complained to the director for two years.",
+    "z": "她厭倦了每晚修同一台機器，跟總監抱怨了兩年。"
+   },
+   {
+    "s": 81.96,
+    "e": 84.72,
+    "who": "Wei",
+    "en": "Two years? And do you know if anyone listened?",
+    "z": "兩年？那您知道有人聽進去嗎？",
+    "m": [
+     "do you know if anyone listened"
+    ]
+   },
+   {
+    "s": 85.04,
+    "e": 89.22,
+    "who": "Helen",
+    "en": "Eventually, yes. They bought a new machine, and they gave her a bigger job.",
+    "z": "後來有。他們買了新機器，也給了她更高的職位。"
+   },
+   {
+    "s": 89.54,
+    "e": 92.69,
+    "who": "Wei",
+    "en": "Oh, that's a happy ending. Do you know where she is now?",
+    "z": "喔，是圓滿結局。您知道她現在在哪裡嗎？",
+    "m": [
+     "Do you know where she is now"
+    ]
+   },
+   {
+    "s": 93.01,
+    "e": 96.77,
+    "who": "Helen",
+    "en": "She's sitting across from you, wondering if you always dig this deep.",
+    "z": "她就坐在你對面，心想你是不是每次都挖得這麼深。"
+   },
+   {
+    "s": 97.09,
+    "e": 99.09,
+    "who": "Wei",
+    "en": "Oh. I hope I didn't overstep.",
+    "z": "喔。希望我沒有問得太過頭。"
+   },
+   {
+    "s": 99.41,
+    "e": 103.6,
+    "who": "Helen",
+    "en": "Not at all. You'd be surprised how many people just ask about parking.",
+    "z": "完全不會。你一定想不到，有多少人只問停車的事。"
+   },
+   {
+    "s": 103.92,
+    "e": 106.13,
+    "who": "Wei",
+    "en": "Actually, that was my next question.",
+    "z": "其實，那是我下一個問題。"
+   },
+   {
+    "s": 106.45,
+    "e": 108.54,
+    "who": "Helen",
+    "en": "Go on, then. Ask me properly.",
+    "z": "那就問吧，好好問。"
+   },
+   {
+    "s": 108.86,
+    "e": 113.04,
+    "who": "Wei",
+    "en": "Could you tell me where the parking is, and when I can expect to hear back?",
+    "z": "可以告訴我停車場在哪裡，還有什麼時候會有消息嗎？",
+    "m": [
+     "Could you tell me where the parking is",
+     "when I can expect to hear back"
+    ]
+   },
+   {
+    "s": 113.36,
+    "e": 116.39,
+    "who": "Helen",
+    "en": "Behind the building, and by Friday. Bring your list.",
+    "z": "大樓後面，星期五之前。記得帶你的清單。"
+   }
+  ],
+  "f": "audio/ep029-8430b243.mp3",
+  "b": 942381
+ },
+ "rv": {
+  "dur": 39.7,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 3.27,
+    "who": "中文",
+    "en": "可以告訴我這個職缺為什麼空著嗎？",
+    "q": 1
+   },
+   {
+    "s": 7.27,
+    "e": 9.91,
+    "who": "Wei",
+    "en": "Could you tell me why this position is open?",
+    "why": "問句包在裡面時，is 要放回主詞後面，不說 why is this position open。"
+   },
+   {
+    "s": 11.51,
+    "e": 13.4,
+    "who": "中文",
+    "en": "你知道她現在在哪裡嗎？",
+    "q": 1
+   },
+   {
+    "s": 17.4,
+    "e": 19.03,
+    "who": "Wei",
+    "en": "Do you know where she is now?",
+    "why": "前面已經是問句，裡面就用 she is，不用 is she。"
+   },
+   {
+    "s": 20.63,
+    "e": 22.64,
+    "who": "中文",
+    "en": "一開始要學的東西很多。",
+    "q": 1
+   },
+   {
+    "s": 26.64,
+    "e": 28.73,
+    "who": "Helen",
+    "en": "There's a steep learning curve.",
+    "why": "steep learning curve 指短時間內要學很多，常用來形容新工作。"
+   },
+   {
+    "s": 30.33,
+    "e": 32.35,
+    "who": "中文",
+    "en": "希望我沒有問得太過頭。",
+    "q": 1
+   },
+   {
+    "s": 36.35,
+    "e": 38.09,
+    "who": "Wei",
+    "en": "I hope I didn't overstep.",
+    "why": "overstep 是超過該有的分寸；問完敏感問題後，用這句緩和氣氛。"
+   }
+  ],
+  "f": "audio/rv029-d5401c2c.mp3",
+  "b": 318189
+ }
+}

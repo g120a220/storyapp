@@ -1,0 +1,316 @@
+{
+ "n": 27,
+ "level": 2,
+ "title": "Three Percent",
+ "zh": "剩百分之三",
+ "grammar": "現在式：講職責、習慣和優點",
+ "scene": "面試",
+ "tags": [
+  "現在式"
+ ],
+ "ep": {
+  "dur": 128.3,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 4.63,
+    "who": "",
+    "en": "這一集，注意講平常的工作內容和習慣，都用現在式。"
+   },
+   {
+    "s": 5.63,
+    "e": 10.06,
+    "who": "Nora",
+    "en": "Hi, is this Wei? It's Nora, from the hiring team. Is now still a good time?",
+    "z": "嗨，請問是 Wei 嗎？我是招募組的 Nora。現在方便嗎？"
+   },
+   {
+    "s": 10.38,
+    "e": 14.67,
+    "who": "Wei",
+    "en": "Hi, Nora. Yes, it's perfect. I'm sitting in a quiet stairwell.",
+    "z": "嗨，Nora。很方便，我正坐在安靜的樓梯間。"
+   },
+   {
+    "s": 14.99,
+    "e": 18.31,
+    "who": "Nora",
+    "en": "A stairwell. That's a first. So, walk me through a typical day.",
+    "z": "樓梯間，這還是第一次聽到。那跟我說說你平常的一天吧。"
+   },
+   {
+    "s": 18.63,
+    "e": 24.15,
+    "who": "Wei",
+    "en": "Sure. I usually start at half past eight, and I check the results from the night before.",
+    "z": "好。我通常八點半開始，先看前一晚的結果。",
+    "m": [
+     "I usually start at half past eight",
+     "I check the results"
+    ]
+   },
+   {
+    "s": 24.47,
+    "e": 25.45,
+    "who": "Nora",
+    "en": "And after that?",
+    "z": "然後呢？"
+   },
+   {
+    "s": 25.77,
+    "e": 32.67,
+    "who": "Wei",
+    "en": "My team meets for ten minutes, standing up. We go over the priorities, and everybody picks one thing to finish.",
+    "z": "我們團隊站著開十分鐘的會，把優先事項過一遍，每個人挑一件當天要完成的事。",
+    "m": [
+     "My team meets for ten minutes",
+     "We go over the priorities",
+     "everybody picks one thing"
+    ]
+   },
+   {
+    "s": 32.99,
+    "e": 34.03,
+    "who": "Nora",
+    "en": "Why standing up?",
+    "z": "為什麼要站著？"
+   },
+   {
+    "s": 34.35,
+    "e": 37.53,
+    "who": "Wei",
+    "en": "Because nobody gives a long speech when their feet hurt.",
+    "z": "因為腳痛的時候，沒有人會長篇大論。"
+   },
+   {
+    "s": 37.85,
+    "e": 40.97,
+    "who": "Nora",
+    "en": "I might steal that. And what are you in charge of, exactly?",
+    "z": "這招我要偷學。那你具體負責什麼？"
+   },
+   {
+    "s": 41.29,
+    "e": 48.73,
+    "who": "Wei",
+    "en": "I'm in charge of new formulas. But it really boils down to one thing. I turn complaints into recipes.",
+    "z": "我負責新配方。不過說穿了就一件事：把客訴變成配方。",
+    "m": [
+     "I'm in charge of new formulas",
+     "it really boils down to one thing"
+    ]
+   },
+   {
+    "s": 49.05,
+    "e": 52.1,
+    "who": "Nora",
+    "en": "Complaints into recipes. Can you give me an example?",
+    "z": "把客訴變成配方。可以舉個例子嗎？"
+   },
+   {
+    "s": 52.42,
+    "e": 60.08,
+    "who": "Wei",
+    "en": "A customer says, this scratches too easily. I work out what that means in numbers, and then we mix, test, and repeat.",
+    "z": "客戶說這個太容易刮傷。我就弄清楚這在數字上是什麼意思，然後我們調配、測試、再重來。"
+   },
+   {
+    "s": 60.4,
+    "e": 64.07,
+    "who": "Nora",
+    "en": "It sounds like you juggle a lot. How do you stay on top of everything?",
+    "z": "聽起來你同時要顧很多事。你怎麼掌握全部的進度？"
+   },
+   {
+    "s": 64.39,
+    "e": 71.66,
+    "who": "Wei",
+    "en": "I plan ahead. Every evening, I write down three things for tomorrow. If it isn't on the list, it doesn't exist.",
+    "z": "我會提前規劃。每天晚上寫下明天的三件事，沒寫在清單上的就不存在。",
+    "m": [
+     "I plan ahead",
+     "I write down three things"
+    ]
+   },
+   {
+    "s": 71.98,
+    "e": 73.88,
+    "who": "Nora",
+    "en": "So would you say planning is your strength?",
+    "z": "所以你覺得規劃是你的優點？"
+   },
+   {
+    "s": 74.2,
+    "e": 77.97,
+    "who": "Wei",
+    "en": "Definitely. People always say I'm prepared for anything.",
+    "z": "絕對是。大家都說我什麼狀況都有準備。"
+   },
+   {
+    "s": 78.29,
+    "e": 79.9,
+    "who": "Nora",
+    "en": "Great. Sorry, what's that beeping?",
+    "z": "很好。不好意思，那個嗶嗶聲是什麼？"
+   },
+   {
+    "s": 80.22,
+    "e": 83.32,
+    "who": "Wei",
+    "en": "That's my phone. The battery is at three percent.",
+    "z": "是我的手機，電量剩百分之三。"
+   },
+   {
+    "s": 83.64,
+    "e": 86.25,
+    "who": "Nora",
+    "en": "I see. And what does a person with a plan do now?",
+    "z": "了解。那有計畫的人這時候會怎麼做？"
+   },
+   {
+    "s": 86.57,
+    "e": 90.28,
+    "who": "Wei",
+    "en": "I always carry a power bank. Give me one second. Oh.",
+    "z": "我都會帶行動電源。等我一下。喔。",
+    "m": [
+     "I always carry a power bank"
+    ]
+   },
+   {
+    "s": 90.6,
+    "e": 91.44,
+    "who": "Nora",
+    "en": "Let me guess.",
+    "z": "讓我猜猜。"
+   },
+   {
+    "s": 91.76,
+    "e": 96.96,
+    "who": "Wei",
+    "en": "It's flat. I charge it every Sunday, but this Sunday I was getting ready for you.",
+    "z": "沒電了。我每個星期天都會充，但這個星期天我在準備你的面試。",
+    "m": [
+     "I charge it every Sunday"
+    ]
+   },
+   {
+    "s": 97.28,
+    "e": 102.35,
+    "who": "Nora",
+    "en": "That's oddly flattering. Okay, let's cut to the chase. What do you find difficult at work?",
+    "z": "這話聽了莫名開心。好，我們直接講重點。工作上你覺得什麼最難？"
+   },
+   {
+    "s": 102.67,
+    "e": 109.13,
+    "who": "Wei",
+    "en": "I get bogged down in details. So I set a timer, and when it rings, I ask for a second opinion.",
+    "z": "我容易陷在細節裡。所以我會設計時器，一響就去問別人的意見。",
+    "m": [
+     "I get bogged down in details"
+    ]
+   },
+   {
+    "s": 109.45,
+    "e": 113.13,
+    "who": "Nora",
+    "en": "Good answer, and a fast one. Can you come in on Tuesday at ten?",
+    "z": "答得好，也答得快。星期二十點可以過來嗎？"
+   },
+   {
+    "s": 113.45,
+    "e": 116.75,
+    "who": "Wei",
+    "en": "Yes. Tuesday at ten. I'm writing it on my hand.",
+    "z": "可以，星期二十點。我正寫在手上。"
+   },
+   {
+    "s": 117.07,
+    "e": 121.14,
+    "who": "Nora",
+    "en": "I'll email you as well. Just in case your hand runs out of battery.",
+    "z": "我也會寄信給你，以免你的手也沒電。"
+   },
+   {
+    "s": 121.46,
+    "e": 124.05,
+    "who": "Wei",
+    "en": "Thank you, Nora. It was really nice to",
+    "z": "謝謝你，Nora，真的很高興能"
+   },
+   {
+    "s": 124.37,
+    "e": 127.03,
+    "who": "Nora",
+    "en": "Wei? Hello? Well, three percent was honest, at least.",
+    "z": "Wei？喂？好吧，至少百分之三是老實話。"
+   }
+  ],
+  "f": "audio/ep027-2e02479f.mp3",
+  "b": 1027437
+ },
+ "rv": {
+  "dur": 38.4,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.99,
+    "who": "中文",
+    "en": "我負責新配方。",
+    "q": 1
+   },
+   {
+    "s": 5.99,
+    "e": 8.07,
+    "who": "Wei",
+    "en": "I'm in charge of new formulas.",
+    "why": "in charge of 是負責某件事，前面要有 be 動詞，後面接名詞。"
+   },
+   {
+    "s": 9.67,
+    "e": 11.35,
+    "who": "中文",
+    "en": "說穿了就是一件事。",
+    "q": 1
+   },
+   {
+    "s": 15.35,
+    "e": 17.57,
+    "who": "Wei",
+    "en": "It really boils down to one thing.",
+    "why": "boil down to 是把複雜的事濃縮成重點；it 後面的動詞要加 s。"
+   },
+   {
+    "s": 19.17,
+    "e": 21.34,
+    "who": "中文",
+    "en": "每個人挑一件要完成的事。",
+    "q": 1
+   },
+   {
+    "s": 25.34,
+    "e": 27.54,
+    "who": "Wei",
+    "en": "Everybody picks one thing to finish.",
+    "why": "everybody 當單數，所以 pick 要加 s。"
+   },
+   {
+    "s": 29.14,
+    "e": 30.78,
+    "who": "中文",
+    "en": "我容易陷在細節裡。",
+    "q": 1
+   },
+   {
+    "s": 34.78,
+    "e": 36.8,
+    "who": "Wei",
+    "en": "I get bogged down in details.",
+    "why": "bogged down 像陷在泥裡，走不動；講自己的缺點時很自然。"
+   }
+  ],
+  "f": "audio/rv027-8dd8af01.mp3",
+  "b": 307821
+ }
+}

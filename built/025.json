@@ -1,0 +1,326 @@
+{
+ "n": 25,
+ "level": 2,
+ "title": "Three O'Clock Every Day",
+ "zh": "每天下午三點",
+ "grammar": "用過去式講完整的故事",
+ "scene": "面試",
+ "tags": [
+  "過去式"
+ ],
+ "ep": {
+  "dur": 127.2,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.49,
+    "who": "",
+    "en": "這一集，注意怎麼用過去式，把一個解決問題的經過從頭講到尾。"
+   },
+   {
+    "s": 6.49,
+    "e": 12.61,
+    "who": "Helen",
+    "en": "Thanks for coming in, Wei. Let's skip the small talk. Tell me about a time when something went wrong on the line.",
+    "z": "謝謝你過來，Wei。客套話就跳過吧。說一次產線出問題的經驗。"
+   },
+   {
+    "s": 12.93,
+    "e": 18.21,
+    "who": "Wei",
+    "en": "Sure. This was about three years ago. We suddenly started seeing streaks in our coating.",
+    "z": "好的。大概三年前，我們的塗層突然開始出現條紋。",
+    "m": [
+     "We suddenly started seeing streaks"
+    ]
+   },
+   {
+    "s": 18.53,
+    "e": 19.81,
+    "who": "Helen",
+    "en": "All the time?",
+    "z": "一直都有嗎？"
+   },
+   {
+    "s": 20.13,
+    "e": 25.64,
+    "who": "Wei",
+    "en": "No, and that was the strange part. They showed up every day at around three o'clock.",
+    "z": "沒有，怪就怪在這裡。它們每天都在下午三點左右出現。",
+    "m": [
+     "They showed up every day"
+    ]
+   },
+   {
+    "s": 25.96,
+    "e": 28.5,
+    "who": "Helen",
+    "en": "Every day at three. What did you think it was?",
+    "z": "每天三點。你當時認為是什麼原因？"
+   },
+   {
+    "s": 28.82,
+    "e": 33.98,
+    "who": "Wei",
+    "en": "To be honest, I jumped to conclusions. I blamed the pump, because it was old.",
+    "z": "老實說，我太快下結論了。我怪到泵浦頭上，因為它很舊。",
+    "m": [
+     "I jumped to conclusions",
+     "I blamed the pump"
+    ]
+   },
+   {
+    "s": 34.3,
+    "e": 36.0,
+    "who": "Helen",
+    "en": "And was it the pump?",
+    "z": "結果是泵浦嗎？"
+   },
+   {
+    "s": 36.32,
+    "e": 40.75,
+    "who": "Wei",
+    "en": "No. We replaced it, and the next day, at three, the streaks came back.",
+    "z": "不是。我們換了泵浦，隔天三點，條紋又出現了。",
+    "m": [
+     "We replaced it"
+    ]
+   },
+   {
+    "s": 41.07,
+    "e": 43.04,
+    "who": "Helen",
+    "en": "So you were back to square one.",
+    "z": "所以一切又回到原點。"
+   },
+   {
+    "s": 43.36,
+    "e": 47.46,
+    "who": "Wei",
+    "en": "Exactly. Back to square one, with a very expensive new pump.",
+    "z": "沒錯，回到原點，還多了一台很貴的新泵浦。"
+   },
+   {
+    "s": 47.78,
+    "e": 50.09,
+    "who": "Helen",
+    "en": "Ouch. How did your manager take it?",
+    "z": "唉呀。你主管的反應呢？"
+   },
+   {
+    "s": 50.41,
+    "e": 55.13,
+    "who": "Wei",
+    "en": "Not well. But I owned up to it right away, and I asked for two more days.",
+    "z": "不太好。但我馬上認錯，並且請他再給我兩天。",
+    "m": [
+     "I owned up to it"
+    ]
+   },
+   {
+    "s": 55.45,
+    "e": 57.79,
+    "who": "Helen",
+    "en": "What did you do differently this time?",
+    "z": "這次你的做法有什麼不同？"
+   },
+   {
+    "s": 58.11,
+    "e": 65.89,
+    "who": "Wei",
+    "en": "I stopped guessing. I made a list of everything that changed in the afternoon, and I ruled things out one by one.",
+    "z": "我不再亂猜。我把下午會變動的東西全列出來，再一個一個排除。",
+    "m": [
+     "I stopped guessing",
+     "I ruled things out"
+    ]
+   },
+   {
+    "s": 66.21,
+    "e": 67.3,
+    "who": "Helen",
+    "en": "Such as?",
+    "z": "例如？"
+   },
+   {
+    "s": 67.62,
+    "e": 74.5,
+    "who": "Wei",
+    "en": "The shift, the material, the cleaning schedule. None of them matched. So the next day, I just stood there and watched.",
+    "z": "班別、材料、清潔時間，沒有一個對得上。所以隔天，我就站在那裡看。",
+    "m": [
+     "I just stood there and watched"
+    ]
+   },
+   {
+    "s": 74.82,
+    "e": 76.82,
+    "who": "Helen",
+    "en": "You stood there? For how long?",
+    "z": "就站著？站多久？"
+   },
+   {
+    "s": 77.14,
+    "e": 83.4,
+    "who": "Wei",
+    "en": "About four hours. My feet were killing me. Then, at ten to three, I felt the sun on my neck.",
+    "z": "大概四個小時，腳痛死了。然後，兩點五十分，我感覺到太陽曬在脖子上。",
+    "m": [
+     "I felt the sun"
+    ]
+   },
+   {
+    "s": 83.72,
+    "e": 84.74,
+    "who": "Helen",
+    "en": "The sun?",
+    "z": "太陽？"
+   },
+   {
+    "s": 85.06,
+    "e": 92.08,
+    "who": "Wei",
+    "en": "There was a small window behind me. Every afternoon, the sunlight came in and warmed up one side of the tank.",
+    "z": "我後面有一扇小窗。每天下午，陽光照進來，把槽的一側曬熱了。"
+   },
+   {
+    "s": 92.4,
+    "e": 94.67,
+    "who": "Helen",
+    "en": "And that was enough to cause streaks?",
+    "z": "這樣就足以造成條紋？"
+   },
+   {
+    "s": 94.99,
+    "e": 99.16,
+    "who": "Wei",
+    "en": "It turned out it was. We covered the window, and the streaks disappeared.",
+    "z": "結果還真的是。我們把窗戶遮起來，條紋就消失了。",
+    "m": [
+     "We covered the window"
+    ]
+   },
+   {
+    "s": 99.48,
+    "e": 101.19,
+    "who": "Helen",
+    "en": "How did you cover it?",
+    "z": "你們用什麼遮？"
+   },
+   {
+    "s": 101.51,
+    "e": 105.21,
+    "who": "Wei",
+    "en": "With a pizza box. We bought a proper blind the week after.",
+    "z": "用披薩盒。隔週才買了像樣的窗簾。"
+   },
+   {
+    "s": 105.53,
+    "e": 108.47,
+    "who": "Helen",
+    "en": "So a pizza box did what a new pump couldn't.",
+    "z": "所以一個披薩盒，辦到了新泵浦辦不到的事。"
+   },
+   {
+    "s": 108.79,
+    "e": 113.72,
+    "who": "Wei",
+    "en": "It did. Since then, I've always looked at the room before I look at the machine.",
+    "z": "是的。從那之後，我都先看環境，再看機器。"
+   },
+   {
+    "s": 114.04,
+    "e": 116.55,
+    "who": "Helen",
+    "en": "I like that. And what happened to the pump?",
+    "z": "我喜歡。那泵浦後來呢？"
+   },
+   {
+    "s": 116.87,
+    "e": 120.56,
+    "who": "Wei",
+    "en": "It paid off in the end. The old one broke two months later.",
+    "z": "最後還是值得了，舊的那台兩個月後壞了。"
+   },
+   {
+    "s": 120.88,
+    "e": 123.12,
+    "who": "Helen",
+    "en": "You could have started with that part.",
+    "z": "你大可以從這段開始講。"
+   },
+   {
+    "s": 123.44,
+    "e": 125.86,
+    "who": "Wei",
+    "en": "I could have, but you asked me what went wrong.",
+    "z": "是可以，但你問的是哪裡出了問題。"
+   }
+  ],
+  "f": "audio/ep025-7bb0be6b.mp3",
+  "b": 1018029
+ },
+ "rv": {
+  "dur": 38.1,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.15,
+    "who": "中文",
+    "en": "我太快下結論了。",
+    "q": 1
+   },
+   {
+    "s": 6.15,
+    "e": 7.82,
+    "who": "Wei",
+    "en": "I jumped to conclusions.",
+    "why": "意思是還沒有證據就先認定原因；過去式用 jumped，conclusions 習慣用複數。"
+   },
+   {
+    "s": 9.42,
+    "e": 10.94,
+    "who": "中文",
+    "en": "我馬上就認錯了。",
+    "q": 1
+   },
+   {
+    "s": 14.94,
+    "e": 16.71,
+    "who": "Wei",
+    "en": "I owned up to it right away.",
+    "why": "own up to 是主動承認自己的錯，後面接那件事；面試時講失敗經驗很好用。"
+   },
+   {
+    "s": 18.31,
+    "e": 21.04,
+    "who": "中文",
+    "en": "我們把窗戶遮起來，條紋就消失了。",
+    "q": 1
+   },
+   {
+    "s": 25.04,
+    "e": 27.85,
+    "who": "Wei",
+    "en": "We covered the window, and the streaks disappeared.",
+    "why": "兩個接連發生的動作都要用過去式，不能只變前面那一個。"
+   },
+   {
+    "s": 29.45,
+    "e": 30.88,
+    "who": "中文",
+    "en": "我就站在那裡看。",
+    "q": 1
+   },
+   {
+    "s": 34.88,
+    "e": 36.5,
+    "who": "Wei",
+    "en": "I just stood there and watched.",
+    "why": "stand 的過去式是 stood；and 後面的 watch 也要變過去式。"
+   }
+  ],
+  "f": "audio/rv025-eb28a1c4.mp3",
+  "b": 305517
+ }
+}
