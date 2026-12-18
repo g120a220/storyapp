@@ -1,0 +1,334 @@
+{
+ "n": 18,
+ "level": 1,
+ "title": "Who Is Paul?",
+ "zh": "Paul 是誰？",
+ "grammar": "第三人稱：he does / she doesn't / does he…?",
+ "scene": "聊影集與興趣",
+ "tags": [
+  "第三人稱與 he/she"
+ ],
+ "ep": {
+  "dur": 92.1,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.16,
+    "who": "",
+    "en": "這一集，注意他和她的問句和否定句，用了助動詞，後面的動詞就不用再變。"
+   },
+   {
+    "s": 7.16,
+    "e": 10.65,
+    "who": "Ben",
+    "en": "Okay, I'm on the sofa. I have chips. Tell me about this show.",
+    "z": "好，我坐在沙發上了，也有洋芋片。跟我說說這部劇。"
+   },
+   {
+    "s": 10.97,
+    "e": 14.2,
+    "who": "Wei",
+    "en": "It's called The Last Guest. It's a mystery. You'll love it.",
+    "z": "叫做《最後的房客》，是懸疑劇，你一定會愛。"
+   },
+   {
+    "s": 14.52,
+    "e": 16.6,
+    "who": "Ben",
+    "en": "Who's the woman in the red coat?",
+    "z": "穿紅外套的女生是誰？"
+   },
+   {
+    "s": 16.92,
+    "e": 20.34,
+    "who": "Wei",
+    "en": "That's Nina. She's a detective. She doesn't trust anyone.",
+    "z": "那是 Nina，她是警探。她誰都不相信。",
+    "m": [
+     "She doesn't trust anyone"
+    ]
+   },
+   {
+    "s": 20.66,
+    "e": 22.93,
+    "who": "Ben",
+    "en": "Does she have a husband? Is that Paul?",
+    "z": "她有老公嗎？是 Paul 嗎？",
+    "m": [
+     "Does she have a husband"
+    ]
+   },
+   {
+    "s": 23.25,
+    "e": 25.7,
+    "who": "Wei",
+    "en": "No, Paul is her brother. He's a doctor.",
+    "z": "不是，Paul 是她哥。他是醫生。"
+   },
+   {
+    "s": 26.02,
+    "e": 27.89,
+    "who": "Ben",
+    "en": "So the tall guy is Paul.",
+    "z": "所以那個高個子是 Paul。"
+   },
+   {
+    "s": 28.21,
+    "e": 30.79,
+    "who": "Wei",
+    "en": "No, that's Victor. He owns the hotel.",
+    "z": "不是，那是 Victor，飯店是他的。"
+   },
+   {
+    "s": 31.11,
+    "e": 32.59,
+    "who": "Ben",
+    "en": "Does he know Nina?",
+    "z": "他認識 Nina 嗎？",
+    "m": [
+     "Does he know Nina"
+    ]
+   },
+   {
+    "s": 32.91,
+    "e": 36.45,
+    "who": "Wei",
+    "en": "Yes, but he doesn't like her. She asks too many questions.",
+    "z": "認識，但他不喜歡她。她問太多問題了。",
+    "m": [
+     "he doesn't like her"
+    ]
+   },
+   {
+    "s": 36.77,
+    "e": 39.76,
+    "who": "Ben",
+    "en": "So do I. And where does Paul work? At the hotel?",
+    "z": "我也是。那 Paul 在哪裡工作？飯店嗎？"
+   },
+   {
+    "s": 40.08,
+    "e": 42.53,
+    "who": "Wei",
+    "en": "At the hospital, Ben. He's a doctor.",
+    "z": "醫院啦，Ben，他是醫生。"
+   },
+   {
+    "s": 42.85,
+    "e": 45.49,
+    "who": "Ben",
+    "en": "Right. And the old lady? Is she Paul's mother?",
+    "z": "對喔。那老太太呢？她是 Paul 的媽媽嗎？"
+   },
+   {
+    "s": 45.81,
+    "e": 48.49,
+    "who": "Wei",
+    "en": "That's Rosa, the cook. She doesn't talk much.",
+    "z": "那是廚師 Rosa。她話不多。",
+    "m": [
+     "She doesn't talk"
+    ]
+   },
+   {
+    "s": 48.81,
+    "e": 50.32,
+    "who": "Ben",
+    "en": "Why doesn't she talk?",
+    "z": "她為什麼不講話？",
+    "m": [
+     "Why doesn't she talk"
+    ]
+   },
+   {
+    "s": 50.64,
+    "e": 53.31,
+    "who": "Wei",
+    "en": "Because she knows something. Watch her face.",
+    "z": "因為她知道一些事。你看她的表情。",
+    "m": [
+     "she knows something"
+    ]
+   },
+   {
+    "s": 53.63,
+    "e": 54.96,
+    "who": "Ben",
+    "en": "She looks hungry.",
+    "z": "她看起來很餓。"
+   },
+   {
+    "s": 55.28,
+    "e": 59.06,
+    "who": "Wei",
+    "en": "She's scared! Somebody killed the hotel manager, remember?",
+    "z": "她是害怕！有人殺了飯店經理，記得嗎？"
+   },
+   {
+    "s": 59.38,
+    "e": 61.17,
+    "who": "Ben",
+    "en": "Oh, there's a murder? When?",
+    "z": "喔，有命案？什麼時候？"
+   },
+   {
+    "s": 61.49,
+    "e": 62.98,
+    "who": "Wei",
+    "en": "In the first minute, Ben!",
+    "z": "第一分鐘，Ben！"
+   },
+   {
+    "s": 63.3,
+    "e": 66.23,
+    "who": "Ben",
+    "en": "I was opening the chips. Okay, it's Paul. He did it.",
+    "z": "我那時在開洋芋片。好，是 Paul，人是他殺的。",
+    "m": [
+     "He did it"
+    ]
+   },
+   {
+    "s": 66.55,
+    "e": 68.08,
+    "who": "Wei",
+    "en": "What? Why do you think that?",
+    "z": "什麼？你為什麼這樣想？"
+   },
+   {
+    "s": 68.4,
+    "e": 70.12,
+    "who": "Ben",
+    "en": "Does he need a reason?",
+    "z": "他需要理由嗎？",
+    "m": [
+     "Does he need a reason"
+    ]
+   },
+   {
+    "s": 70.44,
+    "e": 73.47,
+    "who": "Wei",
+    "en": "Yes! And Paul is the nicest person in the show.",
+    "z": "需要！而且 Paul 是整部劇裡人最好的。"
+   },
+   {
+    "s": 73.79,
+    "e": 75.67,
+    "who": "Ben",
+    "en": "Why are you looking at me like that?",
+    "z": "你幹嘛這樣看我？"
+   },
+   {
+    "s": 75.99,
+    "e": 79.79,
+    "who": "Wei",
+    "en": "I finished it last night. It's Paul. Nobody guesses Paul!",
+    "z": "我昨晚看完了。就是 Paul。沒有人猜得到 Paul！",
+    "m": [
+     "Nobody guesses Paul"
+    ]
+   },
+   {
+    "s": 80.11,
+    "e": 81.71,
+    "who": "Ben",
+    "en": "Really? I was right?",
+    "z": "真的？我猜對了？"
+   },
+   {
+    "s": 82.03,
+    "e": 83.11,
+    "who": "Wei",
+    "en": "How did you know?",
+    "z": "你怎麼知道的？"
+   },
+   {
+    "s": 83.43,
+    "e": 85.87,
+    "who": "Ben",
+    "en": "Easy. It's the only name I remember.",
+    "z": "簡單，我只記得這個名字。"
+   },
+   {
+    "s": 86.19,
+    "e": 88.37,
+    "who": "Wei",
+    "en": "I'm never watching a show with you again.",
+    "z": "我再也不要跟你一起看劇了。"
+   },
+   {
+    "s": 88.69,
+    "e": 90.77,
+    "who": "Ben",
+    "en": "You say that every week. Chips?",
+    "z": "你每個禮拜都這樣說。要洋芋片嗎？"
+   }
+  ],
+  "f": "audio/ep018-a779c2cd.mp3",
+  "b": 737517
+ },
+ "rv": {
+  "dur": 34.2,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.01,
+    "who": "中文",
+    "en": "她誰都不相信。",
+    "q": 1
+   },
+   {
+    "s": 6.01,
+    "e": 7.62,
+    "who": "Wei",
+    "en": "She doesn't trust anyone.",
+    "why": "she 用 doesn't，後面 trust 就不加 s。"
+   },
+   {
+    "s": 9.22,
+    "e": 10.31,
+    "who": "中文",
+    "en": "她有老公嗎？",
+    "q": 1
+   },
+   {
+    "s": 14.31,
+    "e": 15.9,
+    "who": "Ben",
+    "en": "Does she have a husband?",
+    "why": "用了 Does，has 要變回 have；husband 前面要有 a。"
+   },
+   {
+    "s": 17.5,
+    "e": 18.71,
+    "who": "中文",
+    "en": "他不喜歡她。",
+    "q": 1
+   },
+   {
+    "s": 22.71,
+    "e": 23.94,
+    "who": "Wei",
+    "en": "He doesn't like her.",
+    "why": "he 用 doesn't，不是 don't；受詞的她是 her。"
+   },
+   {
+    "s": 25.54,
+    "e": 27.03,
+    "who": "中文",
+    "en": "她為什麼不講話？",
+    "q": 1
+   },
+   {
+    "s": 31.03,
+    "e": 32.63,
+    "who": "Ben",
+    "en": "Why doesn't she talk?",
+    "why": "doesn't 要放在 she 前面，talk 用原形。"
+   }
+  ],
+  "f": "audio/rv018-5c94eb88.mp3",
+  "b": 274605
+ }
+}

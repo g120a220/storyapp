@@ -1,0 +1,328 @@
+{
+ "n": 17,
+ "level": 1,
+ "title": "The Family Photo",
+ "zh": "全家福",
+ "grammar": "第三人稱：he / she / his / her，動詞加 s",
+ "scene": "聊家人朋友",
+ "tags": [
+  "第三人稱與 he/she"
+ ],
+ "ep": {
+  "dur": 96.6,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 4.6,
+    "who": "",
+    "en": "這一集，注意他和她不要講反，後面的動詞字尾要變。"
+   },
+   {
+    "s": 5.6,
+    "e": 8.75,
+    "who": "Mia",
+    "en": "Ooh, is that your family? Let me see!",
+    "z": "喔，那是你家人嗎？給我看！"
+   },
+   {
+    "s": 9.07,
+    "e": 11.1,
+    "who": "Wei",
+    "en": "Sure. It's from my dad's birthday.",
+    "z": "好啊。這是我爸生日那天拍的。"
+   },
+   {
+    "s": 11.42,
+    "e": 15.04,
+    "who": "Mia",
+    "en": "Who's this? The woman with the big sunglasses?",
+    "z": "這是誰？戴大墨鏡的那個女生？"
+   },
+   {
+    "s": 15.36,
+    "e": 18.73,
+    "who": "Wei",
+    "en": "That's my sister, Emma. She loves those sunglasses.",
+    "z": "那是我姊 Emma。她超愛那副墨鏡。",
+    "m": [
+     "She loves those sunglasses"
+    ]
+   },
+   {
+    "s": 19.05,
+    "e": 23.44,
+    "who": "Mia",
+    "en": "But she's inside a restaurant. There's no sun in there.",
+    "z": "可是她在餐廳裡面耶，裡面又沒太陽。"
+   },
+   {
+    "s": 23.76,
+    "e": 25.67,
+    "who": "Wei",
+    "en": "I know. She wears them everywhere.",
+    "z": "我知道。她到哪都戴。",
+    "m": [
+     "She wears them"
+    ]
+   },
+   {
+    "s": 25.99,
+    "e": 28.15,
+    "who": "Mia",
+    "en": "I like her. What's she like?",
+    "z": "我喜歡她。她是什麼樣的人？"
+   },
+   {
+    "s": 28.47,
+    "e": 32.09,
+    "who": "Wei",
+    "en": "She worries about everything. She calls me every Sunday.",
+    "z": "她什麼都擔心。她每個星期天都打給我。",
+    "m": [
+     "She worries about everything",
+     "She calls me"
+    ]
+   },
+   {
+    "s": 32.41,
+    "e": 34.74,
+    "who": "Mia",
+    "en": "That's sweet. What does she say?",
+    "z": "好貼心喔。她都說什麼？"
+   },
+   {
+    "s": 35.06,
+    "e": 38.3,
+    "who": "Wei",
+    "en": "She asks one question. Did you eat vegetables?",
+    "z": "她只問一個問題：你有吃青菜嗎？"
+   },
+   {
+    "s": 38.62,
+    "e": 39.83,
+    "who": "Mia",
+    "en": "And what do you say?",
+    "z": "那你怎麼回？"
+   },
+   {
+    "s": 40.15,
+    "e": 42.91,
+    "who": "Wei",
+    "en": "I say yes. Then she asks for a photo.",
+    "z": "我說有。然後她就要我拍照。",
+    "m": [
+     "she asks for a photo"
+    ]
+   },
+   {
+    "s": 43.23,
+    "e": 46.21,
+    "who": "Mia",
+    "en": "Smart woman! And who's this guy?",
+    "z": "真聰明！那這個男生是誰？"
+   },
+   {
+    "s": 46.53,
+    "e": 49.23,
+    "who": "Wei",
+    "en": "That's my brother, Jay. He hates photos.",
+    "z": "那是我弟 Jay。他討厭拍照。",
+    "m": [
+     "He hates photos"
+    ]
+   },
+   {
+    "s": 49.55,
+    "e": 52.38,
+    "who": "Mia",
+    "en": "Is that his hand in front of his face?",
+    "z": "擋在他臉前面的是他的手嗎？"
+   },
+   {
+    "s": 52.7,
+    "e": 54.86,
+    "who": "Wei",
+    "en": "Yes. He does that in every picture.",
+    "z": "對。他每張照片都這樣。",
+    "m": [
+     "He does that"
+    ]
+   },
+   {
+    "s": 55.18,
+    "e": 58.78,
+    "who": "Mia",
+    "en": "So I can't see him at all. Is he nice?",
+    "z": "那我根本看不到他。他人好嗎？"
+   },
+   {
+    "s": 59.1,
+    "e": 62.22,
+    "who": "Wei",
+    "en": "He's great. But he never answers his messages.",
+    "z": "他人很好，但他從來不回訊息。",
+    "m": [
+     "he never answers his messages"
+    ]
+   },
+   {
+    "s": 62.54,
+    "e": 65.04,
+    "who": "Mia",
+    "en": "Never? Not even on your birthday?",
+    "z": "從來不回？連你生日也不回？"
+   },
+   {
+    "s": 65.36,
+    "e": 69.25,
+    "who": "Wei",
+    "en": "I asked him a question in March. I guess he needs more time.",
+    "z": "我三月問他一個問題，我猜他還需要一點時間。",
+    "m": [
+     "he needs more time"
+    ]
+   },
+   {
+    "s": 69.57,
+    "e": 72.5,
+    "who": "Mia",
+    "en": "Send him this photo! Right now!",
+    "z": "把這張照片傳給他！現在！"
+   },
+   {
+    "s": 72.82,
+    "e": 75.67,
+    "who": "Wei",
+    "en": "Okay, but he won't answer. Look. I sent it.",
+    "z": "好，但他不會回的。你看，我傳了。"
+   },
+   {
+    "s": 75.99,
+    "e": 77.19,
+    "who": "Mia",
+    "en": "Wei, your phone.",
+    "z": "Wei，你的手機。"
+   },
+   {
+    "s": 77.51,
+    "e": 80.69,
+    "who": "Wei",
+    "en": "No way. It's Jay. He answered in ten seconds!",
+    "z": "不會吧，是 Jay。他十秒就回了！"
+   },
+   {
+    "s": 81.01,
+    "e": 82.13,
+    "who": "Mia",
+    "en": "What does he say?",
+    "z": "他說什麼？"
+   },
+   {
+    "s": 82.45,
+    "e": 83.65,
+    "who": "Wei",
+    "en": "He says, delete it.",
+    "z": "他說：刪掉。",
+    "m": [
+     "He says"
+    ]
+   },
+   {
+    "s": 83.97,
+    "e": 86.32,
+    "who": "Mia",
+    "en": "Ha! Now you know how to get an answer.",
+    "z": "哈！現在你知道怎麼讓他回訊息了。"
+   },
+   {
+    "s": 86.64,
+    "e": 90.22,
+    "who": "Wei",
+    "en": "Wait, now Emma's texting me too. She wants a copy.",
+    "z": "等等，Emma 也傳來了。她要一張。",
+    "m": [
+     "She wants a copy"
+    ]
+   },
+   {
+    "s": 90.54,
+    "e": 92.33,
+    "who": "Mia",
+    "en": "Aw. Does she like the photo?",
+    "z": "好溫馨。她喜歡這張照片嗎？"
+   },
+   {
+    "s": 92.65,
+    "e": 95.29,
+    "who": "Wei",
+    "en": "She says, where are the vegetables on your plate?",
+    "z": "她說：你盤子裡的青菜在哪？"
+   }
+  ],
+  "f": "audio/ep017-177e8f58.mp3",
+  "b": 773613
+ },
+ "rv": {
+  "dur": 36.4,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.94,
+    "who": "中文",
+    "en": "她什麼都擔心。",
+    "q": 1
+   },
+   {
+    "s": 5.94,
+    "e": 7.69,
+    "who": "Wei",
+    "en": "She worries about everything.",
+    "why": "she 後面 worry 要變 worries，而且要接 about。"
+   },
+   {
+    "s": 9.29,
+    "e": 11.31,
+    "who": "中文",
+    "en": "她每個星期天都打給我。",
+    "q": 1
+   },
+   {
+    "s": 15.31,
+    "e": 17.09,
+    "who": "Wei",
+    "en": "She calls me every Sunday.",
+    "why": "習慣用現在式，she 後面的 call 要加 s。"
+   },
+   {
+    "s": 18.69,
+    "e": 19.92,
+    "who": "中文",
+    "en": "他討厭拍照。",
+    "q": 1
+   },
+   {
+    "s": 23.92,
+    "e": 25.21,
+    "who": "Wei",
+    "en": "He hates photos.",
+    "why": "弟弟是 he；hate 加 s，photos 也要加 s。"
+   },
+   {
+    "s": 26.81,
+    "e": 28.67,
+    "who": "中文",
+    "en": "他從來不回他的訊息。",
+    "q": 1
+   },
+   {
+    "s": 32.67,
+    "e": 34.82,
+    "who": "Wei",
+    "en": "He never answers his messages.",
+    "why": "有 never，動詞還是要加 s；他的是 his，不是 her。"
+   }
+  ],
+  "f": "audio/rv017-f6f29db8.mp3",
+  "b": 292077
+ }
+}

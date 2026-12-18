@@ -1,0 +1,327 @@
+{
+ "n": 14,
+ "level": 1,
+ "title": "The Blue Box",
+ "zh": "藍色盒子",
+ "grammar": "過去式：Did you…? / didn't + 原形",
+ "scene": "產線與實驗室",
+ "tags": [
+  "過去式"
+ ],
+ "ep": {
+  "dur": 83.5,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.26,
+    "who": "",
+    "en": "這一集，注意過去式的問句和否定句，後面的動詞要回到原形。"
+   },
+   {
+    "s": 6.26,
+    "e": 8.23,
+    "who": "Marco",
+    "en": "Wei, stop. Don't move. We have a thief.",
+    "z": "Wei，停，別動。我們這裡有小偷。"
+   },
+   {
+    "s": 8.55,
+    "e": 10.44,
+    "who": "Wei",
+    "en": "Good morning to you too, Marco.",
+    "z": "你也早啊，Marco。"
+   },
+   {
+    "s": 10.76,
+    "e": 13.63,
+    "who": "Marco",
+    "en": "My samples are gone. The blue box, on this shelf.",
+    "z": "我的樣品不見了。藍色盒子，就放在這個架上。"
+   },
+   {
+    "s": 13.95,
+    "e": 16.41,
+    "who": "Wei",
+    "en": "The film samples? For today's test?",
+    "z": "薄膜樣品？今天要測的那些？"
+   },
+   {
+    "s": 16.73,
+    "e": 18.37,
+    "who": "Marco",
+    "en": "Yes! Did you move them last night?",
+    "z": "對！你昨晚有移動它們嗎？",
+    "m": [
+     "Did you move them"
+    ]
+   },
+   {
+    "s": 18.69,
+    "e": 21.57,
+    "who": "Wei",
+    "en": "No, I didn't touch them. I was at my desk.",
+    "z": "沒有，我沒碰。我那時候在座位上。",
+    "m": [
+     "I didn't touch them"
+    ]
+   },
+   {
+    "s": 21.89,
+    "e": 23.11,
+    "who": "Marco",
+    "en": "What time did you leave?",
+    "z": "你幾點走的？",
+    "m": [
+     "What time did you leave"
+    ]
+   },
+   {
+    "s": 23.43,
+    "e": 26.11,
+    "who": "Wei",
+    "en": "About seven. You left before me, remember?",
+    "z": "七點左右。你比我早走，記得嗎？"
+   },
+   {
+    "s": 26.43,
+    "e": 28.17,
+    "who": "Marco",
+    "en": "Okay. Did Priya come in here?",
+    "z": "好。Priya 有進來過嗎？",
+    "m": [
+     "Did Priya come in"
+    ]
+   },
+   {
+    "s": 28.49,
+    "e": 32.22,
+    "who": "Wei",
+    "en": "She did, but she didn't stay long. She got her coat and left.",
+    "z": "有，但沒待多久。她拿了外套就走了。",
+    "m": [
+     "she didn't stay long"
+    ]
+   },
+   {
+    "s": 32.54,
+    "e": 33.64,
+    "who": "Marco",
+    "en": "Did she have a box?",
+    "z": "她有拿盒子嗎？",
+    "m": [
+     "Did she have a box"
+    ]
+   },
+   {
+    "s": 33.96,
+    "e": 36.69,
+    "who": "Wei",
+    "en": "No. She had an umbrella and half a sandwich.",
+    "z": "沒有。她拿著雨傘和半個三明治。"
+   },
+   {
+    "s": 37.01,
+    "e": 38.67,
+    "who": "Marco",
+    "en": "And Tom? Did he clean the lab?",
+    "z": "那 Tom 呢？他有打掃實驗室嗎？"
+   },
+   {
+    "s": 38.99,
+    "e": 41.97,
+    "who": "Wei",
+    "en": "He cleaned the floor. He didn't open the fridge.",
+    "z": "他拖了地，沒有開冰箱。",
+    "m": [
+     "He didn't open the fridge"
+    ]
+   },
+   {
+    "s": 42.29,
+    "e": 43.91,
+    "who": "Marco",
+    "en": "Why are you talking about the fridge?",
+    "z": "你幹嘛提到冰箱？"
+   },
+   {
+    "s": 44.23,
+    "e": 46.02,
+    "who": "Wei",
+    "en": "Because there's a blue box in it.",
+    "z": "因為裡面有一個藍色盒子。"
+   },
+   {
+    "s": 46.34,
+    "e": 48.26,
+    "who": "Marco",
+    "en": "What? Why didn't you tell me? Open it!",
+    "z": "什麼？你怎麼不早說？快打開！",
+    "m": [
+     "Why didn't you tell me"
+    ]
+   },
+   {
+    "s": 48.58,
+    "e": 52.67,
+    "who": "Wei",
+    "en": "Okay. Marco, did your samples have tomato sauce on them?",
+    "z": "好。Marco，你的樣品上面有番茄醬嗎？"
+   },
+   {
+    "s": 52.99,
+    "e": 53.76,
+    "who": "Marco",
+    "en": "No. Why?",
+    "z": "沒有啊，怎麼了？"
+   },
+   {
+    "s": 54.08,
+    "e": 55.58,
+    "who": "Wei",
+    "en": "Because this is pasta.",
+    "z": "因為這是義大利麵。"
+   },
+   {
+    "s": 55.9,
+    "e": 58.34,
+    "who": "Marco",
+    "en": "That's my lunch! From yesterday! Why is it here?",
+    "z": "那是我的午餐！昨天的！怎麼會在這裡？"
+   },
+   {
+    "s": 58.66,
+    "e": 61.6,
+    "who": "Wei",
+    "en": "So your lunch stayed here. What did you take home?",
+    "z": "所以你的午餐留在這裡。那你帶了什麼回家？"
+   },
+   {
+    "s": 61.92,
+    "e": 64.41,
+    "who": "Marco",
+    "en": "A blue box. I put it in my bag, and oh no.",
+    "z": "一個藍色盒子。我放進包包，然後，糟了。"
+   },
+   {
+    "s": 64.73,
+    "e": 66.04,
+    "who": "Wei",
+    "en": "Did you look inside?",
+    "z": "你有打開看嗎？",
+    "m": [
+     "Did you look inside"
+    ]
+   },
+   {
+    "s": 66.36,
+    "e": 69.73,
+    "who": "Marco",
+    "en": "I didn't look. I was hungry, so I put it in the microwave.",
+    "z": "沒看。我那時候很餓，就直接放進微波爐。",
+    "m": [
+     "I didn't look"
+    ]
+   },
+   {
+    "s": 70.05,
+    "e": 71.79,
+    "who": "Wei",
+    "en": "Marco! Did you turn it on?",
+    "z": "Marco！你有按開始嗎？"
+   },
+   {
+    "s": 72.11,
+    "e": 74.71,
+    "who": "Marco",
+    "en": "No, no. My mother called, and I forgot about it.",
+    "z": "沒有沒有。我媽打來，我就忘了。"
+   },
+   {
+    "s": 75.03,
+    "e": 76.76,
+    "who": "Wei",
+    "en": "So your mother saved the test.",
+    "z": "所以是你媽救了這次測試。"
+   },
+   {
+    "s": 77.08,
+    "e": 79.9,
+    "who": "Marco",
+    "en": "Please don't tell Karin. I'll go home and get them.",
+    "z": "拜託別跟 Karin 說。我回家拿。"
+   },
+   {
+    "s": 80.22,
+    "e": 82.15,
+    "who": "Wei",
+    "en": "Fine. But I'm eating the pasta.",
+    "z": "好啊，但義大利麵歸我。"
+   }
+  ],
+  "f": "audio/ep014-0a5f5d78.mp3",
+  "b": 668397
+ },
+ "rv": {
+  "dur": 34.0,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.18,
+    "who": "中文",
+    "en": "你昨晚有移動它們嗎？",
+    "q": 1
+   },
+   {
+    "s": 6.18,
+    "e": 7.69,
+    "who": "Marco",
+    "en": "Did you move them last night?",
+    "why": "前面用了 Did，move 就不用再加 d。"
+   },
+   {
+    "s": 9.29,
+    "e": 10.63,
+    "who": "中文",
+    "en": "她沒有待很久。",
+    "q": 1
+   },
+   {
+    "s": 14.63,
+    "e": 15.92,
+    "who": "Wei",
+    "en": "She didn't stay long.",
+    "why": "didn't 後面接原形 stay，不是 stayed。"
+   },
+   {
+    "s": 17.52,
+    "e": 18.94,
+    "who": "中文",
+    "en": "你幾點離開的？",
+    "q": 1
+   },
+   {
+    "s": 22.94,
+    "e": 24.17,
+    "who": "Marco",
+    "en": "What time did you leave?",
+    "why": "疑問詞後面要有 did，動詞用原形 leave，不是 left。"
+   },
+   {
+    "s": 25.77,
+    "e": 27.24,
+    "who": "中文",
+    "en": "你怎麼沒告訴我？",
+    "q": 1
+   },
+   {
+    "s": 31.24,
+    "e": 32.38,
+    "who": "Marco",
+    "en": "Why didn't you tell me?",
+    "why": "didn't 要放在 you 前面，後面用原形 tell。"
+   }
+  ],
+  "f": "audio/rv014-0946c37b.mp3",
+  "b": 272493
+ }
+}
