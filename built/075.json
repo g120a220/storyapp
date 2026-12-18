@@ -1,0 +1,321 @@
+{
+ "n": 75,
+ "level": 1,
+ "title": "On My Way",
+ "zh": "馬上到",
+ "grammar": "There's a problem with… / It has…",
+ "scene": "生活大小事",
+ "tags": [
+  "there is 與 have"
+ ],
+ "ep": {
+  "dur": 85.0,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.32,
+    "who": "",
+    "en": "這一集，注意家裡哪裡有問題，和某樣東西有什麼，兩種說法不同。"
+   },
+   {
+    "s": 6.32,
+    "e": 10.35,
+    "who": "Wei",
+    "en": "Hi, Sam? It's Wei. There's a problem with the kitchen ceiling.",
+    "z": "嗨，Sam？我是 Wei。廚房天花板有問題。",
+    "m": [
+     "There's a problem"
+    ]
+   },
+   {
+    "s": 10.67,
+    "e": 13.89,
+    "who": "Sam",
+    "en": "Hello, Wei! Don't worry. I'm on my way. What's the problem?",
+    "z": "哈囉，Wei！別擔心，我馬上到。什麼問題？"
+   },
+   {
+    "s": 14.21,
+    "e": 17.31,
+    "who": "Wei",
+    "en": "There's water coming down. There's a big hole too.",
+    "z": "有水一直滴下來，還有一個大洞。",
+    "m": [
+     "There's water",
+     "There's a big hole"
+    ]
+   },
+   {
+    "s": 17.63,
+    "e": 19.12,
+    "who": "Sam",
+    "en": "How big is the hole?",
+    "z": "洞有多大？"
+   },
+   {
+    "s": 19.44,
+    "e": 22.41,
+    "who": "Wei",
+    "en": "It's as big as a pizza. It has a funny shape.",
+    "z": "跟披薩一樣大，形狀很奇怪。",
+    "m": [
+     "It has a funny shape"
+    ]
+   },
+   {
+    "s": 22.73,
+    "e": 24.8,
+    "who": "Sam",
+    "en": "Okay. Is there a bucket under it?",
+    "z": "好。下面有放水桶嗎？",
+    "m": [
+     "Is there a bucket"
+    ]
+   },
+   {
+    "s": 25.12,
+    "e": 28.22,
+    "who": "Wei",
+    "en": "There are three buckets, two pots, and a salad bowl.",
+    "z": "有三個水桶、兩個鍋子，還有一個沙拉碗。",
+    "m": [
+     "There are three buckets"
+    ]
+   },
+   {
+    "s": 28.54,
+    "e": 31.16,
+    "who": "Sam",
+    "en": "Very good. I'm almost there. Can you see the pipe?",
+    "z": "很好，我快到了。你看得到水管嗎？"
+   },
+   {
+    "s": 31.48,
+    "e": 33.21,
+    "who": "Wei",
+    "en": "Yes. It has a red handle.",
+    "z": "看得到，上面有一個紅色把手。",
+    "m": [
+     "It has a red handle"
+    ]
+   },
+   {
+    "s": 33.53,
+    "e": 35.54,
+    "who": "Sam",
+    "en": "Great. Turn the handle to the right.",
+    "z": "太好了，把手往右轉。"
+   },
+   {
+    "s": 35.86,
+    "e": 38.39,
+    "who": "Wei",
+    "en": "Okay. Oh no. There's more water now!",
+    "z": "好。糟糕，現在水更多了！",
+    "m": [
+     "There's more water"
+    ]
+   },
+   {
+    "s": 38.71,
+    "e": 39.68,
+    "who": "Sam",
+    "en": "The other right.",
+    "z": "另外一個右邊。"
+   },
+   {
+    "s": 40.0,
+    "e": 41.03,
+    "who": "Wei",
+    "en": "You mean left?",
+    "z": "你是說左邊？"
+   },
+   {
+    "s": 41.35,
+    "e": 42.4,
+    "who": "Sam",
+    "en": "Yes. Left.",
+    "z": "對，左邊。"
+   },
+   {
+    "s": 42.72,
+    "e": 46.31,
+    "who": "Wei",
+    "en": "It stopped! Sam, it stopped! There isn't any water now.",
+    "z": "停了！Sam，停了！現在沒有水了。",
+    "m": [
+     "There isn't any water"
+    ]
+   },
+   {
+    "s": 46.63,
+    "e": 48.92,
+    "who": "Sam",
+    "en": "See? Easy. I'm just around the corner.",
+    "z": "看吧？很簡單。我就在轉角。"
+   },
+   {
+    "s": 49.24,
+    "e": 51.1,
+    "who": "Wei",
+    "en": "You said that twenty minutes ago.",
+    "z": "你二十分鐘前就這樣說了。"
+   },
+   {
+    "s": 51.42,
+    "e": 53.6,
+    "who": "Sam",
+    "en": "There are a lot of corners in this city.",
+    "z": "這個城市有很多轉角嘛。",
+    "m": [
+     "There are a lot of corners"
+    ]
+   },
+   {
+    "s": 53.92,
+    "e": 56.73,
+    "who": "Wei",
+    "en": "Wait. There's something in the hole. It has eyes.",
+    "z": "等等，洞裡有東西，它有眼睛。",
+    "m": [
+     "There's something"
+    ]
+   },
+   {
+    "s": 57.05,
+    "e": 58.24,
+    "who": "Sam",
+    "en": "What kind of eyes?",
+    "z": "什麼樣的眼睛？"
+   },
+   {
+    "s": 58.56,
+    "e": 60.92,
+    "who": "Wei",
+    "en": "Small and yellow. Sam, it's a cat!",
+    "z": "小小黃黃的。Sam，是一隻貓！"
+   },
+   {
+    "s": 61.24,
+    "e": 63.56,
+    "who": "Sam",
+    "en": "Is it fat and grey? Does it look angry?",
+    "z": "是不是又胖又灰？看起來很生氣？"
+   },
+   {
+    "s": 63.88,
+    "e": 65.17,
+    "who": "Wei",
+    "en": "Yes! How do you know?",
+    "z": "對！你怎麼知道？"
+   },
+   {
+    "s": 65.49,
+    "e": 68.58,
+    "who": "Sam",
+    "en": "That's Princess! That's my cat! I lost her on Sunday!",
+    "z": "那是公主！那是我的貓！我星期天把牠弄丟了！"
+   },
+   {
+    "s": 68.9,
+    "e": 72.23,
+    "who": "Wei",
+    "en": "She's coming down. Now she's sitting in the salad bowl.",
+    "z": "牠下來了，現在坐在沙拉碗裡。"
+   },
+   {
+    "s": 72.55,
+    "e": 74.53,
+    "who": "Sam",
+    "en": "Don't let her go! I'm on my way!",
+    "z": "別讓牠跑掉！我馬上到！"
+   },
+   {
+    "s": 74.85,
+    "e": 76.72,
+    "who": "Wei",
+    "en": "Sure, Sam. See you tomorrow.",
+    "z": "好啦，Sam，明天見。"
+   },
+   {
+    "s": 77.04,
+    "e": 79.52,
+    "who": "Sam",
+    "en": "No, really! Open the door! I'm outside!",
+    "z": "不是，真的！開門！我就在門外！"
+   },
+   {
+    "s": 79.84,
+    "e": 83.68,
+    "who": "Wei",
+    "en": "Wow. That was four minutes. Next time, I'll say it's the cat.",
+    "z": "哇，才四分鐘。下次我就說是貓的事。"
+   }
+  ],
+  "f": "audio/ep075-3044497c.mp3",
+  "b": 680685
+ },
+ "rv": {
+  "dur": 35.8,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.39,
+    "who": "中文",
+    "en": "廚房天花板有問題。",
+    "q": 1
+   },
+   {
+    "s": 6.39,
+    "e": 8.6,
+    "who": "Wei",
+    "en": "There's a problem with the kitchen ceiling.",
+    "why": "某處有問題用 there's a problem with，不說 the ceiling has problem。"
+   },
+   {
+    "s": 10.2,
+    "e": 11.75,
+    "who": "中文",
+    "en": "它有一個紅色把手。",
+    "q": 1
+   },
+   {
+    "s": 15.75,
+    "e": 17.12,
+    "who": "Wei",
+    "en": "It has a red handle.",
+    "why": "某樣東西本身帶有什麼，用 has；a 不能漏。"
+   },
+   {
+    "s": 18.72,
+    "e": 20.05,
+    "who": "中文",
+    "en": "下面有水桶嗎？",
+    "q": 1
+   },
+   {
+    "s": 24.05,
+    "e": 25.71,
+    "who": "Sam",
+    "en": "Is there a bucket under it?",
+    "why": "問有沒有，把 is 移到 there 前面。"
+   },
+   {
+    "s": 27.31,
+    "e": 28.66,
+    "who": "中文",
+    "en": "現在沒有水了。",
+    "q": 1
+   },
+   {
+    "s": 32.66,
+    "e": 34.23,
+    "who": "Wei",
+    "en": "There isn't any water now.",
+    "why": "water 不可數用 isn't；否定句用 any，不用 some。"
+   }
+  ],
+  "f": "audio/rv075-e7a750f3.mp3",
+  "b": 287469
+ }
+}

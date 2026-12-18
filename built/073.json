@@ -1,0 +1,323 @@
+{
+ "n": 73,
+ "level": 3,
+ "title": "The Road Not Taken",
+ "zh": "沒走的那條路",
+ "grammar": "would have + p.p.",
+ "scene": "聊家人朋友",
+ "tags": [
+  "條件句"
+ ],
+ "ep": {
+  "dur": 127.8,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.74,
+    "who": "",
+    "en": "這一集，注意講過去沒有發生的另一種可能，前後兩句的動詞都要往後退一步。"
+   },
+   {
+    "s": 7.74,
+    "e": 12.02,
+    "who": "Ben",
+    "en": "I found our old college photo under my bed. You had a ponytail, Wei.",
+    "z": "我在床底下找到我們大學的舊照片。Wei，你那時候綁馬尾耶。"
+   },
+   {
+    "s": 12.34,
+    "e": 17.39,
+    "who": "Wei",
+    "en": "We agreed never to speak of that. Why are you going through old photos, anyway?",
+    "z": "我們說好永遠不提這件事的。話說你幹嘛翻舊照片？"
+   },
+   {
+    "s": 17.71,
+    "e": 22.36,
+    "who": "Ben",
+    "en": "I'm in a funny mood. Do you ever wonder what would've happened if you'd studied something else?",
+    "z": "我最近心情有點怪。你會不會想過，如果當初念別的科系會怎樣？",
+    "m": [
+     "what would've happened if you'd studied"
+    ]
+   },
+   {
+    "s": 22.68,
+    "e": 26.4,
+    "who": "Wei",
+    "en": "Now and then. I was this close to choosing music, you know.",
+    "z": "偶爾。你知道嗎，我當初差一點就選了音樂系。"
+   },
+   {
+    "s": 26.72,
+    "e": 29.22,
+    "who": "Ben",
+    "en": "Music? You can't carry a tune in a bucket.",
+    "z": "音樂？你唱歌根本五音不全。"
+   },
+   {
+    "s": 29.54,
+    "e": 35.45,
+    "who": "Wei",
+    "en": "Which is precisely why my teacher talked me out of it. If he'd been kinder, I'd have starved.",
+    "z": "所以老師才勸我打消念頭。要是他人好一點，我早就餓死了。",
+    "m": [
+     "If he'd been kinder, I'd have starved"
+    ]
+   },
+   {
+    "s": 35.77,
+    "e": 39.23,
+    "who": "Ben",
+    "en": "I should have done architecture. I had the grades and everything.",
+    "z": "我當初應該念建築的，成績什麼的都夠。",
+    "m": [
+     "I should have done"
+    ]
+   },
+   {
+    "s": 39.55,
+    "e": 40.91,
+    "who": "Wei",
+    "en": "So what held you back?",
+    "z": "那是什麼讓你沒去？"
+   },
+   {
+    "s": 41.23,
+    "e": 43.46,
+    "who": "Ben",
+    "en": "The building was at the top of a hill.",
+    "z": "建築系館在山坡頂上。"
+   },
+   {
+    "s": 43.78,
+    "e": 46.03,
+    "who": "Wei",
+    "en": "You gave up a career because of a hill?",
+    "z": "你因為一個山坡放棄了一份事業？"
+   },
+   {
+    "s": 46.35,
+    "e": 51.11,
+    "who": "Ben",
+    "en": "It was a steep hill, Wei. If there'd been an escalator, I might have been famous by now.",
+    "z": "那坡很陡耶，Wei。要是有手扶梯，我現在可能已經出名了。",
+    "m": [
+     "If there'd been an escalator",
+     "I might have been famous"
+    ]
+   },
+   {
+    "s": 51.43,
+    "e": 55.88,
+    "who": "Wei",
+    "en": "You'd have designed buildings with no stairs and a bed in every room.",
+    "z": "你會設計出沒有樓梯、每間房都有床的大樓。"
+   },
+   {
+    "s": 56.2,
+    "e": 58.14,
+    "who": "Ben",
+    "en": "Tell me you wouldn't live in one.",
+    "z": "你敢說你不想住。"
+   },
+   {
+    "s": 58.46,
+    "e": 63.96,
+    "who": "Wei",
+    "en": "I'd be first in line. What's really eating you, though? You're never this thoughtful before noon.",
+    "z": "我會第一個排隊。不過，你到底在煩什麼？你中午以前從來不會這麼有想法。"
+   },
+   {
+    "s": 64.28,
+    "e": 68.8,
+    "who": "Ben",
+    "en": "I ran into Peter from our year. He's got a company, a boat, and very white teeth.",
+    "z": "我碰到同屆的 Peter。他有一間公司、一艘船，還有一口很白的牙齒。"
+   },
+   {
+    "s": 69.12,
+    "e": 72.88,
+    "who": "Wei",
+    "en": "Ah. And suddenly your sofa didn't look quite so comfortable.",
+    "z": "啊。然後你的沙發突然看起來沒那麼舒服了。"
+   },
+   {
+    "s": 73.2,
+    "e": 76.88,
+    "who": "Ben",
+    "en": "Something like that. If I'd put my mind to it, I could have had a boat.",
+    "z": "差不多是這樣。我當初要是認真一點，也可以有一艘船。",
+    "m": [
+     "If I'd put my mind to it",
+     "I could have had"
+    ]
+   },
+   {
+    "s": 77.2,
+    "e": 79.22,
+    "who": "Wei",
+    "en": "You get seasick in the bath, Ben.",
+    "z": "你泡澡都會暈船，Ben。"
+   },
+   {
+    "s": 79.54,
+    "e": 81.51,
+    "who": "Ben",
+    "en": "It's the principle of the thing.",
+    "z": "這是原則問題。"
+   },
+   {
+    "s": 81.83,
+    "e": 87.47,
+    "who": "Wei",
+    "en": "Look, for what it's worth, Peter asked me for your number last year. He wanted some advice.",
+    "z": "聽我說，Peter 去年跟我要你的電話，他想請教你。"
+   },
+   {
+    "s": 87.79,
+    "e": 89.32,
+    "who": "Ben",
+    "en": "From me? On what?",
+    "z": "請教我？請教什麼？"
+   },
+   {
+    "s": 89.64,
+    "e": 97.07,
+    "who": "Wei",
+    "en": "On how to slow down. He hadn't taken a day off in four years. He said you were the happiest person he'd ever met.",
+    "z": "怎麼慢下來。他四年沒休過一天假，他說你是他見過最快樂的人。"
+   },
+   {
+    "s": 97.39,
+    "e": 99.32,
+    "who": "Ben",
+    "en": "He said that? With those teeth?",
+    "z": "他這樣說？用那口牙齒？"
+   },
+   {
+    "s": 99.64,
+    "e": 102.54,
+    "who": "Wei",
+    "en": "Word for word. I should have told you at the time.",
+    "z": "一字不差。我當時就該告訴你的。",
+    "m": [
+     "I should have told you"
+    ]
+   },
+   {
+    "s": 102.86,
+    "e": 106.09,
+    "who": "Ben",
+    "en": "Huh. So the grass is always greener, even from a boat.",
+    "z": "嗯。所以別人的草地總是比較綠，從船上看也一樣。"
+   },
+   {
+    "s": 106.41,
+    "e": 112.88,
+    "who": "Wei",
+    "en": "And if you'd climbed that hill, we'd never have fought over a seat. I'd have sat next to somebody sensible.",
+    "z": "而且你要是爬上那個坡，我們就不會為了一個位子吵架，我旁邊就會坐一個正常人。",
+    "m": [
+     "we'd never have fought"
+    ]
+   },
+   {
+    "s": 113.2,
+    "e": 115.26,
+    "who": "Ben",
+    "en": "You'd have been bored out of your mind.",
+    "z": "你會無聊到發瘋。"
+   },
+   {
+    "s": 115.58,
+    "e": 119.64,
+    "who": "Wei",
+    "en": "I'd have been on time for everything, at least. No regrets, then?",
+    "z": "至少我什麼都會準時。所以，沒有遺憾了？"
+   },
+   {
+    "s": 119.96,
+    "e": 122.77,
+    "who": "Ben",
+    "en": "Just the one. I shouldn't have thrown away the ponytail.",
+    "z": "只有一個，我不該把那條馬尾丟掉。",
+    "m": [
+     "I shouldn't have thrown away"
+    ]
+   },
+   {
+    "s": 123.09,
+    "e": 126.49,
+    "who": "Wei",
+    "en": "You kept my hair? Ben. Ben, why did you have my hair?",
+    "z": "你留著我的頭髮？Ben，Ben，你為什麼會有我的頭髮？"
+   }
+  ],
+  "f": "audio/ep073-e80390a0.mp3",
+  "b": 1023213
+ },
+ "rv": {
+  "dur": 38.7,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.54,
+    "who": "中文",
+    "en": "我當時就該告訴你的。",
+    "q": 1
+   },
+   {
+    "s": 6.54,
+    "e": 8.33,
+    "who": "Wei",
+    "en": "I should have told you at the time.",
+    "why": "should have 加過去分詞，是後悔當時沒做；should tell 則是現在該做。"
+   },
+   {
+    "s": 9.93,
+    "e": 12.32,
+    "who": "中文",
+    "en": "如果他人好一點，我早就餓死了。",
+    "q": 1
+   },
+   {
+    "s": 16.32,
+    "e": 18.5,
+    "who": "Wei",
+    "en": "If he'd been kinder, I'd have starved.",
+    "why": "過去沒發生的假設：if 後面用 had been，結果用 would have 加過去分詞。"
+   },
+   {
+    "s": 20.1,
+    "e": 21.87,
+    "who": "中文",
+    "en": "到底是什麼事在煩你？",
+    "q": 1
+   },
+   {
+    "s": 25.87,
+    "e": 27.53,
+    "who": "Wei",
+    "en": "What's really eating you, though?",
+    "why": "what's eating you 是問對方在煩什麼，不是問吃東西。"
+   },
+   {
+    "s": 29.13,
+    "e": 31.08,
+    "who": "中文",
+    "en": "別人的草地總是比較綠。",
+    "q": 1
+   },
+   {
+    "s": 35.08,
+    "e": 37.11,
+    "who": "Ben",
+    "en": "The grass is always greener.",
+    "why": "後半句常省略，意思是總覺得別人過得比較好。"
+   }
+  ],
+  "f": "audio/rv073-19ce07c5.mp3",
+  "b": 310317
+ }
+}

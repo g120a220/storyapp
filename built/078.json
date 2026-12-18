@@ -1,0 +1,323 @@
+{
+ "n": 78,
+ "level": 1,
+ "title": "Three Strange Things",
+ "zh": "三件怪事",
+ "grammar": "There was… / There were…",
+ "scene": "產線與實驗室",
+ "tags": [
+  "there is 與 have"
+ ],
+ "ep": {
+  "dur": 84.5,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.86,
+    "who": "",
+    "en": "這一集，注意說當時那裡有什麼東西，一個和好幾個，過去的說法不同。"
+   },
+   {
+    "s": 6.86,
+    "e": 9.1,
+    "who": "Karin",
+    "en": "Good morning, Wei. How was the night shift?",
+    "z": "早安，Wei。夜班怎麼樣？"
+   },
+   {
+    "s": 9.42,
+    "e": 11.56,
+    "who": "Wei",
+    "en": "Long. There were three strange things.",
+    "z": "很漫長，發生了三件怪事。",
+    "m": [
+     "There were three strange things"
+    ]
+   },
+   {
+    "s": 11.88,
+    "e": 13.63,
+    "who": "Karin",
+    "en": "Three? Start with the first one.",
+    "z": "三件？從第一件開始。"
+   },
+   {
+    "s": 13.95,
+    "e": 16.87,
+    "who": "Wei",
+    "en": "At one o'clock, there was some water on the floor.",
+    "z": "一點的時候，地上有水。",
+    "m": [
+     "there was some water"
+    ]
+   },
+   {
+    "s": 17.19,
+    "e": 18.46,
+    "who": "Karin",
+    "en": "How much water?",
+    "z": "多少水？"
+   },
+   {
+    "s": 18.78,
+    "e": 21.49,
+    "who": "Wei",
+    "en": "A little. There was a small pool under the window.",
+    "z": "一點點，窗戶下面有一小灘。",
+    "m": [
+     "There was a small pool"
+    ]
+   },
+   {
+    "s": 21.81,
+    "e": 23.67,
+    "who": "Karin",
+    "en": "Was there any rain last night?",
+    "z": "昨晚有下雨嗎？",
+    "m": [
+     "Was there any rain"
+    ]
+   },
+   {
+    "s": 23.99,
+    "e": 27.27,
+    "who": "Wei",
+    "en": "No. The sky was clear. There were a lot of stars.",
+    "z": "沒有，天空很清澈，有很多星星。",
+    "m": [
+     "There were a lot of stars"
+    ]
+   },
+   {
+    "s": 27.59,
+    "e": 28.95,
+    "who": "Karin",
+    "en": "You looked at the stars.",
+    "z": "你還看星星。"
+   },
+   {
+    "s": 29.27,
+    "e": 33.18,
+    "who": "Wei",
+    "en": "Only for a minute! Then, at two, there was a noise in the lab.",
+    "z": "只看一下下！然後兩點的時候，實驗室有聲音。",
+    "m": [
+     "there was a noise"
+    ]
+   },
+   {
+    "s": 33.5,
+    "e": 34.79,
+    "who": "Karin",
+    "en": "What kind of noise?",
+    "z": "什麼聲音？"
+   },
+   {
+    "s": 35.11,
+    "e": 38.27,
+    "who": "Wei",
+    "en": "Like a small bell. But there wasn't anybody there.",
+    "z": "像小鈴鐺。可是那裡沒有人。",
+    "m": [
+     "there wasn't anybody"
+    ]
+   },
+   {
+    "s": 38.59,
+    "e": 40.0,
+    "who": "Karin",
+    "en": "Was the door open?",
+    "z": "門是開的嗎？"
+   },
+   {
+    "s": 40.32,
+    "e": 43.96,
+    "who": "Wei",
+    "en": "No, it was closed. I checked everything. I wasn't scared.",
+    "z": "沒有，關著的。我全部都檢查過了，我沒有害怕。"
+   },
+   {
+    "s": 44.28,
+    "e": 45.7,
+    "who": "Karin",
+    "en": "I didn't ask, Wei.",
+    "z": "我沒問，Wei。"
+   },
+   {
+    "s": 46.02,
+    "e": 47.75,
+    "who": "Wei",
+    "en": "Okay. I was a little scared.",
+    "z": "好吧，有一點點怕。"
+   },
+   {
+    "s": 48.07,
+    "e": 49.32,
+    "who": "Karin",
+    "en": "And the third thing?",
+    "z": "那第三件事呢？"
+   },
+   {
+    "s": 49.64,
+    "e": 53.57,
+    "who": "Wei",
+    "en": "At four, there were some marks on my desk. Small black marks.",
+    "z": "四點的時候，我桌上有一些痕跡，小小黑黑的。",
+    "m": [
+     "there were some marks"
+    ]
+   },
+   {
+    "s": 53.89,
+    "e": 55.16,
+    "who": "Karin",
+    "en": "Marks from what?",
+    "z": "什麼東西的痕跡？"
+   },
+   {
+    "s": 55.48,
+    "e": 58.96,
+    "who": "Wei",
+    "en": "I don't know. And there was half a fish next to my keyboard.",
+    "z": "我不知道。而且鍵盤旁邊有半條魚。",
+    "m": [
+     "there was half a fish"
+    ]
+   },
+   {
+    "s": 59.28,
+    "e": 60.37,
+    "who": "Karin",
+    "en": "Half a fish.",
+    "z": "半條魚。"
+   },
+   {
+    "s": 60.69,
+    "e": 62.15,
+    "who": "Wei",
+    "en": "It wasn't there at three!",
+    "z": "三點的時候還沒有！"
+   },
+   {
+    "s": 62.47,
+    "e": 65.66,
+    "who": "Karin",
+    "en": "Water, a bell, small feet, and a fish. Wei, think.",
+    "z": "水、鈴鐺、小腳印、一條魚。Wei，你想想。"
+   },
+   {
+    "s": 65.98,
+    "e": 68.07,
+    "who": "Wei",
+    "en": "Was there a ghost? A wet ghost?",
+    "z": "有鬼嗎？濕答答的鬼？",
+    "m": [
+     "Was there a ghost"
+    ]
+   },
+   {
+    "s": 68.39,
+    "e": 70.12,
+    "who": "Karin",
+    "en": "It's a cat. Look at your bag.",
+    "z": "是貓。看看你的包包。"
+   },
+   {
+    "s": 70.44,
+    "e": 73.03,
+    "who": "Wei",
+    "en": "My bag? Why is it moving? Oh. Hello.",
+    "z": "我的包包？它怎麼在動？喔，你好。"
+   },
+   {
+    "s": 73.35,
+    "e": 76.31,
+    "who": "Karin",
+    "en": "She has a bell. She likes you. She gave you half her dinner.",
+    "z": "牠有鈴鐺。牠喜歡你，把晚餐分你一半。"
+   },
+   {
+    "s": 76.63,
+    "e": 79.5,
+    "who": "Wei",
+    "en": "There were three strange things, and they were all you?",
+    "z": "三件怪事，全都是你？",
+    "m": [
+     "There were three strange things"
+    ]
+   },
+   {
+    "s": 79.82,
+    "e": 83.15,
+    "who": "Karin",
+    "en": "Put it in the report. One visitor. Very small. No badge.",
+    "z": "寫進報告裡：訪客一名，體型很小，沒有識別證。"
+   }
+  ],
+  "f": "audio/ep078-870a6c8f.mp3",
+  "b": 676461
+ },
+ "rv": {
+  "dur": 35.3,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.77,
+    "who": "中文",
+    "en": "昨晚有下雨嗎？",
+    "q": 1
+   },
+   {
+    "s": 5.77,
+    "e": 7.68,
+    "who": "Karin",
+    "en": "Was there any rain last night?",
+    "why": "問過去有沒有，把 was 移到 there 前面；rain 不可數，用 was。"
+   },
+   {
+    "s": 9.28,
+    "e": 10.5,
+    "who": "中文",
+    "en": "有很多星星。",
+    "q": 1
+   },
+   {
+    "s": 14.5,
+    "e": 16.07,
+    "who": "Wei",
+    "en": "There were a lot of stars.",
+    "why": "stars 是複數，過去用 were，不用 was。"
+   },
+   {
+    "s": 17.67,
+    "e": 19.09,
+    "who": "中文",
+    "en": "實驗室裡有聲音。",
+    "q": 1
+   },
+   {
+    "s": 23.09,
+    "e": 24.84,
+    "who": "Wei",
+    "en": "There was a noise in the lab.",
+    "why": "一個聲音用 was；noise 在這裡可以數，前面要有 a。"
+   },
+   {
+    "s": 26.44,
+    "e": 27.78,
+    "who": "中文",
+    "en": "那裡沒有任何人。",
+    "q": 1
+   },
+   {
+    "s": 31.78,
+    "e": 33.66,
+    "who": "Wei",
+    "en": "There wasn't anybody there.",
+    "why": "否定句用 anybody，不用 nobody，不然會變成雙重否定。"
+   }
+  ],
+  "f": "audio/rv078-34b1ea1f.mp3",
+  "b": 282861
+ }
+}

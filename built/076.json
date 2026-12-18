@@ -1,0 +1,324 @@
+{
+ "n": 76,
+ "level": 1,
+ "title": "Things to See",
+ "zh": "可以看的東西",
+ "grammar": "Is there…? Are there any…?",
+ "scene": "旅行與交通",
+ "tags": [
+  "there is 與 have"
+ ],
+ "ep": {
+  "dur": 86.2,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.61,
+    "who": "",
+    "en": "這一集，注意問某個地方有沒有什麼東西，一個和好幾個的問法不同。"
+   },
+   {
+    "s": 6.61,
+    "e": 9.03,
+    "who": "Staff",
+    "en": "Welcome to Stone Bay! How can I help you?",
+    "z": "歡迎來到石頭灣！有什麼可以幫您？"
+   },
+   {
+    "s": 9.35,
+    "e": 12.46,
+    "who": "Wei",
+    "en": "Hi. I have three hours here. Is there a museum?",
+    "z": "你好。我在這裡有三個小時。這裡有博物館嗎？",
+    "m": [
+     "Is there a museum"
+    ]
+   },
+   {
+    "s": 12.78,
+    "e": 15.2,
+    "who": "Staff",
+    "en": "There's one museum. It's about spoons.",
+    "z": "有一間博物館，是展湯匙的。",
+    "m": [
+     "There's one museum"
+    ]
+   },
+   {
+    "s": 15.52,
+    "e": 17.22,
+    "who": "Wei",
+    "en": "Spoons? Just spoons?",
+    "z": "湯匙？只有湯匙？"
+   },
+   {
+    "s": 17.54,
+    "e": 20.3,
+    "who": "Staff",
+    "en": "There are four thousand spoons. And one fork.",
+    "z": "有四千支湯匙，還有一支叉子。",
+    "m": [
+     "There are four thousand spoons"
+    ]
+   },
+   {
+    "s": 20.62,
+    "e": 23.77,
+    "who": "Wei",
+    "en": "Wow. Okay. Are there any good beaches near here?",
+    "z": "哇。好。附近有漂亮的海灘嗎？",
+    "m": [
+     "Are there any good beaches"
+    ]
+   },
+   {
+    "s": 24.09,
+    "e": 27.72,
+    "who": "Staff",
+    "en": "There's a small beach behind the church. But there isn't any sand.",
+    "z": "教堂後面有一個小海灘，但是沒有沙子。",
+    "m": [
+     "There's a small beach",
+     "there isn't any sand"
+    ]
+   },
+   {
+    "s": 28.04,
+    "e": 28.99,
+    "who": "Wei",
+    "en": "What is there?",
+    "z": "那有什麼？"
+   },
+   {
+    "s": 29.31,
+    "e": 31.27,
+    "who": "Staff",
+    "en": "Stones. This is Stone Bay, sir.",
+    "z": "石頭。這裡是石頭灣啊，先生。"
+   },
+   {
+    "s": 31.59,
+    "e": 35.15,
+    "who": "Wei",
+    "en": "Right. That makes sense. Are there any restaurants open now?",
+    "z": "對喔，有道理。現在有開著的餐廳嗎？",
+    "m": [
+     "Are there any restaurants"
+    ]
+   },
+   {
+    "s": 35.47,
+    "e": 37.73,
+    "who": "Staff",
+    "en": "There are two. One is closed for lunch.",
+    "z": "有兩家，其中一家午餐時間休息。"
+   },
+   {
+    "s": 38.05,
+    "e": 39.93,
+    "who": "Wei",
+    "en": "A restaurant is closed for lunch?",
+    "z": "餐廳午餐時間休息？"
+   },
+   {
+    "s": 40.25,
+    "e": 41.95,
+    "who": "Staff",
+    "en": "The cook likes to eat at home.",
+    "z": "廚師喜歡回家吃飯。"
+   },
+   {
+    "s": 42.27,
+    "e": 45.47,
+    "who": "Wei",
+    "en": "I like this town. Is there a bus to the lighthouse?",
+    "z": "我喜歡這個小鎮。有公車到燈塔嗎？",
+    "m": [
+     "Is there a bus"
+    ]
+   },
+   {
+    "s": 45.79,
+    "e": 48.3,
+    "who": "Staff",
+    "en": "There isn't a bus today. But there's my uncle.",
+    "z": "今天沒有公車，但是有我叔叔。",
+    "m": [
+     "There isn't a bus"
+    ]
+   },
+   {
+    "s": 48.62,
+    "e": 49.54,
+    "who": "Wei",
+    "en": "Your uncle?",
+    "z": "你叔叔？"
+   },
+   {
+    "s": 49.86,
+    "e": 53.62,
+    "who": "Staff",
+    "en": "He has a boat. He goes there at two. There are some life jackets, too.",
+    "z": "他有船，兩點會過去，也有救生衣。",
+    "m": [
+     "There are some life jackets"
+    ]
+   },
+   {
+    "s": 53.94,
+    "e": 55.95,
+    "who": "Wei",
+    "en": "How many people can go on the boat?",
+    "z": "船上可以坐幾個人？"
+   },
+   {
+    "s": 56.27,
+    "e": 58.16,
+    "who": "Staff",
+    "en": "Five. Or four and a dog.",
+    "z": "五個人，或四個人加一隻狗。"
+   },
+   {
+    "s": 58.48,
+    "e": 59.95,
+    "who": "Wei",
+    "en": "Is there a dog today?",
+    "z": "今天有狗嗎？",
+    "m": [
+     "Is there a dog"
+    ]
+   },
+   {
+    "s": 60.27,
+    "e": 61.78,
+    "who": "Staff",
+    "en": "There's always a dog.",
+    "z": "永遠都有狗。"
+   },
+   {
+    "s": 62.1,
+    "e": 65.54,
+    "who": "Wei",
+    "en": "Perfect. I'll take it. Is there anything I should know?",
+    "z": "太好了，我要搭。有什麼我該注意的嗎？",
+    "m": [
+     "Is there anything"
+    ]
+   },
+   {
+    "s": 65.86,
+    "e": 68.63,
+    "who": "Staff",
+    "en": "Yes. My uncle sings. Please don't sing with him.",
+    "z": "有，我叔叔會唱歌，請不要跟著他唱。"
+   },
+   {
+    "s": 68.95,
+    "e": 69.81,
+    "who": "Wei",
+    "en": "Why not?",
+    "z": "為什麼？"
+   },
+   {
+    "s": 70.13,
+    "e": 73.07,
+    "who": "Staff",
+    "en": "Then he sings more, and he forgets to turn the boat.",
+    "z": "那樣他會唱更多，然後忘記轉彎。"
+   },
+   {
+    "s": 73.39,
+    "e": 77.13,
+    "who": "Wei",
+    "en": "I see. And can I buy something here? A gift for my friends?",
+    "z": "了解。這裡可以買東西嗎？送朋友的禮物？"
+   },
+   {
+    "s": 77.45,
+    "e": 80.42,
+    "who": "Staff",
+    "en": "Of course! We have some beautiful things for visitors.",
+    "z": "當然！我們有很多漂亮的紀念品。"
+   },
+   {
+    "s": 80.74,
+    "e": 82.25,
+    "who": "Wei",
+    "en": "Let me guess. Spoons.",
+    "z": "我猜猜，湯匙。"
+   },
+   {
+    "s": 82.57,
+    "e": 84.87,
+    "who": "Staff",
+    "en": "We're not boring, sir. We have forks.",
+    "z": "我們才沒那麼無聊，先生，我們有叉子。"
+   }
+  ],
+  "f": "audio/ep076-58547c8b.mp3",
+  "b": 690285
+ },
+ "rv": {
+  "dur": 37.2,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.32,
+    "who": "中文",
+    "en": "附近有漂亮的海灘嗎？",
+    "q": 1
+   },
+   {
+    "s": 6.32,
+    "e": 8.39,
+    "who": "Wei",
+    "en": "Are there any good beaches near here?",
+    "why": "問有沒有好幾個，用 are there any 加複數 beaches。"
+   },
+   {
+    "s": 9.99,
+    "e": 11.46,
+    "who": "中文",
+    "en": "有公車到燈塔嗎？",
+    "q": 1
+   },
+   {
+    "s": 15.46,
+    "e": 17.3,
+    "who": "Wei",
+    "en": "Is there a bus to the lighthouse?",
+    "why": "問有沒有一班，用 is there a；bus 前面的 a 不能漏。"
+   },
+   {
+    "s": 18.9,
+    "e": 20.22,
+    "who": "中文",
+    "en": "那裡沒有沙子。",
+    "q": 1
+   },
+   {
+    "s": 24.22,
+    "e": 25.72,
+    "who": "Staff",
+    "en": "There isn't any sand.",
+    "why": "sand 不可數，用 isn't any，不加 s。"
+   },
+   {
+    "s": 27.32,
+    "e": 29.35,
+    "who": "中文",
+    "en": "教堂後面有一個小海灘。",
+    "q": 1
+   },
+   {
+    "s": 33.35,
+    "e": 35.56,
+    "who": "Staff",
+    "en": "There's a small beach behind the church.",
+    "why": "某處有東西用 there's，不說 behind the church has。"
+   }
+  ],
+  "f": "audio/rv076-efb4ebb4.mp3",
+  "b": 298029
+ }
+}
