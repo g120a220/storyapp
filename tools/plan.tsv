@@ -1,0 +1,91 @@
+batch	n	scene	tag	focus	situation	roles
+1	13	同事閒聊	過去式	went / had / took / saw 等不規則動詞	週一早上，Mia 問 Wei 週末去海邊玩的事，車票買錯一天	Wei,Mia
+1	14	產線與實驗室	過去式	didn't + 原形、Did you…?	Marco 回來發現樣品不見了，逐一問昨晚誰動過什麼	Wei,Marco
+1	15	餐廳與購物	冠詞與單複數	a / an / the、數量加 s	兩人在咖啡店幫整組人點餐，一直記錯杯數	Wei,Priya,Staff
+1	16	產線與實驗室	冠詞與單複數	不可數名詞 glue / water / equipment / information	新人 Leo 第一天領用器材，Wei 帶他對清單	Wei,Leo
+1	17	聊家人朋友	第三人稱與 he/she	he / she / his / her，動詞加 s	Wei 給 Mia 看家族照片，介紹姊姊和弟弟	Wei,Mia
+1	18	聊影集與興趣	第三人稱與 he/she	he does / she doesn't、does he…?	Wei 跟 Ben 介紹一部原創懸疑劇的角色，Ben 一直搞混誰是誰	Wei,Ben
+2	19	產線與實驗室	be 動詞	am / is / are + 形容詞，was / were	開線前檢查，Wei 和 Tom 逐項確認機台狀態	Wei,Tom
+2	20	生活大小事	be 動詞	is 不和一般動詞並用：it dries slowly	Wei 幫鄰居 Grace 刷牆，油漆一直不乾	Wei,Grace
+2	21	旅行與交通	過去式	過去式疑問與連續事件	Wei 告訴 Emma 他錯過末班車的那一晚	Wei,Emma
+2	22	同事閒聊	there is 與 have	there is / there are 對比 I have	介紹新辦公室附近有什麼可以吃、可以停車	Wei,Lucy
+2	23	餐廳與購物	易混淆動詞	book / order / reserve / make	Wei 打電話訂位，對方以為他要外送	Wei,Staff
+2	24	電話與預約	易混淆動詞	borrow / lend、bring / take	Wei 打給 Ben 借露營裝備，約時間拿	Wei,Ben
+3	25	面試	過去式	用過去式講完整的解決問題故事	面試官 Sarah 請 Wei 講一次產線出問題的經驗	Wei,Sarah
+3	26	面試	現在完成式	have worked / have led 對比 in 2024 I…	面試官 Lars 追問履歷上的年資和成果	Wei,Lars
+3	27	面試	現在式	職責、習慣、優點，he/she 之外的 I / my team	電話初談，Anna 問 Wei 平常一天在做什麼	Wei,Anna
+3	28	面試	條件句	What would you do if…? I would…	Sarah 出了三個假設情境題	Wei,Sarah
+3	29	面試	問句與間接問句	Could you tell me what… is	面試最後換 Wei 問公司問題	Wei,Karin
+3	30	面試	比較級	better at / more experienced than / the most important	Lars 問 Wei 和其他人選比有什麼不同	Wei,Lars
+4	31	聊家人朋友	第三人稱與 he/she	過去式的 he / she 故事	Wei 講爺爺奶奶當年怎麼認識	Wei,Priya
+4	32	聊家人朋友	第三人稱與 he/she	him / her / them、whose	Emma 整理舊照片，問每個人是誰、東西是誰的	Wei,Emma
+4	33	同事閒聊	第三人稱與 he/she	everybody / nobody / each + 單數動詞	兩人猜聖誕交換禮物是誰準備的	Wei,Marco
+4	34	生活大小事	現在式	always / usually / never + 動詞加 s	新室友 Tom 搬進來，談彼此作息和家事	Wei,Tom
+4	35	聊影集與興趣	現在式	like / enjoy + Ving，what kind of	攝影社聚會，Wei 認識新朋友 Lucy	Wei,Lucy
+4	36	旅行與交通	現在式	時刻表、does it stop at…?	月台上問 Clerk 哪班車有停	Wei,Clerk
+5	37	開會討論	現在進行式	am / is / are + Ving 報告進度	每日晨會，三個人各用一分鐘報告	Wei,Marco,Karin
+5	38	產線與實驗室	現在進行式	正在發生 對比 平常	機台聲音怪怪的，Wei 打電話向 Marco 描述現場	Wei,Marco
+5	39	產線與實驗室	過去進行式	was doing when…	斷膜的當下每個人在做什麼，重建時間線	Wei,Tom,Karin
+5	40	旅行與交通	過去進行式	while / when	Wei 說手機怎麼在夜市弄丟又找回來	Wei,Grace
+5	41	客戶與簡報	過去式	過去式報告實驗經過	Wei 向客戶 Kevin 說明上週三次試跑	Wei,Kevin
+5	42	電話與預約	過去式	I tried / I called / it didn't work	Wei 打客服說耳機壞了，要求換貨	Wei,Agent
+6	43	請人幫忙	禮貌請求	Could you / Would you mind + Ving	下班前請 Leo 幫忙收樣品	Wei,Leo
+6	44	電話與預約	禮貌請求	I'd like to / Could I change…?	打電話改看牙醫的時間	Wei,Agent
+6	45	餐廳與購物	禮貌請求	Could I get… / Can we have…	餐廳上錯菜，客氣地反映	Wei,Emma,Staff
+6	46	開會討論	問句與間接問句	Do you know when / where + 直述	會議改期，大家都不知道地點和時間	Wei,Lucy
+6	47	旅行與交通	問句與間接問句	Could you tell me how to get to…	在陌生城市問路，走錯兩次	Wei,Clerk
+6	48	客戶與簡報	問句與間接問句	確認客戶需求的問句	Kevin 的規格寫得不清楚，Wei 一項項問	Wei,Kevin
+7	49	生活大小事	冠詞與單複數	第一次提到用 a，再提到用 the	Wei 在公園撿到一隻狗，找主人	Wei,Grace
+7	50	旅行與交通	冠詞與單複數	one night / two nights、a room with…	飯店櫃台訂位資料有誤	Wei,Clerk
+7	51	餐廳與購物	冠詞與單複數	a lot of / a few / a little	兩人採買烤肉食材，預算有限	Wei,Ben
+7	52	請人幫忙	冠詞與單複數	a piece of advice / some feedback	Wei 請 Emma 看簡報草稿	Wei,Emma
+7	53	電話與預約	介系詞	in / on / at 時間	協調跨國視訊時間，兩邊時差一直算錯	Wei,Jake
+7	54	旅行與交通	介系詞	next to / across from / between	Driver 找不到地址，Wei 在電話裡指路	Wei,Driver
+8	55	同事閒聊	現在完成式	Have you ever…? 和過去式追問	午休玩「你有沒有做過」的遊戲	Wei,Mia,Marco
+8	56	產線與實驗室	現在完成式	already / yet / just	交班時確認哪些做完、哪些還沒	Wei,Tom
+8	57	聊家人朋友	現在完成式	have known / have been + for / since	Wei 介紹認識十年的老朋友	Wei,Ben
+8	58	生活大小事	現在完成式	have been + Ving	Wei 重訓三個月，Grace 問他有什麼改變	Wei,Grace
+8	59	客戶與簡報	現在完成式	We've improved / We've reduced	季度回顧，向客戶報告改善成果	Wei,Sarah
+8	60	開會討論	現在完成式	Has anyone…? / I haven't…	大家找不到同一份檔案的最新版	Wei,Priya,Leo
+9	61	產線與實驗室	比較級	thicker / thinner / more uniform	比較兩卷膜，決定留哪一個條件	Wei,Marco
+9	62	餐廳與購物	比較級	cheaper / better value / the same as	Wei 和 Lucy 挑二手相機	Wei,Lucy
+9	63	旅行與交通	比較級	faster / more convenient than	討論搭高鐵還是開車去南部	Wei,Emma
+9	64	聊影集與興趣	比較級	the best / the worst / not as… as	三個人吵哪一部原創虛構電影的結局最好	Wei,Priya,Ben
+9	65	同事閒聊	未來式	be going to 對比 will	連假計畫，Marco 臨時決定要跟	Wei,Marco
+9	66	開會討論	未來式	I'll… by Friday	會議結尾分配工作和期限	Wei,Karin,Priya
+10	67	旅行與交通	未來式	時刻表現在式、安排好的進行式	出差前一天和 Anna 核對行程	Wei,Anna
+10	68	生活大小事	未來式	might / probably will	颱風要來了，兩人準備和猜會不會放假	Wei,Tom
+10	69	請人幫忙	條件句	If you…, I'll…	和同事 Leo 換班，談條件	Wei,Leo
+10	70	產線與實驗室	條件句	if / unless 第一條件	要不要停線清潔，兩種選擇各會怎樣	Wei,Marco
+10	71	同事閒聊	條件句	If I had…, I would…	中了樂透會做什麼	Wei,Mia
+10	72	客戶與簡報	條件句	如果規格改變會怎樣	客戶想縮短交期，Wei 解釋代價	Wei,Kevin
+11	73	聊家人朋友	條件句	would have + p.p.	兩個老朋友聊當年如果選了別的科系	Wei,Ben
+11	74	開會討論	條件句	What if…? 發想	腦力激盪怎麼減少清潔時間	Wei,Priya,Jake
+11	75	生活大小事	there is 與 have	There's a problem with… / It has…	租屋漏水，打給房東 Clerk	Wei,Clerk
+11	76	旅行與交通	there is 與 have	Is there…? Are there any…?	在遊客中心問附近設施	Wei,Staff
+11	77	餐廳與購物	there is 與 have	Do you have…? There isn't any…	五金行找特定的膠帶	Wei,Clerk
+11	78	產線與實驗室	there is 與 have	There was… / There were…	夜班巡檢發現三個異常	Wei,Karin
+12	79	生活大小事	易混淆動詞	make / do、say / tell	整理家裡分工，Emma 列清單	Wei,Emma
+12	80	電話與預約	易混淆動詞	change / exchange / return / refund	網購尺寸不對，問能不能換	Wei,Agent
+12	81	聊影集與興趣	易混淆動詞	look / see / watch、hear / listen	第一次露營看星星，什麼聲音都怕	Wei,Lucy
+12	82	產線與實驗室	易混淆動詞	check / test / measure / confirm	教新人 Leo 量膜厚的步驟	Wei,Leo
+12	83	同事閒聊	形容詞 -ed / -ing	interested / interesting、bored / boring	下班看完一場很悶的講座，兩人聊感想	Wei,Priya
+12	84	聊影集與興趣	形容詞 -ed / -ing	scared / scary、excited / exciting	Mia 第一次玩密室逃脫，全程尖叫	Wei,Mia
+13	85	產線與實驗室	被動語態	is mixed / is coated / is cured	帶參觀者 Grace 走一遍塗布流程	Wei,Grace
+13	86	客戶與簡報	被動語態	was found / has been replaced	口頭說明改善報告，Sarah 追問細節	Wei,Sarah
+13	87	生活大小事	被動語態	was stolen / was delivered	包裹被送錯樓層，找了半天	Wei,Tom
+13	88	開會討論	推測	must / might / can't	冰箱裡的蛋糕是誰吃掉的，認真開會討論	Wei,Priya,Marco
+13	89	產線與實驗室	推測	could be / must have + p.p.	膜面出現週期性的痕跡，從間距推原因	Wei,Tom
+13	90	聊家人朋友	推測	might have / must have	Emma 的弟弟沒回訊息，兩人猜他在哪	Wei,Emma
+14	91	同事閒聊	轉述	said / told	辦公室傳話越傳越離譜	Wei,Lucy,Marco
+14	92	開會討論	轉述	She asked if / He told me to	Karin 缺席，Wei 回報會議內容	Wei,Karin
+14	93	電話與預約	轉述	幫人留言、轉達	Kevin 找 Marco，Wei 代接電話	Wei,Kevin,Marco
+14	94	生活大小事	to V 與 Ving	want to / need to / enjoy / avoid + Ving	三十天早起挑戰，Ben 一直放棄	Wei,Ben
+14	95	同事閒聊	to V 與 Ving	stop to / stop doing、remember to	Priya 想戒手搖飲，請大家監督	Wei,Priya
+14	96	客戶與簡報	to V 與 Ving	plan to / suggest + Ving / agree to	和客戶談下一階段測試計畫	Wei,Kevin
+15	97	聊影集與興趣	關係子句	the one who / the place that	描述一間忘記名字的店，Lucy 猜	Wei,Lucy
+15	98	產線與實驗室	關係子句	the valve that… / the person who…	電話裡教 Tom 找到正確的閥門	Wei,Tom
+15	99	請人幫忙	連接詞	because / so / although / even though	Wei 要請假，向 Karin 說明安排	Wei,Karin
+15	100	面試	連接詞	first / then / after that / in the end	兩分鐘自我介紹，Anna 幫忙計時練習	Wei,Anna
+15	101	面試	過去式	失敗經驗與學到的事	Karin 問 Wei 最大的失敗	Wei,Karin
+15	102	客戶與簡報	綜合複習	過去式、冠詞、第三人稱一起用	年度回顧簡報彩排，Marco 專挑小錯	Wei,Marco

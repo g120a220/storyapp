@@ -1,0 +1,174 @@
+{
+ "n": 6,
+ "title": "Agree to Disagree",
+ "zh": "意見不同",
+ "scene": "開會討論",
+ "tags": [
+  "推測"
+ ],
+ "grammar": "推測：must / might / could / can't",
+ "intro": "這一集，注意怎麼說可能，和不可能。",
+ "lines": [
+  {
+   "who": "Marco",
+   "en": "I'm telling you, it's their line. Eight months with zero problems, and suddenly craters? *Something must have changed on their side*.",
+   "z": "我跟你說，是他們的產線。八個月都沒問題，突然就有縮孔？他們那邊一定有什麼改變了。"
+  },
+  {
+   "who": "Wei",
+   "en": "I see your point. But Kevin said nothing changed except our lot.",
+   "z": "我懂你的意思。但 Kevin 說除了我們的批次，什麼都沒變。"
+  },
+  {
+   "who": "Marco",
+   "en": "Kevin says nothing changed. Customers always say that.",
+   "z": "Kevin 說什麼都沒變。客戶每次都這麼說。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's true. They do. But I'm not sure we can assume that this time.",
+   "z": "是沒錯，他們都這樣說。但我不確定這次可以這樣假設。"
+  },
+  {
+   "who": "Marco",
+   "en": "Okay, so what do you think it is?",
+   "z": "好，那你覺得是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "I might be wrong, but *it could be the leveling agent*. Priya saw that weird silicone peak last week, remember?",
+   "z": "我可能不對，但有可能是流平劑。Priya 上週看到那個奇怪的矽峰，記得嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "Yeah, but *it can't be our lot*. It passed QC. No craters. I saw the report myself.",
+   "z": "記得，但不可能是我們的批次。它通過品檢了，沒有縮孔，報告我親自看過。"
+  },
+  {
+   "who": "Wei",
+   "en": "Right, that's a fair point. But QC runs at five meters per minute, and their line runs at thirty.",
+   "z": "對，這點有道理。但品檢是用每分鐘五米跑，他們的產線是三十米。"
+  },
+  {
+   "who": "Marco",
+   "en": "So?",
+   "z": "所以呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "So, what if the problem only shows up at high speed? Thinner film, faster drying. *A small issue might not show up* in our lab at all.",
+   "z": "所以，如果問題只在高速下才出現呢？膜更薄、乾得更快，小問題在我們實驗室可能根本看不出來。"
+  },
+  {
+   "who": "Marco",
+   "en": "Hmm. *I mean, it could be*. But *their oven might be dirty*, or *the clean room filter may be old*, or...",
+   "z": "嗯，是有可能啦。但也可能是他們的烘箱髒了，或無塵室的濾網舊了，或是……"
+  },
+  {
+   "who": "Wei",
+   "en": "Yeah, totally. I'm not saying *it must be our material*. I just don't think we should rule it out yet.",
+   "z": "對，完全同意。我不是說一定是我們的材料，只是覺得還不該排除。"
+  },
+  {
+   "who": "Marco",
+   "en": "Okay, okay. I'm not ruling anything out. I'm just saying, in my experience, nine times out of ten, it's the line.",
+   "z": "好啦好啦，我沒有排除任何可能。我只是說，以我的經驗，十次有九次是產線。"
+  },
+  {
+   "who": "Wei",
+   "en": "And you've got way more experience than me with lines, so I get it. Can we look at it another way, though?",
+   "z": "你對產線的經驗比我多很多，所以我懂。不過我們可以換個角度看嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "Go on.",
+   "z": "你說。"
+  },
+  {
+   "who": "Wei",
+   "en": "If we run both lots, old and new, on our pilot line at thirty meters per minute, we'll know for sure. If the new lot makes craters and the old one doesn't, it's us. If neither does, *it must be something on their side*.",
+   "z": "如果我們在試產線上用每分鐘三十米，把新舊兩批都跑一次，就能確定。新批有縮孔、舊批沒有，就是我們的問題。兩批都沒有，那一定是他們那邊的問題。"
+  },
+  {
+   "who": "Marco",
+   "en": "Okay, that's actually a good test. I hate that it's a good test.",
+   "z": "……好吧，這測試其實很好。真討厭，它是個好測試。"
+  },
+  {
+   "who": "Karin",
+   "en": "I like it too. Can we get the pilot line this week?",
+   "z": "我也喜歡。這週能用到試產線嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "It's booked by Arizona. But I'll talk to them.",
+   "z": "被亞利桑那訂走了，不過我會跟他們談。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thanks, Marco. Seriously.",
+   "z": "謝謝你，Marco，真的。"
+  },
+  {
+   "who": "Marco",
+   "en": "Don't thank me yet. If it's their line, you're buying me lunch for a month.",
+   "z": "先別謝我。如果是他們產線的問題，你要請我吃一個月午餐。"
+  },
+  {
+   "who": "Wei",
+   "en": "Deal. And if it's our material?",
+   "z": "成交。那如果是我們的材料呢？"
+  },
+  {
+   "who": "Marco",
+   "en": "Then I'll buy you lunch. Pork chop. Every day.",
+   "z": "那我請你吃午餐，排骨，每天。"
+  },
+  {
+   "who": "Wei",
+   "en": "You've got yourself a deal.",
+   "z": "一言為定。"
+  },
+  {
+   "who": "Karin",
+   "en": "Good. I love it when you two agree.",
+   "z": "很好，我最喜歡你們兩個意見一致。"
+  },
+  {
+   "who": "Marco",
+   "en": "We don't agree. We agree to disagree.",
+   "z": "我們沒有一致，我們是同意彼此不同意。"
+  },
+  {
+   "who": "Karin",
+   "en": "Close enough.",
+   "z": "差不多啦。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我可能不對，但有可能是流平劑。",
+   "en": "I might be wrong, but it could be the leveling agent.",
+   "who": "Wei",
+   "why": "might／could 後面接原形 be，不能漏。"
+  },
+  {
+   "zh": "他們的烘箱可能很髒。",
+   "en": "Their oven might be dirty.",
+   "who": "Marco",
+   "why": "dirty 是形容詞，前面要有 be。"
+  },
+  {
+   "zh": "不可能是我們的批次。",
+   "en": "It can't be our lot.",
+   "who": "Marco",
+   "why": "推測「不可能」用 can't be，不用 mustn't。"
+  },
+  {
+   "zh": "他們那邊一定有什麼改變了。",
+   "en": "Something must have changed on their side.",
+   "who": "Marco",
+   "why": "對過去的推測：must have + changed。"
+  }
+ ]
+}

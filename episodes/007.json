@@ -1,0 +1,184 @@
+{
+ "n": 7,
+ "title": "A Big Ask",
+ "zh": "借產線",
+ "scene": "請人幫忙",
+ "tags": [
+  "禮貌請求"
+ ],
+ "grammar": "禮貌請求：would / could",
+ "intro": "這一集，注意怎麼禮貌地請人幫忙。",
+ "lines": [
+  {
+   "who": "Jake",
+   "en": "Hey, Marco! Long time. What's up?",
+   "z": "嘿，Marco！好久不見，怎麼啦？"
+  },
+  {
+   "who": "Marco",
+   "en": "Jake! Good to see you. This is Wei, he just joined our team.",
+   "z": "Jake！很高興看到你。這是 Wei，他剛加入我們團隊。"
+  },
+  {
+   "who": "Jake",
+   "en": "Hey, Wei. Welcome aboard.",
+   "z": "嘿，Wei，歡迎加入。"
+  },
+  {
+   "who": "Wei",
+   "en": "Hi, Jake. Thanks for taking the time. I know it's late for you.",
+   "z": "嗨，Jake，謝謝你抽空。我知道你那邊很晚了。"
+  },
+  {
+   "who": "Jake",
+   "en": "No worries. So, *how can I help you guys*?",
+   "z": "沒事。有什麼我可以幫忙的？"
+  },
+  {
+   "who": "Marco",
+   "en": "Wei, go ahead. It's your test.",
+   "z": "Wei，你說，這是你的測試。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. So, um, we have an urgent issue with Brightview. Their line is down because of crater defects. And we need to run a high-speed test to check if it's our material.",
+   "z": "好。嗯，我們在 Brightview 那邊有個緊急問題，他們的產線因為縮孔停了。我們需要做高速測試，確認是不是我們的材料。"
+  },
+  {
+   "who": "Jake",
+   "en": "Ouch. Brightview. That's a big one.",
+   "z": "哎呀，Brightview，那是大客戶。"
+  },
+  {
+   "who": "Wei",
+   "en": "Yeah. So *I was wondering if we could borrow the pilot line* for one night this week.",
+   "z": "對。所以不知道這週能不能跟你們借一個晚上的試產線。"
+  },
+  {
+   "who": "Jake",
+   "en": "Hmm. This week's tough. We've got the slot-die trials every day through Friday.",
+   "z": "嗯，這週很難。我們到星期五每天都有狹縫塗布試驗。"
+  },
+  {
+   "who": "Wei",
+   "en": "I totally understand. I know it's a big ask. *Would it be possible to use it after your shift ends*? Like, from ten p.m. to six a.m.?",
+   "z": "我完全理解，我知道這個要求有點大。有沒有可能在你們下班後用？例如晚上十點到早上六點？"
+  },
+  {
+   "who": "Jake",
+   "en": "The problem is, we leave the coating head set up overnight. If you change it, we lose half a day the next morning resetting everything.",
+   "z": "問題是，塗頭我們會架好放過夜。你們一換，我們隔天早上就要花半天重新設定。"
+  },
+  {
+   "who": "Wei",
+   "en": "Ah, I see. That makes sense. *Would you mind if we used the second coating station* instead? *We wouldn't touch your setup at all*. We only need the same speed, not the same head.",
+   "z": "啊，我懂了，有道理。那你介意我們改用第二個塗布站嗎？我們完全不會碰你們的設定。我們只需要一樣的速度，不需要一樣的塗頭。"
+  },
+  {
+   "who": "Jake",
+   "en": "Oh. Huh. I didn't think about station two. That could actually work.",
+   "z": "喔，我沒想到第二站。那說不定真的可行。"
+  },
+  {
+   "who": "Marco",
+   "en": "And we'll clean everything before you come in. You won't even know we were there.",
+   "z": "而且你們進來之前我們會全部清乾淨，你根本不會發現我們來過。"
+  },
+  {
+   "who": "Jake",
+   "en": "I've heard that before, Marco.",
+   "z": "這句話我以前聽過喔，Marco。"
+  },
+  {
+   "who": "Marco",
+   "en": "That was one time!",
+   "z": "就那麼一次！"
+  },
+  {
+   "who": "Jake",
+   "en": "Okay, okay. Which night are you thinking?",
+   "z": "好啦好啦。你們想要哪一晚？"
+  },
+  {
+   "who": "Wei",
+   "en": "*Would Wednesday work for you*?",
+   "z": "星期三你可以嗎？"
+  },
+  {
+   "who": "Jake",
+   "en": "Wednesday... Let me check. Yeah, Wednesday's fine. But I need it back by six sharp. Thursday's our big customer demo.",
+   "z": "星期三……我看一下。可以，星期三沒問題。但我六點整要拿回來，星期四有大客戶展示。"
+  },
+  {
+   "who": "Wei",
+   "en": "Six sharp. Got it. We'll be out by five-thirty, to be safe.",
+   "z": "六點整，了解。保險起見，我們五點半就會離開。"
+  },
+  {
+   "who": "Jake",
+   "en": "Perfect. I'll let the technician know. *Could you send me the materials list*, so safety can sign off on it?",
+   "z": "太好了，我會跟技術員說。你可以把材料清單寄給我，讓安全部門簽核嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Of course. *Would it be okay if I sent it over this afternoon*?",
+   "z": "當然。我今天下午寄過去可以嗎？"
+  },
+  {
+   "who": "Jake",
+   "en": "Yeah, this afternoon's great.",
+   "z": "可以，今天下午很好。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thank you so much, Jake. I really appreciate it. I owe you one.",
+   "z": "非常謝謝你，Jake，真的很感激，我欠你一次。"
+  },
+  {
+   "who": "Jake",
+   "en": "Ha, don't worry about it. Just fix Brightview. If they leave, we all lose our budget.",
+   "z": "哈，別放在心上。把 Brightview 搞定就好，他們走了，我們大家的預算都沒了。"
+  },
+  {
+   "who": "Marco",
+   "en": "That's what I said!",
+   "z": "我也是這麼說的！"
+  },
+  {
+   "who": "Jake",
+   "en": "Good luck, guys. Let me know how it goes.",
+   "z": "祝你們順利，結果再跟我說。"
+  },
+  {
+   "who": "Wei",
+   "en": "Will do. Thanks again.",
+   "z": "會的，再次謝謝。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "不知道我們能不能借用試產線。",
+   "en": "I was wondering if we could borrow the pilot line.",
+   "who": "Wei",
+   "why": "最委婉的請求；if 後面用直述句，不倒裝。"
+  },
+  {
+   "zh": "你介意我們用第二個塗布站嗎？",
+   "en": "Would you mind if we used the second coating station?",
+   "who": "Wei",
+   "why": "Would you mind if 後面用過去式 used。"
+  },
+  {
+   "zh": "你可以把材料清單寄給我嗎？",
+   "en": "Could you send me the materials list?",
+   "who": "Jake",
+   "why": "Could 不能省；list 前面要有 the。"
+  },
+  {
+   "zh": "星期三你可以嗎？",
+   "en": "Would Wednesday work for you?",
+   "who": "Wei",
+   "why": "約時間的固定說法，動詞用 work。"
+  }
+ ]
+}

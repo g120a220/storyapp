@@ -1,0 +1,330 @@
+{
+ "n": 2,
+ "title": "First Day",
+ "zh": "第一天上班",
+ "grammar": "現在完成式 vs 過去式",
+ "ep": {
+  "dur": 131.6,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 3.25,
+    "who": "",
+    "en": "這一集，注意現在完成式，和過去式。"
+   },
+   {
+    "s": 4.25,
+    "e": 5.77,
+    "who": "Priya",
+    "en": "Oh, hey! You must be Wei.",
+    "z": "喔，嗨！你一定就是 Wei。"
+   },
+   {
+    "s": 6.09,
+    "e": 11.87,
+    "who": "Wei",
+    "en": "Yes, hi. Sorry, am I in the right place? Anna said the lab was on the second floor.",
+    "z": "對，嗨。不好意思，我沒走錯吧？Anna 說實驗室在二樓。"
+   },
+   {
+    "s": 12.19,
+    "e": 19.16,
+    "who": "Priya",
+    "en": "You're in the right place. I'm Priya. I do the analytical side of things. GC, FTIR, all that.",
+    "z": "你沒走錯。我是 Priya，我負責分析，GC、FTIR 那些。"
+   },
+   {
+    "s": 19.48,
+    "e": 24.16,
+    "who": "Wei",
+    "en": "Nice to meet you. Wow, you have a GPC too? I've never used one.",
+    "z": "很高興認識你。哇，你們還有 GPC？我從來沒用過。",
+    "m": [
+     "I've never used one"
+    ]
+   },
+   {
+    "s": 24.48,
+    "e": 29.46,
+    "who": "Priya",
+    "en": "Yeah, that one's my baby. Don't touch it without asking. Just kidding. Kind of.",
+    "z": "對，那台是我的寶貝，沒問過我不准碰。開玩笑的啦，算是吧。"
+   },
+   {
+    "s": 29.78,
+    "e": 36.12,
+    "who": "Wei",
+    "en": "Okay, noted. My old company didn't have any of this. We always sent everything out for testing.",
+    "z": "好，記住了。我以前的公司，這些都沒有。我們都是送出去外面測。",
+    "m": [
+     "We always sent everything out for testing"
+    ]
+   },
+   {
+    "s": 36.44,
+    "e": 38.77,
+    "who": "Priya",
+    "en": "Seriously? That must've taken forever.",
+    "z": "真的假的？那一定要等超久。"
+   },
+   {
+    "s": 39.09,
+    "e": 43.18,
+    "who": "Wei",
+    "en": "Like two weeks for one result. So I just, you know, guessed a lot.",
+    "z": "一個結果大概要兩個禮拜。所以我就，你知道的，常常用猜的。"
+   },
+   {
+    "s": 43.5,
+    "e": 46.25,
+    "who": "Priya",
+    "en": "Well, no more guessing. So, where were you before?",
+    "z": "那以後不用再猜了。你之前在哪裡上班？",
+    "m": [
+     "where were you before"
+    ]
+   },
+   {
+    "s": 46.57,
+    "e": 50.52,
+    "who": "Wei",
+    "en": "A small coating company in Hsinchu. Hard coats, mostly.",
+    "z": "新竹一家小塗料公司，主要做硬塗層。"
+   },
+   {
+    "s": 50.84,
+    "e": 54.22,
+    "who": "Priya",
+    "en": "Oh, nice. Same area as us, then. How long were you there?",
+    "z": "喔，不錯，那跟我們是同一個領域。你在那裡待了多久？",
+    "m": [
+     "How long were you there"
+    ]
+   },
+   {
+    "s": 54.54,
+    "e": 58.36,
+    "who": "Wei",
+    "en": "About five years. What about you? How long have you been here?",
+    "z": "大概五年。那你呢？你來這裡多久了？",
+    "m": [
+     "How long have you been here"
+    ]
+   },
+   {
+    "s": 58.68,
+    "e": 64.53,
+    "who": "Priya",
+    "en": "I've been here for three years. Before that, I was in Bangalore, and then I spent a year in Arizona.",
+    "z": "我在這裡三年了。在那之前我在邦加羅爾，後來在亞利桑那待了一年。",
+    "m": [
+     "I've been here for three years",
+     "I was in Bangalore",
+     "I spent a year in Arizona"
+    ]
+   },
+   {
+    "s": 64.85,
+    "e": 66.87,
+    "who": "Wei",
+    "en": "Arizona? That's a big change.",
+    "z": "亞利桑那？那差別很大耶。"
+   },
+   {
+    "s": 67.19,
+    "e": 71.84,
+    "who": "Priya",
+    "en": "Tell me about it. From forty-five degrees and dry to, like, rain every day.",
+    "z": "就是說啊。從四十五度又乾，變成每天都下雨。"
+   },
+   {
+    "s": 72.16,
+    "e": 78.85,
+    "who": "Marco",
+    "en": "Sì, sì, va bene. Ciao, ciao. Okay! Sorry, sorry. My mother. She calls every morning. Hi, I'm Marco.",
+    "z": "好、好，沒問題，掰掰。好了！抱歉抱歉，是我媽，她每天早上都打來。嗨，我是 Marco。"
+   },
+   {
+    "s": 79.17,
+    "e": 81.35,
+    "who": "Wei",
+    "en": "Hi, I'm Wei. Nice to meet you.",
+    "z": "嗨，我是 Wei，很高興認識你。"
+   },
+   {
+    "s": 81.67,
+    "e": 86.87,
+    "who": "Marco",
+    "en": "Ah, the new formulation guy. I've heard a lot about you. Karin says you're very good.",
+    "z": "啊，新來的配方工程師。我聽過很多關於你的事，Karin 說你很厲害。",
+    "m": [
+     "I've heard a lot about you"
+    ]
+   },
+   {
+    "s": 87.19,
+    "e": 88.88,
+    "who": "Wei",
+    "en": "Oh, I don't know about that.",
+    "z": "哪有啦。"
+   },
+   {
+    "s": 89.2,
+    "e": 93.91,
+    "who": "Marco",
+    "en": "Don't be modest. In this team, if you're modest, people give you all the boring work.",
+    "z": "別謙虛。在這個團隊，你一謙虛，大家就把無聊的工作都丟給你。"
+   },
+   {
+    "s": 94.23,
+    "e": 95.51,
+    "who": "Priya",
+    "en": "That's actually true.",
+    "z": "這倒是真的。"
+   },
+   {
+    "s": 95.83,
+    "e": 97.54,
+    "who": "Marco",
+    "en": "So, have you seen the whole lab yet?",
+    "z": "那你整個實驗室都看過了嗎？",
+    "m": [
+     "have you seen the whole lab yet"
+    ]
+   },
+   {
+    "s": 97.86,
+    "e": 105.48,
+    "who": "Wei",
+    "en": "Not yet. I just got here. But what I've seen so far is amazing. It's, like, three times bigger than my old one.",
+    "z": "還沒，我才剛到。不過目前看到的都很驚人，大概是我以前那間的三倍大。",
+    "m": [
+     "I just got here",
+     "what I've seen so far"
+    ]
+   },
+   {
+    "s": 105.8,
+    "e": 110.75,
+    "who": "Marco",
+    "en": "Have you seen the pilot line? No? Wait till you see it. That's where the real work happens.",
+    "z": "你看過試產線了嗎？沒有？等你看到就知道了，真正的工作都在那裡。",
+    "m": [
+     "Have you seen the pilot line"
+    ]
+   },
+   {
+    "s": 111.07,
+    "e": 112.99,
+    "who": "Priya",
+    "en": "He means that's where his work happens.",
+    "z": "他的意思是，他的工作都在那裡。"
+   },
+   {
+    "s": 113.31,
+    "e": 120.29,
+    "who": "Marco",
+    "en": "Same thing. Anyway, if you need anything, just ask. Except on Monday mornings. On Monday mornings, I don't exist.",
+    "z": "一樣啦。總之，你需要什麼就說。星期一早上除外，星期一早上我不存在。"
+   },
+   {
+    "s": 120.61,
+    "e": 122.55,
+    "who": "Wei",
+    "en": "Got it. No Monday mornings.",
+    "z": "懂了，星期一早上不行。"
+   },
+   {
+    "s": 122.87,
+    "e": 126.41,
+    "who": "Priya",
+    "en": "Hey, we usually get lunch around twelve. You wanna join us?",
+    "z": "對了，我們通常十二點左右去吃午餐，要不要一起？"
+   },
+   {
+    "s": 126.73,
+    "e": 128.53,
+    "who": "Wei",
+    "en": "Sure, that'd be great. Thanks.",
+    "z": "好啊，那太好了，謝謝。"
+   },
+   {
+    "s": 128.85,
+    "e": 130.28,
+    "who": "Priya",
+    "en": "Cool. I'll come get you.",
+    "z": "好，我到時候來找你。"
+   }
+  ],
+  "f": "audio/ep02-b89fa1aa.mp3",
+  "b": 1053549
+ },
+ "rv": {
+  "dur": 37.3,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.87,
+    "who": "中文",
+    "en": "我從來沒用過。",
+    "q": 1
+   },
+   {
+    "s": 5.87,
+    "e": 7.29,
+    "who": "Wei",
+    "en": "I've never used one.",
+    "why": "到現在為止的經驗：have + never + used。"
+   },
+   {
+    "s": 8.89,
+    "e": 10.32,
+    "who": "中文",
+    "en": "我在這裡三年了。",
+    "q": 1
+   },
+   {
+    "s": 14.32,
+    "e": 15.84,
+    "who": "Priya",
+    "en": "I've been here for three years.",
+    "why": "人還在這裡，用 have been + for。"
+   },
+   {
+    "s": 17.44,
+    "e": 20.32,
+    "who": "中文",
+    "en": "你在那裡待了多久？現在已經離開了。",
+    "q": 1
+   },
+   {
+    "s": 24.32,
+    "e": 25.5,
+    "who": "Priya",
+    "en": "How long were you there?",
+    "why": "已經離開了，所以用過去式 were，不用 have been。"
+   },
+   {
+    "s": 27.1,
+    "e": 29.16,
+    "who": "中文",
+    "en": "我以前的公司，這些都沒有。",
+    "q": 1
+   },
+   {
+    "s": 33.16,
+    "e": 35.7,
+    "who": "Wei",
+    "en": "My old company didn't have any of this.",
+    "why": "過去的否定用 didn't，後面動詞回到原形 have。"
+   }
+  ],
+  "f": "audio/rv02-932aeb82.mp3",
+  "b": 299181
+ },
+ "scene": "同事閒聊",
+ "tags": [
+  "現在完成式",
+  "過去式"
+ ]
+}

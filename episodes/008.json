@@ -1,0 +1,199 @@
+{
+ "n": 8,
+ "title": "The Update",
+ "zh": "視訊報告",
+ "scene": "客戶與簡報",
+ "tags": [
+  "被動語態"
+ ],
+ "grammar": "被動語態（be + p.p.）",
+ "intro": "這一集，注意被動語態，就是事情被做了。",
+ "lines": [
+  {
+   "who": "Karin",
+   "en": "Okay, I think everyone's here. Wei, over to you.",
+   "z": "好，我想大家都到了。Wei，交給你。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thanks, Karin. Hi, everyone. Can you all see my screen?",
+   "z": "謝謝 Karin。大家好，看得到我的螢幕嗎？"
+  },
+  {
+   "who": "Kevin",
+   "en": "Yep.",
+   "z": "看得到。"
+  },
+  {
+   "who": "Lars",
+   "en": "Yes, go ahead.",
+   "z": "可以，請說。"
+  },
+  {
+   "who": "Wei",
+   "en": "Great. So, let me give you a quick update. The short version is, *the cause has been found*, and *a fix has been prepared*.",
+   "z": "好。我先快速更新一下進度。簡單說，原因已經找到了，解決方法也準備好了。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Okay. That's good to hear. What's the cause?",
+   "z": "好，很高興聽到這個。原因是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's the leveling agent. Our supplier moved production to a new plant, and the new material has a lower molecular weight. At high speed, it separates from the film and causes the craters.",
+   "z": "是流平劑。我們的供應商把生產搬到新廠，新材料的分子量比較低。在高速下，它會從膜裡分離出來，造成縮孔。"
+  },
+  {
+   "who": "Lars",
+   "en": "And how sure are you about that?",
+   "z": "你有多確定？"
+  },
+  {
+   "who": "Wei",
+   "en": "Pretty sure. *The craters were reproduced* on our pilot line at thirty meters per minute. The new lot gave craters every time. The old lot never did.",
+   "z": "相當確定。縮孔在我們的試產線上，用每分鐘三十米重現了。新批每次都有縮孔，舊批從來沒有。"
+  },
+  {
+   "who": "Lars",
+   "en": "How many runs?",
+   "z": "跑了幾次？"
+  },
+  {
+   "who": "Wei",
+   "en": "Three runs each.",
+   "z": "各三次。"
+  },
+  {
+   "who": "Lars",
+   "en": "Three isn't a lot.",
+   "z": "三次不算多。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's fair. It's not a huge sample. But the difference was very clear. Zero craters versus hundreds. And *the molecular weight difference was confirmed by GPC*.",
+   "z": "說得對，樣本數不大。但差別非常明顯，零個對上幾百個。而且分子量的差異已經用 GPC 確認了。"
+  },
+  {
+   "who": "Lars",
+   "en": "Okay. Fine.",
+   "z": "好，可以。"
+  },
+  {
+   "who": "Kevin",
+   "en": "So what's the fix?",
+   "z": "那解決方法是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "For now, *a new batch has been made* with the old leveling agent. *It's been tested at high speed*, and it passed everything. *It's being shipped today*.",
+   "z": "目前已經用舊的流平劑做了新的一批。它在高速下測試過，全部通過，今天正在出貨。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Today? Great. And how much of the old material do you have?",
+   "z": "今天？太好了。舊材料你們還有多少？"
+  },
+  {
+   "who": "Wei",
+   "en": "Enough for about two months.",
+   "z": "大約夠用兩個月。"
+  },
+  {
+   "who": "Kevin",
+   "en": "And after two months?",
+   "z": "那兩個月之後呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Right, so that's the second part. We're also testing a new leveling agent from a different supplier. So far, the results look really good. But to be clear, it's a formula change, so *it'll need to be fully qualified* on your side.",
+   "z": "對，這就是第二部分。我們也在測試另一家供應商的新流平劑，目前結果看起來很好。但要說清楚，這是配方變更，所以需要在你們那邊做完整驗證。"
+  },
+  {
+   "who": "Lars",
+   "en": "*Has this new leveling agent been used* in display coatings before?",
+   "z": "這支新流平劑以前用在顯示器塗層過嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Um, not by us. *It's been used in our automotive coatings*. For display, honestly, I'm not sure. I'd have to check with the supplier.",
+   "z": "嗯，我們沒有用過。它用在我們的車用塗層上。顯示器的話，老實說我不確定，我得跟供應商確認。"
+  },
+  {
+   "who": "Lars",
+   "en": "Please do.",
+   "z": "麻煩你了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Sure. I'll check and get back to you by Wednesday.",
+   "z": "好，我確認後星期三前回覆你。"
+  },
+  {
+   "who": "Kevin",
+   "en": "What about cost? Is the new one more expensive?",
+   "z": "成本呢？新的比較貴嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "A bit, yes. I don't have the exact number right now, but I think it's around ten to fifteen percent more for the leveling agent. The impact on the total cost should be small.",
+   "z": "對，貴一點。我現在手邊沒有確切數字，但流平劑大概貴百分之十到十五。對總成本的影響應該很小。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Okay. Send me the number when you have it.",
+   "z": "好，有數字再寄給我。"
+  },
+  {
+   "who": "Wei",
+   "en": "Will do. Does that answer your questions?",
+   "z": "會的。這樣有回答到您的問題嗎？"
+  },
+  {
+   "who": "Kevin",
+   "en": "For now, yes. Honestly, this is the fastest root cause I've seen from a supplier.",
+   "z": "目前有。老實說，這是我看過供應商找到根本原因最快的一次。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thank you. It was a team effort.",
+   "z": "謝謝，這是團隊的功勞。"
+  },
+  {
+   "who": "Lars",
+   "en": "Good work. Karin, let's talk after this.",
+   "z": "做得好。Karin，會後我們聊一下。"
+  },
+  {
+   "who": "Karin",
+   "en": "Sure. Thanks, everyone.",
+   "z": "好。謝謝大家。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "原因已經找到了。",
+   "en": "The cause has been found.",
+   "who": "Wei",
+   "why": "現在完成被動：has been + found。"
+  },
+  {
+   "zh": "縮孔在我們的試產線上重現了。",
+   "en": "The craters were reproduced on our pilot line.",
+   "who": "Wei",
+   "why": "過去被動：were + reproduced，were 不能漏。"
+  },
+  {
+   "zh": "新的一批今天會出貨，正在處理中。",
+   "en": "It's being shipped today.",
+   "who": "Wei",
+   "why": "正在被做：is being + shipped。"
+  },
+  {
+   "zh": "它已經在高速下測試過了。",
+   "en": "It's been tested at high speed.",
+   "who": "Wei",
+   "why": "It's been = It has been。"
+  }
+ ]
+}

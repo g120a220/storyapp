@@ -1,0 +1,311 @@
+{
+ "n": 4,
+ "title": "Jumping In",
+ "zh": "會議插話",
+ "grammar": "過去進行式、when / while",
+ "ep": {
+  "dur": 149.0,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 4.2,
+    "who": "",
+    "en": "這一集，注意過去進行式，就是當時正在做的事。"
+   },
+   {
+    "s": 5.2,
+    "e": 9.95,
+    "who": "Karin",
+    "en": "Okay, next item. The anti-glare trial. Marco, how did it go last week?",
+    "z": "好，下一項，抗眩光試跑。Marco，上週狀況怎麼樣？"
+   },
+   {
+    "s": 10.27,
+    "e": 20.86,
+    "who": "Marco",
+    "en": "Not great, honestly. We were running it at twenty meters per minute, and while it was running, the haze was all over the place. Like, from three percent to eight percent on the same roll.",
+    "z": "老實說不太好。我們用每分鐘二十米跑，跑的時候霧度到處亂跳。同一卷裡從百分之三跳到百分之八。",
+    "m": [
+     "We were running it at twenty meters per minute",
+     "while it was running"
+    ]
+   },
+   {
+    "s": 21.18,
+    "e": 22.46,
+    "who": "Priya",
+    "en": "That's a huge range.",
+    "z": "那範圍很大耶。"
+   },
+   {
+    "s": 22.78,
+    "e": 30.99,
+    "who": "Marco",
+    "en": "I know. I think it's the dryer. When I was checking it on Thursday, the temperature wasn't stable. Zone two keeps going up and down, and —",
+    "z": "我知道。我覺得是烘箱。我星期四在檢查的時候，溫度不穩定，第二區一直忽高忽低，然後——",
+    "m": [
+     "When I was checking it on Thursday"
+    ]
+   },
+   {
+    "s": 31.31,
+    "e": 32.79,
+    "who": "Karin",
+    "en": "Did you check the airflow?",
+    "z": "你有檢查風量嗎？"
+   },
+   {
+    "s": 33.11,
+    "e": 39.05,
+    "who": "Marco",
+    "en": "Yeah, the airflow looks fine. So I think we need to recalibrate the heaters, maybe next week, and then —",
+    "z": "有，風量看起來沒問題。所以我覺得要重新校正加熱器，可能下週，然後——"
+   },
+   {
+    "s": 39.37,
+    "e": 40.25,
+    "who": "Wei",
+    "en": "Um, sorry —",
+    "z": "嗯，不好意思——"
+   },
+   {
+    "s": 40.57,
+    "e": 44.14,
+    "who": "Marco",
+    "en": "and then run it again at fifteen. Slower, so it's more stable.",
+    "z": "——然後再用十五米跑一次。慢一點，比較穩定。"
+   },
+   {
+    "s": 44.46,
+    "e": 47.06,
+    "who": "Priya",
+    "en": "Fifteen might be too slow for the customer, though.",
+    "z": "不過十五米對客戶來說可能太慢了。"
+   },
+   {
+    "s": 47.38,
+    "e": 49.52,
+    "who": "Marco",
+    "en": "Sure, but at least we'll know if it's the dryer.",
+    "z": "是啦，但至少我們能知道是不是烘箱。"
+   },
+   {
+    "s": 49.84,
+    "e": 52.53,
+    "who": "Wei",
+    "en": "Sorry, can I just jump in here for a second?",
+    "z": "不好意思，我可以插個話嗎？"
+   },
+   {
+    "s": 52.85,
+    "e": 54.29,
+    "who": "Karin",
+    "en": "Of course. Go ahead.",
+    "z": "當然，你說。"
+   },
+   {
+    "s": 54.61,
+    "e": 67.17,
+    "who": "Wei",
+    "en": "So, I was looking at the trial data yesterday while Priya was running some samples, and I noticed something. The haze isn't random. It's higher at the edges of the roll and lower in the middle.",
+    "z": "昨天 Priya 在跑樣品的時候，我在看試跑的數據，發現了一件事。霧度不是隨機的，在膜卷邊緣比較高，中間比較低。",
+    "m": [
+     "I was looking at the trial data yesterday",
+     "while Priya was running some samples"
+    ]
+   },
+   {
+    "s": 67.49,
+    "e": 68.95,
+    "who": "Marco",
+    "en": "Huh. I wasn't expecting that.",
+    "z": "嗯，我沒預料到這個。",
+    "m": [
+     "I wasn't expecting that"
+    ]
+   },
+   {
+    "s": 69.27,
+    "e": 81.37,
+    "who": "Wei",
+    "en": "If it was the dryer, I'd expect it to change along the roll, you know, over time. But this changes across the roll. So I'm wondering if it's the particles settling in the coating tank.",
+    "z": "如果是烘箱，我會預期它沿著長度方向、隨時間變化。但這個是沿著幅寬變化。所以我在想，會不會是粒子在塗液桶裡沉降了。"
+   },
+   {
+    "s": 81.69,
+    "e": 84.25,
+    "who": "Priya",
+    "en": "Oh, that's interesting. The matting particles?",
+    "z": "喔，有意思。你是說霧面粒子？"
+   },
+   {
+    "s": 84.57,
+    "e": 93.08,
+    "who": "Wei",
+    "en": "Exactly. If the tank isn't mixed well, the particles go to the bottom, and the coating at the edges gets a different concentration.",
+    "z": "沒錯。如果桶子沒有攪拌好，粒子會沉到底部，邊緣塗到的濃度就不一樣。"
+   },
+   {
+    "s": 93.4,
+    "e": 95.39,
+    "who": "Marco",
+    "en": "Hold on. The tank has a stirrer, though.",
+    "z": "等一下，桶子有攪拌器啊。"
+   },
+   {
+    "s": 95.71,
+    "e": 108.04,
+    "who": "Wei",
+    "en": "Right, but how fast is it running? At my old company, we were having the same issue for months. One day, I was cleaning the tank when I noticed the stirrer was too slow for that viscosity.",
+    "z": "對，但轉速多快？我以前的公司，同樣的問題持續了好幾個月。有一天我在洗桶子的時候，發現攪拌器對那個黏度來說太慢了。",
+    "m": [
+     "we were having the same issue for months",
+     "I was cleaning the tank when I noticed"
+    ]
+   },
+   {
+    "s": 108.36,
+    "e": 112.3,
+    "who": "Marco",
+    "en": "Hmm. I'd have to check. Honestly, I don't know off the top of my head.",
+    "z": "嗯，我得查一下。老實說我一時答不出來。"
+   },
+   {
+    "s": 112.62,
+    "e": 120.53,
+    "who": "Priya",
+    "en": "Just to build on what Wei said, I can measure the particle content in samples from the edge and the middle. That would tell us pretty quickly.",
+    "z": "接著 Wei 剛剛講的，我可以量邊緣和中間樣品的粒子含量，很快就能知道。"
+   },
+   {
+    "s": 120.85,
+    "e": 125.08,
+    "who": "Karin",
+    "en": "Good. Let's do that before we touch the heaters. Marco, does that work for you?",
+    "z": "很好，動加熱器之前先做這個。Marco，這樣可以嗎？"
+   },
+   {
+    "s": 125.4,
+    "e": 130.81,
+    "who": "Marco",
+    "en": "Yeah, yeah, that makes sense. Fine. But if it's the dryer, I'm gonna say I told you so.",
+    "z": "嗯，有道理，可以。但如果是烘箱，我會說我早就說過了。"
+   },
+   {
+    "s": 131.13,
+    "e": 132.0,
+    "who": "Wei",
+    "en": "That's fair.",
+    "z": "很公平。"
+   },
+   {
+    "s": 132.32,
+    "e": 135.07,
+    "who": "Karin",
+    "en": "Okay. Priya, can you have the numbers by Thursday?",
+    "z": "好。Priya，數據星期四前可以給我嗎？"
+   },
+   {
+    "s": 135.39,
+    "e": 136.3,
+    "who": "Priya",
+    "en": "Should be fine.",
+    "z": "應該沒問題。"
+   },
+   {
+    "s": 136.62,
+    "e": 140.63,
+    "who": "Karin",
+    "en": "Great. And Wei, good catch. Next time, don't wait so long to say it.",
+    "z": "太好了。還有 Wei，發現得好。下次別等這麼久才說。"
+   },
+   {
+    "s": 140.95,
+    "e": 146.24,
+    "who": "Wei",
+    "en": "Yeah, sorry. I was trying to say something, but everybody was talking at the same time.",
+    "z": "好，抱歉。我剛剛一直想說話，但大家同時在講。",
+    "m": [
+     "I was trying to say something",
+     "everybody was talking at the same time"
+    ]
+   },
+   {
+    "s": 146.56,
+    "e": 147.71,
+    "who": "Karin",
+    "en": "Then make one.",
+    "z": "那就自己製造機會。"
+   }
+  ],
+  "f": "audio/ep04-b22d3234.mp3",
+  "b": 1192941
+ },
+ "rv": {
+  "dur": 45.2,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.7,
+    "who": "中文",
+    "en": "我昨天在看試跑的數據。",
+    "q": 1
+   },
+   {
+    "s": 6.7,
+    "e": 9.27,
+    "who": "Wei",
+    "en": "I was looking at the trial data yesterday.",
+    "why": "過去某段時間正在做：was + looking，was 不能漏。"
+   },
+   {
+    "s": 10.87,
+    "e": 14.02,
+    "who": "中文",
+    "en": "我在洗桶子的時候，注意到攪拌器太慢。",
+    "q": 1
+   },
+   {
+    "s": 18.02,
+    "e": 21.73,
+    "who": "Wei",
+    "en": "I was cleaning the tank when I noticed the stirrer was too slow.",
+    "why": "長動作用過去進行式，短動作用過去式 noticed。"
+   },
+   {
+    "s": 23.33,
+    "e": 24.93,
+    "who": "中文",
+    "en": "我沒有預料到這個。",
+    "q": 1
+   },
+   {
+    "s": 28.93,
+    "e": 30.27,
+    "who": "Marco",
+    "en": "I wasn't expecting that.",
+    "why": "原本沒想到：wasn't + expecting。"
+   },
+   {
+    "s": 31.87,
+    "e": 35.02,
+    "who": "中文",
+    "en": "我剛剛一直想說話，但大家同時在講。",
+    "q": 1
+   },
+   {
+    "s": 39.02,
+    "e": 43.59,
+    "who": "Wei",
+    "en": "I was trying to say something, but everybody was talking at the same time.",
+    "why": "everybody 當單數，用 was。"
+   }
+  ],
+  "f": "audio/rv04-94b8e4ab.mp3",
+  "b": 362349
+ },
+ "scene": "開會討論",
+ "tags": [
+  "過去式"
+ ]
+}

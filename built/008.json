@@ -1,0 +1,334 @@
+{
+ "n": 8,
+ "title": "The Update",
+ "zh": "視訊報告",
+ "grammar": "被動語態（be + p.p.）",
+ "ep": {
+  "dur": 156.5,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 3.45,
+    "who": "",
+    "en": "這一集，注意被動語態，就是事情被做了。"
+   },
+   {
+    "s": 4.45,
+    "e": 7.48,
+    "who": "Karin",
+    "en": "Okay, I think everyone's here. Wei, over to you.",
+    "z": "好，我想大家都到了。Wei，交給你。"
+   },
+   {
+    "s": 7.8,
+    "e": 11.44,
+    "who": "Wei",
+    "en": "Thanks, Karin. Hi, everyone. Can you all see my screen?",
+    "z": "謝謝 Karin。大家好，看得到我的螢幕嗎？"
+   },
+   {
+    "s": 11.76,
+    "e": 12.44,
+    "who": "Kevin",
+    "en": "Yep.",
+    "z": "看得到。"
+   },
+   {
+    "s": 12.76,
+    "e": 14.18,
+    "who": "Lars",
+    "en": "Yes, go ahead.",
+    "z": "可以，請說。"
+   },
+   {
+    "s": 14.5,
+    "e": 22.13,
+    "who": "Wei",
+    "en": "Great. So, let me give you a quick update. The short version is, the cause has been found, and a fix has been prepared.",
+    "z": "好。我先快速更新一下進度。簡單說，原因已經找到了，解決方法也準備好了。",
+    "m": [
+     "the cause has been found",
+     "a fix has been prepared"
+    ]
+   },
+   {
+    "s": 22.45,
+    "e": 24.64,
+    "who": "Kevin",
+    "en": "Okay. That's good to hear. What's the cause?",
+    "z": "好，很高興聽到這個。原因是什麼？"
+   },
+   {
+    "s": 24.96,
+    "e": 37.55,
+    "who": "Wei",
+    "en": "It's the leveling agent. Our supplier moved production to a new plant, and the new material has a lower molecular weight. At high speed, it separates from the film and causes the craters.",
+    "z": "是流平劑。我們的供應商把生產搬到新廠，新材料的分子量比較低。在高速下，它會從膜裡分離出來，造成縮孔。"
+   },
+   {
+    "s": 37.87,
+    "e": 40.11,
+    "who": "Lars",
+    "en": "And how sure are you about that?",
+    "z": "你有多確定？"
+   },
+   {
+    "s": 40.43,
+    "e": 50.76,
+    "who": "Wei",
+    "en": "Pretty sure. The craters were reproduced on our pilot line at thirty meters per minute. The new lot gave craters every time. The old lot never did.",
+    "z": "相當確定。縮孔在我們的試產線上，用每分鐘三十米重現了。新批每次都有縮孔，舊批從來沒有。",
+    "m": [
+     "The craters were reproduced"
+    ]
+   },
+   {
+    "s": 51.08,
+    "e": 52.32,
+    "who": "Lars",
+    "en": "How many runs?",
+    "z": "跑了幾次？"
+   },
+   {
+    "s": 52.64,
+    "e": 53.85,
+    "who": "Wei",
+    "en": "Three runs each.",
+    "z": "各三次。"
+   },
+   {
+    "s": 54.17,
+    "e": 55.79,
+    "who": "Lars",
+    "en": "Three isn't a lot.",
+    "z": "三次不算多。"
+   },
+   {
+    "s": 56.11,
+    "e": 68.01,
+    "who": "Wei",
+    "en": "That's fair. It's not a huge sample. But the difference was very clear. Zero craters versus hundreds. And the molecular weight difference was confirmed by GPC.",
+    "z": "說得對，樣本數不大。但差別非常明顯，零個對上幾百個。而且分子量的差異已經用 GPC 確認了。",
+    "m": [
+     "the molecular weight difference was confirmed by GPC"
+    ]
+   },
+   {
+    "s": 68.33,
+    "e": 69.77,
+    "who": "Lars",
+    "en": "Okay. Fine.",
+    "z": "好，可以。"
+   },
+   {
+    "s": 70.09,
+    "e": 71.25,
+    "who": "Kevin",
+    "en": "So what's the fix?",
+    "z": "那解決方法是什麼？"
+   },
+   {
+    "s": 71.57,
+    "e": 81.19,
+    "who": "Wei",
+    "en": "For now, a new batch has been made with the old leveling agent. It's been tested at high speed, and it passed everything. It's being shipped today.",
+    "z": "目前已經用舊的流平劑做了新的一批。它在高速下測試過，全部通過，今天正在出貨。",
+    "m": [
+     "a new batch has been made",
+     "It's been tested at high speed",
+     "It's being shipped today"
+    ]
+   },
+   {
+    "s": 81.51,
+    "e": 84.53,
+    "who": "Kevin",
+    "en": "Today? Great. And how much of the old material do you have?",
+    "z": "今天？太好了。舊材料你們還有多少？"
+   },
+   {
+    "s": 84.85,
+    "e": 86.47,
+    "who": "Wei",
+    "en": "Enough for about two months.",
+    "z": "大約夠用兩個月。"
+   },
+   {
+    "s": 86.79,
+    "e": 88.14,
+    "who": "Kevin",
+    "en": "And after two months?",
+    "z": "那兩個月之後呢？"
+   },
+   {
+    "s": 88.46,
+    "e": 104.32,
+    "who": "Wei",
+    "en": "Right, so that's the second part. We're also testing a new leveling agent from a different supplier. So far, the results look really good. But to be clear, it's a formula change, so it'll need to be fully qualified on your side.",
+    "z": "對，這就是第二部分。我們也在測試另一家供應商的新流平劑，目前結果看起來很好。但要說清楚，這是配方變更，所以需要在你們那邊做完整驗證。",
+    "m": [
+     "it'll need to be fully qualified"
+    ]
+   },
+   {
+    "s": 104.64,
+    "e": 109.48,
+    "who": "Lars",
+    "en": "Has this new leveling agent been used in display coatings before?",
+    "z": "這支新流平劑以前用在顯示器塗層過嗎？",
+    "m": [
+     "Has this new leveling agent been used"
+    ]
+   },
+   {
+    "s": 109.8,
+    "e": 119.15,
+    "who": "Wei",
+    "en": "Um, not by us. It's been used in our automotive coatings. For display, honestly, I'm not sure. I'd have to check with the supplier.",
+    "z": "嗯，我們沒有用過。它用在我們的車用塗層上。顯示器的話，老實說我不確定，我得跟供應商確認。",
+    "m": [
+     "It's been used in our automotive coatings"
+    ]
+   },
+   {
+    "s": 119.47,
+    "e": 120.53,
+    "who": "Lars",
+    "en": "Please do.",
+    "z": "麻煩你了。"
+   },
+   {
+    "s": 120.85,
+    "e": 123.67,
+    "who": "Wei",
+    "en": "Sure. I'll check and get back to you by Wednesday.",
+    "z": "好，我確認後星期三前回覆你。"
+   },
+   {
+    "s": 123.99,
+    "e": 126.42,
+    "who": "Kevin",
+    "en": "What about cost? Is the new one more expensive?",
+    "z": "成本呢？新的比較貴嗎？"
+   },
+   {
+    "s": 126.74,
+    "e": 138.09,
+    "who": "Wei",
+    "en": "A bit, yes. I don't have the exact number right now, but I think it's around ten to fifteen percent more for the leveling agent. The impact on the total cost should be small.",
+    "z": "對，貴一點。我現在手邊沒有確切數字，但流平劑大概貴百分之十到十五。對總成本的影響應該很小。"
+   },
+   {
+    "s": 138.41,
+    "e": 140.53,
+    "who": "Kevin",
+    "en": "Okay. Send me the number when you have it.",
+    "z": "好，有數字再寄給我。"
+   },
+   {
+    "s": 140.85,
+    "e": 143.21,
+    "who": "Wei",
+    "en": "Will do. Does that answer your questions?",
+    "z": "會的。這樣有回答到您的問題嗎？"
+   },
+   {
+    "s": 143.53,
+    "e": 147.94,
+    "who": "Kevin",
+    "en": "For now, yes. Honestly, this is the fastest root cause I've seen from a supplier.",
+    "z": "目前有。老實說，這是我看過供應商找到根本原因最快的一次。"
+   },
+   {
+    "s": 148.26,
+    "e": 150.2,
+    "who": "Wei",
+    "en": "Thank you. It was a team effort.",
+    "z": "謝謝，這是團隊的功勞。"
+   },
+   {
+    "s": 150.52,
+    "e": 153.34,
+    "who": "Lars",
+    "en": "Good work. Karin, let's talk after this.",
+    "z": "做得好。Karin，會後我們聊一下。"
+   },
+   {
+    "s": 153.66,
+    "e": 155.21,
+    "who": "Karin",
+    "en": "Sure. Thanks, everyone.",
+    "z": "好。謝謝大家。"
+   }
+  ],
+  "f": "audio/ep08-5d04f3ff.mp3",
+  "b": 1253037
+ },
+ "rv": {
+  "dur": 40.3,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.09,
+    "who": "中文",
+    "en": "原因已經找到了。",
+    "q": 1
+   },
+   {
+    "s": 6.09,
+    "e": 7.68,
+    "who": "Wei",
+    "en": "The cause has been found.",
+    "why": "現在完成被動：has been + found。"
+   },
+   {
+    "s": 9.28,
+    "e": 11.88,
+    "who": "中文",
+    "en": "縮孔在我們的試產線上重現了。",
+    "q": 1
+   },
+   {
+    "s": 15.88,
+    "e": 18.89,
+    "who": "Wei",
+    "en": "The craters were reproduced on our pilot line.",
+    "why": "過去被動：were + reproduced，were 不能漏。"
+   },
+   {
+    "s": 20.49,
+    "e": 23.46,
+    "who": "中文",
+    "en": "新的一批今天會出貨，正在處理中。",
+    "q": 1
+   },
+   {
+    "s": 27.46,
+    "e": 28.93,
+    "who": "Wei",
+    "en": "It's being shipped today.",
+    "why": "正在被做：is being + shipped。"
+   },
+   {
+    "s": 30.53,
+    "e": 32.72,
+    "who": "中文",
+    "en": "它已經在高速下測試過了。",
+    "q": 1
+   },
+   {
+    "s": 36.72,
+    "e": 38.7,
+    "who": "Wei",
+    "en": "It's been tested at high speed.",
+    "why": "It's been = It has been。"
+   }
+  ],
+  "f": "audio/rv08-d9f91a6d.mp3",
+  "b": 322989
+ },
+ "scene": "客戶與簡報",
+ "tags": [
+  "被動語態"
+ ]
+}

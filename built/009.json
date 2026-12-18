@@ -1,0 +1,346 @@
+{
+ "n": 9,
+ "title": "What Are We Missing?",
+ "zh": "深夜找原因",
+ "grammar": "must have / should have、第三條件句",
+ "ep": {
+  "dur": 150.7,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 3.66,
+    "who": "",
+    "en": "這一集，注意怎麼推測過去，還有如果當時。"
+   },
+   {
+    "s": 4.66,
+    "e": 7.52,
+    "who": "Karin",
+    "en": "I had a feeling you'd still be here. Here, coffee.",
+    "z": "我就覺得你還在這裡。來，咖啡。"
+   },
+   {
+    "s": 7.84,
+    "e": 9.69,
+    "who": "Wei",
+    "en": "Oh, thanks. You didn't have to.",
+    "z": "喔，謝謝，你不用這麼客氣。"
+   },
+   {
+    "s": 10.01,
+    "e": 12.11,
+    "who": "Karin",
+    "en": "Don't mention it. So, how's it going?",
+    "z": "別客氣。進行得怎麼樣？"
+   },
+   {
+    "s": 12.43,
+    "e": 18.99,
+    "who": "Wei",
+    "en": "Honestly? Not great. I've been staring at this data for, like, four hours. It just doesn't add up.",
+    "z": "老實說？不太好。我盯著這份數據大概四個小時了，就是兜不起來。",
+    "m": [
+     "I've been staring at this data"
+    ]
+   },
+   {
+    "s": 19.31,
+    "e": 21.0,
+    "who": "Karin",
+    "en": "Okay. Walk me through it.",
+    "z": "好，從頭講給我聽。"
+   },
+   {
+    "s": 21.32,
+    "e": 29.16,
+    "who": "Wei",
+    "en": "So, the new batch is good. We tested a sample from their tank this afternoon. No craters. Same as the pilot line.",
+    "z": "新批次是好的。今天下午我們測了他們桶子裡的樣品，沒有縮孔，跟試產線一樣。"
+   },
+   {
+    "s": 29.48,
+    "e": 30.67,
+    "who": "Karin",
+    "en": "Mm-hm.",
+    "z": "嗯哼。"
+   },
+   {
+    "s": 30.99,
+    "e": 37.42,
+    "who": "Wei",
+    "en": "But on their line, the first two hours were perfect. And then, around ten-forty, the craters came back.",
+    "z": "但在他們的產線上，前兩個小時很完美，然後大約十點四十分，縮孔又回來了。"
+   },
+   {
+    "s": 37.74,
+    "e": 38.81,
+    "who": "Karin",
+    "en": "Just a few?",
+    "z": "只有幾個？"
+   },
+   {
+    "s": 39.13,
+    "e": 41.45,
+    "who": "Wei",
+    "en": "A few at first. Then more and more.",
+    "z": "一開始幾個，然後越來越多。"
+   },
+   {
+    "s": 41.77,
+    "e": 46.36,
+    "who": "Karin",
+    "en": "Hmm. So the material's clean, but the panels aren't. What changes after two hours?",
+    "z": "嗯。所以材料是乾淨的，面板卻不是。兩個小時之後，什麼變了？"
+   },
+   {
+    "s": 46.68,
+    "e": 53.92,
+    "who": "Wei",
+    "en": "That's the thing. Nothing, really. Same speed, same temperature, same humidity. I checked everything twice.",
+    "z": "問題就在這裡，其實什麼都沒變。速度一樣、溫度一樣、濕度一樣，我全部檢查了兩次。"
+   },
+   {
+    "s": 54.24,
+    "e": 61.71,
+    "who": "Karin",
+    "en": "Okay, let's think about this differently. Forget the material for a second. What's different about their line compared to our pilot line?",
+    "z": "好，我們換個方式想，先忘掉材料。他們的產線跟我們的試產線比，有什麼不同？"
+   },
+   {
+    "s": 62.03,
+    "e": 66.71,
+    "who": "Wei",
+    "en": "Um... it's bigger. Longer pipes. More filters. And it's been running for months.",
+    "z": "嗯……比較大，管路比較長，濾芯比較多，而且已經跑了好幾個月。"
+   },
+   {
+    "s": 67.03,
+    "e": 68.87,
+    "who": "Karin",
+    "en": "And what did it run two weeks ago?",
+    "z": "那兩個禮拜前它跑的是什麼？"
+   },
+   {
+    "s": 69.19,
+    "e": 72.79,
+    "who": "Wei",
+    "en": "The bad lot. For about six hours, before they stopped it.",
+    "z": "壞的那批，在他們停線之前跑了大約六個小時。"
+   },
+   {
+    "s": 73.11,
+    "e": 74.07,
+    "who": "Karin",
+    "en": "Right.",
+    "z": "對。"
+   },
+   {
+    "s": 74.39,
+    "e": 75.44,
+    "who": "Wei",
+    "en": "Wait. Hang on.",
+    "z": "等等，等一下。"
+   },
+   {
+    "s": 75.76,
+    "e": 76.5,
+    "who": "Karin",
+    "en": "What?",
+    "z": "怎麼了？"
+   },
+   {
+    "s": 76.82,
+    "e": 81.34,
+    "who": "Wei",
+    "en": "When they stopped the line two weeks ago, did they clean it? Like, really clean it?",
+    "z": "兩個禮拜前他們停線的時候，有清潔嗎？我是說，真的清乾淨？"
+   },
+   {
+    "s": 81.66,
+    "e": 84.36,
+    "who": "Karin",
+    "en": "They must have cleaned the slot-die. That's standard.",
+    "z": "他們一定清過塗頭了，那是標準程序。",
+    "m": [
+     "They must have cleaned the slot-die"
+    ]
+   },
+   {
+    "s": 84.68,
+    "e": 90.15,
+    "who": "Wei",
+    "en": "The slot-die, yeah. But they might not have changed the filters. Or flushed the pipes.",
+    "z": "塗頭，對。但他們可能沒有換濾芯，或是沖洗管路。",
+    "m": [
+     "they might not have changed the filters"
+    ]
+   },
+   {
+    "s": 90.47,
+    "e": 92.32,
+    "who": "Karin",
+    "en": "Oh. They probably should have.",
+    "z": "喔，他們大概應該要做的。",
+    "m": [
+     "They probably should have"
+    ]
+   },
+   {
+    "s": 92.64,
+    "e": 102.18,
+    "who": "Wei",
+    "en": "If the bad silicone got stuck in the filters, it could just sit there. And then today, after a couple of hours of flow, it starts coming loose.",
+    "z": "如果壞掉的矽卡在濾芯裡，它就會一直留在那。然後今天，流了幾個小時之後，開始鬆脫出來。"
+   },
+   {
+    "s": 102.5,
+    "e": 105.28,
+    "who": "Karin",
+    "en": "That would explain why it started clean and got worse.",
+    "z": "那就能解釋為什麼一開始乾淨，後來越來越糟。",
+    "m": [
+     "That would explain why"
+    ]
+   },
+   {
+    "s": 105.6,
+    "e": 110.45,
+    "who": "Wei",
+    "en": "Exactly! It's not the new batch. The line is still dirty from the old one.",
+    "z": "沒錯！不是新批次的問題，是產線還留著舊批次的髒東西。"
+   },
+   {
+    "s": 110.77,
+    "e": 117.55,
+    "who": "Karin",
+    "en": "Okay, I like this. If they had flushed the line two weeks ago, we wouldn't have had this problem today. But can we prove it?",
+    "z": "好，這個說法我喜歡。如果他們兩週前有沖洗產線，我們今天就不會有這個問題。但能證明嗎？",
+    "m": [
+     "If they had flushed the line two weeks ago, we wouldn't have had this problem today"
+    ]
+   },
+   {
+    "s": 117.87,
+    "e": 131.76,
+    "who": "Wei",
+    "en": "Yeah, I think so. If they flush the whole system and change all the filters, the craters should disappear. And Priya can analyze the old filters. If she finds the bad silicone in there, that's our proof.",
+    "z": "可以，我覺得可以。如果他們沖洗整個系統、換掉所有濾芯，縮孔應該就會消失。Priya 也可以分析舊濾芯，如果在裡面找到壞掉的矽，那就是證據。"
+   },
+   {
+    "s": 132.08,
+    "e": 133.36,
+    "who": "Karin",
+    "en": "Good. Let's do it.",
+    "z": "很好，就這麼做。"
+   },
+   {
+    "s": 133.68,
+    "e": 135.26,
+    "who": "Wei",
+    "en": "Now? It's almost midnight.",
+    "z": "現在嗎？快半夜了。"
+   },
+   {
+    "s": 135.58,
+    "e": 139.61,
+    "who": "Karin",
+    "en": "Kevin's been waiting two weeks for good news. Trust me, he won't mind.",
+    "z": "Kevin 等好消息等了兩個禮拜，相信我，他不會介意的。"
+   },
+   {
+    "s": 139.93,
+    "e": 141.26,
+    "who": "Wei",
+    "en": "Okay. Fair enough.",
+    "z": "好吧，有道理。"
+   },
+   {
+    "s": 141.58,
+    "e": 148.1,
+    "who": "Karin",
+    "en": "And Wei? If you hadn't remembered the bad lot, we would've missed this. Nice work. Now go home after this call. That's an order.",
+    "z": "還有，Wei，如果你沒想起那批壞的，我們就會漏掉這個。做得好。打完這通電話就回家，這是命令。",
+    "m": [
+     "If you hadn't remembered the bad lot, we would've missed this"
+    ]
+   },
+   {
+    "s": 148.42,
+    "e": 149.39,
+    "who": "Wei",
+    "en": "Yes, boss.",
+    "z": "遵命，老闆。"
+   }
+  ],
+  "f": "audio/ep09-6e1437d0.mp3",
+  "b": 1206381
+ },
+ "rv": {
+  "dur": 42.6,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.39,
+    "who": "中文",
+    "en": "他們一定清過塗頭了。",
+    "q": 1
+   },
+   {
+    "s": 6.39,
+    "e": 8.23,
+    "who": "Karin",
+    "en": "They must have cleaned the slot-die.",
+    "why": "推測過去一定做了：must have + cleaned。"
+   },
+   {
+    "s": 9.83,
+    "e": 11.49,
+    "who": "中文",
+    "en": "他們可能沒有換濾芯。",
+    "q": 1
+   },
+   {
+    "s": 15.49,
+    "e": 17.61,
+    "who": "Wei",
+    "en": "They might not have changed the filters.",
+    "why": "推測當時可能沒做：might not have + p.p.。"
+   },
+   {
+    "s": 19.21,
+    "e": 21.62,
+    "who": "中文",
+    "en": "我盯著這份數據四個小時了。",
+    "q": 1
+   },
+   {
+    "s": 25.62,
+    "e": 28.29,
+    "who": "Wei",
+    "en": "I've been staring at this data for four hours.",
+    "why": "從之前一直到現在：have been + staring。"
+   },
+   {
+    "s": 29.89,
+    "e": 34.14,
+    "who": "中文",
+    "en": "如果他們當時有沖洗管路，今天就不會有這個問題。",
+    "q": 1
+   },
+   {
+    "s": 38.14,
+    "e": 41.03,
+    "who": "Karin",
+    "en": "If they had flushed the line, we wouldn't have had this problem.",
+    "why": "和過去事實相反：If + had p.p.，wouldn't have + p.p.。"
+   }
+  ],
+  "f": "audio/rv09-0791e6ee.mp3",
+  "b": 341805
+ },
+ "scene": "開會討論",
+ "tags": [
+  "推測",
+  "條件句"
+ ]
+}

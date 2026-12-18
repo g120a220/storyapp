@@ -1,0 +1,169 @@
+{
+ "n": 11,
+ "title": "Q&A",
+ "zh": "簡報問答",
+ "scene": "客戶與簡報",
+ "tags": [
+  "條件句"
+ ],
+ "grammar": "第一、第二條件句",
+ "intro": "這一集，注意兩種如果：真的可能，和只是假設。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "so that's the plan. We'll send samples in January, and *if everything passes, we'll start mass production in March*. Um, that's all I have. Any questions?",
+   "z": "……以上就是我們的計畫。我們一月會送樣，如果全部通過，三月就開始量產。嗯，我的部分到這裡，有問題嗎？"
+  },
+  {
+   "who": "Sarah",
+   "en": "Yeah, I have a few. Thanks, Wei, that was really clear.",
+   "z": "有，我有幾個。謝謝你，Wei，講得很清楚。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thank you.",
+   "z": "謝謝。"
+  },
+  {
+   "who": "Sarah",
+   "en": "So, first question. Your plan depends on Option A until March. *What happens if Option B fails*, and you run out of Option A before it's fixed?",
+   "z": "第一個問題。你們的計畫到三月前都靠方案 A。如果方案 B 失敗，而你們在修好之前就用完方案 A，會怎麼樣？"
+  },
+  {
+   "who": "Wei",
+   "en": "Right. That's a really good question. Let me think about how to put this. So, we've talked to the supplier, and they've agreed to make one special batch of the old material at their original plant.",
+   "z": "對，這是很好的問題，讓我想想怎麼說。我們跟供應商談過了，他們同意在原本的工廠特別做一批舊材料。"
+  },
+  {
+   "who": "Sarah",
+   "en": "Okay.",
+   "z": "好。"
+  },
+  {
+   "who": "Wei",
+   "en": "It's expensive, so it's our backup, not our plan. But *if we need it, it'll be ready in about six weeks*. So the line won't have to stop again.",
+   "z": "它很貴，所以是備案，不是主要計畫。但如果我們需要，大約六週就能準備好，所以產線不用再停一次。"
+  },
+  {
+   "who": "Sarah",
+   "en": "Got it. Is that agreement in writing?",
+   "z": "了解。這個協議有書面文件嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Um... I believe so, but I don't want to give you the wrong answer. Can I double-check with our purchasing team and get back to you today?",
+   "z": "嗯……我想有，但我不想給你錯的答案。我可以跟採購確認後，今天回覆你嗎？"
+  },
+  {
+   "who": "Sarah",
+   "en": "Sure, that's fine.",
+   "z": "當然，沒問題。"
+  },
+  {
+   "who": "Kevin",
+   "en": "I have a question too. You said the new leveling agent is more compatible with the resin. What does that mean in practice? For our line?",
+   "z": "我也有個問題。你說新的流平劑和樹脂更相容，實際上是什麼意思？對我們的產線來說？"
+  },
+  {
+   "who": "Wei",
+   "en": "Sure. Basically, it mixes better with the rest of the formula. So even at high speed, it doesn't separate. In practice, *if you run faster or use a thinner film, it'll still be stable*.",
+   "z": "好的。基本上，它跟配方的其他成分混得更好，所以就算在高速下也不會分離。實際上，你們跑得更快或膜做得更薄，它還是會很穩定。"
+  },
+  {
+   "who": "Kevin",
+   "en": "How much faster?",
+   "z": "快多少？"
+  },
+  {
+   "who": "Wei",
+   "en": "Hmm. In our tests, we went up to forty meters per minute with no craters. But *if I promised forty and it didn't work, I'd lose your trust*. Your oven is different from ours. So *unless we test it on your line, I can't promise that*.",
+   "z": "嗯，在我們的測試裡，跑到每分鐘四十米都沒有縮孔。但如果我保證四十，結果不行，我就會失去你們的信任。你們的烘箱跟我們的不一樣，所以除非在你們的產線上測過，我不能保證。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Fair enough.",
+   "z": "有道理。"
+  },
+  {
+   "who": "Sarah",
+   "en": "Last question. And I'm curious about your honest opinion here. *If you were in my position, would you approve Option B*?",
+   "z": "最後一個問題，我想聽你真實的意見。如果你是我，你會批准方案 B 嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Wow. Okay. That's a tough one.",
+   "z": "哇，好，這題很難。"
+  },
+  {
+   "who": "Sarah",
+   "en": "Take your time.",
+   "z": "慢慢來。"
+  },
+  {
+   "who": "Wei",
+   "en": "So, honestly, *if I were you, I'd approve the qualification*, but not the change itself. Not yet. I'd test it with your own methods first. *If it passes, you'll have your own data*. *If it fails, we'll fix it*. I'm confident it'll pass. But you shouldn't trust my confidence. You should trust your data.",
+   "z": "老實說，如果我是你，我會批准驗證，但先不批准變更，還不到時候。我會先用你們自己的方法測試。如果通過，你就有自己的數據。如果失敗，我們會修好它。我有信心會通過，但你不該相信我的信心，你該相信你的數據。"
+  },
+  {
+   "who": "Sarah",
+   "en": "That's a good answer. I like that.",
+   "z": "這個答案很好，我喜歡。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Me too.",
+   "z": "我也是。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thanks. And *if anything I said isn't clear, please just email me*. I'm happy to go into more detail.",
+   "z": "謝謝。如果我說的有哪裡不清楚，請直接寄信給我，我很樂意說得更詳細。"
+  },
+  {
+   "who": "Sarah",
+   "en": "Will do. Great job.",
+   "z": "會的，講得很棒。"
+  },
+  {
+   "who": "Marco",
+   "en": "\"You shouldn't trust my confidence.\" Wow. Very smooth.",
+   "z": "「你不該相信我的信心。」哇，真會說。"
+  },
+  {
+   "who": "Wei",
+   "en": "Stop it.",
+   "z": "別鬧了。"
+  },
+  {
+   "who": "Marco",
+   "en": "I'm gonna use that line.",
+   "z": "這句我要學起來用。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "如果全部通過，我們三月就開始量產。",
+   "en": "If everything passes, we'll start mass production in March.",
+   "who": "Wei",
+   "why": "真的可能發生：If + 現在式，everything 當單數所以 passes。"
+  },
+  {
+   "zh": "如果我是你，我會先用自己的方法測試。",
+   "en": "If I were you, I'd test it with your own methods first.",
+   "who": "Wei",
+   "why": "只是假設：If I were…, I'd…。"
+  },
+  {
+   "zh": "除非在你們的產線上測過，我不能保證。",
+   "en": "Unless we test it on your line, I can't promise that.",
+   "who": "Wei",
+   "why": "unless 已經有「不」的意思，後面用肯定。"
+  },
+  {
+   "zh": "如果你是我，你會批准嗎？",
+   "en": "If you were in my position, would you approve it?",
+   "who": "Sarah",
+   "why": "假設問句：would you + 原形。"
+  }
+ ]
+}

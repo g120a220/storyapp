@@ -1,0 +1,189 @@
+{
+ "n": 1,
+ "title": "The Elevator",
+ "zh": "電梯裡",
+ "scene": "面試",
+ "tags": [
+  "現在式"
+ ],
+ "grammar": "現在簡單式 vs 現在進行式",
+ "intro": "這一集，注意現在簡單式，和現在進行式。",
+ "lines": [
+  {
+   "who": "Anna",
+   "en": "Wei? Hi! I'm Anna, from HR. Nice to meet you.",
+   "z": "你是 Wei 嗎？嗨！我是人資部的 Anna，很高興認識你。"
+  },
+  {
+   "who": "Wei",
+   "en": "Hi, nice to meet you too.",
+   "z": "嗨，我也很高興認識你。"
+  },
+  {
+   "who": "Anna",
+   "en": "So, did you find us okay? Some people get lost in the industrial park.",
+   "z": "找得到路嗎？有些人會在工業區裡迷路。"
+  },
+  {
+   "who": "Wei",
+   "en": "Yeah, it was fine. I've, um, I've driven past this building a lot, actually.",
+   "z": "嗯，還好。其實我，嗯，常常開車經過這棟大樓。"
+  },
+  {
+   "who": "Anna",
+   "en": "Oh, really? *Do you live nearby*?",
+   "z": "喔，真的嗎？你住附近嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Kind of. *I live about twenty minutes away*. *I usually come by scooter*.",
+   "z": "算是吧。我住的地方離這裡大概二十分鐘。我通常騎機車來。"
+  },
+  {
+   "who": "Anna",
+   "en": "By scooter? *Even when it's raining like this*?",
+   "z": "騎機車？像這樣下雨也騎嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yeah, *I usually do*. That's why my shoes are a little wet.",
+   "z": "對，通常都騎。所以我的鞋子有點濕。"
+  },
+  {
+   "who": "Anna",
+   "en": "Oh no. Well, welcome to Hsinchu, right?",
+   "z": "糟糕。嗯，歡迎來到新竹，對吧？"
+  },
+  {
+   "who": "Wei",
+   "en": "Right. *It always rains a lot in winter*.",
+   "z": "對。這裡冬天總是下很多雨。"
+  },
+  {
+   "who": "Anna",
+   "en": "I know! And *the wind is blowing like crazy today*. I moved here from Stockholm two years ago, and I thought, okay, Sweden is cold, Taiwan will be warm. Nobody told me about the wind.",
+   "z": "我知道！而且今天風吹得超誇張。我兩年前從斯德哥爾摩搬來，想說瑞典很冷，台灣應該很溫暖。沒有人跟我說風這麼大。"
+  },
+  {
+   "who": "Wei",
+   "en": "Yeah, Hsinchu is famous for the wind. They call it the windy city.",
+   "z": "對啊，新竹的風很有名，大家叫它風城。"
+  },
+  {
+   "who": "Anna",
+   "en": "Seriously? I thought that was Chicago.",
+   "z": "真的嗎？我以為風城是芝加哥。"
+  },
+  {
+   "who": "Wei",
+   "en": "We have our own version.",
+   "z": "我們有自己的版本。"
+  },
+  {
+   "who": "Anna",
+   "en": "Okay, here we are. Third floor. *Karin's waiting for us*.",
+   "z": "好，到了，三樓。Karin 正在等我們。"
+  },
+  {
+   "who": "Karin",
+   "en": "Hello, Wei. Karin Holm. Thanks for coming in.",
+   "z": "你好，Wei。我是 Karin Holm，謝謝你過來。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thank you for having me.",
+   "z": "謝謝你們邀請我來。"
+  },
+  {
+   "who": "Karin",
+   "en": "Please, have a seat. So, before we get into the technical stuff, could you tell us a little bit about yourself?",
+   "z": "請坐。在進入技術細節之前，可以稍微介紹一下你自己嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Sure. So, um, I'm a formulation engineer. I've been working in coatings for about five years. Right now, *I work at a small company* in Hsinchu. *We make hard coats* for display panels.",
+   "z": "好的。嗯，我是配方工程師，做塗料大概五年了。我現在在新竹一家小公司上班，我們做顯示面板用的硬塗層。"
+  },
+  {
+   "who": "Karin",
+   "en": "Mm-hm.",
+   "z": "嗯哼。"
+  },
+  {
+   "who": "Wei",
+   "en": "Basically, *I develop UV-curable formulas*. I do the whole process, you know, from mixing to coating to testing. And at the moment, *I'm working on a low-reflection coating* for a notebook customer.",
+   "z": "基本上，我開發 UV 硬化配方。從混料、塗布到測試，整個流程都是我做。目前我正在幫一個筆電客戶做低反射塗層。"
+  },
+  {
+   "who": "Karin",
+   "en": "Low-reflection. Interesting. And *how is it going so far*? What's the hardest part?",
+   "z": "低反射，有意思。目前進行得怎麼樣？最難的部分是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "Hmm, good question. *It's going okay*. Right now, *we're testing different resins*. The hardest part, I'd say... is balancing the hardness and the reflection. If you add more low-index material, the reflection goes down, but the hardness usually drops too. So it's kind of a trade-off.",
+   "z": "嗯，好問題。還算順利。我們現在在測試不同的樹脂。最難的部分，我會說是平衡硬度和反射率。低折射材料加得越多，反射越低，但硬度通常也會掉，所以算是一種取捨。"
+  },
+  {
+   "who": "Karin",
+   "en": "Right. That's always the problem, isn't it?",
+   "z": "沒錯，問題永遠都在這裡，對吧？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yeah. Always.",
+   "z": "對，永遠都是。"
+  },
+  {
+   "who": "Karin",
+   "en": "And why are you looking for a change now?",
+   "z": "那你現在為什麼想換工作？"
+  },
+  {
+   "who": "Wei",
+   "en": "Honestly, *I like my job, and I'm learning a lot*. But these days, *I'm looking for bigger problems*. And, um, I want to work with international teams. My English isn't perfect, but I want to use it every day.",
+   "z": "老實說，我喜歡我的工作，也學到很多。但最近我想找更大的問題來解決。而且，嗯，我想跟國際團隊合作。我的英文不完美，但我想每天用它。"
+  },
+  {
+   "who": "Karin",
+   "en": "Your English is fine. Don't worry about that.",
+   "z": "你的英文很好，別擔心。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thanks. I'm a little nervous, to be honest.",
+   "z": "謝謝。老實說我有點緊張。"
+  },
+  {
+   "who": "Karin",
+   "en": "That's normal. Okay, let's talk about some real problems you've solved.",
+   "z": "那很正常。好，我們來聊聊你解決過的實際問題。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我平常都騎機車來。",
+   "en": "I usually come by scooter.",
+   "who": "Wei",
+   "why": "每天的習慣用現在簡單式。"
+  },
+  {
+   "zh": "這裡冬天總是下很多雨。",
+   "en": "It always rains a lot in winter.",
+   "who": "Wei",
+   "why": "常態用簡單式，主詞是 it，動詞要加 s：rains。"
+  },
+  {
+   "zh": "凱琳正在等我們。",
+   "en": "Karin's waiting for us.",
+   "who": "Anna",
+   "why": "正在發生：is + waiting。's 就是 is，不能漏。"
+  },
+  {
+   "zh": "我的英文不完美，但我想每天用它。",
+   "en": "My English isn't perfect, but I want to use it every day.",
+   "who": "Wei",
+   "why": "perfect 是形容詞，前面要有 is。"
+  }
+ ]
+}

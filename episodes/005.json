@@ -1,0 +1,209 @@
+{
+ "n": 5,
+ "title": "The Phone Call",
+ "zh": "客戶來電",
+ "scene": "客戶與簡報",
+ "tags": [
+  "過去式"
+ ],
+ "grammar": "過去式、過去完成式",
+ "intro": "這一集，注意過去式，還有更早以前發生的事。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Hello, this is Wei from Halvorsen.",
+   "z": "你好，我是 Halvorsen 的 Wei。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Hi, Wei. Kevin Chen, Brightview. I tried calling Karin, but *her phone was off*.",
+   "z": "嗨，Wei。我是 Brightview 的 Kevin Chen。我打給 Karin，但她手機關機。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh, yes, she's flying to Sweden today. Is everything okay?",
+   "z": "喔，對，她今天飛瑞典。一切都還好嗎？"
+  },
+  {
+   "who": "Kevin",
+   "en": "Not really. We've got a problem on Line 6. *We started seeing craters* on the panels this afternoon. A lot of them.",
+   "z": "不太好。我們六號線出問題了。今天下午開始在面板上看到縮孔，很多。"
+  },
+  {
+   "who": "Wei",
+   "en": "Craters. Okay. Sorry, could you say that again? *When did it start*?",
+   "z": "縮孔，好。抱歉，可以再說一次嗎？什麼時候開始的？"
+  },
+  {
+   "who": "Kevin",
+   "en": "Around two o'clock. *By the time I got to the line*, *the craters had already spread* to almost every panel. *We shut it down at five*.",
+   "z": "大約兩點。我到產線的時候，縮孔已經擴散到幾乎每一片面板。我們五點停線了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Just to make sure I understand, *the line had run normally all morning*, and then the craters started around two?",
+   "z": "好。我確認一下我的理解：產線整個早上都正常，然後大約兩點開始出現縮孔？"
+  },
+  {
+   "who": "Kevin",
+   "en": "That's right.",
+   "z": "沒錯。"
+  },
+  {
+   "who": "Wei",
+   "en": "And *did anything change around that time*? Like a new batch, or maintenance?",
+   "z": "那段時間有什麼東西改變嗎？像是換新批次，或是保養？"
+  },
+  {
+   "who": "Kevin",
+   "en": "*We'd switched to a new lot* of your hard coat right after lunch. Before that, *the line had run perfectly for eight months*.",
+   "z": "我們午餐後剛換成你們硬塗層的新批次。在那之前，產線順順地跑了八個月。"
+  },
+  {
+   "who": "Wei",
+   "en": "Got it. Do you have the lot number?",
+   "z": "了解。你有批號嗎？"
+  },
+  {
+   "who": "Kevin",
+   "en": "Yeah, hang on. It's H, C, seven, two, four, zero, B.",
+   "z": "有，等一下。是 H、C、7、2、4、0、B。"
+  },
+  {
+   "who": "Wei",
+   "en": "Sorry, was that B as in boy, or D as in dog?",
+   "z": "抱歉，是 boy 的 B，還是 dog 的 D？"
+  },
+  {
+   "who": "Kevin",
+   "en": "B as in boy.",
+   "z": "boy 的 B。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Let me read that back. H-C-7-2-4-0-B.",
+   "z": "好，我唸一次確認：H-C-7-2-4-0-B。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Correct.",
+   "z": "正確。"
+  },
+  {
+   "who": "Wei",
+   "en": "And roughly how many craters per panel? Just a ballpark number.",
+   "z": "每片面板大概有幾個縮孔？大概的數字就好。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Hundreds. Small ones, maybe fifty microns. With a raised ring around them.",
+   "z": "幾百個。小小的，大概五十微米，周圍有一圈凸起。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. That really helps. Could you send me some microscope photos? And if possible, a sample of the coating from the tank?",
+   "z": "好，這很有幫助。可以寄一些顯微鏡照片給我嗎？可以的話，也請給我桶子裡的塗液樣品。"
+  },
+  {
+   "who": "Kevin",
+   "en": "I can send photos tonight. The sample, I'll have someone bring it on Monday.",
+   "z": "照片我今晚可以寄。樣品我請人星期一送過去。"
+  },
+  {
+   "who": "Wei",
+   "en": "Perfect. So what you're saying is, you need a meeting as soon as possible?",
+   "z": "太好了。所以你的意思是，你需要盡快開會？"
+  },
+  {
+   "who": "Kevin",
+   "en": "Monday morning. First thing. Our customer is already asking questions.",
+   "z": "星期一早上，第一件事就開。我們的客戶已經在問了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Understood. I'll let Karin know right away, and we'll confirm the time with you tonight.",
+   "z": "了解。我馬上通知 Karin，今晚會跟你確認時間。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Okay. Look, Wei, I'll be honest. This is serious. If the line stays down, we're in big trouble.",
+   "z": "好。聽著，Wei，我老實說，這很嚴重。產線再停下去，我們麻煩就大了。"
+  },
+  {
+   "who": "Wei",
+   "en": "I understand. We'll take it seriously. We'll start looking into it tonight.",
+   "z": "我明白。我們會認真處理，今晚就開始查。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Okay. Thanks.",
+   "z": "好，謝謝。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thank you for calling. I'll get back to you within the hour.",
+   "z": "謝謝你打來，我一小時內回覆你。"
+  },
+  {
+   "who": "Kevin",
+   "en": "Talk soon.",
+   "z": "再聊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Bye.",
+   "z": "掰掰。"
+  },
+  {
+   "who": "Marco",
+   "en": "Who was that? You look like you saw a ghost.",
+   "z": "那是誰？你看起來像見到鬼一樣。"
+  },
+  {
+   "who": "Wei",
+   "en": "Brightview. *Line 6 went down this afternoon*. *They'd just started our new lot*.",
+   "z": "Brightview。六號線今天下午停了，他們才剛開始用我們的新批次。"
+  },
+  {
+   "who": "Marco",
+   "en": "Oh no. Our material?",
+   "z": "糟糕。是我們的材料嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "They think so.",
+   "z": "他們是這麼認為。"
+  },
+  {
+   "who": "Marco",
+   "en": "Okay. Well, there goes my weekend.",
+   "z": "好吧，我的週末沒了。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "縮孔大約兩點開始的。",
+   "en": "The craters started around two.",
+   "who": "Wei",
+   "why": "已經發生：start 變 started。"
+  },
+  {
+   "zh": "我們五點把產線停掉了。",
+   "en": "We shut it down at five.",
+   "who": "Kevin",
+   "why": "shut 的過去式還是 shut；at + 時刻。"
+  },
+  {
+   "zh": "那段時間，有什麼東西改變嗎？",
+   "en": "Did anything change around that time?",
+   "who": "Wei",
+   "why": "過去式問句用 Did，後面動詞用原形 change。"
+  },
+  {
+   "zh": "我到產線的時候，縮孔已經擴散了。",
+   "en": "By the time I got to the line, the craters had already spread.",
+   "who": "Kevin",
+   "why": "比 got 更早發生，用 had + spread。"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "n": 3,
+ "title": "Lunch",
+ "zh": "午餐",
+ "scene": "同事閒聊",
+ "tags": [
+  "比較級",
+  "過去式"
+ ],
+ "grammar": "used to、比較級與最高級",
+ "intro": "這一集，注意以前常做的事，還有比較級。",
+ "lines": [
+  {
+   "who": "Marco",
+   "en": "Okay, Wei, you're the local. What should I order? I always get the same thing.",
+   "z": "好，Wei，你是在地人。我該點什麼？我每次都點一樣的。"
+  },
+  {
+   "who": "Wei",
+   "en": "What do you usually get?",
+   "z": "你平常都點什麼？"
+  },
+  {
+   "who": "Marco",
+   "en": "The chicken leg one. Number three.",
+   "z": "雞腿那個，三號餐。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's a good choice, actually. But you should try the pork chop. *It's bigger than the chicken*, and *it's cheaper too*. Honestly, *it's the best one here*.",
+   "z": "那其實是不錯的選擇。但你應該試試排骨，比雞腿大，也比較便宜。老實說，那是這裡最好吃的。"
+  },
+  {
+   "who": "Marco",
+   "en": "Pork chop. Okay, I trust you. If it's bad, it's your fault.",
+   "z": "排骨。好，我相信你。不好吃就是你的錯。"
+  },
+  {
+   "who": "Priya",
+   "en": "He says that about everything.",
+   "z": "他什麼事都這樣說。"
+  },
+  {
+   "who": "Wei",
+   "en": "Fair enough.",
+   "z": "也是有道理。"
+  },
+  {
+   "who": "Priya",
+   "en": "So, Wei, what do you do on weekends? Like, for fun?",
+   "z": "Wei，你週末都做什麼？平常有什麼娛樂？"
+  },
+  {
+   "who": "Wei",
+   "en": "Hmm. Nothing too exciting. *I used to go out a lot*, but these days I just go to the gym, I play some video games... Sometimes I visit my brother.",
+   "z": "嗯，沒什麼特別的。我以前很常出門，但最近就去健身房、打電動，有時候去找我弟。"
+  },
+  {
+   "who": "Priya",
+   "en": "Oh, what games?",
+   "z": "喔，玩什麼遊戲？"
+  },
+  {
+   "who": "Wei",
+   "en": "Mostly League of Legends.",
+   "z": "主要是英雄聯盟。"
+  },
+  {
+   "who": "Marco",
+   "en": "Ah, League! *I used to play. I was terrible*.",
+   "z": "啊，LOL！我以前也玩，超爛的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Everybody's terrible at League. That's kind of the point.",
+   "z": "大家玩 LOL 都很爛，這就是它的重點。"
+  },
+  {
+   "who": "Marco",
+   "en": "True, true.",
+   "z": "沒錯沒錯。"
+  },
+  {
+   "who": "Priya",
+   "en": "*I used to play games when I was a kid*, but now I don't get them at all. I just watch K-dramas and sleep.",
+   "z": "我小時候也玩遊戲，但現在完全看不懂。我就追韓劇跟睡覺。"
+  },
+  {
+   "who": "Wei",
+   "en": "That sounds pretty good, honestly.",
+   "z": "老實說聽起來很不錯。"
+  },
+  {
+   "who": "Priya",
+   "en": "Right? Best weekend ever.",
+   "z": "對吧？最棒的週末。"
+  },
+  {
+   "who": "Marco",
+   "en": "Wait, wait. This pork chop is *way better than the chicken*. Wei, this is *the best lunch I've had all month*.",
+   "z": "等等，等等。這排骨比雞腿好吃太多了。Wei，這是我這個月吃過最好吃的午餐。"
+  },
+  {
+   "who": "Wei",
+   "en": "Told you.",
+   "z": "我就說吧。"
+  },
+  {
+   "who": "Marco",
+   "en": "Why did nobody tell me about this for two years?",
+   "z": "為什麼兩年來都沒有人跟我說？"
+  },
+  {
+   "who": "Priya",
+   "en": "I did tell you. Like, five times.",
+   "z": "我有跟你說，大概五次。"
+  },
+  {
+   "who": "Marco",
+   "en": "Did you? Hmm. I don't remember that.",
+   "z": "有嗎？嗯，我不記得了。"
+  },
+  {
+   "who": "Priya",
+   "en": "Of course you don't.",
+   "z": "你當然不記得。"
+  },
+  {
+   "who": "Wei",
+   "en": "So, how's the weather in Milan right now? Is it cold?",
+   "z": "對了，米蘭現在天氣怎麼樣？會冷嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "Freezing. *Much colder than here*. My mother sent me a picture this morning. Snow everywhere.",
+   "z": "冷死了，比這裡冷多了。我媽今天早上傳了一張照片給我，到處都是雪。"
+  },
+  {
+   "who": "Wei",
+   "en": "Wow. I've never seen real snow, actually.",
+   "z": "哇。我其實從來沒看過真的雪。"
+  },
+  {
+   "who": "Priya",
+   "en": "No way. Never?",
+   "z": "不會吧，從來沒有？"
+  },
+  {
+   "who": "Wei",
+   "en": "Never. Well, there's snow on the mountains here sometimes. *My family used to talk about going*, but we never went.",
+   "z": "從來沒有。這裡的山上有時候會下雪。我們家以前常說要去，但從來沒去成。"
+  },
+  {
+   "who": "Marco",
+   "en": "Okay, that's it. One day, you come to Italy. I'll take you skiing.",
+   "z": "好，就這麼決定。哪天你來義大利，我帶你去滑雪。"
+  },
+  {
+   "who": "Wei",
+   "en": "Sounds great. As long as you don't laugh at me. I'm probably *the worst skier in the world*.",
+   "z": "聽起來很棒。只要你不笑我就好，我大概是全世界最爛的滑雪者。"
+  },
+  {
+   "who": "Marco",
+   "en": "Oh, I'm definitely gonna laugh at you.",
+   "z": "喔，我一定會笑你。"
+  },
+  {
+   "who": "Priya",
+   "en": "He's not even joking.",
+   "z": "他不是在開玩笑。"
+  },
+  {
+   "who": "Wei",
+   "en": "Yeah, I can tell.",
+   "z": "嗯，我看得出來。"
+  },
+  {
+   "who": "Priya",
+   "en": "Anyway, we should head back. Karin's got that meeting at one-thirty.",
+   "z": "好啦，我們該回去了。Karin 一點半有那個會議。"
+  },
+  {
+   "who": "Marco",
+   "en": "Ugh, the Tuesday meeting. Okay, let's go.",
+   "z": "唉，星期二會議。好，走吧。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "它比雞腿大，也比較便宜。",
+   "en": "It's bigger than the chicken, and it's cheaper too.",
+   "who": "Wei",
+   "why": "兩個形容詞前面都要有 is：it's bigger、it's cheaper。"
+  },
+  {
+   "zh": "我以前很常出門。",
+   "en": "I used to go out a lot.",
+   "who": "Wei",
+   "why": "以前常做、現在不做了：used to + 原形。"
+  },
+  {
+   "zh": "我媽今天早上傳了一張照片給我。",
+   "en": "My mother sent me a picture this morning.",
+   "who": "Marco",
+   "why": "this morning 已經過去，send 變 sent；單數 picture 前面要有 a。"
+  },
+  {
+   "zh": "這是我這個月吃過最好吃的午餐。",
+   "en": "This is the best lunch I've had all month.",
+   "who": "Marco",
+   "why": "最高級 + 現在完成式：the best … I've had。"
+  }
+ ]
+}

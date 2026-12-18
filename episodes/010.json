@@ -1,0 +1,214 @@
+{
+ "n": 10,
+ "title": "The Break Room",
+ "zh": "茶水間",
+ "scene": "同事閒聊",
+ "tags": [
+  "轉述"
+ ],
+ "grammar": "轉述別人說的話",
+ "intro": "這一集，注意怎麼轉述別人說過的話。",
+ "lines": [
+  {
+   "who": "Priya",
+   "en": "Whoa. You look exhausted.",
+   "z": "哇，你看起來累壞了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thanks. I feel exhausted.",
+   "z": "謝啦，我也覺得累壞了。"
+  },
+  {
+   "who": "Priya",
+   "en": "Sorry. Rough weekend?",
+   "z": "抱歉。週末很累嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Kind of. I slept, like, ten hours on Saturday. And I still feel like I'm running on fumes.",
+   "z": "有點。我星期六睡了大概十個小時，還是覺得快沒電了。"
+  },
+  {
+   "who": "Priya",
+   "en": "I mean, that makes sense. You basically didn't sleep for two weeks.",
+   "z": "這很正常啊，你基本上兩個禮拜沒睡。"
+  },
+  {
+   "who": "Wei",
+   "en": "Yeah. And this morning, *Karin told me she needed an 8D report*. In English. *She said it was for Kevin's boss* and their customer.",
+   "z": "對啊。而且今天早上，Karin 跟我說她需要一份 8D 報告，英文的。她說是給 Kevin 的老闆和他們客戶看的。"
+  },
+  {
+   "who": "Priya",
+   "en": "Oof. Okay, that's a lot.",
+   "z": "唉，好，那真的很多。"
+  },
+  {
+   "who": "Wei",
+   "en": "I've never written one in English. I'm so worried it's gonna sound terrible.",
+   "z": "我從來沒用英文寫過，超擔心會寫得很糟。"
+  },
+  {
+   "who": "Priya",
+   "en": "Hey, don't be so hard on yourself. Your emails are way better than you think.",
+   "z": "嘿，別對自己這麼嚴格，你的 email 比你想的好太多了。"
+  },
+  {
+   "who": "Wei",
+   "en": "You're just being nice.",
+   "z": "你只是在安慰我。"
+  },
+  {
+   "who": "Priya",
+   "en": "No, seriously. Remember the email you sent Jake? *He told me it was the clearest request he'd ever gotten*. Marco even forwarded it to his team as an example.",
+   "z": "沒有，說真的。記得你寄給 Jake 的那封信嗎？他跟我說那是他收過最清楚的請求。Marco 還轉寄給他的團隊當範例。"
+  },
+  {
+   "who": "Wei",
+   "en": "Wait, really?",
+   "z": "等等，真的嗎？"
+  },
+  {
+   "who": "Priya",
+   "en": "Really. Ask him.",
+   "z": "真的，你問他。"
+  },
+  {
+   "who": "Marco",
+   "en": "Ask me what? Good morning, everyone. Ugh. Monday.",
+   "z": "問我什麼？大家早。唉，星期一。"
+  },
+  {
+   "who": "Priya",
+   "en": "Wei doesn't believe me. *I told him you'd forwarded his email to your team*. Did you?",
+   "z": "Wei 不相信我。我跟他說你把他的 email 轉寄給你的團隊了，有嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "Oh, yeah. The pilot line request. *I told my team they should write like that*. Short, polite, all the details. Not like my emails.",
+   "z": "喔，有啊，借試產線那封。我跟我的團隊說他們應該那樣寫。簡短、有禮貌、細節都有，不像我的信。"
+  },
+  {
+   "who": "Priya",
+   "en": "Your emails are three paragraphs of jokes and then one line of information.",
+   "z": "你的信是三段笑話，再加一行資訊。"
+  },
+  {
+   "who": "Marco",
+   "en": "That's called personality.",
+   "z": "那叫個人風格。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay, that actually makes me feel better.",
+   "z": "好吧，這真的讓我好多了。"
+  },
+  {
+   "who": "Marco",
+   "en": "Why? What's going on?",
+   "z": "為什麼？怎麼了？"
+  },
+  {
+   "who": "Wei",
+   "en": "The 8D report. I'm kind of freaking out about it. *Kevin asked if we could send it by Friday*.",
+   "z": "那份 8D 報告，我有點慌。Kevin 問我們能不能星期五前寄出。"
+  },
+  {
+   "who": "Marco",
+   "en": "Ah. Easy. Just use the passive voice. \"The line was flushed. The filters were replaced.\" Engineers love that stuff.",
+   "z": "啊，簡單，用被動語態就好。「產線已沖洗，濾芯已更換。」工程師最愛這種。"
+  },
+  {
+   "who": "Priya",
+   "en": "Nobody loves the passive voice, Marco.",
+   "z": "沒有人愛被動語態，Marco。"
+  },
+  {
+   "who": "Marco",
+   "en": "Okay, nobody loves it. But everybody uses it.",
+   "z": "好啦，沒人愛，但大家都在用。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's... actually what Karin said too. *She told me to keep it simple*. *She said nobody would read long sentences*.",
+   "z": "那……其實 Karin 也這麼說。她叫我寫簡單一點，她說沒有人會讀長句子。"
+  },
+  {
+   "who": "Priya",
+   "en": "And look on the bright side. The hard part's over. You found the cause. The line's running. The report's just, like, writing down what you already did.",
+   "z": "往好處想，最難的部分結束了。原因你找到了，產線也在跑了。報告只是把你做過的事寫下來。"
+  },
+  {
+   "who": "Wei",
+   "en": "True. It could've been a lot worse.",
+   "z": "也對，本來可能會更糟。"
+  },
+  {
+   "who": "Marco",
+   "en": "It could've been my fault. That would've been worse.",
+   "z": "本來可能是我的錯，那會更糟。"
+  },
+  {
+   "who": "Priya",
+   "en": "For you, maybe.",
+   "z": "對你來說吧，大概。"
+  },
+  {
+   "who": "Marco",
+   "en": "For everyone! Anyway, if you get stuck, send it to me. I'll check it.",
+   "z": "對大家都是！總之，你卡住的話就寄給我，我幫你看。"
+  },
+  {
+   "who": "Wei",
+   "en": "You'd do that?",
+   "z": "你願意幫我看？"
+  },
+  {
+   "who": "Marco",
+   "en": "Sure. I'll add some jokes.",
+   "z": "當然，我還會加幾個笑話。"
+  },
+  {
+   "who": "Wei",
+   "en": "Please don't.",
+   "z": "拜託不要。"
+  },
+  {
+   "who": "Priya",
+   "en": "Hang in there, Wei. You've got this.",
+   "z": "撐住，Wei，你可以的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thanks, guys. Seriously.",
+   "z": "謝謝大家，真的。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "她跟我說她需要一份報告。",
+   "en": "She told me she needed a report.",
+   "who": "Wei",
+   "why": "轉述時 need 變 needed；report 前面要有 a。"
+  },
+  {
+   "zh": "她說那是給凱文的老闆的。",
+   "en": "She said it was for Kevin's boss.",
+   "who": "Wei",
+   "why": "轉述時 is 變 was。"
+  },
+  {
+   "zh": "她叫我寫簡單一點。",
+   "en": "She told me to keep it simple.",
+   "who": "Wei",
+   "why": "轉述命令：told + 人 + to + 原形。"
+  },
+  {
+   "zh": "凱文問我們能不能星期五前寄出。",
+   "en": "Kevin asked if we could send it by Friday.",
+   "who": "Wei",
+   "why": "轉述問句用 if，後面不倒裝。"
+  }
+ ]
+}

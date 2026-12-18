@@ -1,0 +1,359 @@
+{
+ "n": 3,
+ "title": "Lunch",
+ "zh": "午餐",
+ "grammar": "used to、比較級與最高級",
+ "ep": {
+  "dur": 127.7,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 3.46,
+    "who": "",
+    "en": "這一集，注意以前常做的事，還有比較級。"
+   },
+   {
+    "s": 4.46,
+    "e": 8.8,
+    "who": "Marco",
+    "en": "Okay, Wei, you're the local. What should I order? I always get the same thing.",
+    "z": "好，Wei，你是在地人。我該點什麼？我每次都點一樣的。"
+   },
+   {
+    "s": 9.12,
+    "e": 10.61,
+    "who": "Wei",
+    "en": "What do you usually get?",
+    "z": "你平常都點什麼？"
+   },
+   {
+    "s": 10.93,
+    "e": 12.7,
+    "who": "Marco",
+    "en": "The chicken leg one. Number three.",
+    "z": "雞腿那個，三號餐。"
+   },
+   {
+    "s": 13.02,
+    "e": 22.34,
+    "who": "Wei",
+    "en": "That's a good choice, actually. But you should try the pork chop. It's bigger than the chicken, and it's cheaper too. Honestly, it's the best one here.",
+    "z": "那其實是不錯的選擇。但你應該試試排骨，比雞腿大，也比較便宜。老實說，那是這裡最好吃的。",
+    "m": [
+     "It's bigger than the chicken",
+     "it's cheaper too",
+     "it's the best one here"
+    ]
+   },
+   {
+    "s": 22.66,
+    "e": 26.08,
+    "who": "Marco",
+    "en": "Pork chop. Okay, I trust you. If it's bad, it's your fault.",
+    "z": "排骨。好，我相信你。不好吃就是你的錯。"
+   },
+   {
+    "s": 26.4,
+    "e": 27.95,
+    "who": "Priya",
+    "en": "He says that about everything.",
+    "z": "他什麼事都這樣說。"
+   },
+   {
+    "s": 28.27,
+    "e": 29.18,
+    "who": "Wei",
+    "en": "Fair enough.",
+    "z": "也是有道理。"
+   },
+   {
+    "s": 29.5,
+    "e": 32.47,
+    "who": "Priya",
+    "en": "So, Wei, what do you do on weekends? Like, for fun?",
+    "z": "Wei，你週末都做什麼？平常有什麼娛樂？"
+   },
+   {
+    "s": 32.79,
+    "e": 43.13,
+    "who": "Wei",
+    "en": "Hmm. Nothing too exciting. I used to go out a lot, but these days I just go to the gym, I play some video games... Sometimes I visit my brother.",
+    "z": "嗯，沒什麼特別的。我以前很常出門，但最近就去健身房、打電動，有時候去找我弟。",
+    "m": [
+     "I used to go out a lot"
+    ]
+   },
+   {
+    "s": 43.45,
+    "e": 44.48,
+    "who": "Priya",
+    "en": "Oh, what games?",
+    "z": "喔，玩什麼遊戲？"
+   },
+   {
+    "s": 44.8,
+    "e": 46.55,
+    "who": "Wei",
+    "en": "Mostly League of Legends.",
+    "z": "主要是英雄聯盟。"
+   },
+   {
+    "s": 46.87,
+    "e": 49.02,
+    "who": "Marco",
+    "en": "Ah, League! I used to play. I was terrible.",
+    "z": "啊，LOL！我以前也玩，超爛的。",
+    "m": [
+     "I used to play. I was terrible"
+    ]
+   },
+   {
+    "s": 49.34,
+    "e": 52.76,
+    "who": "Wei",
+    "en": "Everybody's terrible at League. That's kind of the point.",
+    "z": "大家玩 LOL 都很爛，這就是它的重點。"
+   },
+   {
+    "s": 53.08,
+    "e": 53.9,
+    "who": "Marco",
+    "en": "True, true.",
+    "z": "沒錯沒錯。"
+   },
+   {
+    "s": 54.22,
+    "e": 60.63,
+    "who": "Priya",
+    "en": "I used to play games when I was a kid, but now I don't get them at all. I just watch K-dramas and sleep.",
+    "z": "我小時候也玩遊戲，但現在完全看不懂。我就追韓劇跟睡覺。",
+    "m": [
+     "I used to play games when I was a kid"
+    ]
+   },
+   {
+    "s": 60.95,
+    "e": 63.03,
+    "who": "Wei",
+    "en": "That sounds pretty good, honestly.",
+    "z": "老實說聽起來很不錯。"
+   },
+   {
+    "s": 63.35,
+    "e": 64.93,
+    "who": "Priya",
+    "en": "Right? Best weekend ever.",
+    "z": "對吧？最棒的週末。"
+   },
+   {
+    "s": 65.25,
+    "e": 71.52,
+    "who": "Marco",
+    "en": "Wait, wait. This pork chop is way better than the chicken. Wei, this is the best lunch I've had all month.",
+    "z": "等等，等等。這排骨比雞腿好吃太多了。Wei，這是我這個月吃過最好吃的午餐。",
+    "m": [
+     "way better than the chicken",
+     "the best lunch I've had all month"
+    ]
+   },
+   {
+    "s": 71.84,
+    "e": 72.67,
+    "who": "Wei",
+    "en": "Told you.",
+    "z": "我就說吧。"
+   },
+   {
+    "s": 72.99,
+    "e": 75.59,
+    "who": "Marco",
+    "en": "Why did nobody tell me about this for two years?",
+    "z": "為什麼兩年來都沒有人跟我說？"
+   },
+   {
+    "s": 75.91,
+    "e": 78.11,
+    "who": "Priya",
+    "en": "I did tell you. Like, five times.",
+    "z": "我有跟你說，大概五次。"
+   },
+   {
+    "s": 78.43,
+    "e": 80.11,
+    "who": "Marco",
+    "en": "Did you? Hmm. I don't remember that.",
+    "z": "有嗎？嗯，我不記得了。"
+   },
+   {
+    "s": 80.43,
+    "e": 81.53,
+    "who": "Priya",
+    "en": "Of course you don't.",
+    "z": "你當然不記得。"
+   },
+   {
+    "s": 81.85,
+    "e": 85.43,
+    "who": "Wei",
+    "en": "So, how's the weather in Milan right now? Is it cold?",
+    "z": "對了，米蘭現在天氣怎麼樣？會冷嗎？"
+   },
+   {
+    "s": 85.75,
+    "e": 91.1,
+    "who": "Marco",
+    "en": "Freezing. Much colder than here. My mother sent me a picture this morning. Snow everywhere.",
+    "z": "冷死了，比這裡冷多了。我媽今天早上傳了一張照片給我，到處都是雪。",
+    "m": [
+     "Much colder than here"
+    ]
+   },
+   {
+    "s": 91.42,
+    "e": 94.12,
+    "who": "Wei",
+    "en": "Wow. I've never seen real snow, actually.",
+    "z": "哇。我其實從來沒看過真的雪。"
+   },
+   {
+    "s": 94.44,
+    "e": 95.73,
+    "who": "Priya",
+    "en": "No way. Never?",
+    "z": "不會吧，從來沒有？"
+   },
+   {
+    "s": 96.05,
+    "e": 103.61,
+    "who": "Wei",
+    "en": "Never. Well, there's snow on the mountains here sometimes. My family used to talk about going, but we never went.",
+    "z": "從來沒有。這裡的山上有時候會下雪。我們家以前常說要去，但從來沒去成。",
+    "m": [
+     "My family used to talk about going"
+    ]
+   },
+   {
+    "s": 103.93,
+    "e": 107.74,
+    "who": "Marco",
+    "en": "Okay, that's it. One day, you come to Italy. I'll take you skiing.",
+    "z": "好，就這麼決定。哪天你來義大利，我帶你去滑雪。"
+   },
+   {
+    "s": 108.06,
+    "e": 113.9,
+    "who": "Wei",
+    "en": "Sounds great. As long as you don't laugh at me. I'm probably the worst skier in the world.",
+    "z": "聽起來很棒。只要你不笑我就好，我大概是全世界最爛的滑雪者。",
+    "m": [
+     "the worst skier in the world"
+    ]
+   },
+   {
+    "s": 114.22,
+    "e": 116.14,
+    "who": "Marco",
+    "en": "Oh, I'm definitely gonna laugh at you.",
+    "z": "喔，我一定會笑你。"
+   },
+   {
+    "s": 116.46,
+    "e": 117.87,
+    "who": "Priya",
+    "en": "He's not even joking.",
+    "z": "他不是在開玩笑。"
+   },
+   {
+    "s": 118.19,
+    "e": 119.38,
+    "who": "Wei",
+    "en": "Yeah, I can tell.",
+    "z": "嗯，我看得出來。"
+   },
+   {
+    "s": 119.7,
+    "e": 123.58,
+    "who": "Priya",
+    "en": "Anyway, we should head back. Karin's got that meeting at one-thirty.",
+    "z": "好啦，我們該回去了。Karin 一點半有那個會議。"
+   },
+   {
+    "s": 123.9,
+    "e": 126.43,
+    "who": "Marco",
+    "en": "Ugh, the Tuesday meeting. Okay, let's go.",
+    "z": "唉，星期二會議。好，走吧。"
+   }
+  ],
+  "f": "audio/ep03-47dfa662.mp3",
+  "b": 1022637
+ },
+ "rv": {
+  "dur": 40.6,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.58,
+    "who": "中文",
+    "en": "它比雞腿大，也比較便宜。",
+    "q": 1
+   },
+   {
+    "s": 6.58,
+    "e": 9.33,
+    "who": "Wei",
+    "en": "It's bigger than the chicken, and it's cheaper too.",
+    "why": "兩個形容詞前面都要有 is：it's bigger、it's cheaper。"
+   },
+   {
+    "s": 10.93,
+    "e": 12.49,
+    "who": "中文",
+    "en": "我以前很常出門。",
+    "q": 1
+   },
+   {
+    "s": 16.49,
+    "e": 18.11,
+    "who": "Wei",
+    "en": "I used to go out a lot.",
+    "why": "以前常做、現在不做了：used to + 原形。"
+   },
+   {
+    "s": 19.71,
+    "e": 22.54,
+    "who": "中文",
+    "en": "我媽今天早上傳了一張照片給我。",
+    "q": 1
+   },
+   {
+    "s": 26.54,
+    "e": 28.68,
+    "who": "Marco",
+    "en": "My mother sent me a picture this morning.",
+    "why": "this morning 已經過去，send 變 sent；單數 picture 前面要有 a。"
+   },
+   {
+    "s": 30.28,
+    "e": 32.86,
+    "who": "中文",
+    "en": "這是我這個月吃過最好吃的午餐。",
+    "q": 1
+   },
+   {
+    "s": 36.86,
+    "e": 38.97,
+    "who": "Marco",
+    "en": "This is the best lunch I've had all month.",
+    "why": "最高級 + 現在完成式：the best … I've had。"
+   }
+  ],
+  "f": "audio/rv03-58eada68.mp3",
+  "b": 325293
+ },
+ "scene": "同事閒聊",
+ "tags": [
+  "比較級",
+  "過去式"
+ ]
+}
