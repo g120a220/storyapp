@@ -15,7 +15,7 @@ def page(b):
     for r in plan():
         if int(r['batch'])!=b or not os.path.exists(src(int(r['n']))):continue
         e=load(src(int(r['n'])));o.append(f"## 第 {e['n']} 集 {e['zh']}（{e['title']}）\n\n{LN[e['level']]}｜{e['scene']}｜{e['grammar']}\n\n| 誰 | 英文 | 中文 |\n|---|---|---|")
-        o+= [f"| {l['who']} | {re.sub(r'[*]([^*]+)[*]',r'**\\1**',l['en'])} | {l['z']} |" for l in e['lines']]
+        o+= [f"| {l['who']} | {re.sub(r'[*]([^*]+)[*]',r'**\1**',l['en'])} | {l['z']} |" for l in e['lines']]
         o.append('\n**複習句**\n');o+=[f"- {x['zh']} → {x['en']}（{x['why']}）" for x in e['review']];o.append('')
     os.makedirs(ROOT+'/texts',exist_ok=True);p=f'texts/batch-{b:02d}.md';open(f'{ROOT}/{p}','w',encoding='utf-8').write('\n'.join(o));return p
 T=tempfile.mkdtemp();keep=[]
