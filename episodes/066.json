@@ -1,0 +1,185 @@
+{
+ "n": 66,
+ "level": 2,
+ "title": "By Friday",
+ "zh": "星期五之前",
+ "scene": "開會討論",
+ "tags": [
+  "未來式"
+ ],
+ "grammar": "I'll… by Friday",
+ "intro": "這一集，注意答應別人什麼時候做好，要怎麼說，還有期限前面用哪個字。",
+ "lines": [
+  {
+   "who": "Karin",
+   "en": "Before everyone runs off, let's go over who's doing what. Wei?",
+   "z": "大家跑掉之前，我們確認一下誰負責什麼。Wei？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'll finish the test report by Friday*. That should be doable.",
+   "z": "我星期五之前會完成測試報告，應該做得到。"
+  },
+  {
+   "who": "Karin",
+   "en": "Should be, or will be?",
+   "z": "「應該」還是「會」？"
+  },
+  {
+   "who": "Wei",
+   "en": "Will be. *I'll have it on your desk* by noon on Friday.",
+   "z": "會。星期五中午前會放到你桌上。"
+  },
+  {
+   "who": "Priya",
+   "en": "I can't do my part until I get the samples. When will they be ready?",
+   "z": "我要拿到樣品才能做我的部分。什麼時候會好？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'll drop them off* tomorrow, first thing.",
+   "z": "我明天一早就拿過去。"
+  },
+  {
+   "who": "Priya",
+   "en": "First thing for you, or first thing for normal people?",
+   "z": "是你的「一早」，還是正常人的「一早」？"
+  },
+  {
+   "who": "Wei",
+   "en": "Nine sharp. You have my word.",
+   "z": "九點整，我跟你保證。"
+  },
+  {
+   "who": "Karin",
+   "en": "Priya, how long will it take you after that?",
+   "z": "Priya，拿到之後你要多久？"
+  },
+  {
+   "who": "Priya",
+   "en": "A day and a half, if nothing goes wrong. *I'll send you the numbers* by Thursday evening.",
+   "z": "順利的話一天半。我星期四晚上前把數字寄給你。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's cutting it close. My report depends on those numbers.",
+   "z": "有點趕耶，我的報告要靠那些數字。"
+  },
+  {
+   "who": "Priya",
+   "en": "Then bring me the samples today.",
+   "z": "那你今天就把樣品拿來。"
+  },
+  {
+   "who": "Wei",
+   "en": "Today? I've got back-to-back meetings until five.",
+   "z": "今天？我的會一個接一個，排到五點。"
+  },
+  {
+   "who": "Priya",
+   "en": "*I'll be here till six*. The ball's in your court.",
+   "z": "我會待到六點，就看你了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay, okay. *I'll bring them over* at half past five. With a snack.",
+   "z": "好啦好啦，我五點半拿過去，附點心。"
+  },
+  {
+   "who": "Karin",
+   "en": "I'm writing down the snack, so there's no getting out of it. What about the customer? Someone needs to let Kevin know.",
+   "z": "點心我也記下來了，賴不掉的。那客戶呢？要有人通知 Kevin。"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'll take care of it*. I'll give him a heads-up this afternoon.",
+   "z": "我來處理，今天下午先跟他說一聲。"
+  },
+  {
+   "who": "Priya",
+   "en": "And who's going to book the room for Monday?",
+   "z": "那誰要訂星期一的會議室？"
+  },
+  {
+   "who": "Karin",
+   "en": "I will. Is there anything we're forgetting?",
+   "z": "我來訂。還有什麼漏掉的嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "What happens if somebody misses the deadline?",
+   "z": "如果有人沒趕上期限會怎樣？"
+  },
+  {
+   "who": "Karin",
+   "en": "Nothing dramatic. *I'll just stand by their desk* and say nothing. For as long as it takes.",
+   "z": "不會怎樣。我只會站在他桌子旁邊，一句話都不說，站到他做完為止。"
+  },
+  {
+   "who": "Priya",
+   "en": "She did that to Marco once. He broke out in a sweat and finished in eleven minutes.",
+   "z": "她對 Marco 做過一次，他冷汗直流，十一分鐘就做完了。"
+  },
+  {
+   "who": "Wei",
+   "en": "On second thought, *I'll finish by Thursday*.",
+   "z": "我重新想了一下，我星期四就會完成。"
+  },
+  {
+   "who": "Karin",
+   "en": "That's the spirit. Anything else?",
+   "z": "就是要有這種精神。還有嗎？"
+  },
+  {
+   "who": "Priya",
+   "en": "Yes, as a matter of fact. Karin, you didn't give yourself a deadline. For the budget.",
+   "z": "其實有。Karin，你沒給自己訂期限，預算那件事。"
+  },
+  {
+   "who": "Karin",
+   "en": "Ah. I was hoping nobody would bring that up.",
+   "z": "啊，我本來希望沒有人會提。"
+  },
+  {
+   "who": "Wei",
+   "en": "So, Friday by noon? We'll come and stand by your desk.",
+   "z": "那，星期五中午前？我們會去站在你桌子旁邊。"
+  },
+  {
+   "who": "Priya",
+   "en": "Very quietly. *We'll bring our own chairs*, so take your time.",
+   "z": "非常安靜地。我們會自己帶椅子，你慢慢來。"
+  },
+  {
+   "who": "Karin",
+   "en": "Meeting adjourned.",
+   "z": "散會。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我星期五之前會完成測試報告。",
+   "en": "I'll finish the test report by Friday.",
+   "who": "Wei",
+   "why": "期限用 by，不用 until；答應別人的事用 I'll。"
+  },
+  {
+   "zh": "我會處理這件事。",
+   "en": "I'll take care of it.",
+   "who": "Wei",
+   "why": "take care of 在工作上是負責處理；主動接下任務時很好用。"
+  },
+  {
+   "zh": "這樣時間有點趕。",
+   "en": "That's cutting it close.",
+   "who": "Wei",
+   "why": "cut it close 是時間抓得很緊，差點來不及。"
+  },
+  {
+   "zh": "現在就看你了。",
+   "en": "The ball's in your court.",
+   "who": "Priya",
+   "why": "球在你那邊，意思是輪到對方決定或行動。"
+  }
+ ]
+}

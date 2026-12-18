@@ -1,0 +1,180 @@
+{
+ "n": 63,
+ "level": 2,
+ "title": "Train or Car",
+ "zh": "火車還是開車",
+ "scene": "旅行與交通",
+ "tags": [
+  "比較級"
+ ],
+ "grammar": "faster / more convenient than",
+ "intro": "這一集，注意比較兩種交通方式，誰比較快、誰比較方便，要怎麼說。",
+ "lines": [
+  {
+   "who": "Emma",
+   "en": "So, are we taking the train or driving down to the beach? I need to make up my mind today.",
+   "z": "那我們去海邊是搭高鐵還是開車？我今天就要決定。"
+  },
+  {
+   "who": "Wei",
+   "en": "The train, obviously. *It's twice as fast*, and I can sleep.",
+   "z": "當然是高鐵，快一倍，我還可以睡覺。"
+  },
+  {
+   "who": "Emma",
+   "en": "*It's also twice as expensive*. And what about my bags?",
+   "z": "也貴一倍。那我的行李怎麼辦？"
+  },
+  {
+   "who": "Wei",
+   "en": "How many bags are we talking about? It's a two-day trip.",
+   "z": "你說的是幾件行李？我們只去兩天。"
+  },
+  {
+   "who": "Emma",
+   "en": "Four. Five, if you count the cooler.",
+   "z": "四件。冰桶算進去的話五件。"
+  },
+  {
+   "who": "Wei",
+   "en": "You're bringing a cooler?",
+   "z": "你要帶冰桶？"
+  },
+  {
+   "who": "Emma",
+   "en": "*The fish down there is fresher* than anything up here. I'm not coming home empty-handed.",
+   "z": "那邊的魚比這裡的都新鮮，我才不要空手回家。"
+  },
+  {
+   "who": "Wei",
+   "en": "You can't bring raw fish on a high-speed train, Emma. People will talk.",
+   "z": "你不能帶生魚上高鐵啦，Emma，會被人家講話的。"
+  },
+  {
+   "who": "Emma",
+   "en": "Which is why *driving is more convenient*. We can stop whenever we like.",
+   "z": "所以開車比較方便啊，想停就停。"
+  },
+  {
+   "who": "Wei",
+   "en": "We'd be stuck in traffic for hours. *It's the busiest weekend* of the year.",
+   "z": "我們會塞好幾個小時，那是一年裡最多人的週末。"
+  },
+  {
+   "who": "Emma",
+   "en": "Not if we leave early. *The earlier we leave*, *the better*.",
+   "z": "早點出發就不會。越早走越好。"
+  },
+  {
+   "who": "Wei",
+   "en": "How early is early?",
+   "z": "多早叫早？"
+  },
+  {
+   "who": "Emma",
+   "en": "Four. I'll bring coffee and those little egg sandwiches you like.",
+   "z": "四點。我會帶咖啡，還有你愛吃的雞蛋小三明治。"
+  },
+  {
+   "who": "Wei",
+   "en": "In the morning? *That's even worse than* the traffic!",
+   "z": "早上四點？那比塞車還糟！"
+  },
+  {
+   "who": "Wei",
+   "en": "Nice try. I'm not getting up at four for an egg.",
+   "z": "想得美，我才不要為了一顆蛋四點起床。"
+  },
+  {
+   "who": "Emma",
+   "en": "You can always sleep in the car.",
+   "z": "你可以在車上睡。"
+  },
+  {
+   "who": "Wei",
+   "en": "With you driving? I'd sooner sleep on the roof. No offense.",
+   "z": "你開車的時候？我寧可睡在車頂上。沒有冒犯的意思。"
+  },
+  {
+   "who": "Emma",
+   "en": "None taken. I've never had an accident.",
+   "z": "沒關係。我從來沒出過車禍。"
+  },
+  {
+   "who": "Wei",
+   "en": "You've seen quite a few of them in the mirror, though.",
+   "z": "不過你在後照鏡裡看過幾次。"
+  },
+  {
+   "who": "Emma",
+   "en": "Very funny. Give me one good reason to take the train.",
+   "z": "很好笑。給我一個搭高鐵的好理由。"
+  },
+  {
+   "who": "Wei",
+   "en": "*It's more relaxing*, *it's safer*, and you can finally finish that book.",
+   "z": "比較輕鬆、比較安全，而且你終於可以把那本書看完。"
+  },
+  {
+   "who": "Emma",
+   "en": "What book? I don't remember any book.",
+   "z": "什麼書？我不記得有什麼書。"
+  },
+  {
+   "who": "Wei",
+   "en": "The one you've been reading since my graduation.",
+   "z": "你從我畢業看到現在的那本。"
+  },
+  {
+   "who": "Emma",
+   "en": "All right, let's meet halfway. We take the train down and rent a car there.",
+   "z": "好吧，各退一步。我們搭高鐵下去，到那邊再租車。"
+  },
+  {
+   "who": "Wei",
+   "en": "*That's smarter than* both of our ideas. But what about the fish?",
+   "z": "這比我們兩個的主意都聰明。可是魚怎麼辦？"
+  },
+  {
+   "who": "Emma",
+   "en": "I'll have it delivered. It'll get home before we do.",
+   "z": "我叫人家宅配，會比我們還早到家。"
+  },
+  {
+   "who": "Wei",
+   "en": "So the fish is taking the fast way, and we're paying for the slow one?",
+   "z": "所以魚走快的，我們付錢走慢的？"
+  },
+  {
+   "who": "Emma",
+   "en": "Book the tickets, Wei. Window seat. And don't tell the fish.",
+   "z": "去訂票，Wei，我要靠窗。還有，別告訴魚。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "開車比較方便。",
+   "en": "Driving is more convenient.",
+   "who": "Emma",
+   "why": "動作當主詞要加 ing；convenient 比較長，前面用 more。"
+  },
+  {
+   "zh": "越早出發越好。",
+   "en": "The earlier we leave, the better.",
+   "who": "Emma",
+   "why": "越怎樣就越怎樣，兩邊都用 the 加比較級。"
+  },
+  {
+   "zh": "那比塞車還糟！",
+   "en": "That's even worse than the traffic!",
+   "who": "Wei",
+   "why": "bad 的比較級是 worse，不說 more bad；even 用來加強。"
+  },
+  {
+   "zh": "我們各退一步吧。",
+   "en": "Let's meet halfway.",
+   "who": "Emma",
+   "why": "meet halfway 是雙方都讓步，找出中間的做法。"
+  }
+ ]
+}

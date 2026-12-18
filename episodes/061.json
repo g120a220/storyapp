@@ -1,0 +1,185 @@
+{
+ "n": 61,
+ "level": 2,
+ "title": "Roll A or Roll B",
+ "zh": "A 卷還是 B 卷",
+ "scene": "產線與實驗室",
+ "tags": [
+  "比較級"
+ ],
+ "grammar": "thicker / thinner / more uniform",
+ "intro": "這一集，注意比較兩樣東西的時候，短的字和長的字，變化的方式不一樣。",
+ "lines": [
+  {
+   "who": "Marco",
+   "en": "Okay, two rolls, one winner. Place your bets. I'm going with A.",
+   "z": "好，兩卷，選一個贏家。下注吧，我選 A。"
+  },
+  {
+   "who": "Wei",
+   "en": "You haven't even looked at the numbers yet.",
+   "z": "你連數據都還沒看。"
+  },
+  {
+   "who": "Marco",
+   "en": "I have a feeling. *A is shinier*. Look at it. It's beautiful.",
+   "z": "我有預感。A 比較亮，你看，多漂亮。"
+  },
+  {
+   "who": "Wei",
+   "en": "It's shiny, I'll give you that. But *B is more uniform*. It's the same from edge to edge.",
+   "z": "亮是亮，這點我承認。但 B 比較均勻，從這邊到那邊都一樣。"
+  },
+  {
+   "who": "Marco",
+   "en": "How much more uniform?",
+   "z": "均勻多少？"
+  },
+  {
+   "who": "Wei",
+   "en": "Night and day. *A is much thicker* in the middle. It looks like a hill.",
+   "z": "差很多。A 中間厚很多，看起來像座小山。"
+  },
+  {
+   "who": "Marco",
+   "en": "Everybody likes hills.",
+   "z": "大家都喜歡山啊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Not on a screen, they don't. *B was slower to run*, though. I can't sugarcoat that.",
+   "z": "在螢幕上就不喜歡了。不過 B 跑得比較慢，這點我不能美化。"
+  },
+  {
+   "who": "Marco",
+   "en": "How slow are we talking?",
+   "z": "有多慢？"
+  },
+  {
+   "who": "Wei",
+   "en": "*About twenty percent slower* than A. It took us most of the afternoon.",
+   "z": "大概比 A 慢兩成，花了我們大半個下午。"
+  },
+  {
+   "who": "Marco",
+   "en": "So A is faster, shinier, and cheaper. I rest my case.",
+   "z": "所以 A 比較快、比較亮，又比較便宜。我說完了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Cheaper on paper. But we'd throw away a third of it, so *it's actually more expensive* in the long run.",
+   "z": "帳面上比較便宜。但有三分之一要丟掉，所以長期來看其實更貴。"
+  },
+  {
+   "who": "Marco",
+   "en": "Hmm. You're taking the wind out of my sails.",
+   "z": "嗯。你讓我整個洩氣了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Sorry. Let's do the tape test and settle this once and for all.",
+   "z": "抱歉。我們做個膠帶測試，一次解決。"
+  },
+  {
+   "who": "Marco",
+   "en": "Fine. Winner buys the coffee.",
+   "z": "好，贏的人請咖啡。"
+  },
+  {
+   "who": "Wei",
+   "en": "Isn't it usually the loser?",
+   "z": "不是通常輸的人請嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "I'm a generous man when I'm winning. Okay, pull. Oh. Oh no.",
+   "z": "我要贏的時候很大方。好，撕吧。喔，喔不。"
+  },
+  {
+   "who": "Wei",
+   "en": "A came off in one piece. Now B. See? *It's holding better*. *Much better*.",
+   "z": "A 整片被撕下來了。換 B。看到沒？黏得比較牢，牢很多。"
+  },
+  {
+   "who": "Marco",
+   "en": "Do it again. Harder.",
+   "z": "再一次，用力一點。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm pulling as hard as I can. My hands are weaker than this film.",
+   "z": "我已經用全力了，我的手比這片膜還弱。"
+  },
+  {
+   "who": "Marco",
+   "en": "All right, I stand corrected. B it is.",
+   "z": "好吧，我認錯，就 B 了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Don't take it personally. *A was a closer second* than I expected.",
+   "z": "別放在心上，A 比我預期的還接近。"
+  },
+  {
+   "who": "Marco",
+   "en": "You're just saying that.",
+   "z": "你只是在安慰我。"
+  },
+  {
+   "who": "Wei",
+   "en": "I mean it. If we could make B a bit faster, we'd have the best of both worlds.",
+   "z": "我說真的。如果能讓 B 快一點，就兩全其美了。"
+  },
+  {
+   "who": "Marco",
+   "en": "So what are we going to do with a beautiful roll of A?",
+   "z": "那這卷漂亮的 A 要怎麼辦？"
+  },
+  {
+   "who": "Wei",
+   "en": "I was going to throw it out.",
+   "z": "我本來打算丟掉。"
+  },
+  {
+   "who": "Marco",
+   "en": "Are you crazy? It's nearly Christmas. *That's shinier than any paper* in the shops.",
+   "z": "你瘋了嗎？快聖誕節了，這比店裡任何包裝紙都亮。"
+  },
+  {
+   "who": "Wei",
+   "en": "You want to wrap presents in failed film?",
+   "z": "你要用失敗的膜包禮物？"
+  },
+  {
+   "who": "Marco",
+   "en": "It comes off in one piece, Wei. *It's the easiest gift to open* in the world.",
+   "z": "它可以整片撕下來耶，Wei，這是世界上最好拆的禮物。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "右邊那卷比較均勻。",
+   "en": "B is more uniform.",
+   "who": "Wei",
+   "why": "uniform 比較長，前面加 more，不加 er；is 不能漏。"
+  },
+  {
+   "zh": "其實長期來看它更貴。",
+   "en": "It's actually more expensive in the long run.",
+   "who": "Wei",
+   "why": "expensive 前面加 more；in the long run 是以長遠來說。"
+  },
+  {
+   "zh": "我認錯，是我說錯了。",
+   "en": "I stand corrected.",
+   "who": "Marco",
+   "why": "發現自己錯了、接受更正時說的，比 I was wrong 更有風度。"
+  },
+  {
+   "zh": "我們就兩全其美了。",
+   "en": "We'd have the best of both worlds.",
+   "who": "Wei",
+   "why": "the best of both worlds 是兩邊的好處都拿到；we'd 是 we would。"
+  }
+ ]
+}

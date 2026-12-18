@@ -1,0 +1,180 @@
+{
+ "n": 62,
+ "level": 2,
+ "title": "The Same Old Camera",
+ "zh": "同一台老相機",
+ "scene": "餐廳與購物",
+ "tags": [
+  "比較級"
+ ],
+ "grammar": "cheaper / better value / the same as",
+ "intro": "這一集，注意比較價錢、品質，還有說兩樣東西一模一樣，要怎麼講。",
+ "lines": [
+  {
+   "who": "Lucy",
+   "en": "Look at this place! I could spend the whole day in here.",
+   "z": "你看這家店！我可以在這裡待一整天。"
+  },
+  {
+   "who": "Wei",
+   "en": "And a whole month's salary. Okay, I need your eye. This one or that one?",
+   "z": "還有花掉一整個月的薪水。好，我需要你的眼光。這台還是那台？"
+  },
+  {
+   "who": "Lucy",
+   "en": "*The black one's lighter*. Feel it. The silver one weighs as much as a brick.",
+   "z": "黑色那台比較輕，你拿拿看。銀色那台重得跟磚頭一樣。"
+  },
+  {
+   "who": "Wei",
+   "en": "But *the silver one's cheaper*. By two thousand.",
+   "z": "但銀色那台比較便宜，便宜兩千。"
+  },
+  {
+   "who": "Lucy",
+   "en": "Cheap isn't the same as good value. Check the shutter. Listen.",
+   "z": "便宜不等於划算。你聽聽看快門。"
+  },
+  {
+   "who": "Wei",
+   "en": "It sounds like a door in a horror movie.",
+   "z": "聽起來像恐怖片裡的門。"
+  },
+  {
+   "who": "Lucy",
+   "en": "Exactly. It's on its last legs. You'd be back here in a month.",
+   "z": "沒錯，它快不行了，你一個月後就會回來。"
+  },
+  {
+   "who": "Wei",
+   "en": "So *the black one's better value*, even though it costs more.",
+   "z": "所以黑色那台雖然比較貴，卻比較划算。"
+  },
+  {
+   "who": "Lucy",
+   "en": "In a nutshell. And *the screen's a little brighter*, too.",
+   "z": "簡單說就是這樣。而且螢幕也亮一點。"
+  },
+  {
+   "who": "Wei",
+   "en": "It has more scratches, though. This poor thing has been through a lot.",
+   "z": "可是它刮痕比較多，這可憐的傢伙經歷了不少事。"
+  },
+  {
+   "who": "Lucy",
+   "en": "Scratches don't show in photos. They're a good reason to haggle.",
+   "z": "刮痕又不會出現在照片裡，那是殺價的好理由。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm terrible at haggling. I usually end up paying extra.",
+   "z": "我超不會殺價，通常最後還多付。"
+  },
+  {
+   "who": "Lucy",
+   "en": "How does anybody end up paying extra?",
+   "z": "怎麼會有人殺價殺到多付？"
+  },
+  {
+   "who": "Wei",
+   "en": "The man looked sad, so I bought the case as well.",
+   "z": "老闆看起來很難過，我就連保護套也買了。"
+  },
+  {
+   "who": "Lucy",
+   "en": "Leave the talking to me. What's your budget?",
+   "z": "講價交給我。你預算多少？"
+  },
+  {
+   "who": "Wei",
+   "en": "Eight thousand, tops. *Is that more or less than* what people usually pay?",
+   "z": "最多八千。這比一般人付的多還是少？"
+  },
+  {
+   "who": "Lucy",
+   "en": "*It's about the same as* what I paid for mine. *Mine was older*, though.",
+   "z": "跟我買我那台的價錢差不多，不過我的比較舊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Didn't you say yours was your aunt's?",
+   "z": "你不是說你那台是阿姨的？"
+  },
+  {
+   "who": "Lucy",
+   "en": "I bought it back from her. Long story.",
+   "z": "我從她那裡買回來的，說來話長。"
+  },
+  {
+   "who": "Wei",
+   "en": "Hold on. There's a name scratched on the bottom of this one.",
+   "z": "等等，這台底下刻了一個名字。"
+  },
+  {
+   "who": "Lucy",
+   "en": "What does it say?",
+   "z": "寫什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "It says Lucy. With a little door next to it.",
+   "z": "寫著 Lucy，旁邊有一扇小小的門。"
+  },
+  {
+   "who": "Lucy",
+   "en": "No way! That's my first camera! I sold it when I was broke, and *it was the worst day* of my life.",
+   "z": "不會吧！那是我的第一台相機！我沒錢的時候賣掉的，那是我人生最慘的一天。"
+  },
+  {
+   "who": "Wei",
+   "en": "So *it's older than your old one*. Well, that settles it. You have to buy it.",
+   "z": "所以它比你那台舊的還舊。那就這樣決定了，你一定要買。"
+  },
+  {
+   "who": "Lucy",
+   "en": "No, you buy it. It deserves somebody who photographs people for a change.",
+   "z": "不，你買。也該換個拍人的主人了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Are you sure?",
+   "z": "你確定？"
+  },
+  {
+   "who": "Lucy",
+   "en": "On one condition. Take my picture with it first.",
+   "z": "有一個條件，先用它幫我拍一張。"
+  },
+  {
+   "who": "Wei",
+   "en": "Deal. Stand by that door.",
+   "z": "成交，站到那扇門旁邊。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "便宜不等於划算。",
+   "en": "Cheap isn't the same as good value.",
+   "who": "Lucy",
+   "why": "說兩件事一樣用 the same as，the 和 as 都不能漏；good value 是物超所值。"
+  },
+  {
+   "zh": "黑色那台比較輕。",
+   "en": "The black one's lighter.",
+   "who": "Lucy",
+   "why": "短的形容詞加 er，不用 more；one 代替相機。"
+  },
+  {
+   "zh": "它快不行了。",
+   "en": "It's on its last legs.",
+   "who": "Lucy",
+   "why": "on its last legs 形容機器或東西快壞了，撐不久。"
+  },
+  {
+   "zh": "我最後通常會多付錢。",
+   "en": "I usually end up paying extra.",
+   "who": "Wei",
+   "why": "end up 後面的動詞加 ing，表示最後落到某個結果。"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "n": 65,
+ "level": 2,
+ "title": "Plus One Italian",
+ "zh": "多一個義大利人",
+ "scene": "同事閒聊",
+ "tags": [
+  "未來式"
+ ],
+ "grammar": "be going to 對比 will",
+ "intro": "這一集，注意早就計畫好的事，和當下才決定的事，說法不一樣。",
+ "lines": [
+  {
+   "who": "Marco",
+   "en": "So, Wei, any plans for the long weekend? Please say something exciting.",
+   "z": "Wei，連假有什麼計畫？拜託說點刺激的。"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'm going to stay* at a little guesthouse by the sea. I booked it months ago.",
+   "z": "我要去住一間海邊的小民宿，好幾個月前就訂了。"
+  },
+  {
+   "who": "Marco",
+   "en": "By yourself? What are you going to do there?",
+   "z": "自己一個人？你要在那裡做什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "Absolutely nothing. *I'm going to read*, sleep, and recharge my batteries.",
+   "z": "什麼都不做。看書、睡覺、充電。"
+  },
+  {
+   "who": "Marco",
+   "en": "That sounds wonderful. You know what? *I'll come with you*.",
+   "z": "聽起來好棒。你知道嗎？我跟你一起去。"
+  },
+  {
+   "who": "Wei",
+   "en": "You'll what?",
+   "z": "你說你要怎樣？"
+  },
+  {
+   "who": "Marco",
+   "en": "*I'll bring the food*. I'll drive. You won't even notice I'm there.",
+   "z": "我帶吃的，我開車，你根本不會注意到我在。"
+  },
+  {
+   "who": "Wei",
+   "en": "Marco, people in the next building notice you're here.",
+   "z": "Marco，連隔壁棟的人都會注意到你在。"
+  },
+  {
+   "who": "Marco",
+   "en": "I can be quiet. I can be as quiet as a mouse.",
+   "z": "我可以很安靜，像老鼠一樣安靜。"
+  },
+  {
+   "who": "Wei",
+   "en": "The whole idea was peace and quiet. No phone, no small talk.",
+   "z": "這趟本來就是要清靜的，不看手機，不聊天。"
+  },
+  {
+   "who": "Marco",
+   "en": "I hear you. Tell you what. *I'll stay out of your way* until dinner.",
+   "z": "我懂。不然這樣，晚餐前我都不吵你。"
+  },
+  {
+   "who": "Wei",
+   "en": "And what are you going to do all day?",
+   "z": "那你整天要做什麼？"
+  },
+  {
+   "who": "Marco",
+   "en": "I don't know yet. *I'll figure something out*. Maybe I'll fish.",
+   "z": "還不知道，到時候再想。也許去釣魚。"
+  },
+  {
+   "who": "Wei",
+   "en": "Have you ever fished in your life?",
+   "z": "你這輩子釣過魚嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "No, but how hard can it be? *I'm going to buy* a hat.",
+   "z": "沒有，但會有多難？我要去買一頂帽子。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's the first time I've heard a plan begin with a hat.",
+   "z": "這是我第一次聽到從帽子開始的計畫。"
+  },
+  {
+   "who": "Marco",
+   "en": "Every great adventure does. So is that a yes?",
+   "z": "偉大的冒險都是這樣開始的。所以你是答應了？"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm thinking it over. There's only one bed, you know.",
+   "z": "我還在考慮。只有一張床喔。"
+  },
+  {
+   "who": "Marco",
+   "en": "*I'll sleep on the floor*. My back loves the floor.",
+   "z": "我睡地板，我的背最愛地板了。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Are you going to cook*?",
+   "z": "你會煮飯嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "Am I going to cook? Wei. *I'm going to make* my mother's seafood pasta, two nights in a row.",
+   "z": "我會煮飯嗎？Wei，我要連續兩個晚上做我媽的海鮮義大利麵。"
+  },
+  {
+   "who": "Wei",
+   "en": "You should have opened with that. Okay, you're in.",
+   "z": "你應該一開始就講這個。好，算你一份。"
+  },
+  {
+   "who": "Marco",
+   "en": "Yes! You won't regret this. *I'll call the guesthouse* right now and tell them.",
+   "z": "太好了！你不會後悔的。我現在就打給民宿告訴他們。"
+  },
+  {
+   "who": "Wei",
+   "en": "Just keep it simple. One extra guest.",
+   "z": "簡單說就好，多一位客人。"
+  },
+  {
+   "who": "Marco",
+   "en": "Hello? Yes, it's about the booking for Wei. *We're going to need* a bigger room. For five.",
+   "z": "喂？對，我要講 Wei 的訂房。我們需要大一點的房間，五個人的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Five? Who are the other three?",
+   "z": "五個？另外三個是誰？"
+  },
+  {
+   "who": "Marco",
+   "en": "I may have mentioned it to Priya. And Mia. And Tom wants to teach me how to fish.",
+   "z": "我可能跟 Priya 提了一下，還有 Mia。然後 Tom 要教我釣魚。"
+  },
+  {
+   "who": "Wei",
+   "en": "So much for peace and quiet.",
+   "z": "清靜就這樣沒了。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我要去住一間海邊的小民宿。",
+   "en": "I'm going to stay at a little guesthouse by the sea.",
+   "who": "Wei",
+   "why": "早就計畫好的事用 be going to，不要漏了 I'm。"
+  },
+  {
+   "zh": "我跟你一起去。",
+   "en": "I'll come with you.",
+   "who": "Marco",
+   "why": "當下才決定的事用 I'll，不用 I'm going to。"
+  },
+  {
+   "zh": "到時候再想辦法。",
+   "en": "I'll figure something out.",
+   "who": "Marco",
+   "why": "figure out 是想出辦法；something 放在中間。"
+  },
+  {
+   "zh": "清靜就這樣沒了。",
+   "en": "So much for peace and quiet.",
+   "who": "Wei",
+   "why": "so much for 用來說期待的事泡湯了，帶點諷刺。"
+  }
+ ]
+}
