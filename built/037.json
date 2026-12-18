@@ -1,0 +1,352 @@
+{
+ "n": 37,
+ "level": 1,
+ "title": "One Minute Each",
+ "zh": "一人一分鐘",
+ "grammar": "am / is / are + Ving 報告進度",
+ "scene": "開會討論",
+ "tags": [
+  "現在進行式"
+ ],
+ "ep": {
+  "dur": 94.3,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.42,
+    "who": "",
+    "en": "這一集，注意報告手上正在做的事，前面的小動詞不能漏，後面的動詞也要變。"
+   },
+   {
+    "s": 7.42,
+    "e": 10.37,
+    "who": "Karin",
+    "en": "Good morning. One minute each. Marco, you're first.",
+    "z": "早安，一人一分鐘。Marco，你先。"
+   },
+   {
+    "s": 10.69,
+    "e": 13.9,
+    "who": "Marco",
+    "en": "Okay. I'm fixing the dryer. Well, I'm trying to fix it.",
+    "z": "好。我正在修乾燥機。嗯，應該說我正在努力修。",
+    "m": [
+     "I'm fixing the dryer",
+     "I'm trying to fix it"
+    ]
+   },
+   {
+    "s": 14.22,
+    "e": 15.41,
+    "who": "Karin",
+    "en": "What's the problem?",
+    "z": "什麼問題？"
+   },
+   {
+    "s": 15.73,
+    "e": 20.33,
+    "who": "Marco",
+    "en": "It's a long story. It starts in nineteen ninety-eight, with a man called Paolo.",
+    "z": "說來話長，要從一九九八年，一個叫保羅的人說起。"
+   },
+   {
+    "s": 20.65,
+    "e": 22.76,
+    "who": "Wei",
+    "en": "Marco, you only have one minute.",
+    "z": "Marco，你只有一分鐘。"
+   },
+   {
+    "s": 23.08,
+    "e": 25.3,
+    "who": "Marco",
+    "en": "Fine. It's old. We're waiting for a new part.",
+    "z": "好啦，它太舊了，我們在等新零件。",
+    "m": [
+     "We're waiting for a new part"
+    ]
+   },
+   {
+    "s": 25.62,
+    "e": 26.67,
+    "who": "Karin",
+    "en": "Good. Wei?",
+    "z": "好。Wei？"
+   },
+   {
+    "s": 26.99,
+    "e": 30.24,
+    "who": "Wei",
+    "en": "I'm testing three new samples. Two of them look good.",
+    "z": "我正在測三個新樣品，其中兩個看起來不錯。",
+    "m": [
+     "I'm testing three new samples"
+    ]
+   },
+   {
+    "s": 30.56,
+    "e": 31.61,
+    "who": "Karin",
+    "en": "And the third?",
+    "z": "第三個呢？"
+   },
+   {
+    "s": 31.93,
+    "e": 34.31,
+    "who": "Wei",
+    "en": "It's yellow. We're still looking for the reason.",
+    "z": "變黃了，我們還在找原因。"
+   },
+   {
+    "s": 34.63,
+    "e": 35.99,
+    "who": "Karin",
+    "en": "Is it getting worse?",
+    "z": "有越來越嚴重嗎？",
+    "m": [
+     "Is it getting worse"
+    ]
+   },
+   {
+    "s": 36.31,
+    "e": 39.91,
+    "who": "Wei",
+    "en": "Yes. It was white on Monday. Now it looks like a banana.",
+    "z": "有。星期一還是白的，現在看起來像香蕉。"
+   },
+   {
+    "s": 40.23,
+    "e": 41.55,
+    "who": "Karin",
+    "en": "Who is helping you?",
+    "z": "誰在幫你？"
+   },
+   {
+    "s": 41.87,
+    "e": 44.52,
+    "who": "Wei",
+    "en": "Priya. She's checking it in her lab right now.",
+    "z": "Priya，她現在正在實驗室檢查。",
+    "m": [
+     "She's checking it"
+    ]
+   },
+   {
+    "s": 44.84,
+    "e": 47.97,
+    "who": "Karin",
+    "en": "Good. That's one minute. My turn. I'm leaving early today.",
+    "z": "好，一分鐘到了。換我，我今天要提早走。",
+    "m": [
+     "I'm leaving early today"
+    ]
+   },
+   {
+    "s": 48.29,
+    "e": 50.32,
+    "who": "Wei",
+    "en": "You? Early? Is everything okay?",
+    "z": "你？提早走？沒事吧？"
+   },
+   {
+    "s": 50.64,
+    "e": 52.39,
+    "who": "Karin",
+    "en": "Yes. I'm learning to dance.",
+    "z": "沒事，我在學跳舞。",
+    "m": [
+     "I'm learning to dance"
+    ]
+   },
+   {
+    "s": 52.71,
+    "e": 54.57,
+    "who": "Wei",
+    "en": "Sorry, what? You're dancing?",
+    "z": "不好意思，你說什麼？你在跳舞？"
+   },
+   {
+    "s": 54.89,
+    "e": 58.02,
+    "who": "Karin",
+    "en": "My husband gave me lessons. Forty seconds left.",
+    "z": "我先生送我舞蹈課。還剩四十秒。"
+   },
+   {
+    "s": 58.34,
+    "e": 59.58,
+    "who": "Wei",
+    "en": "What kind of dance?",
+    "z": "什麼舞？"
+   },
+   {
+    "s": 59.9,
+    "e": 61.93,
+    "who": "Marco",
+    "en": "Is it tango? Please say it's tango.",
+    "z": "是探戈嗎？拜託說是探戈。"
+   },
+   {
+    "s": 62.25,
+    "e": 63.3,
+    "who": "Karin",
+    "en": "It's tango.",
+    "z": "是探戈。"
+   },
+   {
+    "s": 63.62,
+    "e": 65.91,
+    "who": "Wei",
+    "en": "This is the best meeting of my life.",
+    "z": "這是我這輩子最棒的一場會議。"
+   },
+   {
+    "s": 66.23,
+    "e": 67.32,
+    "who": "Marco",
+    "en": "And how is it going?",
+    "z": "那學得怎麼樣？"
+   },
+   {
+    "s": 67.64,
+    "e": 70.58,
+    "who": "Karin",
+    "en": "Badly. He's stepping on my feet, and I'm stepping on his.",
+    "z": "很糟。他一直踩我的腳，我也一直踩他的。",
+    "m": [
+     "He's stepping on my feet"
+    ]
+   },
+   {
+    "s": 70.9,
+    "e": 73.1,
+    "who": "Marco",
+    "en": "You're looking down, I bet. Never look down!",
+    "z": "你一定是一直往下看。千萬不要往下看！",
+    "m": [
+     "You're looking down"
+    ]
+   },
+   {
+    "s": 73.42,
+    "e": 76.54,
+    "who": "Wei",
+    "en": "Marco, why are you standing up? What are you doing?",
+    "z": "Marco，你幹嘛站起來？你在做什麼？"
+   },
+   {
+    "s": 76.86,
+    "e": 79.54,
+    "who": "Marco",
+    "en": "I'm showing her. Come here, Karin. One, two, three.",
+    "z": "我示範給她看。來，Karin，一、二、三。"
+   },
+   {
+    "s": 79.86,
+    "e": 82.26,
+    "who": "Karin",
+    "en": "Time is up, Marco. Sit down, please.",
+    "z": "時間到，Marco，請坐下。"
+   },
+   {
+    "s": 82.58,
+    "e": 86.07,
+    "who": "Wei",
+    "en": "Wait. The door is open. Everybody is watching us.",
+    "z": "等等，門是開的，大家都在看我們。",
+    "m": [
+     "Everybody is watching us"
+    ]
+   },
+   {
+    "s": 86.39,
+    "e": 88.62,
+    "who": "Karin",
+    "en": "Then tell them to bring their own partners.",
+    "z": "那叫他們自己帶舞伴來。"
+   },
+   {
+    "s": 88.94,
+    "e": 90.33,
+    "who": "Wei",
+    "en": "Who is my partner?",
+    "z": "那我的舞伴是誰？"
+   },
+   {
+    "s": 90.65,
+    "e": 92.98,
+    "who": "Marco",
+    "en": "I'm waiting for you, Wei. One, two, three.",
+    "z": "我在等你啊，Wei。一、二、三。",
+    "m": [
+     "I'm waiting for you"
+    ]
+   }
+  ],
+  "f": "audio/ep037-ec0e035d.mp3",
+  "b": 755181
+ },
+ "rv": {
+  "dur": 35.1,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.5,
+    "who": "中文",
+    "en": "我們正在等一個新零件。",
+    "q": 1
+   },
+   {
+    "s": 6.5,
+    "e": 8.06,
+    "who": "Marco",
+    "en": "We're waiting for a new part.",
+    "why": "要有 are 加 waiting；等某樣東西後面要有 for。"
+   },
+   {
+    "s": 9.66,
+    "e": 11.07,
+    "who": "中文",
+    "en": "她正在檢查它。",
+    "q": 1
+   },
+   {
+    "s": 15.07,
+    "e": 16.21,
+    "who": "Wei",
+    "en": "She's checking it.",
+    "why": "she's 是 she is 的縮寫，is 不能漏，動詞要加 ing。"
+   },
+   {
+    "s": 17.81,
+    "e": 19.2,
+    "who": "中文",
+    "en": "有越來越嚴重嗎？",
+    "q": 1
+   },
+   {
+    "s": 23.2,
+    "e": 24.59,
+    "who": "Karin",
+    "en": "Is it getting worse?",
+    "why": "變得怎樣用 get 加比較級；問句把 is 移到前面。"
+   },
+   {
+    "s": 26.19,
+    "e": 27.69,
+    "who": "中文",
+    "en": "大家都在看我們。",
+    "q": 1
+   },
+   {
+    "s": 31.69,
+    "e": 33.45,
+    "who": "Wei",
+    "en": "Everybody is watching us.",
+    "why": "everybody 算單數，用 is，不用 are。"
+   }
+  ],
+  "f": "audio/rv037-0b71a9ed.mp3",
+  "b": 281133
+ }
+}

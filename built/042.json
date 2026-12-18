@@ -1,0 +1,312 @@
+{
+ "n": 42,
+ "level": 2,
+ "title": "Left Ear Only",
+ "zh": "只有左耳",
+ "grammar": "過去式：I tried / I called / it didn't work",
+ "scene": "電話與預約",
+ "tags": [
+  "過去式"
+ ],
+ "ep": {
+  "dur": 113.0,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.86,
+    "who": "",
+    "en": "這一集，注意向客服說明發生過什麼、試過什麼，要把過去式講清楚。"
+   },
+   {
+    "s": 6.86,
+    "e": 9.62,
+    "who": "Agent",
+    "en": "Thank you for calling. How can I make your day better?",
+    "z": "感謝您的來電。我可以怎麼讓您今天更美好？"
+   },
+   {
+    "s": 9.94,
+    "e": 15.02,
+    "who": "Wei",
+    "en": "Hi. I bought some headphones from you two weeks ago, and they're already acting up.",
+    "z": "你好。我兩個禮拜前跟你們買了耳機，現在已經開始出問題了。",
+    "m": [
+     "I bought some headphones"
+    ]
+   },
+   {
+    "s": 15.34,
+    "e": 18.16,
+    "who": "Agent",
+    "en": "I'm sorry to hear that. What seems to be the trouble?",
+    "z": "很遺憾聽到這個消息。是什麼狀況呢？"
+   },
+   {
+    "s": 18.48,
+    "e": 22.82,
+    "who": "Wei",
+    "en": "The right side died on Monday. I can only hear half of every song.",
+    "z": "右邊星期一就沒聲音了。每首歌我只聽得到一半。",
+    "m": [
+     "The right side died"
+    ]
+   },
+   {
+    "s": 23.14,
+    "e": 25.8,
+    "who": "Agent",
+    "en": "I see. Did you try turning them off and on again?",
+    "z": "了解。您試過關機再開嗎？"
+   },
+   {
+    "s": 26.12,
+    "e": 29.66,
+    "who": "Wei",
+    "en": "I did, about ten times. It didn't make any difference.",
+    "z": "試過了，大概十次，一點用都沒有。",
+    "m": [
+     "It didn't make any difference"
+    ]
+   },
+   {
+    "s": 29.98,
+    "e": 31.69,
+    "who": "Agent",
+    "en": "Did you try resetting them?",
+    "z": "有試過重置嗎？"
+   },
+   {
+    "s": 32.01,
+    "e": 39.07,
+    "who": "Wei",
+    "en": "Yes. I followed the instructions to the letter. I held the button for ten seconds, and a voice said, goodbye.",
+    "z": "有，我完全照說明書做。按住按鈕十秒，然後有個聲音說：再見。",
+    "m": [
+     "I followed the instructions",
+     "I held the button"
+    ]
+   },
+   {
+    "s": 39.39,
+    "e": 41.16,
+    "who": "Agent",
+    "en": "That's the off button, sir.",
+    "z": "先生，那是關機鍵。"
+   },
+   {
+    "s": 41.48,
+    "e": 43.15,
+    "who": "Wei",
+    "en": "Oh. That explains a lot.",
+    "z": "喔，難怪。"
+   },
+   {
+    "s": 43.47,
+    "e": 46.95,
+    "who": "Agent",
+    "en": "No worries, it happens all the time. Let's try the other one.",
+    "z": "沒關係，很常見。我們試另一個按鈕。"
+   },
+   {
+    "s": 47.27,
+    "e": 49.72,
+    "who": "Wei",
+    "en": "Okay. Nope. Still nothing on the right.",
+    "z": "好。沒用，右邊還是沒聲音。"
+   },
+   {
+    "s": 50.04,
+    "e": 54.01,
+    "who": "Agent",
+    "en": "In that case, I can send you a replacement. Do you have your receipt handy?",
+    "z": "這樣的話，我可以寄一副新的給您。您手邊有收據嗎？"
+   },
+   {
+    "s": 54.33,
+    "e": 58.19,
+    "who": "Wei",
+    "en": "Here's the thing. I threw the box away, and the receipt was in it.",
+    "z": "問題就在這裡。我把盒子丟了，收據在裡面。",
+    "m": [
+     "I threw the box away"
+    ]
+   },
+   {
+    "s": 58.51,
+    "e": 61.45,
+    "who": "Agent",
+    "en": "Ah. Strictly speaking, I can't do much without one.",
+    "z": "啊。嚴格來說，沒有收據我能幫的有限。"
+   },
+   {
+    "s": 61.77,
+    "e": 66.95,
+    "who": "Wei",
+    "en": "I understand. I called last Friday too, and they told me an email would do.",
+    "z": "我了解。我上星期五也打過，他們說電子郵件也可以。",
+    "m": [
+     "I called last Friday",
+     "they told me"
+    ]
+   },
+   {
+    "s": 67.27,
+    "e": 69.99,
+    "who": "Agent",
+    "en": "You called before? I don't see any record of that.",
+    "z": "您之前打來過？我這裡沒看到紀錄。"
+   },
+   {
+    "s": 70.31,
+    "e": 75.47,
+    "who": "Wei",
+    "en": "I spoke to a man for forty minutes. He was very helpful. We talked about his cat.",
+    "z": "我跟一位先生講了四十分鐘，他很熱心，我們還聊了他的貓。",
+    "m": [
+     "I spoke to a man"
+    ]
+   },
+   {
+    "s": 75.79,
+    "e": 78.24,
+    "who": "Agent",
+    "en": "That's odd. We only have women on this team.",
+    "z": "奇怪，我們這組只有女生。"
+   },
+   {
+    "s": 78.56,
+    "e": 80.68,
+    "who": "Wei",
+    "en": "Really? Then who did I talk to?",
+    "z": "真的嗎？那我是跟誰講話？"
+   },
+   {
+    "s": 81.0,
+    "e": 83.06,
+    "who": "Agent",
+    "en": "Could you read me the number you called?",
+    "z": "您可以唸一下您打的號碼嗎？"
+   },
+   {
+    "s": 83.38,
+    "e": 85.37,
+    "who": "Wei",
+    "en": "Sure. It ends in eight eight one.",
+    "z": "好，尾數是八八一。"
+   },
+   {
+    "s": 85.69,
+    "e": 87.79,
+    "who": "Agent",
+    "en": "We end in eight one one, sir.",
+    "z": "先生，我們是八一一。"
+   },
+   {
+    "s": 88.11,
+    "e": 92.97,
+    "who": "Wei",
+    "en": "So I complained to a stranger for forty minutes, and he just went along with it?",
+    "z": "所以我跟一個陌生人抱怨了四十分鐘，而他就這樣陪我聊？",
+    "m": [
+     "I complained to a stranger"
+    ]
+   },
+   {
+    "s": 93.29,
+    "e": 98.48,
+    "who": "Agent",
+    "en": "It sounds like you made his day. All right, the email is good enough for me. I'll bend the rules a little.",
+    "z": "聽起來您讓他那天過得很開心。好，有電子郵件就可以，我稍微通融一下。"
+   },
+   {
+    "s": 98.8,
+    "e": 101.29,
+    "who": "Wei",
+    "en": "You're a lifesaver. How long will it take?",
+    "z": "你真是救了我。要多久？"
+   },
+   {
+    "s": 101.61,
+    "e": 105.71,
+    "who": "Agent",
+    "en": "Three days. Please leave the left side on until then. It's doing its best.",
+    "z": "三天。在那之前，左邊請繼續開著，它很努力了。"
+   },
+   {
+    "s": 106.03,
+    "e": 111.73,
+    "who": "Wei",
+    "en": "One more thing. Is it weird if I call the man back? I never found out his cat's name.",
+    "z": "還有一件事。我回電給那個人會很怪嗎？我還不知道他的貓叫什麼名字。",
+    "m": [
+     "I never found out"
+    ]
+   }
+  ],
+  "f": "audio/ep042-44effe96.mp3",
+  "b": 905133
+ },
+ "rv": {
+  "dur": 37.4,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.37,
+    "who": "中文",
+    "en": "右邊星期一就壞了。",
+    "q": 1
+   },
+   {
+    "s": 6.37,
+    "e": 8.35,
+    "who": "Wei",
+    "en": "The right side died on Monday.",
+    "why": "機器沒反應可以說 died；有明確時間用過去式。"
+   },
+   {
+    "s": 9.95,
+    "e": 11.39,
+    "who": "中文",
+    "en": "那一點用都沒有。",
+    "q": 1
+   },
+   {
+    "s": 15.39,
+    "e": 17.04,
+    "who": "Wei",
+    "en": "It didn't make any difference.",
+    "why": "didn't 後面用原形 make；make a difference 是有影響、有差別。"
+   },
+   {
+    "s": 18.64,
+    "e": 20.5,
+    "who": "中文",
+    "en": "我完全照著說明做。",
+    "q": 1
+   },
+   {
+    "s": 24.5,
+    "e": 26.79,
+    "who": "Wei",
+    "en": "I followed the instructions to the letter.",
+    "why": "to the letter 是一字不差、完全照做。"
+   },
+   {
+    "s": 28.39,
+    "e": 30.15,
+    "who": "中文",
+    "en": "我會稍微通融一下。",
+    "q": 1
+   },
+   {
+    "s": 34.15,
+    "e": 35.8,
+    "who": "Agent",
+    "en": "I'll bend the rules a little.",
+    "why": "bend the rules 是稍微放寬規定，不到違規 break 的程度。"
+   }
+  ],
+  "f": "audio/rv042-3c973f6d.mp3",
+  "b": 299949
+ }
+}

@@ -1,0 +1,321 @@
+{
+ "n": 38,
+ "level": 1,
+ "title": "A Funny Noise",
+ "zh": "奇怪的聲音",
+ "grammar": "現在進行式對比現在式",
+ "scene": "產線與實驗室",
+ "tags": [
+  "現在進行式"
+ ],
+ "ep": {
+  "dur": 85.1,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.41,
+    "who": "",
+    "en": "這一集，注意平常都怎樣，和現在正在怎樣，動詞的樣子不同。"
+   },
+   {
+    "s": 6.41,
+    "e": 10.58,
+    "who": "Wei",
+    "en": "Marco? Are you busy? It's the mixer. It's making a funny noise.",
+    "z": "Marco？你在忙嗎？是攪拌機，它一直發出怪聲。",
+    "m": [
+     "It's making a funny noise"
+    ]
+   },
+   {
+    "s": 10.9,
+    "e": 12.52,
+    "who": "Marco",
+    "en": "It always makes a noise, Wei.",
+    "z": "它本來就會有聲音啊，Wei。"
+   },
+   {
+    "s": 12.84,
+    "e": 15.78,
+    "who": "Wei",
+    "en": "I know. It usually hums. Today it's singing.",
+    "z": "我知道。它平常是嗡嗡叫，今天是在唱歌。",
+    "m": [
+     "It usually hums",
+     "Today it's singing"
+    ]
+   },
+   {
+    "s": 16.1,
+    "e": 17.3,
+    "who": "Marco",
+    "en": "Singing? High or low?",
+    "z": "唱歌？高音還是低音？"
+   },
+   {
+    "s": 17.62,
+    "e": 21.36,
+    "who": "Wei",
+    "en": "High. Listen. I'm holding the phone next to it. Can you hear it?",
+    "z": "高音。你聽，我把電話拿到旁邊，聽得到嗎？"
+   },
+   {
+    "s": 21.68,
+    "e": 24.19,
+    "who": "Marco",
+    "en": "Yes, I hear something. Is it moving normally?",
+    "z": "有，我聽到了。它轉得正常嗎？"
+   },
+   {
+    "s": 24.51,
+    "e": 27.3,
+    "who": "Wei",
+    "en": "It's moving slowly. And the light is green.",
+    "z": "轉得很慢，燈是綠的。",
+    "m": [
+     "It's moving slowly"
+    ]
+   },
+   {
+    "s": 27.62,
+    "e": 28.76,
+    "who": "Marco",
+    "en": "What is Tom doing?",
+    "z": "Tom 在做什麼？"
+   },
+   {
+    "s": 29.08,
+    "e": 31.82,
+    "who": "Wei",
+    "en": "He's looking at it. He isn't saying anything.",
+    "z": "他在看它，一句話都沒說。"
+   },
+   {
+    "s": 32.14,
+    "e": 34.38,
+    "who": "Marco",
+    "en": "Tom never says anything. Is he worried?",
+    "z": "Tom 本來就不說話。他擔心嗎？",
+    "m": [
+     "Tom never says anything"
+    ]
+   },
+   {
+    "s": 34.7,
+    "e": 36.11,
+    "who": "Wei",
+    "en": "He's eating an apple.",
+    "z": "他在吃蘋果。",
+    "m": [
+     "He's eating an apple"
+    ]
+   },
+   {
+    "s": 36.43,
+    "e": 40.06,
+    "who": "Marco",
+    "en": "Then it isn't an emergency. Put your hand on the side. Carefully.",
+    "z": "那就不是緊急狀況。把手放在側面，小心點。"
+   },
+   {
+    "s": 40.38,
+    "e": 43.35,
+    "who": "Wei",
+    "en": "Okay. It's warm. Does it usually get warm?",
+    "z": "好。溫溫的。它平常會變熱嗎？",
+    "m": [
+     "Does it usually get warm"
+    ]
+   },
+   {
+    "s": 43.67,
+    "e": 44.96,
+    "who": "Marco",
+    "en": "A little. Is it shaking?",
+    "z": "會一點點。它有在抖嗎？",
+    "m": [
+     "Is it shaking"
+    ]
+   },
+   {
+    "s": 45.28,
+    "e": 49.52,
+    "who": "Wei",
+    "en": "No. Wait, the noise stopped. Now it's back. It stops and starts.",
+    "z": "沒有。等等，聲音停了。又來了，它停一下又開始。"
+   },
+   {
+    "s": 49.84,
+    "e": 51.87,
+    "who": "Marco",
+    "en": "That's strange. Is anybody near you?",
+    "z": "好奇怪。你旁邊有人嗎？"
+   },
+   {
+    "s": 52.19,
+    "e": 54.55,
+    "who": "Wei",
+    "en": "Just Leo. He's cleaning the window.",
+    "z": "只有 Leo，他在擦窗戶。",
+    "m": [
+     "He's cleaning the window"
+    ]
+   },
+   {
+    "s": 54.87,
+    "e": 56.08,
+    "who": "Marco",
+    "en": "Wei. What is he using?",
+    "z": "Wei，他用什麼擦？"
+   },
+   {
+    "s": 56.4,
+    "e": 60.44,
+    "who": "Wei",
+    "en": "A wet cloth and some soap. Leo, please stop for a second.",
+    "z": "一塊濕抹布和一點肥皂。Leo，麻煩先停一下。"
+   },
+   {
+    "s": 60.76,
+    "e": 61.43,
+    "who": "Marco",
+    "en": "And now?",
+    "z": "現在呢？"
+   },
+   {
+    "s": 61.75,
+    "e": 64.43,
+    "who": "Wei",
+    "en": "The noise stopped. It's very quiet now.",
+    "z": "聲音停了，現在很安靜。"
+   },
+   {
+    "s": 64.75,
+    "e": 65.95,
+    "who": "Marco",
+    "en": "Tell him to start again.",
+    "z": "叫他再開始擦。"
+   },
+   {
+    "s": 66.27,
+    "e": 68.66,
+    "who": "Wei",
+    "en": "Leo, go on. Oh. It's singing again.",
+    "z": "Leo，繼續。喔，又在唱歌了。"
+   },
+   {
+    "s": 68.98,
+    "e": 71.31,
+    "who": "Marco",
+    "en": "So the mixer is fine. The window is singing!",
+    "z": "所以攪拌機沒事，是窗戶在唱歌！"
+   },
+   {
+    "s": 71.63,
+    "e": 74.46,
+    "who": "Wei",
+    "en": "So I called you at lunchtime for a clean window.",
+    "z": "所以我午休時間打給你，就為了一扇乾淨的窗戶。"
+   },
+   {
+    "s": 74.78,
+    "e": 76.42,
+    "who": "Marco",
+    "en": "And why is Tom eating an apple?",
+    "z": "那 Tom 幹嘛在那邊吃蘋果？"
+   },
+   {
+    "s": 76.74,
+    "e": 80.02,
+    "who": "Wei",
+    "en": "He says he knew. He says it happens every Friday.",
+    "z": "他說他早就知道了，說每個星期五都會這樣。",
+    "m": [
+     "it happens every Friday"
+    ]
+   },
+   {
+    "s": 80.34,
+    "e": 81.52,
+    "who": "Marco",
+    "en": "Why didn't he tell you?",
+    "z": "那他怎麼不告訴你？"
+   },
+   {
+    "s": 81.84,
+    "e": 83.8,
+    "who": "Wei",
+    "en": "He says he's enjoying the show.",
+    "z": "他說他正在看好戲。",
+    "m": [
+     "he's enjoying the show"
+    ]
+   }
+  ],
+  "f": "audio/ep038-9aab211f.mp3",
+  "b": 681645
+ },
+ "rv": {
+  "dur": 37.0,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.64,
+    "who": "中文",
+    "en": "它一直發出奇怪的聲音。",
+    "q": 1
+   },
+   {
+    "s": 6.64,
+    "e": 8.39,
+    "who": "Wei",
+    "en": "It's making a funny noise.",
+    "why": "現在正在發生，用 is 加 making；noise 前面有 a。"
+   },
+   {
+    "s": 9.99,
+    "e": 11.35,
+    "who": "中文",
+    "en": "它平常會變熱嗎？",
+    "q": 1
+   },
+   {
+    "s": 15.35,
+    "e": 17.05,
+    "who": "Wei",
+    "en": "Does it usually get warm?",
+    "why": "問平常的狀況用 Does，動詞用原形，不用 Is it getting。"
+   },
+   {
+    "s": 18.65,
+    "e": 20.06,
+    "who": "中文",
+    "en": "他正在擦窗戶。",
+    "q": 1
+   },
+   {
+    "s": 24.06,
+    "e": 25.56,
+    "who": "Wei",
+    "en": "He's cleaning the window.",
+    "why": "現在的動作要有 is 加 ing；那扇窗戶用 the。"
+   },
+   {
+    "s": 27.16,
+    "e": 29.69,
+    "who": "中文",
+    "en": "這件事每個星期五都會發生。",
+    "q": 1
+   },
+   {
+    "s": 33.69,
+    "e": 35.36,
+    "who": "Wei",
+    "en": "It happens every Friday.",
+    "why": "固定發生的事用現在式，happen 加 s。"
+   }
+  ],
+  "f": "audio/rv038-e465d68d.mp3",
+  "b": 296301
+ }
+}

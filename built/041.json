@@ -1,0 +1,323 @@
+{
+ "n": 41,
+ "level": 3,
+ "title": "Three Runs",
+ "zh": "三次試跑",
+ "grammar": "過去式：報告實驗經過",
+ "scene": "客戶與簡報",
+ "tags": [
+  "過去式"
+ ],
+ "ep": {
+  "dur": 140.0,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.54,
+    "who": "",
+    "en": "這一集，注意報告做過的實驗，從頭到尾都用過去式，再用語氣表達把握有多大。"
+   },
+   {
+    "s": 7.54,
+    "e": 10.73,
+    "who": "Kevin",
+    "en": "Give it to me straight, Wei. Did last week's runs work or not?",
+    "z": "直接跟我說吧，Wei。上週的試跑到底有沒有成功？"
+   },
+   {
+    "s": 11.05,
+    "e": 16.55,
+    "who": "Wei",
+    "en": "Two out of three did. But the one that failed taught us more than the other two put together.",
+    "z": "三次成功兩次。但失敗那次教我們的，比另外兩次加起來還多。"
+   },
+   {
+    "s": 16.87,
+    "e": 19.37,
+    "who": "Kevin",
+    "en": "That's what people say when things go badly.",
+    "z": "事情搞砸的時候，大家都這樣講。"
+   },
+   {
+    "s": 19.69,
+    "e": 24.09,
+    "who": "Wei",
+    "en": "I know how it sounds. Let me walk you through it, and you can be the judge.",
+    "z": "我知道聽起來像什麼。我從頭說明，你自己判斷。"
+   },
+   {
+    "s": 24.41,
+    "e": 26.95,
+    "who": "Kevin",
+    "en": "Go ahead. You have until my coffee gets cold.",
+    "z": "說吧，你有到我咖啡冷掉之前的時間。"
+   },
+   {
+    "s": 27.27,
+    "e": 34.72,
+    "who": "Wei",
+    "en": "On Tuesday, we ran it slow, just to play it safe. Everything came out clean. Almost suspiciously clean.",
+    "z": "星期二我們跑得很慢，保守一點。結果全部都很乾淨，乾淨到有點可疑。",
+    "m": [
+     "we ran it slow",
+     "Everything came out clean"
+    ]
+   },
+   {
+    "s": 35.04,
+    "e": 37.62,
+    "who": "Kevin",
+    "en": "I'm always wary of a first run that goes well.",
+    "z": "第一次就順利的，我向來都會提防。"
+   },
+   {
+    "s": 37.94,
+    "e": 44.17,
+    "who": "Wei",
+    "en": "So were we. On Wednesday, we pushed the speed up to match your line, and that's when it fell apart.",
+    "z": "我們也是。星期三我們把速度拉到跟你們產線一樣，問題就在那時候爆開了。",
+    "m": [
+     "we pushed the speed up",
+     "it fell apart"
+    ]
+   },
+   {
+    "s": 44.49,
+    "e": 45.99,
+    "who": "Kevin",
+    "en": "Define fell apart.",
+    "z": "「爆開」是什麼意思，說清楚。"
+   },
+   {
+    "s": 46.31,
+    "e": 52.27,
+    "who": "Wei",
+    "en": "The edges lifted after about an hour. By lunchtime, you could peel it off like a sticker.",
+    "z": "大約一個小時後，邊緣開始翹起來。到中午，已經可以像貼紙一樣撕下來。",
+    "m": [
+     "The edges lifted"
+    ]
+   },
+   {
+    "s": 52.59,
+    "e": 54.8,
+    "who": "Kevin",
+    "en": "That's my worst nightmare, you realize.",
+    "z": "你知道這是我最怕的惡夢吧。"
+   },
+   {
+    "s": 55.12,
+    "e": 62.02,
+    "who": "Wei",
+    "en": "I do, and I'm not going to gloss over it. We stopped the line and went over everything with a fine-tooth comb.",
+    "z": "我知道，我不會輕描淡寫帶過。我們停了線，把所有細節都仔細查了一遍。",
+    "m": [
+     "We stopped the line",
+     "went over everything"
+    ]
+   },
+   {
+    "s": 62.34,
+    "e": 63.72,
+    "who": "Kevin",
+    "en": "And what did you find?",
+    "z": "結果查到什麼？"
+   },
+   {
+    "s": 64.04,
+    "e": 69.87,
+    "who": "Wei",
+    "en": "Something almost embarrassingly simple. The film was too cold when it came out of storage.",
+    "z": "簡單到有點不好意思說。膜從倉庫拿出來的時候太冷了。",
+    "m": [
+     "The film was too cold"
+    ]
+   },
+   {
+    "s": 70.19,
+    "e": 73.2,
+    "who": "Kevin",
+    "en": "Cold? That's it? You're telling me it wasn't the chemistry at all?",
+    "z": "太冷？就這樣？你是說跟配方一點關係都沒有？"
+   },
+   {
+    "s": 73.52,
+    "e": 78.11,
+    "who": "Wei",
+    "en": "That was my first reaction too. I'd have bet my lunch on the chemistry.",
+    "z": "我的第一反應也是這樣，我本來敢拿午餐打賭是配方問題。"
+   },
+   {
+    "s": 78.43,
+    "e": 80.28,
+    "who": "Kevin",
+    "en": "So what made you think of temperature?",
+    "z": "那你怎麼會想到溫度？"
+   },
+   {
+    "s": 80.6,
+    "e": 84.57,
+    "who": "Wei",
+    "en": "Pure luck. I picked up a roll and it fogged up my glasses.",
+    "z": "純粹是運氣。我抱起一卷膜，眼鏡就起霧了。",
+    "m": [
+     "it fogged up my glasses"
+    ]
+   },
+   {
+    "s": 84.89,
+    "e": 86.27,
+    "who": "Kevin",
+    "en": "You don't wear glasses.",
+    "z": "你又沒戴眼鏡。"
+   },
+   {
+    "s": 86.59,
+    "e": 94.55,
+    "who": "Wei",
+    "en": "Safety glasses. Anyway, on Thursday we let the film warm up overnight, kept everything else the same, and it held.",
+    "z": "是護目鏡。總之，我們讓膜回溫一晚，其他都不變，星期四再跑，就貼得住了。",
+    "m": [
+     "we let the film warm up",
+     "kept everything else the same",
+     "it held"
+    ]
+   },
+   {
+    "s": 94.87,
+    "e": 98.84,
+    "who": "Kevin",
+    "en": "One good run after a bad one. You can see why I'm not popping the champagne.",
+    "z": "失敗一次之後成功一次。你應該懂我為什麼還沒開香檳。"
+   },
+   {
+    "s": 99.16,
+    "e": 107.84,
+    "who": "Wei",
+    "en": "I'd be worried if you were. It's a promising sign, not proof. I'd like to run it five more times before anyone gets carried away.",
+    "z": "你開了我才擔心。這是好兆頭，不是證據。我想再跑五次，免得大家高興得太早。"
+   },
+   {
+    "s": 108.16,
+    "e": 110.91,
+    "who": "Kevin",
+    "en": "Most suppliers would have left Wednesday out of the story.",
+    "z": "大部分供應商都會跳過星期三不提。"
+   },
+   {
+    "s": 111.23,
+    "e": 117.36,
+    "who": "Wei",
+    "en": "It did cross my mind. But you'd have found out the hard way, some cold morning in January.",
+    "z": "我不是沒想過。但你會在一月某個寒冷的早上，吃到苦頭才發現。"
+   },
+   {
+    "s": 117.68,
+    "e": 122.81,
+    "who": "Kevin",
+    "en": "Actually, that rings a bell. We had lifting edges last January and never got to the bottom of it.",
+    "z": "說到這個，我有印象。去年一月我們也有邊緣翹起來，一直沒查出原因。"
+   },
+   {
+    "s": 123.13,
+    "e": 124.65,
+    "who": "Wei",
+    "en": "Where do you keep your rolls?",
+    "z": "你們的膜捲都放哪裡？"
+   },
+   {
+    "s": 124.97,
+    "e": 129.33,
+    "who": "Kevin",
+    "en": "Next to the loading door. Which is open all winter. Oh, you have got to be kidding me.",
+    "z": "出貨門旁邊。那扇門整個冬天都開著。喔，不會吧。"
+   },
+   {
+    "s": 129.65,
+    "e": 131.7,
+    "who": "Wei",
+    "en": "For what it's worth, the fix is free.",
+    "z": "至少，這個解法是免費的。"
+   },
+   {
+    "s": 132.02,
+    "e": 136.6,
+    "who": "Kevin",
+    "en": "A year of headaches, and all I needed was a warmer room. My coffee's cold, by the way.",
+    "z": "頭痛了一年，結果只需要一個暖一點的房間。對了，我的咖啡冷了。"
+   },
+   {
+    "s": 136.92,
+    "e": 138.66,
+    "who": "Wei",
+    "en": "Then I finished right on time.",
+    "z": "那我講得剛剛好。"
+   }
+  ],
+  "f": "audio/ep041-5e9c9795.mp3",
+  "b": 1120557
+ },
+ "rv": {
+  "dur": 38.6,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.94,
+    "who": "中文",
+    "en": "邊緣大約一小時後翹了起來。",
+    "q": 1
+   },
+   {
+    "s": 6.94,
+    "e": 9.5,
+    "who": "Wei",
+    "en": "The edges lifted after about an hour.",
+    "why": "報告已經做完的實驗用過去式，lift 要加 ed。"
+   },
+   {
+    "s": 11.1,
+    "e": 13.01,
+    "who": "中文",
+    "en": "我不會輕描淡寫帶過。",
+    "q": 1
+   },
+   {
+    "s": 17.01,
+    "e": 18.99,
+    "who": "Wei",
+    "en": "I'm not going to gloss over it.",
+    "why": "gloss over 是把問題講得很輕、想混過去；主動這樣說會讓人覺得誠實。"
+   },
+   {
+    "s": 20.59,
+    "e": 22.19,
+    "who": "中文",
+    "en": "這讓我想起了什麼。",
+    "q": 1
+   },
+   {
+    "s": 26.19,
+    "e": 27.4,
+    "who": "Kevin",
+    "en": "That rings a bell.",
+    "why": "ring a bell 是聽起來有印象，但還不完全確定。"
+   },
+   {
+    "s": 29.0,
+    "e": 31.24,
+    "who": "中文",
+    "en": "我們一直沒查出真正的原因。",
+    "q": 1
+   },
+   {
+    "s": 35.24,
+    "e": 36.96,
+    "who": "Kevin",
+    "en": "Never got to the bottom of it.",
+    "why": "get to the bottom of 是追根究柢、找到真正的原因。"
+   }
+  ],
+  "f": "audio/rv041-023c10c3.mp3",
+  "b": 309165
+ }
+}
