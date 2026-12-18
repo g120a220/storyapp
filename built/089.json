@@ -1,0 +1,314 @@
+{
+ "n": 89,
+ "level": 2,
+ "title": "Every Ninety Four",
+ "zh": "每隔九十四公分",
+ "grammar": "could be / must have + p.p.",
+ "scene": "產線與實驗室",
+ "tags": [
+  "推測"
+ ],
+ "ep": {
+  "dur": 115.2,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.18,
+    "who": "",
+    "en": "這一集，注意根據痕跡推測原因，講現在的可能和講過去的可能，說法不同。"
+   },
+   {
+    "s": 7.18,
+    "e": 12.01,
+    "who": "Wei",
+    "en": "Tom, have you got a second? There's a mark on this roll, and it keeps coming back.",
+    "z": "Tom，你有空嗎？這卷上面有一個痕跡，而且一直重複出現。"
+   },
+   {
+    "s": 12.33,
+    "e": 14.04,
+    "who": "Tom",
+    "en": "Keeps coming back how?",
+    "z": "怎麼個重複法？"
+   },
+   {
+    "s": 14.36,
+    "e": 19.21,
+    "who": "Wei",
+    "en": "Like clockwork. Every ninety-four centimeters. Same shape, same spot.",
+    "z": "準得像時鐘，每隔九十四公分，一樣的形狀，一樣的位置。"
+   },
+   {
+    "s": 19.53,
+    "e": 22.69,
+    "who": "Tom",
+    "en": "Then it's not the liquid. Liquid's never that tidy.",
+    "z": "那就不是液體的問題，液體沒這麼守規矩。"
+   },
+   {
+    "s": 23.01,
+    "e": 26.41,
+    "who": "Wei",
+    "en": "That's what I figured. It must be something that turns.",
+    "z": "我也這麼想，一定是會轉的東西。",
+    "m": [
+     "It must be"
+    ]
+   },
+   {
+    "s": 26.73,
+    "e": 30.04,
+    "who": "Tom",
+    "en": "It could be any one of nine rollers. Got a tape measure?",
+    "z": "九根滾輪都有可能。有捲尺嗎？",
+    "m": [
+     "It could be"
+    ]
+   },
+   {
+    "s": 30.36,
+    "e": 33.09,
+    "who": "Wei",
+    "en": "Right here. How do I work it out? Remind me.",
+    "z": "在這裡。怎麼算來著？提醒我一下。"
+   },
+   {
+    "s": 33.41,
+    "e": 37.46,
+    "who": "Tom",
+    "en": "One turn, one mark. So you want the roller that's ninety-four around.",
+    "z": "轉一圈，留一個痕跡。所以要找周長九十四的滾輪。"
+   },
+   {
+    "s": 37.78,
+    "e": 43.38,
+    "who": "Wei",
+    "en": "So about thirty across. That narrows it down nicely. It can't be the big ones, then.",
+    "z": "那直徑大約三十，範圍一下就縮小了。那就不可能是大的那幾根。",
+    "m": [
+     "It can't be"
+    ]
+   },
+   {
+    "s": 43.7,
+    "e": 46.61,
+    "who": "Tom",
+    "en": "Nor the little ones. Leaves you with three and seven.",
+    "z": "小的也不是。剩下三號和七號。"
+   },
+   {
+    "s": 46.93,
+    "e": 51.07,
+    "who": "Wei",
+    "en": "Three's brand new. It might be seven. Let me shine a light on it.",
+    "z": "三號是全新的，可能是七號。我拿燈照一下。",
+    "m": [
+     "It might be"
+    ]
+   },
+   {
+    "s": 51.39,
+    "e": 54.85,
+    "who": "Tom",
+    "en": "Take your time. Run your finger along the edge. Gently.",
+    "z": "慢慢來。用手指沿著邊緣摸，輕一點。"
+   },
+   {
+    "s": 55.17,
+    "e": 59.24,
+    "who": "Wei",
+    "en": "Got it! There's a tiny dent. Somebody must have hit it with something.",
+    "z": "找到了！有一個小凹痕。一定是有人用東西敲到它。",
+    "m": [
+     "Somebody must have hit it"
+    ]
+   },
+   {
+    "s": 59.56,
+    "e": 60.22,
+    "who": "Tom",
+    "en": "Hm.",
+    "z": "嗯。"
+   },
+   {
+    "s": 60.54,
+    "e": 64.34,
+    "who": "Wei",
+    "en": "Something hard, and round. It could have been a wrench, or a cup.",
+    "z": "硬硬的、圓圓的東西，可能是扳手，或是杯子。",
+    "m": [
+     "It could have been"
+    ]
+   },
+   {
+    "s": 64.66,
+    "e": 66.8,
+    "who": "Tom",
+    "en": "Could've been. Hard to say, really.",
+    "z": "有可能，說真的很難講。"
+   },
+   {
+    "s": 67.12,
+    "e": 69.95,
+    "who": "Wei",
+    "en": "You've gone very quiet, Tom. Even for you.",
+    "z": "Tom，你突然變得好安靜，以你來說都算安靜了。"
+   },
+   {
+    "s": 70.27,
+    "e": 72.08,
+    "who": "Tom",
+    "en": "When was seven last cleaned?",
+    "z": "七號上次清潔是什麼時候？"
+   },
+   {
+    "s": 72.4,
+    "e": 76.16,
+    "who": "Wei",
+    "en": "Monday night. It must have happened around then. Who was on shift?",
+    "z": "星期一晚上，應該就是那時候發生的。那天誰值班？",
+    "m": [
+     "It must have happened"
+    ]
+   },
+   {
+    "s": 76.48,
+    "e": 78.9,
+    "who": "Tom",
+    "en": "I was, as it happens. All night.",
+    "z": "剛好是我，一整晚。"
+   },
+   {
+    "s": 79.22,
+    "e": 83.25,
+    "who": "Wei",
+    "en": "Oh. Well, you can't have done it. You treat these things like babies.",
+    "z": "喔。嗯，不可能是你，你對這些東西像在照顧小嬰兒。",
+    "m": [
+     "you can't have done it"
+    ]
+   },
+   {
+    "s": 83.57,
+    "e": 88.99,
+    "who": "Tom",
+    "en": "I had my coffee with me. Metal cup. My grandson gave it to me. I might have set it down there.",
+    "z": "我那天帶了咖啡，金屬杯，我孫子送的。我可能把它放在那裡過。"
+   },
+   {
+    "s": 89.31,
+    "e": 91.4,
+    "who": "Wei",
+    "en": "It could happen to anyone, honestly.",
+    "z": "老實說，誰都有可能。"
+   },
+   {
+    "s": 91.72,
+    "e": 94.86,
+    "who": "Tom",
+    "en": "Thirty-one years. Never dropped so much as a screw.",
+    "z": "三十一年，我連一顆螺絲都沒掉過。"
+   },
+   {
+    "s": 95.18,
+    "e": 99.36,
+    "who": "Wei",
+    "en": "Then you were overdue. Come on, let's swap it out and call it a day.",
+    "z": "那也該輪到一次了。來，我們把它換掉，今天就收工。"
+   },
+   {
+    "s": 99.68,
+    "e": 101.92,
+    "who": "Tom",
+    "en": "Aren't you going to write my name down?",
+    "z": "你不把我的名字寫下來嗎？"
+   },
+   {
+    "s": 102.24,
+    "e": 107.15,
+    "who": "Wei",
+    "en": "I'll write, cup found near roller. New rule, no cups past the yellow line.",
+    "z": "我會寫：滾輪旁發現杯子。新規定，杯子不可以超過黃線。"
+   },
+   {
+    "s": 107.47,
+    "e": 109.47,
+    "who": "Tom",
+    "en": "And who's going to enforce it?",
+    "z": "那誰來執行？"
+   },
+   {
+    "s": 109.79,
+    "e": 113.89,
+    "who": "Wei",
+    "en": "I know just the man. He's got thirty-one years of experience.",
+    "z": "我有一個完美人選，他有三十一年的經驗。"
+   }
+  ],
+  "f": "audio/ep089-2f851fa3.mp3",
+  "b": 922413
+ },
+ "rv": {
+  "dur": 38.4,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.21,
+    "who": "中文",
+    "en": "一定是有人敲到它。",
+    "q": 1
+   },
+   {
+    "s": 6.21,
+    "e": 8.45,
+    "who": "Wei",
+    "en": "Somebody must have hit it with something.",
+    "why": "對過去的推測用 must have 加過去分詞；hit 的過去分詞還是 hit。"
+   },
+   {
+    "s": 10.05,
+    "e": 11.89,
+    "who": "中文",
+    "en": "可能是扳手，或是杯子。",
+    "q": 1
+   },
+   {
+    "s": 15.89,
+    "e": 17.81,
+    "who": "Wei",
+    "en": "It could have been a wrench, or a cup.",
+    "why": "過去的可能性用 could have been，現在的才用 could be。"
+   },
+   {
+    "s": 19.41,
+    "e": 21.52,
+    "who": "中文",
+    "en": "這樣範圍一下就縮小了。",
+    "q": 1
+   },
+   {
+    "s": 25.52,
+    "e": 27.33,
+    "who": "Wei",
+    "en": "That narrows it down nicely.",
+    "why": "narrow down 是縮小範圍；that 當主詞，動詞加 s。"
+   },
+   {
+    "s": 28.93,
+    "e": 30.85,
+    "who": "中文",
+    "en": "今天就到這裡收工吧。",
+    "q": 1
+   },
+   {
+    "s": 34.85,
+    "e": 36.82,
+    "who": "Wei",
+    "en": "Let's swap it out and call it a day.",
+    "why": "call it a day 是今天到此為止；swap out 是換掉。"
+   }
+  ],
+  "f": "audio/rv089-79386e9b.mp3",
+  "b": 308013
+ }
+}

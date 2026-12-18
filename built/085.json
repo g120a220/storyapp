@@ -1,0 +1,320 @@
+{
+ "n": 85,
+ "level": 2,
+ "title": "The Grand Tour",
+ "zh": "塗布線一日遊",
+ "grammar": "is mixed / is coated / is cured",
+ "scene": "產線與實驗室",
+ "tags": [
+  "被動語態"
+ ],
+ "ep": {
+  "dur": 111.7,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.71,
+    "who": "",
+    "en": "這一集，注意介紹製作過程的時候，重點放在東西上，動詞要怎麼變。"
+   },
+   {
+    "s": 6.71,
+    "e": 9.94,
+    "who": "Grace",
+    "en": "Oh, it's so clean in here! Do I get one of those funny hats?",
+    "z": "喔，這裡好乾淨！我也可以戴那種好笑的帽子嗎？"
+   },
+   {
+    "s": 10.26,
+    "e": 15.81,
+    "who": "Wei",
+    "en": "Everybody does. Visitors are asked to wear the whole outfit. You look great, Grace.",
+    "z": "大家都要戴，訪客都得穿全套。你看起來很棒，Grace。",
+    "m": [
+     "Visitors are asked"
+    ]
+   },
+   {
+    "s": 16.13,
+    "e": 18.15,
+    "who": "Grace",
+    "en": "I look like a mushroom. Lead the way.",
+    "z": "我看起來像朵香菇。帶路吧。"
+   },
+   {
+    "s": 18.47,
+    "e": 24.07,
+    "who": "Wei",
+    "en": "So, this is where it all begins. The liquid is mixed in this tank for about two hours.",
+    "z": "一切都從這裡開始。液體會在這個槽裡攪拌大約兩個小時。",
+    "m": [
+     "The liquid is mixed"
+    ]
+   },
+   {
+    "s": 24.39,
+    "e": 25.48,
+    "who": "Grace",
+    "en": "Like cake batter.",
+    "z": "像蛋糕麵糊。"
+   },
+   {
+    "s": 25.8,
+    "e": 29.88,
+    "who": "Wei",
+    "en": "Exactly like cake batter. Then it's filtered, so there are no lumps.",
+    "z": "跟蛋糕麵糊一模一樣。然後會過濾，這樣就不會有結塊。",
+    "m": [
+     "it's filtered"
+    ]
+   },
+   {
+    "s": 30.2,
+    "e": 33.15,
+    "who": "Grace",
+    "en": "I wish somebody would filter mine. What happens next?",
+    "z": "真希望有人幫我的也過濾一下。接下來呢？"
+   },
+   {
+    "s": 33.47,
+    "e": 38.96,
+    "who": "Wei",
+    "en": "Then comes the fun part. The film is coated right here. The layer's thinner than a hair.",
+    "z": "接著是最有趣的部分。膜就在這裡塗布，這一層比頭髮還薄。",
+    "m": [
+     "The film is coated"
+    ]
+   },
+   {
+    "s": 39.28,
+    "e": 41.24,
+    "who": "Grace",
+    "en": "Goodness. How do you know it's even there?",
+    "z": "我的天。那你怎麼知道它真的在上面？"
+   },
+   {
+    "s": 41.56,
+    "e": 46.51,
+    "who": "Wei",
+    "en": "Every roll is checked by a machine, and then by Tom, who trusts no machine.",
+    "z": "每一卷都由機器檢查，然後再給 Tom 檢查，他不相信任何機器。",
+    "m": [
+     "Every roll is checked"
+    ]
+   },
+   {
+    "s": 46.83,
+    "e": 48.22,
+    "who": "Grace",
+    "en": "I like the sound of Tom.",
+    "z": "Tom 聽起來很不錯。"
+   },
+   {
+    "s": 48.54,
+    "e": 53.07,
+    "who": "Wei",
+    "en": "After that, it's dried in this long oven, and finally it's cured with light.",
+    "z": "之後會在這個長長的烘箱裡烘乾，最後用光固化。",
+    "m": [
+     "it's dried",
+     "it's cured"
+    ]
+   },
+   {
+    "s": 53.39,
+    "e": 54.54,
+    "who": "Grace",
+    "en": "Cured? Was it ill?",
+    "z": "治好？它生病了嗎？"
+   },
+   {
+    "s": 54.86,
+    "e": 60.22,
+    "who": "Wei",
+    "en": "Ha! No, it just means it's made hard. Like when your nails are done at a salon.",
+    "z": "哈！不是，那是變硬的意思，就像你去做光療指甲那樣。",
+    "m": [
+     "it's made hard"
+    ]
+   },
+   {
+    "s": 60.54,
+    "e": 64.99,
+    "who": "Grace",
+    "en": "Why didn't you say so? I know all about that. Two minutes under the purple lamp.",
+    "z": "你怎麼不早說？這個我很懂，紫色的燈照兩分鐘。"
+   },
+   {
+    "s": 65.31,
+    "e": 69.24,
+    "who": "Wei",
+    "en": "Grace, you've just explained my job better than I ever have.",
+    "z": "Grace，你把我的工作解釋得比我自己還清楚。"
+   },
+   {
+    "s": 69.56,
+    "e": 71.28,
+    "who": "Grace",
+    "en": "And where does it all go, in the end?",
+    "z": "那最後這些都到哪裡去了？"
+   },
+   {
+    "s": 71.6,
+    "e": 77.41,
+    "who": "Wei",
+    "en": "It's cut, it's packed, and it's sent all over the world. There might be a piece of it in your phone.",
+    "z": "裁切、包裝，然後送到全世界。你的手機裡可能就有一片。",
+    "m": [
+     "It's cut",
+     "it's packed",
+     "it's sent"
+    ]
+   },
+   {
+    "s": 77.73,
+    "e": 79.28,
+    "who": "Grace",
+    "en": "In my phone? This old thing?",
+    "z": "在我手機裡？這支舊手機？"
+   },
+   {
+    "s": 79.6,
+    "e": 82.17,
+    "who": "Wei",
+    "en": "Maybe not that one. It's got buttons.",
+    "z": "那支可能沒有，它還有按鍵。"
+   },
+   {
+    "s": 82.49,
+    "e": 85.8,
+    "who": "Grace",
+    "en": "Cheeky. You know, all these years, I thought you painted walls.",
+    "z": "調皮。你知道嗎，這些年我一直以為你是刷牆的。"
+   },
+   {
+    "s": 86.12,
+    "e": 88.35,
+    "who": "Wei",
+    "en": "Is that why you asked me to do yours?",
+    "z": "所以你才叫我幫你刷牆？"
+   },
+   {
+    "s": 88.67,
+    "e": 92.31,
+    "who": "Grace",
+    "en": "Well, yes. And you were terrible at it, dear. Now I feel much better.",
+    "z": "對啊。而且親愛的，你刷得很糟。現在我安心多了。"
+   },
+   {
+    "s": 92.63,
+    "e": 93.92,
+    "who": "Wei",
+    "en": "Much better? Why?",
+    "z": "安心？為什麼？"
+   },
+   {
+    "s": 94.24,
+    "e": 97.37,
+    "who": "Grace",
+    "en": "I was worried about your career. Can I take a souvenir?",
+    "z": "我本來很擔心你的事業。我可以帶個紀念品嗎？"
+   },
+   {
+    "s": 97.69,
+    "e": 102.49,
+    "who": "Wei",
+    "en": "Sure. Here's a little piece of film. You can't scratch it. Go on, give it a try.",
+    "z": "當然，這裡有一小片膜，刮不壞的。來，試試看。"
+   },
+   {
+    "s": 102.81,
+    "e": 106.17,
+    "who": "Grace",
+    "en": "My word. Not a mark! I'm going to put this on my glasses.",
+    "z": "我的天，一點痕跡都沒有！我要把它貼在眼鏡上。"
+   },
+   {
+    "s": 106.49,
+    "e": 108.38,
+    "who": "Wei",
+    "en": "I'm not sure it's designed for that.",
+    "z": "我不確定它是不是設計來做那個的。",
+    "m": [
+     "it's designed"
+    ]
+   },
+   {
+    "s": 108.7,
+    "e": 110.38,
+    "who": "Grace",
+    "en": "And the hat. I'm keeping the hat.",
+    "z": "還有帽子，帽子我要留著。"
+   }
+  ],
+  "f": "audio/ep085-3ab90c1d.mp3",
+  "b": 894381
+ },
+ "rv": {
+  "dur": 36.7,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.6,
+    "who": "中文",
+    "en": "每一卷都由機器檢查。",
+    "q": 1
+   },
+   {
+    "s": 6.6,
+    "e": 8.71,
+    "who": "Wei",
+    "en": "Every roll is checked by a machine.",
+    "why": "被做的動作用 is 加過去分詞；every 後面是單數，用 is；由誰做用 by。"
+   },
+   {
+    "s": 10.31,
+    "e": 11.76,
+    "who": "中文",
+    "en": "膜就在這裡塗布。",
+    "q": 1
+   },
+   {
+    "s": 15.76,
+    "e": 17.57,
+    "who": "Wei",
+    "en": "The film is coated right here.",
+    "why": "膜是被塗的，要用 is coated，不能說 the film coats。"
+   },
+   {
+    "s": 19.17,
+    "e": 20.47,
+    "who": "中文",
+    "en": "你怎麼不早說？",
+    "q": 1
+   },
+   {
+    "s": 24.47,
+    "e": 25.71,
+    "who": "Grace",
+    "en": "Why didn't you say so?",
+    "why": "say so 代替前面的內容，帶點「害我白想半天」的語氣。"
+   },
+   {
+    "s": 27.31,
+    "e": 29.7,
+    "who": "中文",
+    "en": "我喜歡這個人聽起來的感覺。",
+    "q": 1
+   },
+   {
+    "s": 33.7,
+    "e": 35.12,
+    "who": "Grace",
+    "en": "I like the sound of Tom.",
+    "why": "like the sound of 是光聽描述就覺得不錯，人事物都能用。"
+   }
+  ],
+  "f": "audio/rv085-a1fc6337.mp3",
+  "b": 294573
+ }
+}

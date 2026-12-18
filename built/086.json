@@ -1,0 +1,322 @@
+{
+ "n": 86,
+ "level": 3,
+ "title": "Say It Again, Simply",
+ "zh": "再說一次，簡單一點",
+ "grammar": "was found / has been replaced",
+ "scene": "客戶與簡報",
+ "tags": [
+  "被動語態"
+ ],
+ "ep": {
+  "dur": 132.5,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.5,
+    "who": "",
+    "en": "這一集，注意報告問題怎麼處理的時候，用被動的說法來談事情，而不是怪人。"
+   },
+   {
+    "s": 7.5,
+    "e": 13.3,
+    "who": "Sarah",
+    "en": "I've read your report twice, Wei, and I still don't know what happened. Talk to me like I'm a human being.",
+    "z": "你的報告我看了兩遍，Wei，還是不知道發生什麼事。把我當成一般人，用講的。"
+   },
+   {
+    "s": 13.62,
+    "e": 17.73,
+    "who": "Wei",
+    "en": "Fair enough. It does read like a tax form. Where did I lose you?",
+    "z": "說得對，那寫得確實像報稅表。你是從哪裡開始看不懂的？"
+   },
+   {
+    "s": 18.05,
+    "e": 22.06,
+    "who": "Sarah",
+    "en": "Line one. It says, an anomaly was observed. By whom? What anomaly?",
+    "z": "第一行。上面寫「觀察到異常」。誰觀察到的？什麼異常？",
+    "m": [
+     "an anomaly was observed"
+    ]
+   },
+   {
+    "s": 22.38,
+    "e": 29.11,
+    "who": "Wei",
+    "en": "Right. In plain English, our technician saw bubbles. They were spotted on a Tuesday, just before lunch.",
+    "z": "好。說白話一點，我們的技術員看到氣泡。是星期二午餐前發現的。",
+    "m": [
+     "They were spotted"
+    ]
+   },
+   {
+    "s": 29.43,
+    "e": 34.97,
+    "who": "Sarah",
+    "en": "Bubbles. See, that I understand. And the root cause was identified as what, exactly?",
+    "z": "氣泡。看吧，這我就懂了。那「已查明根本原因」，到底是什麼？",
+    "m": [
+     "the root cause was identified"
+    ]
+   },
+   {
+    "s": 35.29,
+    "e": 40.26,
+    "who": "Wei",
+    "en": "A worn seal. Air was being sucked into the pipe, a tiny bit at a time.",
+    "z": "一個磨損的密封圈，空氣一點一點被吸進管子裡。",
+    "m": [
+     "Air was being sucked"
+    ]
+   },
+   {
+    "s": 40.58,
+    "e": 43.14,
+    "who": "Sarah",
+    "en": "How long had that been going on under your noses?",
+    "z": "這件事在你們眼皮底下發生多久了？"
+   },
+   {
+    "s": 43.46,
+    "e": 47.6,
+    "who": "Wei",
+    "en": "Longer than I'd like to admit. Two weeks, as far as we can tell.",
+    "z": "比我願意承認的還久。據我們所知，兩個禮拜。"
+   },
+   {
+    "s": 47.92,
+    "e": 49.18,
+    "who": "Sarah",
+    "en": "And nobody was told?",
+    "z": "而且沒有通知任何人？",
+    "m": [
+     "nobody was told"
+    ]
+   },
+   {
+    "s": 49.5,
+    "e": 53.68,
+    "who": "Wei",
+    "en": "We didn't know ourselves. The day we did, you were called within the hour.",
+    "z": "我們自己當時也不知道。知道的那天，一個小時內就打給你了。",
+    "m": [
+     "you were called"
+    ]
+   },
+   {
+    "s": 54.0,
+    "e": 57.82,
+    "who": "Sarah",
+    "en": "I'll give you that. So what's been done? And please, spare me the buzzwords.",
+    "z": "這點我承認。那你們做了什麼？拜託，別跟我講那些術語。"
+   },
+   {
+    "s": 58.14,
+    "e": 64.92,
+    "who": "Wei",
+    "en": "The seal's been replaced, every other seal has been checked, and a spare one now lives in Tom's drawer.",
+    "z": "密封圈換掉了，其他密封圈全部檢查過，現在 Tom 的抽屜裡有一個備用的。",
+    "m": [
+     "The seal's been replaced",
+     "every other seal has been checked"
+    ]
+   },
+   {
+    "s": 65.24,
+    "e": 69.86,
+    "who": "Sarah",
+    "en": "And what's to stop it happening again in six months, when everybody's moved on?",
+    "z": "那六個月後，大家都忘了這件事，怎麼保證不會再發生？"
+   },
+   {
+    "s": 70.18,
+    "e": 74.87,
+    "who": "Wei",
+    "en": "The seal gets changed every three months now, whether it looks worn or not.",
+    "z": "現在不管看起來有沒有磨損，每三個月就會換一次。"
+   },
+   {
+    "s": 75.19,
+    "e": 79.0,
+    "who": "Sarah",
+    "en": "That's what's written on paper. I'm asking what happens in real life.",
+    "z": "那是紙上寫的，我問的是現實中會怎樣。"
+   },
+   {
+    "s": 79.32,
+    "e": 83.87,
+    "who": "Wei",
+    "en": "In real life, Tom writes it on the calendar next to his wife's birthday.",
+    "z": "現實中，Tom 把它寫在月曆上，就在他太太生日旁邊。"
+   },
+   {
+    "s": 84.19,
+    "e": 86.0,
+    "who": "Sarah",
+    "en": "Has he ever forgotten her birthday?",
+    "z": "他忘記過她的生日嗎？"
+   },
+   {
+    "s": 86.32,
+    "e": 90.79,
+    "who": "Wei",
+    "en": "Once. It was never mentioned again, and it was never forgotten again.",
+    "z": "一次。之後再也沒人提起，他也再也沒忘過。",
+    "m": [
+     "It was never mentioned again"
+    ]
+   },
+   {
+    "s": 91.11,
+    "e": 96.01,
+    "who": "Sarah",
+    "en": "Now that's a control plan I can believe in. Why on earth isn't it in the report?",
+    "z": "這種管制計畫我才相信。為什麼報告裡沒寫？"
+   },
+   {
+    "s": 96.33,
+    "e": 98.27,
+    "who": "Wei",
+    "en": "I was told to sound professional.",
+    "z": "有人叫我要寫得專業一點。"
+   },
+   {
+    "s": 98.59,
+    "e": 101.78,
+    "who": "Sarah",
+    "en": "There's a fine line between professional and impenetrable.",
+    "z": "專業跟看不懂，只有一線之隔。"
+   },
+   {
+    "s": 102.1,
+    "e": 106.98,
+    "who": "Wei",
+    "en": "Point taken. Let me have another crack at it. One page, no buzzwords.",
+    "z": "我懂了。讓我再試一次，一頁，不用術語。"
+   },
+   {
+    "s": 107.3,
+    "e": 111.55,
+    "who": "Sarah",
+    "en": "And the bubbles that had already gone out? Let's not sweep those under the rug.",
+    "z": "那已經出貨的那些氣泡呢？這個可別掩蓋過去。"
+   },
+   {
+    "s": 111.87,
+    "e": 116.14,
+    "who": "Wei",
+    "en": "Eleven rolls. They've all been tracked down, and ten have been sent back.",
+    "z": "十一卷，全部都追到了，十卷已經退回來。",
+    "m": [
+     "They've all been tracked down",
+     "have been sent back"
+    ]
+   },
+   {
+    "s": 116.46,
+    "e": 117.75,
+    "who": "Sarah",
+    "en": "Ten. And the eleventh?",
+    "z": "十卷。那第十一卷呢？"
+   },
+   {
+    "s": 118.07,
+    "e": 122.37,
+    "who": "Wei",
+    "en": "This is awkward. It was used to wrap the gifts at your summer party.",
+    "z": "這有點尷尬。它被拿去包你們夏日派對的禮物了。",
+    "m": [
+     "It was used"
+    ]
+   },
+   {
+    "s": 122.69,
+    "e": 127.31,
+    "who": "Sarah",
+    "en": "That was yours? Everyone was raving about that paper. They loved the little bubbles.",
+    "z": "那是你們的？大家都對那個包裝紙讚不絕口，超愛那些小氣泡。"
+   },
+   {
+    "s": 127.63,
+    "e": 129.56,
+    "who": "Wei",
+    "en": "So, should I put that in the report?",
+    "z": "那，我要把這個寫進報告嗎？"
+   },
+   {
+    "s": 129.88,
+    "e": 131.2,
+    "who": "Sarah",
+    "en": "Put it on page one.",
+    "z": "寫在第一頁。"
+   }
+  ],
+  "f": "audio/ep086-e1b0f0d0.mp3",
+  "b": 1060845
+ },
+ "rv": {
+  "dur": 38.5,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.33,
+    "who": "中文",
+    "en": "密封圈已經換掉了。",
+    "q": 1
+   },
+   {
+    "s": 6.33,
+    "e": 8.0,
+    "who": "Wei",
+    "en": "The seal's been replaced.",
+    "why": "報告已完成的處理用 has been 加過去分詞；重點在事情，不在誰做的。"
+   },
+   {
+    "s": 9.6,
+    "e": 11.67,
+    "who": "中文",
+    "en": "它們是在星期二被發現的。",
+    "q": 1
+   },
+   {
+    "s": 15.67,
+    "e": 17.48,
+    "who": "Wei",
+    "en": "They were spotted on a Tuesday.",
+    "why": "有明確時間，被動也要用過去式 were，不用 have been。"
+   },
+   {
+    "s": 19.08,
+    "e": 20.8,
+    "who": "中文",
+    "en": "我懂了，讓我再試一次。",
+    "q": 1
+   },
+   {
+    "s": 24.8,
+    "e": 27.63,
+    "who": "Wei",
+    "en": "Point taken. Let me have another crack at it.",
+    "why": "point taken 是接受對方的批評或提醒，簡短又有風度。"
+   },
+   {
+    "s": 29.23,
+    "e": 30.96,
+    "who": "中文",
+    "en": "別把那些掩蓋過去。",
+    "q": 1
+   },
+   {
+    "s": 34.96,
+    "e": 36.92,
+    "who": "Sarah",
+    "en": "Let's not sweep those under the rug.",
+    "why": "sweep under the rug 是把問題藏起來，像把灰塵掃到地毯下。"
+   }
+  ],
+  "f": "audio/rv086-c2c9f41b.mp3",
+  "b": 308781
+ }
+}
