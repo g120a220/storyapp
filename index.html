@@ -34,7 +34,7 @@ input[type=range]{width:100%;accent-color:var(--ac);height:28px;margin:0}
 label.ck{display:inline-flex;gap:8px;align-items:center;min-height:44px}label.ck input{width:20px;height:20px;accent-color:var(--ac)}
 select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px;width:100%}
 .f2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.f2 label{font-size:14px;color:var(--mut)}
-.seg.s3{grid-template-columns:1fr 1.25fr 1.25fr}.seg button{padding:8px 4px}
+.seg.s4{grid-template-columns:.8fr 1fr 1fr 1fr}.seg.s3{grid-template-columns:1fr 1.25fr 1.25fr}.seg button{padding:8px 4px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}.chips button{padding:6px 14px}.chips [aria-checked=true]{background:var(--soft);border-color:var(--ac);font-weight:700}
 mark{background:#ffe58a;color:#2b2200;border-radius:3px;padding:0 2px}@media(prefers-color-scheme:dark){mark{background:#6a5410;color:#fff3c4}}
 .ln .z{display:block;font-size:15px;color:var(--mut)}.nozh .ln .z{display:none}.ln.mine b::after{content:"（你）"}
@@ -46,6 +46,7 @@ mark{background:#ffe58a;color:#2b2200;border-radius:3px;padding:0 2px}@media(pre
 
 <section id="test"><h2>播放方式</h2>
 <div class="f2"><label>場景<select id="fs"></select></label><label>文法<select id="fg"></select></label></div>
+<div class="seg s4" id="lvs" role="radiogroup" aria-label="難度" style="margin-bottom:12px"><button role="radio" data-l="0">全部</button><button role="radio" data-l="1">1 基礎</button><button role="radio" data-l="2">2 標準</button><button role="radio" data-l="3">3 挑戰</button></div>
 <div class="seg" id="ord" role="radiogroup" aria-label="播放順序"><button role="radio" data-o="seq">照順序</button><button role="radio" data-o="rnd">隨機</button></div>
 <p class="mut" id="od" style="margin:8px 0 10px"></p>
 <label for="rt">速度 <b id="rv"></b></label><input type="range" id="rt" min="0.8" max="2" step="0.1">
@@ -74,12 +75,12 @@ mark{background:#ffe58a;color:#2b2200;border-radius:3px;padding:0 2px}@media(pre
 <div id="bt"><button id="bk">倒退 10 秒</button><button id="pp" class="pri">播放</button><button id="nx">下一段</button></div></div></div>
 <audio id="a" playsinline preload="auto"></audio>
 <script>
-const VER='0.3.1',$=i=>document.getElementById(i),a=$('a');
+const VER='0.4.0',$=i=>document.getElementById(i),a=$('a');
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const mm=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const SIZE=3;let D=[],list=[],nextG=[],idx=-1,seeking=false,stopAt=null,loading=0;
-let order=store.get('order','seq'),heard=new Set(store.get('heard',[])),pos=store.get('pos',1),fs=store.get('fs',''),fg=store.get('fg',''),rate=store.get('rate',1);
+let order=store.get('order','seq'),heard=new Set(store.get('heard',[])),pos=store.get('pos',1),fs=store.get('fs',''),fg=store.get('fg',''),rate=store.get('rate',1),lv=store.get('lv',0);const LV=['','基礎','標準','挑戰'],lvl=e=>e.level||2;
 const T=x=>x.k==='ep'?x.e.ep:x.e.rv,name=x=>(x.k==='rv'?'複習：':'')+`第 ${x.e.n} 集 ${x.e.zh}`;
 
 /* ---- audio: files are kept in a cache; only this group and the next one are held in memory, so 100+ episodes stay light ---- */
@@ -92,7 +93,7 @@ async function preload(){const need=[...list.slice(Math.max(0,idx)),...list,...n
   for(const u of Object.keys(urls))if(!need.includes(u)&&a.src!==urls[u]){URL.revokeObjectURL(urls[u]);delete urls[u]}
   for(const u of need)try{await blob(u)}catch(e){break}dlUi()}
 function dlUi(){const F=flt(),miss=F.filter(e=>!saved.has(base(e.ep.f))||!saved.has(base(e.rv.f)));if(busy)return;
-  $('dl').textContent=!F.length?'沒有同時符合這兩個條件的集數。':miss.length?`已存 ${F.length-miss.length}/${F.length} 集，沒存的要有網路才能聽。`:`這 ${F.length} 集都存在手機裡，沒有網路也能聽。`;
+  $('dl').textContent=!F.length?'沒有同時符合這些條件的集數。':miss.length?`已存 ${F.length-miss.length}/${F.length} 集，沒存的要有網路才能聽。`:`這 ${F.length} 集都存在手機裡，沒有網路也能聽。`;
   $('dlb').hidden=!miss.length;$('dlb').textContent=`下載其餘 ${miss.length} 集（約 ${Math.ceil(miss.reduce((s,e)=>s+e.ep.b+e.rv.b,0)/1e6)} MB）`}
 let busy=false;
 $('dlb').onclick=async()=>{if(busy)return;busy=true;$('dlb').disabled=true;let bad=false;const F=flt();let i=0;
@@ -105,7 +106,7 @@ async function load(){try{D=await(await fetch('data.json')).json()}catch(e){$('d
 function fill(id,v,cur,all){$(id).innerHTML=`<option value="">${all}</option>`+v.map(x=>`<option${x===cur?' selected':''}>${esc(x)}</option>`).join('')}
 
 /* ---- what plays next ---- */
-const flt=()=>D.filter(e=>(!fs||e.scene===fs)&&(!fg||e.tags.includes(fg)));
+const flt=()=>D.filter(e=>(!fs||e.scene===fs)&&(!fg||e.tags.includes(fg))&&(!lv||lvl(e)===lv));
 const shuf=x=>{x=[...x];for(let i=x.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[x[i],x[j]]=[x[j],x[i]]}return x};
 const setPos=n=>{pos=n;store.set('pos',n)};
 const build=g=>[...g.map(e=>({e,k:'ep'})),...g.map(e=>({e,k:'rv'}))];
@@ -195,7 +196,7 @@ const hl=l=>{let h=esc(l.en);for(const m of l.m||[])h=h.replace(esc(m),'<mark>$&
 const covered=(x,l,i)=>x.k==='rv'?l.why&&i>cur:on()&&sh.hide&&mine(l)&&reveal!==i&&!(sh.mode==='echo'&&i===cur);
 function refresh(){orderUi();epsUi();setRate();dlUi()}
 function draw(){const x=list[idx];if(!x)return;$('now').hidden=$('bar').hidden=$('gram').hidden=false;const t=T(x);
-  $('ti').textContent=name(x);$('gr').textContent=x.k==='ep'?`${x.e.scene}｜這集注意：${x.e.grammar}`:'聽到中文後，先在心裡講出英文';
+  $('ti').textContent=name(x);$('gr').textContent=x.k==='ep'?`${LV[lvl(x.e)]}｜${x.e.scene}｜這集注意：${x.e.grammar}`:'聽到中文後，先在心裡講出英文';
   $('q').innerHTML=list.map((y,i)=>`<i class="${y.k==='rv'?'r ':''}${i<=idx?'on':''}"></i>`).join('');
   $('subs').className=(x.k==='rv'?'rv ':'')+($('zh').checked?'':'nozh');
   $('subs').innerHTML=t.lines.map((l,i)=>`<button class="ln ${on()&&mine(l)?'mine':''}" data-i="${i}"><b>${esc(l.who)}</b><span class="e"></span>${l.z?`<span class="z">${esc(l.z)}</span>`:''}</button>`).join('');
@@ -208,9 +209,9 @@ function tick(){const x=list[idx];if(!x||document.hidden)return;const t=T(x),s=l
   for(let j=0;j<b.length;j++){const l=t.lines[j],c=covered(x,l,j)?'0':'1',el=b[j].querySelector('.e');if(el.dataset.c!==c){el.dataset.c=c;el.innerHTML=c==='1'?hl(l):'……'}}
   if(ch&&b[i]){b[i].classList.add('cur');const p=$('subs');p.scrollTop=b[i].offsetTop-p.offsetTop-p.clientHeight/2+b[i].clientHeight/2}}
 function ui(){$('pp').textContent=wait?'說完了':loading?'載入中':a.paused?'播放':'暫停'}
-function orderUi(){document.querySelectorAll('[data-o]').forEach(b=>b.setAttribute('aria-checked',b.dataset.o===order));const F=flt(),h=F.filter(e=>heard.has(e.n)).length;$('full').disabled=!F.length;
+function orderUi(){document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-checked',+b.dataset.l===lv));document.querySelectorAll('[data-o]').forEach(b=>b.setAttribute('aria-checked',b.dataset.o===order));const F=flt(),h=F.filter(e=>heard.has(e.n)).length;$('full').disabled=!F.length;
   const p=F.find(e=>e.n>=pos)||F[0];$('od').textContent=!F.length?'':order==='seq'?`共 ${F.length} 集，從第 ${p.n} 集接著聽。`:h>=SIZE?`從聽過的 ${h} 集裡隨機抽。`:`聽過的還不到 ${SIZE} 集，先從全部 ${F.length} 集裡抽。`}
-function epsUi(){const x=list[idx],p=$('eps').scrollTop;$('eps').innerHTML=flt().map(e=>`<div class="ep ${x&&x.e===e?'on':''}"><button data-p="${e.n}"><b>第 ${e.n} 集 ${esc(e.zh)}</b><br><span class="mut">${esc(e.grammar)}</span><br><span class="tag">${esc(e.scene)}｜${mm(e.ep.dur)}${saved.has(base(e.ep.f))?'':'｜未下載'}</span></button><button data-h="${e.n}" aria-pressed="${heard.has(e.n)}">${heard.has(e.n)?'聽過':'沒聽過'}</button></div>`).join('')||'<p class="mut">沒有符合的集數。</p>';$('eps').scrollTop=p}
+function epsUi(){const x=list[idx],p=$('eps').scrollTop;$('eps').innerHTML=flt().map(e=>`<div class="ep ${x&&x.e===e?'on':''}"><button data-p="${e.n}"><b>第 ${e.n} 集 ${esc(e.zh)}</b><br><span class="mut">${esc(e.grammar)}</span><br><span class="tag">${LV[lvl(e)]}｜${esc(e.scene)}｜${mm(e.ep.dur)}${saved.has(base(e.ep.f))?'':'｜未下載'}</span></button><button data-h="${e.n}" aria-pressed="${heard.has(e.n)}">${heard.has(e.n)?'聽過':'沒聽過'}</button></div>`).join('')||'<p class="mut">沒有符合的集數。</p>';$('eps').scrollTop=p}
 function setHeard(n,v){v?heard.add(n):heard.delete(n);store.set('heard',[...heard]);epsUi();orderUi()}
 a.addEventListener('pause',ui);
 $('subs').onclick=e=>{const b=e.target.closest('.ln');if(!b||loading)return;endWait(false);done=-1;reveal=-1;a.currentTime=T(list[idx]).lines[b.dataset.i].s;play()};
@@ -219,6 +220,7 @@ $('gl').onclick=e=>{const b=e.target.closest('[data-e]');if(!b)return;const ep=D
 $('pp').onclick=()=>wait?endWait(true):loading?0:a.paused?play():a.pause();$('bk').onclick=back;$('nx').onclick=next;
 $('sk').oninput=()=>{seeking=true};$('sk').onchange=()=>{endWait(false);done=-1;if(isFinite(a.duration))a.currentTime=$('sk').value*a.duration;seeking=false};
 $('full').onclick=()=>start();$('ord').onclick=e=>{const b=e.target.closest('[data-o]');if(b&&b.dataset.o!==order){order=b.dataset.o;store.set('order',order);replan()}};
+$('lvs').onclick=e=>{const b=e.target.closest('[data-l]');if(b&&+b.dataset.l!==lv){lv=+b.dataset.l;store.set('lv',lv);replan()}};
 $('fs').onchange=()=>{fs=$('fs').value;store.set('fs',fs);replan()};$('fg').onchange=()=>{fg=$('fg').value;store.set('fg',fg);replan()};
 $('zh').checked=store.get('zh',true);$('zh').onchange=()=>{store.set('zh',$('zh').checked);$('subs').classList.toggle('nozh',!$('zh').checked)};
 $('eps').onclick=e=>{const p=e.target.closest('[data-p]'),h=e.target.closest('[data-h]');if(p){start(+p.dataset.p);scrollTo({top:$('now').offsetTop-10,behavior:'smooth'})}else if(h)setHeard(+h.dataset.h,!heard.has(+h.dataset.h))};
