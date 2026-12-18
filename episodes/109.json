@@ -1,0 +1,180 @@
+{
+ "n": 109,
+ "level": 2,
+ "title": "Squat Like You Mean It",
+ "zh": "認真蹲下去",
+ "scene": "看醫生與健康",
+ "tags": [
+  "to V 與 Ving"
+ ],
+ "grammar": "try to / keep + Ving / avoid + Ving",
+ "intro": "這一集，注意教練教動作的時候，常用的動詞後面要接哪一種形式。",
+ "lines": [
+  {
+   "who": "Trainer",
+   "en": "Welcome! So, what brings you here? What do you *want to work* on?",
+   "z": "歡迎！是什麼原因讓你來的？你想加強什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "I'd like to get stronger. And I'd like to *stop making* noises when I stand up.",
+   "z": "我想變強壯一點，還有站起來的時候不要再發出聲音。"
+  },
+  {
+   "who": "Trainer",
+   "en": "What kind of noises are we talking about?",
+   "z": "什麼樣的聲音？"
+  },
+  {
+   "who": "Wei",
+   "en": "Like an old door. My coworkers have *started copying* me.",
+   "z": "像老舊的門。我同事已經開始學我了。"
+  },
+  {
+   "who": "Trainer",
+   "en": "Ha! We can fix that. Let's kick off with a squat. Feet apart, chest up.",
+   "z": "哈！這有辦法改善。我們從深蹲開始。雙腳打開，胸挺起來。"
+  },
+  {
+   "who": "Wei",
+   "en": "Like this? I feel like a frog.",
+   "z": "這樣嗎？我覺得自己像青蛙。"
+  },
+  {
+   "who": "Trainer",
+   "en": "Not bad at all. *Try to keep* your back straight. And *avoid looking* at the floor.",
+   "z": "很不錯喔。試著把背挺直，然後不要看地板。"
+  },
+  {
+   "who": "Wei",
+   "en": "If I don't look at the floor, how do I know it's still there?",
+   "z": "不看地板，我怎麼知道它還在？"
+  },
+  {
+   "who": "Trainer",
+   "en": "Trust me, it's not going anywhere. Now go down slowly, as if there's a chair behind you.",
+   "z": "相信我，它不會跑掉的。現在慢慢往下，想像後面有一張椅子。"
+  },
+  {
+   "who": "Wei",
+   "en": "Can there be a real chair?",
+   "z": "可以放一張真的椅子嗎？"
+  },
+  {
+   "who": "Trainer",
+   "en": "Maybe next week. *Keep breathing*. You're holding your breath.",
+   "z": "下禮拜再說。繼續呼吸，你在憋氣。"
+  },
+  {
+   "who": "Wei",
+   "en": "I *keep forgetting*. There's a lot to think about.",
+   "z": "我一直忘記，要注意的事太多了。"
+  },
+  {
+   "who": "Trainer",
+   "en": "It gets easier, I promise. Ten more. You've got this.",
+   "z": "會越來越輕鬆的，我保證。再十下，你可以的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Ten more? I thought those were the ten.",
+   "z": "再十下？我以為剛剛那些就是十下。"
+  },
+  {
+   "who": "Trainer",
+   "en": "That was the warm-up.",
+   "z": "剛剛是暖身。"
+  },
+  {
+   "who": "Wei",
+   "en": "I've *decided to dislike* you. Nothing personal.",
+   "z": "我決定要討厭你了，不是針對你喔。"
+  },
+  {
+   "who": "Trainer",
+   "en": "That's fine. Everybody does, around week one. If anything hurts, *stop moving* and tell me right away.",
+   "z": "沒關係，第一個禮拜大家都這樣。如果哪裡會痛，就停下來，馬上跟我說。"
+  },
+  {
+   "who": "Wei",
+   "en": "Nothing hurts. Everything's just shaking. Is that normal?",
+   "z": "不會痛，只是全身在抖。這樣正常嗎？"
+  },
+  {
+   "who": "Trainer",
+   "en": "Shaking's normal when you're starting out. Three, two, one. And rest!",
+   "z": "剛開始會抖很正常。三、二、一，休息！"
+  },
+  {
+   "who": "Wei",
+   "en": "I did it. I actually did it. I *can't stop smiling*. Or sweating.",
+   "z": "我做到了，我真的做到了。我笑到停不下來，汗也停不下來。"
+  },
+  {
+   "who": "Trainer",
+   "en": "You should be proud of yourself. So, same time on Thursday?",
+   "z": "你應該為自己驕傲。那，星期四同一時間？"
+  },
+  {
+   "who": "Wei",
+   "en": "Will I be able to walk by Thursday?",
+   "z": "到星期四我能走路嗎？"
+  },
+  {
+   "who": "Trainer",
+   "en": "You might be a bit sore tomorrow. *Try to move* around a little, and get a good night's sleep.",
+   "z": "明天可能會有點痠。試著動一動，還有好好睡一覺。"
+  },
+  {
+   "who": "Wei",
+   "en": "Got it. One question. How do I get to the changing room?",
+   "z": "了解。一個問題，更衣室怎麼走？"
+  },
+  {
+   "who": "Trainer",
+   "en": "It's just down those stairs.",
+   "z": "從那邊樓梯下去就是。"
+  },
+  {
+   "who": "Wei",
+   "en": "Stairs. Of course it is. Could you give me ten minutes?",
+   "z": "樓梯。想也知道。可以給我十分鐘嗎？"
+  },
+  {
+   "who": "Trainer",
+   "en": "Take your time. And Wei? You just sat down without making a sound.",
+   "z": "慢慢來。對了，你剛剛坐下來的時候完全沒有聲音。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's because I've lost my voice.",
+   "z": "那是因為我喊到沒聲音了。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "試著把背挺直。",
+   "en": "Try to keep your back straight.",
+   "who": "Trainer",
+   "why": "try 後面接 to 是努力去做；keep 加東西加形容詞，是保持某個狀態。"
+  },
+  {
+   "zh": "不要看地板。",
+   "en": "Avoid looking at the floor.",
+   "who": "Trainer",
+   "why": "avoid 後面一定接 ing，不能說 avoid to look。"
+  },
+  {
+   "zh": "我一直忘記。",
+   "en": "I keep forgetting.",
+   "who": "Wei",
+   "why": "keep 加 ing 是一直重複發生，常用來講改不掉的小毛病。"
+  },
+  {
+   "zh": "你可以的。",
+   "en": "You've got this.",
+   "who": "Trainer",
+   "why": "替人打氣時說，意思是你做得到；I've got this 則是交給我。"
+  }
+ ]
+}

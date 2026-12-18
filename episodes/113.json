@@ -1,0 +1,180 @@
+{
+ "n": 113,
+ "level": 2,
+ "title": "The Green Suitcase",
+ "zh": "綠色行李箱",
+ "scene": "旅行與交通",
+ "tags": [
+  "關係子句"
+ ],
+ "grammar": "the one that… / a bag which…",
+ "intro": "這一集，注意行李不見的時候，怎麼用一句話把行李的樣子描述清楚。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Hi. I've been waiting at the belt for an hour, and my suitcase never came out.",
+   "z": "你好。我在轉盤等了一個小時，行李箱一直沒出來。"
+  },
+  {
+   "who": "Clerk",
+   "en": "I'm sorry about that. Let's track it down. Could you describe it for me?",
+   "z": "很抱歉，我們來找找看。可以描述一下嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's a green one, about this big, with *a wheel that squeaks*.",
+   "z": "綠色的，大概這麼大，有一個輪子會吱吱叫。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Okay. Is there anything else *that makes it easy to spot*?",
+   "z": "好。還有什麼好認的特徵嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "There's *a sticker that says* world's best uncle. It was on sale.",
+   "z": "上面有一張貼紙寫「全世界最棒的叔叔」，是特價買的。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Are you an uncle?",
+   "z": "你是叔叔嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No, but I liked the price. The suitcase, I mean. The sticker came with it.",
+   "z": "不是，但我喜歡那個價錢。我是說行李箱，貼紙是附的。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Right. And what's inside? Just roughly.",
+   "z": "了解。裡面有什麼？大概就好。"
+  },
+  {
+   "who": "Wei",
+   "en": "Clothes, mostly. *A book that I haven't finished*. And *a wooden duck which* I bought for my neighbor.",
+   "z": "大部分是衣服，一本還沒看完的書，還有買給鄰居的木頭鴨子。"
+  },
+  {
+   "who": "Clerk",
+   "en": "How big is the duck?",
+   "z": "鴨子有多大？"
+  },
+  {
+   "who": "Wei",
+   "en": "Bigger than you'd think.",
+   "z": "比你想像的大。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Okay. Do you have *the little tag that they gave you* at check-in?",
+   "z": "好。報到時給你的小標籤還在嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes, it's on my boarding pass. Here you go.",
+   "z": "在，貼在登機證上。給你。"
+  },
+  {
+   "who": "Clerk",
+   "en": "Thanks. Let me run it through the system. Hmm. That's funny.",
+   "z": "謝謝。我用系統查一下。嗯，奇怪。"
+  },
+  {
+   "who": "Wei",
+   "en": "Funny how?",
+   "z": "怎麼奇怪？"
+  },
+  {
+   "who": "Clerk",
+   "en": "It says it's already been collected.",
+   "z": "上面顯示已經被領走了。"
+  },
+  {
+   "who": "Wei",
+   "en": "By who? I've been standing right there the whole time!",
+   "z": "被誰？我一直都站在那裡耶！"
+  },
+  {
+   "who": "Clerk",
+   "en": "Did you see anybody else with a green suitcase?",
+   "z": "你有看到別人也拿綠色行李箱嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "There was *an old man who was struggling* with his, so I gave him a hand. I carried it to his taxi.",
+   "z": "有一位老先生拖不太動，我就幫他一把，把行李搬上計程車。"
+  },
+  {
+   "who": "Clerk",
+   "en": "And did that suitcase squeak?",
+   "z": "那個行李箱會吱吱叫嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Now that you mention it. Oh no. I helped him steal my own bag.",
+   "z": "你這麼一說。喔不，我幫他把我自己的行李偷走了。"
+  },
+  {
+   "who": "Clerk",
+   "en": "I don't think he meant to. There's one green suitcase left on the belt, and it's got a phone number.",
+   "z": "我想他不是故意的。轉盤上還剩一個綠色行李箱，上面有電話號碼。"
+  },
+  {
+   "who": "Wei",
+   "en": "So that's his. Could you ring him, please?",
+   "z": "所以那個是他的。可以麻煩你打給他嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "It's ringing. Hello, sir? I'm calling about your suitcase. He says he's just opened it.",
+   "z": "在響了。喂，先生嗎？我是打來講您的行李箱的。他說他剛打開。"
+  },
+  {
+   "who": "Wei",
+   "en": "And?",
+   "z": "然後呢？"
+  },
+  {
+   "who": "Clerk",
+   "en": "He says he loves the duck. *The only thing that confused him* was the sticker.",
+   "z": "他說他很喜歡那隻鴨子，唯一讓他搞不懂的是那張貼紙。"
+  },
+  {
+   "who": "Wei",
+   "en": "Is he an uncle?",
+   "z": "他是叔叔嗎？"
+  },
+  {
+   "who": "Clerk",
+   "en": "He has nine nephews, sir. He's on his way back. He'd like to know if he can keep the sticker.",
+   "z": "先生，他有九個姪子。他正在回來的路上，他想問貼紙可不可以送他。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "有一個輪子會吱吱叫。",
+   "en": "With a wheel that squeaks.",
+   "who": "Wei",
+   "why": "用 that 補充說明是什麼樣的輪子；wheel 是單數，squeaks 要加 s。"
+  },
+  {
+   "zh": "有一張貼紙上面寫著字。",
+   "en": "There's a sticker that says world's best uncle.",
+   "who": "Wei",
+   "why": "紙上寫著用 says，不用 writes。"
+  },
+  {
+   "zh": "我就幫了他一把。",
+   "en": "I gave him a hand.",
+   "who": "Wei",
+   "why": "give someone a hand 是幫忙，跟手沒有直接關係；過去式用 gave。"
+  },
+  {
+   "zh": "你這麼一說，我想起來了。",
+   "en": "Now that you mention it.",
+   "who": "Wei",
+   "why": "對方的話讓你想起原本沒注意的事時說。"
+  }
+ ]
+}
