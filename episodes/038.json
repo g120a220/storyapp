@@ -1,0 +1,185 @@
+{
+ "n": 38,
+ "level": 1,
+ "title": "A Funny Noise",
+ "zh": "奇怪的聲音",
+ "scene": "產線與實驗室",
+ "tags": [
+  "現在進行式"
+ ],
+ "grammar": "現在進行式對比現在式",
+ "intro": "這一集，注意平常都怎樣，和現在正在怎樣，動詞的樣子不同。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Marco? Are you busy? It's the mixer. *It's making a funny noise*.",
+   "z": "Marco？你在忙嗎？是攪拌機，它一直發出怪聲。"
+  },
+  {
+   "who": "Marco",
+   "en": "It always makes a noise, Wei.",
+   "z": "它本來就會有聲音啊，Wei。"
+  },
+  {
+   "who": "Wei",
+   "en": "I know. *It usually hums*. *Today it's singing*.",
+   "z": "我知道。它平常是嗡嗡叫，今天是在唱歌。"
+  },
+  {
+   "who": "Marco",
+   "en": "Singing? High or low?",
+   "z": "唱歌？高音還是低音？"
+  },
+  {
+   "who": "Wei",
+   "en": "High. Listen. I'm holding the phone next to it. Can you hear it?",
+   "z": "高音。你聽，我把電話拿到旁邊，聽得到嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "Yes, I hear something. Is it moving normally?",
+   "z": "有，我聽到了。它轉得正常嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "*It's moving slowly*. And the light is green.",
+   "z": "轉得很慢，燈是綠的。"
+  },
+  {
+   "who": "Marco",
+   "en": "What is Tom doing?",
+   "z": "Tom 在做什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "He's looking at it. He isn't saying anything.",
+   "z": "他在看它，一句話都沒說。"
+  },
+  {
+   "who": "Marco",
+   "en": "*Tom never says anything*. Is he worried?",
+   "z": "Tom 本來就不說話。他擔心嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "*He's eating an apple*.",
+   "z": "他在吃蘋果。"
+  },
+  {
+   "who": "Marco",
+   "en": "Then it isn't an emergency. Put your hand on the side. Carefully.",
+   "z": "那就不是緊急狀況。把手放在側面，小心點。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. It's warm. *Does it usually get warm*?",
+   "z": "好。溫溫的。它平常會變熱嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "A little. *Is it shaking*?",
+   "z": "會一點點。它有在抖嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. Wait, the noise stopped. Now it's back. It stops and starts.",
+   "z": "沒有。等等，聲音停了。又來了，它停一下又開始。"
+  },
+  {
+   "who": "Marco",
+   "en": "That's strange. Is anybody near you?",
+   "z": "好奇怪。你旁邊有人嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Just Leo. *He's cleaning the window*.",
+   "z": "只有 Leo，他在擦窗戶。"
+  },
+  {
+   "who": "Marco",
+   "en": "Wei. What is he using?",
+   "z": "Wei，他用什麼擦？"
+  },
+  {
+   "who": "Wei",
+   "en": "A wet cloth and some soap. Leo, please stop for a second.",
+   "z": "一塊濕抹布和一點肥皂。Leo，麻煩先停一下。"
+  },
+  {
+   "who": "Marco",
+   "en": "And now?",
+   "z": "現在呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "The noise stopped. It's very quiet now.",
+   "z": "聲音停了，現在很安靜。"
+  },
+  {
+   "who": "Marco",
+   "en": "Tell him to start again.",
+   "z": "叫他再開始擦。"
+  },
+  {
+   "who": "Wei",
+   "en": "Leo, go on. Oh. It's singing again.",
+   "z": "Leo，繼續。喔，又在唱歌了。"
+  },
+  {
+   "who": "Marco",
+   "en": "So the mixer is fine. The window is singing!",
+   "z": "所以攪拌機沒事，是窗戶在唱歌！"
+  },
+  {
+   "who": "Wei",
+   "en": "So I called you at lunchtime for a clean window.",
+   "z": "所以我午休時間打給你，就為了一扇乾淨的窗戶。"
+  },
+  {
+   "who": "Marco",
+   "en": "And why is Tom eating an apple?",
+   "z": "那 Tom 幹嘛在那邊吃蘋果？"
+  },
+  {
+   "who": "Wei",
+   "en": "He says he knew. He says *it happens every Friday*.",
+   "z": "他說他早就知道了，說每個星期五都會這樣。"
+  },
+  {
+   "who": "Marco",
+   "en": "Why didn't he tell you?",
+   "z": "那他怎麼不告訴你？"
+  },
+  {
+   "who": "Wei",
+   "en": "He says *he's enjoying the show*.",
+   "z": "他說他正在看好戲。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "它一直發出奇怪的聲音。",
+   "en": "It's making a funny noise.",
+   "who": "Wei",
+   "why": "現在正在發生，用 is 加 making；noise 前面有 a。"
+  },
+  {
+   "zh": "它平常會變熱嗎？",
+   "en": "Does it usually get warm?",
+   "who": "Wei",
+   "why": "問平常的狀況用 Does，動詞用原形，不用 Is it getting。"
+  },
+  {
+   "zh": "他正在擦窗戶。",
+   "en": "He's cleaning the window.",
+   "who": "Wei",
+   "why": "現在的動作要有 is 加 ing；那扇窗戶用 the。"
+  },
+  {
+   "zh": "這件事每個星期五都會發生。",
+   "en": "It happens every Friday.",
+   "who": "Wei",
+   "why": "固定發生的事用現在式，happen 加 s。"
+  }
+ ]
+}

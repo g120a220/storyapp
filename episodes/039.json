@@ -1,0 +1,185 @@
+{
+ "n": 39,
+ "level": 2,
+ "title": "Ten Seventeen",
+ "zh": "十點十七分",
+ "scene": "產線與實驗室",
+ "tags": [
+  "過去進行式"
+ ],
+ "grammar": "過去進行式：was doing when…",
+ "intro": "這一集，注意事情突然發生的那一刻，其他人正在做什麼，要怎麼說。",
+ "lines": [
+  {
+   "who": "Karin",
+   "en": "The film broke at ten seventeen. I'm not here to point fingers. I just want to piece together what happened.",
+   "z": "膜在十點十七分斷了。我不是來怪誰的，只是想拼湊出當時的經過。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's fair. *I was writing up some results* when I heard the bang.",
+   "z": "了解。我聽到那聲巨響的時候，正在整理數據。"
+  },
+  {
+   "who": "Karin",
+   "en": "Where exactly were you?",
+   "z": "你人確切在哪裡？"
+  },
+  {
+   "who": "Wei",
+   "en": "At the small desk by the winder. My back was turned, so I didn't see it happen.",
+   "z": "收卷機旁的小桌子。我背對著，所以沒看到事情發生。"
+  },
+  {
+   "who": "Karin",
+   "en": "And you, Tom?",
+   "z": "那你呢，Tom？"
+  },
+  {
+   "who": "Tom",
+   "en": "*I was changing a filter* when it went. Dropped it on my foot.",
+   "z": "斷掉那時候我正在換濾芯，直接砸到腳。"
+  },
+  {
+   "who": "Karin",
+   "en": "Was anyone watching the tension?",
+   "z": "那時候有人在看張力嗎？"
+  },
+  {
+   "who": "Tom",
+   "en": "Leo was. Well, he was supposed to be.",
+   "z": "Leo 在看。嗯，照理說是。"
+  },
+  {
+   "who": "Wei",
+   "en": "Let's not throw him under the bus. *He was helping me* find a calculator.",
+   "z": "別把事情都推到他身上。他那時候在幫我找計算機。"
+  },
+  {
+   "who": "Karin",
+   "en": "So at ten seventeen, *nobody was looking at the screen*.",
+   "z": "所以十點十七分，沒有人在看螢幕。"
+  },
+  {
+   "who": "Wei",
+   "en": "When you put it like that, it sounds pretty bad.",
+   "z": "你這樣一說，聽起來滿糟的。"
+  },
+  {
+   "who": "Karin",
+   "en": "It sounds accurate. What about before that? Did anything seem out of the ordinary?",
+   "z": "我只是陳述事實。那更早之前呢？有什麼不尋常的嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Now that you mention it, *the lights were flickering* around ten.",
+   "z": "你這麼一提，十點左右燈一直在閃。"
+  },
+  {
+   "who": "Tom",
+   "en": "They always flicker when the big compressor starts up.",
+   "z": "大空壓機一啟動，燈就會閃。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Was the compressor running* at ten seventeen?",
+   "z": "十點十七分的時候，空壓機在運轉嗎？"
+  },
+  {
+   "who": "Tom",
+   "en": "It shouldn't have been. It's down for repairs this week.",
+   "z": "照理說沒有，它這週在維修。"
+  },
+  {
+   "who": "Wei",
+   "en": "Then who turned it on? It can't have turned itself on.",
+   "z": "那是誰打開的？它總不可能自己打開。"
+  },
+  {
+   "who": "Tom",
+   "en": "Hang on. There was a fellow with a ladder. *He was walking around* like he owned the place.",
+   "z": "等一下。有個扛梯子的傢伙，走來走去，一副這裡是他家的樣子。"
+  },
+  {
+   "who": "Wei",
+   "en": "That sounds like a contractor. Did he sign in?",
+   "z": "聽起來像外包廠商。他有登記嗎？"
+  },
+  {
+   "who": "Tom",
+   "en": "He asked me where the switch was. I figured he knew what he was doing.",
+   "z": "他問我開關在哪，我以為他知道自己在幹嘛。"
+  },
+  {
+   "who": "Wei",
+   "en": "So *while he was testing the compressor*, the power dipped, and the tension went with it.",
+   "z": "所以他在測空壓機的時候，電壓掉了一下，張力也跟著掉。"
+  },
+  {
+   "who": "Karin",
+   "en": "That adds up. Can we back it up with data?",
+   "z": "這就說得通了。有數據可以佐證嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "The power log should show it. I'll pull it up right now. Yes, there's a dip at ten seventeen.",
+   "z": "電力紀錄應該看得到，我現在就調出來。有，十點十七分有一個下降。"
+  },
+  {
+   "who": "Karin",
+   "en": "Good. So it wasn't Leo, and it wasn't the film.",
+   "z": "好。所以不是 Leo，也不是膜的問題。"
+  },
+  {
+   "who": "Tom",
+   "en": "Told you. Good film, that.",
+   "z": "我就說吧，那膜好得很。"
+  },
+  {
+   "who": "Wei",
+   "en": "You never said that, Tom.",
+   "z": "你根本沒說過，Tom。"
+  },
+  {
+   "who": "Tom",
+   "en": "*I was thinking it* very loudly.",
+   "z": "我在心裡想得很大聲。"
+  },
+  {
+   "who": "Karin",
+   "en": "From now on, nobody starts anything without checking with the line first. And somebody apologize to Leo.",
+   "z": "從今以後，沒先跟產線確認，誰都不准開任何機器。還有，去跟 Leo 道個歉。"
+  },
+  {
+   "who": "Wei",
+   "en": "I will. *He was hiding in the storeroom* when I last saw him.",
+   "z": "我去。我最後一次看到他的時候，他正躲在倉庫裡。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我聽到巨響的時候，正在整理數據。",
+   "en": "I was writing up some results when I heard the bang.",
+   "who": "Wei",
+   "why": "當時進行中的動作用 was writing，突然發生的用過去式 heard。"
+  },
+  {
+   "zh": "沒有人在看螢幕。",
+   "en": "Nobody was looking at the screen.",
+   "who": "Karin",
+   "why": "nobody 算單數，用 was，不用 were；看著某物要有 at。"
+  },
+  {
+   "zh": "別把事情推到他身上。",
+   "en": "Let's not throw him under the bus.",
+   "who": "Wei",
+   "why": "throw someone under the bus 是犧牲別人來保護自己，職場很常用。"
+  },
+  {
+   "zh": "這樣就說得通了。",
+   "en": "That adds up.",
+   "who": "Karin",
+   "why": "add up 本來是加總，這裡指線索對得起來、合理；否定是 it doesn't add up。"
+  }
+ ]
+}

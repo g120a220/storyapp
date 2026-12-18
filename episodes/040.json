@@ -1,0 +1,180 @@
+{
+ "n": 40,
+ "level": 2,
+ "title": "The Phone in the Night Market",
+ "zh": "夜市裡的手機",
+ "scene": "旅行與交通",
+ "tags": [
+  "過去進行式"
+ ],
+ "grammar": "過去進行式：while / when",
+ "intro": "這一集，注意兩件事同時發生，或一件事做到一半被打斷，要怎麼說。",
+ "lines": [
+  {
+   "who": "Grace",
+   "en": "You look like you haven't slept a wink, Wei.",
+   "z": "你看起來一整晚沒闔眼，Wei。"
+  },
+  {
+   "who": "Wei",
+   "en": "I barely did. I lost my phone at the night market, and it was a wild goose chase getting it back.",
+   "z": "幾乎沒睡。我在夜市掉了手機，為了找回來白跑了一大圈。"
+  },
+  {
+   "who": "Grace",
+   "en": "Oh dear. How on earth did you lose it?",
+   "z": "唉呀。你到底怎麼弄丟的？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I was paying for some squid* when somebody bumped into me. A minute later, my pocket was empty.",
+   "z": "我正在付烤魷魚的錢，有人撞到我。一分鐘後，我口袋就空了。"
+  },
+  {
+   "who": "Grace",
+   "en": "A pickpocket!",
+   "z": "是扒手！"
+  },
+  {
+   "who": "Wei",
+   "en": "That's what I thought. So I borrowed a phone from the squid lady and called my own number.",
+   "z": "我也這麼想。所以我跟賣魷魚的阿姨借手機，打給自己。"
+  },
+  {
+   "who": "Grace",
+   "en": "Clever. Did anyone pick up?",
+   "z": "聰明。有人接嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "A man did. But *a band was playing* behind him, so I could only make out two words. Blue tent.",
+   "z": "有個男的接了。可是他後面有樂團在演奏，我只聽得出兩個字：藍色帳篷。"
+  },
+  {
+   "who": "Grace",
+   "en": "Well, that narrows it down.",
+   "z": "那範圍就縮小啦。"
+  },
+  {
+   "who": "Wei",
+   "en": "You'd think so. There were eleven blue tents.",
+   "z": "照理說是，但那裡有十一個藍色帳篷。"
+  },
+  {
+   "who": "Grace",
+   "en": "Oh, for heaven's sake.",
+   "z": "我的老天。"
+  },
+  {
+   "who": "Wei",
+   "en": "I went from one to the next. *While I was checking the sixth one*, *it started pouring*.",
+   "z": "我一個一個找。找到第六個的時候，下起大雨。"
+  },
+  {
+   "who": "Grace",
+   "en": "And you had no umbrella, knowing you.",
+   "z": "以我對你的了解，你一定沒帶傘。"
+  },
+  {
+   "who": "Wei",
+   "en": "Of course not. *Everyone was running* for cover, and *I was going the other way*, shouting my own name.",
+   "z": "當然沒有。大家都在跑去躲雨，只有我往反方向走，一邊大喊自己的名字。"
+  },
+  {
+   "who": "Grace",
+   "en": "Why your own name?",
+   "z": "為什麼喊自己的名字？"
+  },
+  {
+   "who": "Wei",
+   "en": "I figured the man might have seen it on the screen.",
+   "z": "我想說那個人可能在螢幕上看過。"
+  },
+  {
+   "who": "Grace",
+   "en": "That's either brilliant or ridiculous.",
+   "z": "這不是天才就是荒謬。"
+  },
+  {
+   "who": "Wei",
+   "en": "It worked, though! *While I was shouting*, a little boy tugged at my sleeve and said, are you the phone man?",
+   "z": "可是有用！我在喊的時候，有個小男生拉我袖子說：你就是那個手機叔叔嗎？"
+  },
+  {
+   "who": "Grace",
+   "en": "How sweet. So the man was his father?",
+   "z": "好可愛。所以那個男的是他爸爸？"
+  },
+  {
+   "who": "Wei",
+   "en": "His grandfather. *He'd been sitting there* for two hours, waiting for me. He wouldn't even let me buy him a drink.",
+   "z": "是他爺爺。他在那裡坐了兩個小時等我，連飲料都不讓我請。"
+  },
+  {
+   "who": "Grace",
+   "en": "There are still good people out there. Where did he find it?",
+   "z": "世上還是有好人。他在哪裡撿到的？"
+  },
+  {
+   "who": "Wei",
+   "en": "This is the embarrassing part. It was never stolen. It was in a bag of squid.",
+   "z": "這就是丟臉的地方。根本沒有被偷，是在一袋魷魚裡。"
+  },
+  {
+   "who": "Grace",
+   "en": "I beg your pardon?",
+   "z": "你說什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "*While I was paying*, I put it down on the counter, and the lady packed it with his order.",
+   "z": "我付錢的時候把它放在檯面上，阿姨就把它跟他的餐點一起包起來了。"
+  },
+  {
+   "who": "Grace",
+   "en": "So he bought squid and got a phone.",
+   "z": "所以他買魷魚，得到一支手機。"
+  },
+  {
+   "who": "Wei",
+   "en": "He said it rang *while he was eating*. He nearly bit it.",
+   "z": "他說他正在吃的時候手機響了，差點咬下去。"
+  },
+  {
+   "who": "Grace",
+   "en": "Well, all's well that ends well. Does it still work?",
+   "z": "總之，結局好就一切都好。手機還能用嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Perfectly. But it smells so good that I keep getting hungry during calls.",
+   "z": "完全正常。只是它太香了，害我講電話講到肚子一直餓。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我正在付錢的時候，有人撞到我。",
+   "en": "I was paying for some squid when somebody bumped into me.",
+   "who": "Wei",
+   "why": "做到一半的動作用 was paying，打斷它的用過去式 bumped。"
+  },
+  {
+   "zh": "我在喊的時候，一個小男生拉了我的袖子。",
+   "en": "While I was shouting, a little boy tugged at my sleeve.",
+   "who": "Wei",
+   "why": "while 後面接進行中的動作，用 was 加 ing，不能只說 while I shouting。"
+  },
+  {
+   "zh": "我只聽得出兩個字。",
+   "en": "I could only make out two words.",
+   "who": "Wei",
+   "why": "make out 是在不清楚的情況下勉強看出或聽出。"
+  },
+  {
+   "zh": "這樣範圍就縮小了。",
+   "en": "That narrows it down.",
+   "who": "Grace",
+   "why": "narrow down 是把可能性縮小；it 要放在中間。"
+  }
+ ]
+}

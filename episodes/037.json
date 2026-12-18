@@ -1,0 +1,205 @@
+{
+ "n": 37,
+ "level": 1,
+ "title": "One Minute Each",
+ "zh": "一人一分鐘",
+ "scene": "開會討論",
+ "tags": [
+  "現在進行式"
+ ],
+ "grammar": "am / is / are + Ving 報告進度",
+ "intro": "這一集，注意報告手上正在做的事，前面的小動詞不能漏，後面的動詞也要變。",
+ "lines": [
+  {
+   "who": "Karin",
+   "en": "Good morning. One minute each. Marco, you're first.",
+   "z": "早安，一人一分鐘。Marco，你先。"
+  },
+  {
+   "who": "Marco",
+   "en": "Okay. *I'm fixing the dryer*. Well, *I'm trying to fix it*.",
+   "z": "好。我正在修乾燥機。嗯，應該說我正在努力修。"
+  },
+  {
+   "who": "Karin",
+   "en": "What's the problem?",
+   "z": "什麼問題？"
+  },
+  {
+   "who": "Marco",
+   "en": "It's a long story. It starts in nineteen ninety-eight, with a man called Paolo.",
+   "z": "說來話長，要從一九九八年，一個叫保羅的人說起。"
+  },
+  {
+   "who": "Wei",
+   "en": "Marco, you only have one minute.",
+   "z": "Marco，你只有一分鐘。"
+  },
+  {
+   "who": "Marco",
+   "en": "Fine. It's old. *We're waiting for a new part*.",
+   "z": "好啦，它太舊了，我們在等新零件。"
+  },
+  {
+   "who": "Karin",
+   "en": "Good. Wei?",
+   "z": "好。Wei？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'm testing three new samples*. Two of them look good.",
+   "z": "我正在測三個新樣品，其中兩個看起來不錯。"
+  },
+  {
+   "who": "Karin",
+   "en": "And the third?",
+   "z": "第三個呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's yellow. We're still looking for the reason.",
+   "z": "變黃了，我們還在找原因。"
+  },
+  {
+   "who": "Karin",
+   "en": "*Is it getting worse*?",
+   "z": "有越來越嚴重嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. It was white on Monday. Now it looks like a banana.",
+   "z": "有。星期一還是白的，現在看起來像香蕉。"
+  },
+  {
+   "who": "Karin",
+   "en": "Who is helping you?",
+   "z": "誰在幫你？"
+  },
+  {
+   "who": "Wei",
+   "en": "Priya. *She's checking it* in her lab right now.",
+   "z": "Priya，她現在正在實驗室檢查。"
+  },
+  {
+   "who": "Karin",
+   "en": "Good. That's one minute. My turn. *I'm leaving early today*.",
+   "z": "好，一分鐘到了。換我，我今天要提早走。"
+  },
+  {
+   "who": "Wei",
+   "en": "You? Early? Is everything okay?",
+   "z": "你？提早走？沒事吧？"
+  },
+  {
+   "who": "Karin",
+   "en": "Yes. *I'm learning to dance*.",
+   "z": "沒事，我在學跳舞。"
+  },
+  {
+   "who": "Wei",
+   "en": "Sorry, what? You're dancing?",
+   "z": "不好意思，你說什麼？你在跳舞？"
+  },
+  {
+   "who": "Karin",
+   "en": "My husband gave me lessons. Forty seconds left.",
+   "z": "我先生送我舞蹈課。還剩四十秒。"
+  },
+  {
+   "who": "Wei",
+   "en": "What kind of dance?",
+   "z": "什麼舞？"
+  },
+  {
+   "who": "Marco",
+   "en": "Is it tango? Please say it's tango.",
+   "z": "是探戈嗎？拜託說是探戈。"
+  },
+  {
+   "who": "Karin",
+   "en": "It's tango.",
+   "z": "是探戈。"
+  },
+  {
+   "who": "Wei",
+   "en": "This is the best meeting of my life.",
+   "z": "這是我這輩子最棒的一場會議。"
+  },
+  {
+   "who": "Marco",
+   "en": "And how is it going?",
+   "z": "那學得怎麼樣？"
+  },
+  {
+   "who": "Karin",
+   "en": "Badly. *He's stepping on my feet*, and I'm stepping on his.",
+   "z": "很糟。他一直踩我的腳，我也一直踩他的。"
+  },
+  {
+   "who": "Marco",
+   "en": "*You're looking down*, I bet. Never look down!",
+   "z": "你一定是一直往下看。千萬不要往下看！"
+  },
+  {
+   "who": "Wei",
+   "en": "Marco, why are you standing up? What are you doing?",
+   "z": "Marco，你幹嘛站起來？你在做什麼？"
+  },
+  {
+   "who": "Marco",
+   "en": "I'm showing her. Come here, Karin. One, two, three.",
+   "z": "我示範給她看。來，Karin，一、二、三。"
+  },
+  {
+   "who": "Karin",
+   "en": "Time is up, Marco. Sit down, please.",
+   "z": "時間到，Marco，請坐下。"
+  },
+  {
+   "who": "Wei",
+   "en": "Wait. The door is open. *Everybody is watching us*.",
+   "z": "等等，門是開的，大家都在看我們。"
+  },
+  {
+   "who": "Karin",
+   "en": "Then tell them to bring their own partners.",
+   "z": "那叫他們自己帶舞伴來。"
+  },
+  {
+   "who": "Wei",
+   "en": "Who is my partner?",
+   "z": "那我的舞伴是誰？"
+  },
+  {
+   "who": "Marco",
+   "en": "*I'm waiting for you*, Wei. One, two, three.",
+   "z": "我在等你啊，Wei。一、二、三。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我們正在等一個新零件。",
+   "en": "We're waiting for a new part.",
+   "who": "Marco",
+   "why": "要有 are 加 waiting；等某樣東西後面要有 for。"
+  },
+  {
+   "zh": "她正在檢查它。",
+   "en": "She's checking it.",
+   "who": "Wei",
+   "why": "she's 是 she is 的縮寫，is 不能漏，動詞要加 ing。"
+  },
+  {
+   "zh": "有越來越嚴重嗎？",
+   "en": "Is it getting worse?",
+   "who": "Karin",
+   "why": "變得怎樣用 get 加比較級；問句把 is 移到前面。"
+  },
+  {
+   "zh": "大家都在看我們。",
+   "en": "Everybody is watching us.",
+   "who": "Wei",
+   "why": "everybody 算單數，用 is，不用 are。"
+  }
+ ]
+}
