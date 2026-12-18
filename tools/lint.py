@@ -13,6 +13,9 @@ for n in map(int,sys.argv[1:]):
     if n in P and (e['scene']!=P[n]['scene'] or P[n]['tag'] not in e['tags']):E.append(f"scene/tag differ from plan: {P[n]['scene']} / {P[n]['tag']}")
     lv=e.get('level',2);wm,am,(lo,hi)=LV[lv]
     if n in P and lv!=int(P[n]['level']):E.append(f"level differs from plan: {P[n]['level']}")
+    if n in P:
+        want=set(P[n]['roles'].split(','));got={l['who'] for l in L}
+        if want!=got:E.append(f'speakers {sorted(got)} differ from plan {sorted(want)}')
     if e['scene'] not in SC:E.append('unknown scene '+e['scene'])
     for i,l in enumerate(L):
         t,m=split(l['en']);w=len(t.split());words+=w;marks+=len(m)
