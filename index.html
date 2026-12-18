@@ -96,7 +96,7 @@ body:not([data-v=play]) #bt button{min-height:44px}
 
 <main id="v-more" class="v" hidden><div class="card mr">
 <details id="favs" hidden><summary id="fvs"></summary><p class="mut">會優先排進每天的複習。先播上一句，換你接下一句。</p><button id="fvp">現在練這些句子</button><div id="fvl" style="margin-top:10px"></div></details>
-<details id="recs"><summary id="rcs"></summary><p class="mut">只存在這支手機，不會上傳。每句留第一次和最近一次，方便比較進步。</p><div id="rcx"></div></details>
+<details id="recs"><summary id="rcs"></summary><p class="mut">只存在這支手機，不會上傳。每句留第一次和最近一次，方便比較進步。</p><div class="row"><button id="mct">麥克風測試（3 秒）</button><button id="mcc" hidden>複製測試結果</button></div><p class="mut" id="mcr" role="status" style="margin:6px 0"></p><div id="rcx"></div></details>
 <details><summary>這週紀錄</summary><div id="stt"></div></details>
 <details><summary>每天複習幾句</summary><label class="il">最多<select id="cap"><option value="8">8 句</option><option value="12">12 句</option><option value="20">20 句</option></select></label></details>
 <details><summary>備份進度</summary><p class="mut">進度只存在這支手機。換手機或刪掉 App 前先複製一份。錄音不在備份裡。</p>
@@ -109,7 +109,7 @@ body:not([data-v=play]) #bt button{min-height:44px}
 <nav id="nav"><button data-v="home"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>今天</button><button data-v="play"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg>播放</button><button data-v="eps"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>集數</button><button data-v="more"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="4"/></svg>更多<i id="dot" hidden></i></button></nav></div>
 <audio id="a" playsinline preload="auto"></audio><audio id="me" playsinline></audio>
 <script>
-const VER='0.8.0',$=i=>document.getElementById(i),a=$('a');
+const VER='0.8.1',$=i=>document.getElementById(i),a=$('a');
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const mm=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -262,24 +262,49 @@ async function clipPlay(b){const same=clip&&clip.b===b;clipEnd();if(same)return;
     else{const x=recs.find(x=>x.k===k);c.u=URL.createObjectURL(new Blob([x.buf],{type:x.type}));M.src=c.u}await M.play()}catch(e){if(clip===c&&e.name!=='AbortError')clipEnd()}}
 $('rcx').onclick=e=>{const c=e.target.closest('[data-c]'),x=e.target.closest('[data-x]');if(c)clipPlay(c);else if(x){const[n,i]=x.dataset.x.split('-').map(Number);clipEnd();recDel(r=>r.n===n&&r.i===i)}else if(e.target.id==='rcz'&&confirm('確定刪除全部錄音嗎？')){clipEnd();recDel(()=>true)}};
 let mic=null,rec=null,me=null,lastMe=null,rcOn=false;const M=$('me');M.ontimeupdate=()=>{if(clip&&clip.z&&M.currentTime>=clip.z&&!M.seeking)clipEnd()};
-async function micOn(){try{try{if(navigator.audioSession)navigator.audioSession.type='play-and-record'}catch(e){}
-    M.src=SILENT;M.play().catch(()=>{});mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true}});rcOn=true;$('rcn').textContent='說完會停下來讓你和原句對照。'}
-  catch(e){micOff();$('rcn').textContent=e.name==='NotAllowedError'?'沒有麥克風權限。請到 iPhone 設定裡允許後再打開。':'打不開麥克風，請再試一次。'}$('rc').checked=rcOn}
-function micOff(){rcOn=false;if(mic)mic.getTracks().forEach(t=>t.stop());mic=null;$('rc').checked=false;$('rcn').textContent='';dropMe();try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}}
+/* iPhone plays quietly through the earpiece, or mutes the mic, while both are in use.
+   So the mic is opened for each line only, and fully released before anything is played. */
+let ac=null,node=null,micInfo={};
+const sess=t=>{try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}};
+async function micOpen(){sess('play-and-record');const st=await navigator.mediaDevices.getUserMedia({audio:true});mic=st;const t=st.getAudioTracks()[0];
+  if(t.muted)await new Promise(ok=>{t.addEventListener('unmute',ok,{once:true});setTimeout(ok,1500)});
+  micInfo={track:t.readyState+(t.muted?'/muted':''),label:t.label};
+  try{if(ac.state!=='running')await Promise.race([ac.resume(),new Promise(ok=>setTimeout(ok,400))]);const src=ac.createMediaStreamSource(st),an=ac.createAnalyser();an.fftSize=1024;src.connect(an);node={src,an,max:0}}catch(e){node=null}return st}
+function micRel(){if(node){try{node.src.disconnect()}catch(e){}node=null}if(mic)mic.getTracks().forEach(t=>t.stop());mic=null;sess('playback')}
+async function micOn(){$('rcn').textContent='等待麥克風權限…';M.src=SILENT;M.play().catch(()=>{});try{ac??=new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
+  try{await micOpen();micRel();rcOn=true;$('rcn').textContent='可以了。輪到你時看到「收音中」再開口。'}catch(e){micOff();$('rcn').textContent=micErr(e)}$('rc').checked=rcOn}
+const micErr=e=>e.name==='NotAllowedError'?'沒有麥克風權限。請到 iPhone「設定 → Safari → 麥克風」選允許，再打開一次。':`打不開麥克風（${e.name||e}）。請再試一次。`;
+function micOff(){rcOn=false;micRel();$('rc').checked=false;$('rcn').textContent='';dropMe()}
+/* recording -> one clean, loud wav; iPhone recordings can be very quiet */
+async function wavOf(b){const d=await ac.decodeAudioData(await b.arrayBuffer()),n=Math.max(1,Math.round(d.duration*16000)),off=new(window.OfflineAudioContext||window.webkitOfflineAudioContext)(1,n,16000),q=off.createBufferSource();q.buffer=d;q.connect(off.destination);q.start();const x=(await off.startRendering()).getChannelData(0);
+  let pk=0;for(const v of x)pk=Math.max(pk,Math.abs(v));micInfo.peak=+pk.toFixed(4);micInfo.sec=+d.duration.toFixed(1);const g=pk>0?Math.min(40,.9/pk):1,v=new DataView(new ArrayBuffer(44+n*2)),w=(o,t)=>[...t].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));
+  w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,16000,true);v.setUint32(28,32000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);x.forEach((s,i)=>v.setInt16(44+i*2,Math.max(-1,Math.min(1,s*g))*32767,true));
+  return{blob:new Blob([v],{type:'audio/wav'}),pk}}
+function newRec(){const c=[],m=new MediaRecorder(mic);m.ondataavailable=e=>e.data&&e.data.size&&c.push(e.data);m.chunks=c;m.start(250);return m}
+const stopRec=m=>new Promise(ok=>{const end=()=>ok(new Blob(m.chunks,{type:m.mimeType||'audio/mp4'}));if(m.state==='inactive')return end();m.onstop=end;setTimeout(end,2000);try{m.stop()}catch(e){end()}});
+async function finish(m){const b=await stopRec(m);micInfo.bytes=b.size;micInfo.type=b.type;micInfo.level=node?+node.max.toFixed(4):null;micRel();await new Promise(ok=>setTimeout(ok,250));
+  if(!b.size)return null;try{const o=await wavOf(b);return o.pk<.002?null:o.blob}catch(e){micInfo.err='decode '+e.name;return b}}
+function meter(el,live){const buf=new Uint8Array(1024);const f=()=>{if(!live())return;let k=0;if(node){node.an.getByteTimeDomainData(buf);for(const v of buf)k=Math.max(k,Math.abs(v-128)/128);node.max=Math.max(node.max,k)}el.textContent='收音中　'+(node?'▮'.repeat(Math.min(10,Math.round(k*25)))||'▯':'');setTimeout(f,90)};f()}
+/* microphone test, for when recording does not work */
+$('mct').onclick=async()=>{if(rec)return;endWait(false);a.pause();clipEnd();const o=$('mcr');$('mct').disabled=true;M.src=SILENT;M.play().catch(()=>{});micInfo={};try{ac??=new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
+  o.textContent='準備中…';try{await micOpen();const m=newRec();let go=true;meter(o,()=>go);await new Promise(ok=>setTimeout(ok,3000));go=false;const b=await finish(m);
+    o.textContent=b?'正在播你剛才的聲音。聽得到就代表正常。':'沒有收到聲音。按「複製測試結果」貼給 Claude。';if(b){M.src=URL.createObjectURL(b);await M.play().catch(e=>{micInfo.play=e.name;o.textContent='錄到了，但播不出來。按「複製測試結果」貼給 Claude。'})}}
+  catch(e){micInfo.err=e.name+' '+e.message;micRel();o.textContent=micErr(e)}$('mct').disabled=false;$('mcc').hidden=false};
+$('mcc').onclick=async()=>{const t=`故事耳機 v${VER} 麥克風測試\n${JSON.stringify(micInfo)}\naudioSession:${navigator.audioSession?navigator.audioSession.type:'無'} ctx:${ac&&ac.state}\n${navigator.userAgent}`;try{await navigator.clipboard.writeText(t);$('mcc').textContent='已複製'}catch(e){prompt('長按複製',t)}};
 function dropMe(){if(lastMe)URL.revokeObjectURL(lastMe.url);lastMe=null}
 /* ---- compare card: yours, then the original, then it waits ---- */
 let cmp=null;const PAST=new Set('went took had saw got made said came told found lost bought ate slept stood swam left thought knew gave ran sent kept felt broke wrote drove spoke met paid sat brought caught forgot chose began fell held heard meant read shut spent taught won wore did been done gone seen taken given'.split(' ')),NOS=new Set('this his yes us its always perhaps sometimes as plus thus gas bus lens news'.split(' '));
 const easy=w=>{const t=w.toLowerCase().replace(/’/g,"'").replace(/^[^a-z]+|[^a-z]+$/g,'');return/^(a|an|the|am|is|are|was|were|has)$/.test(t)||/'(s|m|re|ve|d|ll)$/.test(t)||PAST.has(t)||/[a-z]{2}ed$/.test(t)&&!/(need|speed|feed|indeed|red|bed)$/.test(t)||/[a-z]{2}s$/.test(t)&&!/(ss|us)$/.test(t)&&!NOS.has(t)};
 function cmpShow(w,st){cmp={w,e:list[idx].e};$('cen').innerHTML=w.l.en.split(' ').map(x=>easy(x)?`<mark>${esc(x)}</mark>`:esc(x)).join(' ');$('czh').textContent=w.l.z||'';cmpUi(st);pnUi();ui()}
-function cmpUi(st){const k=fid(cmp.e.n,cmp.w.i),f=fav.has(k);$('rcf').setAttribute('aria-pressed',f);$('rcf').textContent=f?'★ 已加入複習':'☆ 加入複習';$('rcm').classList.toggle('on',st==='me');$('rco').classList.toggle('on',st==='org');$('cst').textContent={me:'正在播你的聲音',org:'正在播原句',wait:'對照看看，聽好了按「繼續」'}[st]}
+function cmpUi(st){const k=fid(cmp.e.n,cmp.w.i),f=fav.has(k);$('rcf').setAttribute('aria-pressed',f);$('rcf').textContent=f?'★ 已加入複習':'☆ 加入複習';$('rcm').disabled=!lastMe;$('rcm').classList.toggle('on',st==='me');$('rco').classList.toggle('on',st==='org');$('cst').textContent={me:'正在播你的聲音',org:'正在播原句',wait:'對照看看，聽好了按「繼續」',none:'沒有收到你的聲音。按「重說一次」；還是不行就到「更多 → 我的錄音」按麥克風測試。'}[st]}
 function cmpHide(){if(!cmp)return;cmp=null;stopAt=null;pnUi()}
 function cmpOrg(){const w=cmp.w;done=w.i;a.currentTime=w.l.s;stopAt=w.l.e+.04;cmpUi('org');play()}
 function cmpGo(){const w=cmp.w;cmpHide();done=w.i;a.currentTime=w.l.e+.04;cur=-1;play();tick()}
 $('rc').onchange=()=>$('rc').checked?micOn():(cmp&&cmpGo(),micOff());
-function recStart(){clipEnd();if(!rcOn||!mic)return;try{const c=[],m=new MediaRecorder(mic);m.ondataavailable=e=>e.data.size&&c.push(e.data);m.chunks=c;m.start();rec=m}catch(e){rec=null}}
-function recStop(keep,w){const m=rec;rec=null;if(!m)return false;if(!keep){m.onstop=null;try{m.stop()}catch(e){}return false}
-  const id=me={w},ee=list[idx].e;m.onstop=()=>{dropMe();const bl=new Blob(m.chunks,{type:m.mimeType});lastMe={url:URL.createObjectURL(bl),w,e:ee};recSave(ee.n,w.i,bl);if(me!==id)return;cmpShow(w,'me');M.src=lastMe.url;M.play().catch(()=>mineEnd())};
-  try{m.stop()}catch(e){me=null;return false}ui();return true}
+async function recStart(w){clipEnd();$('note').textContent='麥克風準備中…';try{await micOpen();if(wait!==w){if(!rec)micRel();return}rec=newRec();const m=rec;meter($('note'),()=>rec===m)}catch(e){rec=null;micRel();if(wait===w)$('note').textContent=micErr(e)}}
+function recStop(keep,w){const m=rec;rec=null;if(!m)return false;$('note').textContent='';if(!keep){m.onstop=null;try{m.stop()}catch(e){}micRel();return false}
+  const id=me={w},ee=list[idx].e;$('note').textContent='處理中…';finish(m).then(bl=>{$('note').textContent='';dropMe();if(bl){lastMe={url:URL.createObjectURL(bl),w,e:ee};recSave(ee.n,w.i,bl)}if(me!==id)return;
+    cmpShow(w,bl?'me':'none');if(!bl){me=null;ui();return}M.src=lastMe.url;M.play().catch(()=>mineEnd())});ui();return true}
 function mineEnd(){if(!me)return;const x=me;me=null;M.pause();if(x.w&&!x.only&&cmp)cmpOrg();else if(x.w&&!x.only)resume(x.w);else if(cmp)cmpUi('wait');ui()}
 M.onended=()=>{if(clip)clipEnd();else if(me)mineEnd()};
 $('rcm').onclick=()=>{if(!lastMe||!cmp)return;stopAt=null;a.pause();me={only:true};M.src=lastMe.url;M.play().catch(()=>mineEnd());cmpUi('me');ui()};
@@ -294,8 +319,8 @@ const mine=l=>l.who&&l.who!=='Everyone'&&(role()==='*'||l.who===role());
 function watch(){if(!on())return;if(!wait&&!a.paused&&!loading){const L=T(list[idx]).lines,t=a.currentTime;
     for(let i=1;i<L.length;i++){const l=L[i];if(i===done||!mine(l))continue;const at=sh.mode==='echo'?l.e:l.s-.05;if(t>=at&&t<at+.3){turn(i,l);break}}}
   requestAnimationFrame(watch)}
-function turn(i,l){done=i;a.pause();const ms=((l.e-l.s)*1.3+.8)*1000;wait={i,l,t:setTimeout(()=>endWait(true),ms)};recStart();
-  const b=$('subs').children[i];if(b){b.style.setProperty('--d',ms+'ms');b.classList.add('you')}tick();ui()}
+function turn(i,l){done=i;a.pause();const ms=((l.e-l.s)*1.3+.8)*1000;const w=wait={i,l,t:0},begin=()=>{if(wait!==w)return;w.t=setTimeout(()=>endWait(true),ms);const b=$('subs').children[i];if(b){b.style.setProperty('--d',ms+'ms');b.classList.add('you')}};rcOn?recStart(w).then(begin):begin();
+  tick();ui()}
 function endWait(go){if(!go)cmpHide();if(!go&&me){me=null;M.pause()}if(!wait)return;const w=wait;clearTimeout(w.t);wait=null;const b=$('subs').children[w.i];if(b)b.classList.remove('you');
   if(go){count('r',1);reveal=w.i;if(!recStop(true,w))resume(w)}else recStop(false);tick();ui()}
 function resume(w){if(sh.mode==='first')a.currentTime=w.l.s;play()}
@@ -310,7 +335,7 @@ $('hide').onchange=()=>{sh.hide=$('hide').checked;store.set('hide',sh.hide);draw
 let log=store.get('log',[]),trans=null,due=0,hid=[];
 const hiddenAt=t=>hid.some(h=>h[0]<=t&&(h[1]===null||h[1]>=t));
 if(document.hidden)hid.push([Date.now(),null]);
-document.addEventListener('visibilitychange',()=>{const n=Date.now();if(document.hidden){hid.push([n,null]);if(rcOn){recStop(false);micOff()}}else{const h=hid[hid.length-1];if(h&&h[1]===null)h[1]=n;awake();
+document.addEventListener('visibilitychange',()=>{const n=Date.now();if(document.hidden){hid.push([n,null]);if(rec||mic){endWait(false);recStop(false);micRel()}}else{const h=hid[hid.length-1];if(h&&h[1]===null)h[1]=n;awake();
   setTimeout(()=>{if(trans&&a.paused)add(false,(Date.now()-trans.due)/1000);draw();showLog()},1500)}});
 const mark=()=>{if(!a.paused&&!loading&&isFinite(a.duration))due=Date.now()+(a.duration-a.currentTime)*1000/a.playbackRate};
 a.addEventListener('timeupdate',()=>{if(loading)return;heardTime();if(slpCheck())return;mark();if(stopAt!==null&&a.currentTime>=stopAt){stopAt=null;a.pause();if(cmp){cmpUi('wait');ui()}}const y=list[idx];if(y&&y.k==='sr'&&seekTo===null&&!srWait){if(y.t.g&&!y.gap&&!document.hidden&&!a.paused&&a.currentTime>=y.t.g&&a.currentTime<y.t.r+.3){y.gap=true;a.pause();srGap=setTimeout(gapEnd,5000);tick();ui();return}
