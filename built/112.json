@@ -1,0 +1,308 @@
+{
+ "n": 112,
+ "level": 2,
+ "title": "Four in the Morning",
+ "zh": "清晨四點的邀約",
+ "grammar": "I'd love to, but… 婉拒",
+ "scene": "社交聊天",
+ "tags": [
+  "禮貌請求"
+ ],
+ "ep": {
+  "dur": 108.7,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.81,
+    "who": "",
+    "en": "這一集，注意拒絕別人的邀請時，怎麼先表示心意，再說理由，不傷感情。"
+   },
+   {
+    "s": 6.81,
+    "e": 10.28,
+    "who": "Lucy",
+    "en": "Wei! I've got the best idea for Sunday. Are you sitting down?",
+    "z": "Wei！我想到一個超棒的星期天計畫。你坐好了嗎？"
+   },
+   {
+    "s": 10.6,
+    "e": 13.12,
+    "who": "Wei",
+    "en": "I'm lying down, actually. What is it?",
+    "z": "其實我躺著。什麼計畫？"
+   },
+   {
+    "s": 13.44,
+    "e": 18.51,
+    "who": "Lucy",
+    "en": "A sunrise hike! We'd leave at four, and we'd be at the top by six. Would you like to come?",
+    "z": "日出登山！四點出發，六點就到山頂。你要來嗎？",
+    "m": [
+     "Would you like to come"
+    ]
+   },
+   {
+    "s": 18.83,
+    "e": 23.5,
+    "who": "Wei",
+    "en": "Four. In the morning. Wow. I'd love to, but I'm not sure I can make it.",
+    "z": "四點。早上的四點。哇。我很想，但我不確定能不能去。",
+    "m": [
+     "I'd love to, but"
+    ]
+   },
+   {
+    "s": 23.82,
+    "e": 25.23,
+    "who": "Lucy",
+    "en": "Do you have plans?",
+    "z": "你有事嗎？"
+   },
+   {
+    "s": 25.55,
+    "e": 28.11,
+    "who": "Wei",
+    "en": "Sort of. I'd planned to catch up on some sleep.",
+    "z": "算是吧，我本來打算補眠。",
+    "m": [
+     "I'd planned to"
+    ]
+   },
+   {
+    "s": 28.43,
+    "e": 33.23,
+    "who": "Lucy",
+    "en": "You can sleep when you're old! There's a waterfall, and the light is out of this world.",
+    "z": "老了再睡就好！那邊有瀑布，光線美得不像真的。"
+   },
+   {
+    "s": 33.55,
+    "e": 37.63,
+    "who": "Wei",
+    "en": "It sounds incredible. It's just that I've had a really long week.",
+    "z": "聽起來很棒，只是我這個禮拜真的很累。",
+    "m": [
+     "It's just that"
+    ]
+   },
+   {
+    "s": 37.95,
+    "e": 39.91,
+    "who": "Lucy",
+    "en": "What if I carried your camera?",
+    "z": "如果我幫你背相機呢？"
+   },
+   {
+    "s": 40.23,
+    "e": 44.33,
+    "who": "Wei",
+    "en": "That's really kind of you. I'm just not much of a mountain person.",
+    "z": "你人真好。我只是不太適合爬山。",
+    "m": [
+     "That's really kind of you",
+     "I'm just not much of"
+    ]
+   },
+   {
+    "s": 44.65,
+    "e": 47.64,
+    "who": "Lucy",
+    "en": "You've got great legs for it. You walk all over town.",
+    "z": "你的腿很適合啊，你整個城市走透透。"
+   },
+   {
+    "s": 47.96,
+    "e": 52.19,
+    "who": "Wei",
+    "en": "That's because towns have coffee shops. Could I take a rain check?",
+    "z": "那是因為城市裡有咖啡店。可以改天嗎？",
+    "m": [
+     "Could I take a rain check"
+    ]
+   },
+   {
+    "s": 52.51,
+    "e": 55.97,
+    "who": "Lucy",
+    "en": "You took a rain check last time. And the time before that.",
+    "z": "你上次就說改天了，上上次也是。"
+   },
+   {
+    "s": 56.29,
+    "e": 60.24,
+    "who": "Wei",
+    "en": "Did I? I don't want to let you down. How high is it, exactly?",
+    "z": "是嗎？我不想讓你失望。到底有多高？",
+    "m": [
+     "I don't want to let you down"
+    ]
+   },
+   {
+    "s": 60.56,
+    "e": 62.95,
+    "who": "Lucy",
+    "en": "Not that high. There might be a few ropes.",
+    "z": "沒有很高，可能有幾段要拉繩子。"
+   },
+   {
+    "s": 63.27,
+    "e": 68.0,
+    "who": "Wei",
+    "en": "Ropes? Okay, Lucy, I'm going to be straight with you. Heights make me dizzy.",
+    "z": "繩子？好，Lucy，我老實跟你說，我怕高，會頭暈。"
+   },
+   {
+    "s": 68.32,
+    "e": 71.79,
+    "who": "Lucy",
+    "en": "Oh! Why didn't you just say so? I thought you didn't want to hang out.",
+    "z": "喔！你怎麼不直接說？我還以為你不想一起出來玩。"
+   },
+   {
+    "s": 72.11,
+    "e": 76.53,
+    "who": "Wei",
+    "en": "No! Not at all! I felt silly, so I kept beating around the bush.",
+    "z": "沒有！完全不是！我覺得很蠢，所以一直拐彎抹角。"
+   },
+   {
+    "s": 76.85,
+    "e": 79.66,
+    "who": "Lucy",
+    "en": "You're the worst liar I know. Your voice goes up.",
+    "z": "你是我認識最不會說謊的人，你聲音會變高。"
+   },
+   {
+    "s": 79.98,
+    "e": 80.98,
+    "who": "Wei",
+    "en": "It does not.",
+    "z": "才沒有。"
+   },
+   {
+    "s": 81.3,
+    "e": 85.35,
+    "who": "Lucy",
+    "en": "It just did. Okay, so no mountains. What would you actually enjoy?",
+    "z": "剛剛就變高了。好，那就不爬山。你真正想做什麼？"
+   },
+   {
+    "s": 85.67,
+    "e": 90.62,
+    "who": "Wei",
+    "en": "Something flat. At a decent hour. Would you be up for the old harbor instead?",
+    "z": "平的地方，時間正常一點。改去舊港口你可以嗎？",
+    "m": [
+     "Would you be up for"
+    ]
+   },
+   {
+    "s": 90.94,
+    "e": 93.6,
+    "who": "Lucy",
+    "en": "The harbor has doors. Lots of doors. I'm in!",
+    "z": "港口有門，很多門。我要去！"
+   },
+   {
+    "s": 93.92,
+    "e": 96.17,
+    "who": "Wei",
+    "en": "Perfect. How does eight o'clock sound?",
+    "z": "太好了。八點怎麼樣？"
+   },
+   {
+    "s": 96.49,
+    "e": 97.34,
+    "who": "Lucy",
+    "en": "Six.",
+    "z": "六點。"
+   },
+   {
+    "s": 97.66,
+    "e": 99.51,
+    "who": "Wei",
+    "en": "Seven, and I'll bring breakfast.",
+    "z": "七點，我帶早餐。"
+   },
+   {
+    "s": 99.83,
+    "e": 103.37,
+    "who": "Lucy",
+    "en": "Deal. See? That was easy. Next time, just tell me the truth.",
+    "z": "成交。你看，很簡單吧。下次直接說實話就好。"
+   },
+   {
+    "s": 103.69,
+    "e": 107.35,
+    "who": "Wei",
+    "en": "I will. Um, Lucy? I also don't like waterfalls.",
+    "z": "我會的。呃，Lucy？我也不喜歡瀑布。"
+   }
+  ],
+  "f": "audio/ep112-90be3888.mp3",
+  "b": 870189
+ },
+ "rv": {
+  "dur": 37.1,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.98,
+    "who": "中文",
+    "en": "我很想，但我不確定能不能去。",
+    "q": 1
+   },
+   {
+    "s": 6.98,
+    "e": 9.64,
+    "who": "Wei",
+    "en": "I'd love to, but I'm not sure I can make it.",
+    "why": "婉拒時先說 I'd love to，再接 but；make it 是能夠到場。"
+   },
+   {
+    "s": 11.24,
+    "e": 12.29,
+    "who": "中文",
+    "en": "可以改天嗎？",
+    "q": 1
+   },
+   {
+    "s": 16.29,
+    "e": 17.9,
+    "who": "Wei",
+    "en": "Could I take a rain check?",
+    "why": "take a rain check 是這次不行、下次再約，語氣比直接說不要好。"
+   },
+   {
+    "s": 19.5,
+    "e": 20.92,
+    "who": "中文",
+    "en": "我不想讓你失望。",
+    "q": 1
+   },
+   {
+    "s": 24.92,
+    "e": 26.55,
+    "who": "Wei",
+    "en": "I don't want to let you down.",
+    "why": "let someone down 是讓人失望；you 放在中間。"
+   },
+   {
+    "s": 28.15,
+    "e": 29.65,
+    "who": "中文",
+    "en": "我一直拐彎抹角。",
+    "q": 1
+   },
+   {
+    "s": 33.65,
+    "e": 35.49,
+    "who": "Wei",
+    "en": "I kept beating around the bush.",
+    "why": "beat around the bush 是不講重點、繞圈子；kept 後面接 ing。"
+   }
+  ],
+  "f": "audio/rv112-ee13ea9d.mp3",
+  "b": 297453
+ }
+}

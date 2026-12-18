@@ -1,0 +1,316 @@
+{
+ "n": 110,
+ "level": 2,
+ "title": "Table Nine",
+ "zh": "第九桌",
+ "grammar": "附加問句：isn't it? / don't you?",
+ "scene": "社交聊天",
+ "tags": [
+  "問句與間接問句"
+ ],
+ "ep": {
+  "dur": 106.0,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.12,
+    "who": "",
+    "en": "這一集，注意跟剛認識的人聊天，句尾怎麼加一個小問句，讓對方容易接話。"
+   },
+   {
+    "s": 7.12,
+    "e": 9.62,
+    "who": "Stranger",
+    "en": "Is this seat taken? Lovely wedding, isn't it?",
+    "z": "這個位子有人坐嗎？好美的婚禮，對不對？",
+    "m": [
+     "isn't it"
+    ]
+   },
+   {
+    "s": 9.94,
+    "e": 14.1,
+    "who": "Wei",
+    "en": "It is. Please, go ahead. The flowers are gorgeous, aren't they?",
+    "z": "對啊，請坐。花好漂亮，對吧？",
+    "m": [
+     "aren't they"
+    ]
+   },
+   {
+    "s": 14.42,
+    "e": 16.76,
+    "who": "Stranger",
+    "en": "They are. You're a friend of the groom, aren't you?",
+    "z": "對啊。你是新郎的朋友，對不對？",
+    "m": [
+     "aren't you"
+    ]
+   },
+   {
+    "s": 17.08,
+    "e": 20.83,
+    "who": "Wei",
+    "en": "Sort of. We used to play basketball together. How about you?",
+    "z": "算是吧，我們以前一起打籃球。你呢？"
+   },
+   {
+    "s": 21.15,
+    "e": 23.65,
+    "who": "Stranger",
+    "en": "I went to school with the bride. We go way back.",
+    "z": "我跟新娘是同學，認識很久了。"
+   },
+   {
+    "s": 23.97,
+    "e": 27.75,
+    "who": "Wei",
+    "en": "That's nice. You don't happen to know when the food's coming, do you?",
+    "z": "真好。你該不會剛好知道什麼時候上菜吧？",
+    "m": [
+     "do you"
+    ]
+   },
+   {
+    "s": 28.07,
+    "e": 31.55,
+    "who": "Stranger",
+    "en": "I wish! I skipped breakfast for this. The speeches do go on, don't they?",
+    "z": "我也想知道！我為了這餐沒吃早餐。致詞還真長，對不對？",
+    "m": [
+     "don't they"
+    ]
+   },
+   {
+    "s": 31.87,
+    "e": 36.88,
+    "who": "Wei",
+    "en": "That uncle's been talking for half an hour. He hasn't mentioned the couple once, has he?",
+    "z": "那位叔叔已經講了半小時，一次都沒提到新人，對吧？",
+    "m": [
+     "has he"
+    ]
+   },
+   {
+    "s": 37.2,
+    "e": 39.67,
+    "who": "Stranger",
+    "en": "Not once. We've heard all about his boat, though.",
+    "z": "一次都沒有，倒是把他的船講得一清二楚。"
+   },
+   {
+    "s": 39.99,
+    "e": 43.52,
+    "who": "Wei",
+    "en": "I feel like I could sail it home. I'm Wei, by the way.",
+    "z": "我覺得我都可以把它開回家了。對了，我是 Wei。"
+   },
+   {
+    "s": 43.84,
+    "e": 47.24,
+    "who": "Stranger",
+    "en": "Nice to meet you. So, what do you do when you're not starving at weddings?",
+    "z": "很高興認識你。那，你沒在婚禮上挨餓的時候，是做什麼的？"
+   },
+   {
+    "s": 47.56,
+    "e": 53.65,
+    "who": "Wei",
+    "en": "I make coatings. The thin layer on your phone screen. It's not exactly party talk, is it?",
+    "z": "我做塗層，就是你手機螢幕上那層薄薄的東西。不太適合聚會聊，對吧？",
+    "m": [
+     "is it"
+    ]
+   },
+   {
+    "s": 53.97,
+    "e": 56.95,
+    "who": "Stranger",
+    "en": "Are you kidding? I drop mine twice a day. I owe you a drink!",
+    "z": "開什麼玩笑？我手機一天摔兩次，我欠你一杯！"
+   },
+   {
+    "s": 57.27,
+    "e": 60.8,
+    "who": "Wei",
+    "en": "Finally, somebody who appreciates my work. And you?",
+    "z": "終於有人懂得欣賞我的工作了。你呢？"
+   },
+   {
+    "s": 61.12,
+    "e": 64.22,
+    "who": "Stranger",
+    "en": "I'm a vet. Mostly cats. I've got the scratches to prove it.",
+    "z": "我是獸醫，主要看貓，我有抓痕為證。"
+   },
+   {
+    "s": 64.54,
+    "e": 67.5,
+    "who": "Wei",
+    "en": "Then you could use a good coating yourself, couldn't you?",
+    "z": "那你自己也需要一層好的塗層，對吧？",
+    "m": [
+     "couldn't you"
+    ]
+   },
+   {
+    "s": 67.82,
+    "e": 71.17,
+    "who": "Stranger",
+    "en": "Ha! I'll bear that in mind. Oh, look! The kitchen doors are opening!",
+    "z": "哈！我會記住的。喔，你看！廚房的門打開了！"
+   },
+   {
+    "s": 71.49,
+    "e": 75.27,
+    "who": "Wei",
+    "en": "False alarm. It's just the cake. Wow, that's a tall cake.",
+    "z": "虛驚一場，只是蛋糕。哇，好高的蛋糕。"
+   },
+   {
+    "s": 75.59,
+    "e": 77.31,
+    "who": "Stranger",
+    "en": "It's leaning a little, isn't it?",
+    "z": "它有點歪，對不對？",
+    "m": [
+     "isn't it"
+    ]
+   },
+   {
+    "s": 77.63,
+    "e": 81.28,
+    "who": "Wei",
+    "en": "It is. It's leaning a lot. Somebody should say something.",
+    "z": "對，歪得很厲害。應該有人說一聲。"
+   },
+   {
+    "s": 81.6,
+    "e": 84.37,
+    "who": "Stranger",
+    "en": "The uncle's walking backward. He can't see it, can he?",
+    "z": "那位叔叔在倒退走，他看不到，對吧？",
+    "m": [
+     "can he"
+    ]
+   },
+   {
+    "s": 84.69,
+    "e": 86.66,
+    "who": "Wei",
+    "en": "Excuse me! Sir! Behind you!",
+    "z": "不好意思！先生！你後面！"
+   },
+   {
+    "s": 86.98,
+    "e": 88.9,
+    "who": "Stranger",
+    "en": "You caught it! You actually caught it!",
+    "z": "你接住了！你真的接住了！"
+   },
+   {
+    "s": 89.22,
+    "e": 92.69,
+    "who": "Wei",
+    "en": "I caught most of it. The rest is in my hair, isn't it?",
+    "z": "大部分接住了，剩下的在我頭髮上，對吧？",
+    "m": [
+     "isn't it"
+    ]
+   },
+   {
+    "s": 93.01,
+    "e": 96.18,
+    "who": "Stranger",
+    "en": "Hold still. Mm. Vanilla. Well, at least we know what's for dessert.",
+    "z": "別動。嗯，香草口味。好吧，至少知道甜點是什麼了。"
+   },
+   {
+    "s": 96.5,
+    "e": 98.41,
+    "who": "Wei",
+    "en": "Is everybody looking at us?",
+    "z": "大家都在看我們嗎？"
+   },
+   {
+    "s": 98.73,
+    "e": 101.48,
+    "who": "Stranger",
+    "en": "The whole room. Smile. You're going to be in every photo.",
+    "z": "全場都在看。笑一個，每張照片都會有你。"
+   },
+   {
+    "s": 101.8,
+    "e": 104.67,
+    "who": "Wei",
+    "en": "I came here hoping nobody would notice me.",
+    "z": "我來的時候，還希望沒有人會注意到我。"
+   }
+  ],
+  "f": "audio/ep110-b6a9c8d9.mp3",
+  "b": 848685
+ },
+ "rv": {
+  "dur": 37.5,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.24,
+    "who": "中文",
+    "en": "好美的婚禮，對不對？",
+    "q": 1
+   },
+   {
+    "s": 6.24,
+    "e": 7.98,
+    "who": "Stranger",
+    "en": "Lovely wedding, isn't it?",
+    "why": "附加問句讓對方容易接話；前面肯定，後面就用否定的 isn't it。"
+   },
+   {
+    "s": 9.58,
+    "e": 11.69,
+    "who": "中文",
+    "en": "他一次都沒提到新人，對吧？",
+    "q": 1
+   },
+   {
+    "s": 15.69,
+    "e": 18.04,
+    "who": "Wei",
+    "en": "He hasn't mentioned the couple once, has he?",
+    "why": "前面是否定 hasn't，後面就用肯定的 has he。"
+   },
+   {
+    "s": 19.64,
+    "e": 21.09,
+    "who": "中文",
+    "en": "我們認識很久了。",
+    "q": 1
+   },
+   {
+    "s": 25.09,
+    "e": 26.34,
+    "who": "Stranger",
+    "en": "We go way back.",
+    "why": "go way back 是認識很多年的老交情，用現在式。"
+   },
+   {
+    "s": 27.94,
+    "e": 29.66,
+    "who": "中文",
+    "en": "虛驚一場，只是蛋糕。",
+    "q": 1
+   },
+   {
+    "s": 33.66,
+    "e": 35.86,
+    "who": "Wei",
+    "en": "False alarm. It's just the cake.",
+    "why": "原本指假警報，以為要發生什麼，結果沒事時說的。"
+   }
+  ],
+  "f": "audio/rv110-7bc4d312.mp3",
+  "b": 300333
+ }
+}

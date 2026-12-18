@@ -1,0 +1,305 @@
+{
+ "n": 111,
+ "level": 2,
+ "title": "Forty Seven Teapots",
+ "zh": "四十七個茶壺",
+ "grammar": "was used / has been blocked",
+ "scene": "電話與預約",
+ "tags": [
+  "被動語態"
+ ],
+ "ep": {
+  "dur": 114.3,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.47,
+    "who": "",
+    "en": "這一集，注意銀行說卡片怎麼了的時候，常用被動的說法，因為不知道是誰做的。"
+   },
+   {
+    "s": 7.47,
+    "e": 11.7,
+    "who": "Agent",
+    "en": "Good afternoon, this is the card security team. Is this a good time?",
+    "z": "午安，這裡是信用卡安全部門，請問方便說話嗎？"
+   },
+   {
+    "s": 12.02,
+    "e": 15.27,
+    "who": "Wei",
+    "en": "It depends. How do I know you're really from the bank?",
+    "z": "不一定。我怎麼知道你真的是銀行的人？"
+   },
+   {
+    "s": 15.59,
+    "e": 19.83,
+    "who": "Agent",
+    "en": "That's a smart question. Please hang up and call the number on the back of your card.",
+    "z": "這問題問得好。請掛斷電話，打卡片背面的號碼。"
+   },
+   {
+    "s": 20.15,
+    "e": 22.79,
+    "who": "Wei",
+    "en": "Really? Okay. I'll do that right now.",
+    "z": "真的？好，我現在就打。"
+   },
+   {
+    "s": 23.11,
+    "e": 26.96,
+    "who": "Agent",
+    "en": "Card security, how may I help? Ah, it's you. Thank you for checking.",
+    "z": "信用卡安全部門，請問需要什麼協助？啊，是您，謝謝您的確認。"
+   },
+   {
+    "s": 27.28,
+    "e": 30.2,
+    "who": "Wei",
+    "en": "Better safe than sorry. So, what's going on?",
+    "z": "小心駛得萬年船。那，發生什麼事了？"
+   },
+   {
+    "s": 30.52,
+    "e": 34.15,
+    "who": "Agent",
+    "en": "Your card was used this morning to buy forty-seven teapots.",
+    "z": "您的卡今天早上被用來買了四十七個茶壺。",
+    "m": [
+     "Your card was used"
+    ]
+   },
+   {
+    "s": 34.47,
+    "e": 37.42,
+    "who": "Wei",
+    "en": "Forty-seven? I don't even drink tea at home!",
+    "z": "四十七個？我在家根本不喝茶！"
+   },
+   {
+    "s": 37.74,
+    "e": 42.6,
+    "who": "Agent",
+    "en": "We thought it looked unusual. So the payment has been stopped, and your card's been blocked for now.",
+    "z": "我們覺得不太尋常，所以付款已經攔下來了，您的卡也先暫停使用。",
+    "m": [
+     "the payment has been stopped",
+     "your card's been blocked"
+    ]
+   },
+   {
+    "s": 42.92,
+    "e": 45.71,
+    "who": "Wei",
+    "en": "Phew. So nothing's been taken from my account?",
+    "z": "呼。所以我的錢沒有被扣走？",
+    "m": [
+     "nothing's been taken"
+    ]
+   },
+   {
+    "s": 46.03,
+    "e": 48.12,
+    "who": "Agent",
+    "en": "Not a cent. It was caught in time.",
+    "z": "一毛都沒有，及時攔下來了。",
+    "m": [
+     "It was caught"
+    ]
+   },
+   {
+    "s": 48.44,
+    "e": 51.34,
+    "who": "Wei",
+    "en": "That's a weight off my mind. Where were they bought?",
+    "z": "我放心多了。是在哪裡買的？"
+   },
+   {
+    "s": 51.66,
+    "e": 55.98,
+    "who": "Agent",
+    "en": "On a website called Teapot Heaven. The order was placed at two in the morning.",
+    "z": "一個叫「茶壺天堂」的網站，凌晨兩點下的單。",
+    "m": [
+     "The order was placed"
+    ]
+   },
+   {
+    "s": 56.3,
+    "e": 59.84,
+    "who": "Wei",
+    "en": "I was sound asleep at two. Was there a delivery address?",
+    "z": "凌晨兩點我睡得正熟。有送貨地址嗎？"
+   },
+   {
+    "s": 60.16,
+    "e": 64.71,
+    "who": "Agent",
+    "en": "There was, but I'm not able to share it. Do you know how your details might have been stolen?",
+    "z": "有，但我不方便透露。您知道資料可能是怎麼外洩的嗎？",
+    "m": [
+     "your details might have been stolen"
+    ]
+   },
+   {
+    "s": 65.03,
+    "e": 71.29,
+    "who": "Wei",
+    "en": "No idea. Wait. I did get a strange message last week. It said I'd won a free kettle.",
+    "z": "沒概念。等等，我上禮拜收到一封怪怪的訊息，說我中了一個免費的水壺。"
+   },
+   {
+    "s": 71.61,
+    "e": 73.1,
+    "who": "Agent",
+    "en": "And did you click on it?",
+    "z": "那您有點進去嗎？"
+   },
+   {
+    "s": 73.42,
+    "e": 76.03,
+    "who": "Wei",
+    "en": "I'm not proud of it. I needed a kettle.",
+    "z": "說來丟臉，我剛好需要一個水壺。"
+   },
+   {
+    "s": 76.35,
+    "e": 79.77,
+    "who": "Agent",
+    "en": "It happens to a lot of people. They're very good at what they do.",
+    "z": "很多人都會遇到，他們手法很高明。"
+   },
+   {
+    "s": 80.09,
+    "e": 83.38,
+    "who": "Wei",
+    "en": "So what happens now? Do I have to fill anything in?",
+    "z": "那現在怎麼辦？我需要填什麼嗎？"
+   },
+   {
+    "s": 83.7,
+    "e": 88.34,
+    "who": "Agent",
+    "en": "Just one short form. A new card will be sent to you within five working days.",
+    "z": "只要一張簡單的表格，新卡五個工作天內會寄給您。",
+    "m": [
+     "A new card will be sent"
+    ]
+   },
+   {
+    "s": 88.66,
+    "e": 91.43,
+    "who": "Wei",
+    "en": "Great. And I'll never click on a free kettle again.",
+    "z": "太好了，我再也不會點免費水壺了。"
+   },
+   {
+    "s": 91.75,
+    "e": 95.93,
+    "who": "Agent",
+    "en": "Remember, we'll never ask for your password. If anybody does, just hang up.",
+    "z": "請記得，我們絕對不會問您的密碼。有人問的話，直接掛掉。"
+   },
+   {
+    "s": 96.25,
+    "e": 100.37,
+    "who": "Wei",
+    "en": "Got it. Can I ask you something? Who needs forty-seven teapots?",
+    "z": "了解。我可以問一件事嗎？誰會需要四十七個茶壺？"
+   },
+   {
+    "s": 100.69,
+    "e": 104.29,
+    "who": "Agent",
+    "en": "Between you and me, the whole office has been wondering all day.",
+    "z": "偷偷跟您說，我們整個辦公室想了一整天。"
+   },
+   {
+    "s": 104.61,
+    "e": 106.7,
+    "who": "Wei",
+    "en": "Maybe they also won a free kettle.",
+    "z": "搞不好他們也中了免費水壺。"
+   },
+   {
+    "s": 107.02,
+    "e": 110.0,
+    "who": "Agent",
+    "en": "That's the best theory so far, sir. I'll pass it on.",
+    "z": "這是目前最好的推論，先生，我會轉告大家。"
+   },
+   {
+    "s": 110.32,
+    "e": 112.94,
+    "who": "Wei",
+    "en": "Please do. And thanks for looking out for me.",
+    "z": "麻煩了。也謝謝你們幫我留意。"
+   }
+  ],
+  "f": "audio/ep111-5a21cc10.mp3",
+  "b": 914733
+ },
+ "rv": {
+  "dur": 37.7,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.78,
+    "who": "中文",
+    "en": "你的卡今天早上被使用了。",
+    "q": 1
+   },
+   {
+    "s": 6.78,
+    "e": 8.85,
+    "who": "Agent",
+    "en": "Your card was used this morning.",
+    "why": "不知道是誰用的，用被動；this morning 已經過去，用 was。"
+   },
+   {
+    "s": 10.45,
+    "e": 12.39,
+    "who": "中文",
+    "en": "你的卡目前已經被停用。",
+    "q": 1
+   },
+   {
+    "s": 16.39,
+    "e": 18.36,
+    "who": "Agent",
+    "en": "Your card's been blocked for now.",
+    "why": "動作已完成、現在還有影響，用 has been；card's 是 card has。"
+   },
+   {
+    "s": 19.96,
+    "e": 21.23,
+    "who": "中文",
+    "en": "我放心多了。",
+    "q": 1
+   },
+   {
+    "s": 25.23,
+    "e": 26.95,
+    "who": "Wei",
+    "en": "That's a weight off my mind.",
+    "why": "像心裡一塊石頭落地，聽到好消息鬆一口氣時說。"
+   },
+   {
+    "s": 28.55,
+    "e": 30.55,
+    "who": "中文",
+    "en": "小心一點總比後悔好。",
+    "q": 1
+   },
+   {
+    "s": 34.55,
+    "e": 36.08,
+    "who": "Wei",
+    "en": "Better safe than sorry.",
+    "why": "固定說法，解釋自己為什麼要多確認一次。"
+   }
+  ],
+  "f": "audio/rv111-060e2b98.mp3",
+  "b": 302253
+ }
+}

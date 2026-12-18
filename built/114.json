@@ -1,0 +1,326 @@
+{
+ "n": 114,
+ "level": 2,
+ "title": "Cozy and Full of Character",
+ "zh": "溫馨又有特色",
+ "grammar": "disappointed / disappointing 等",
+ "scene": "生活大小事",
+ "tags": [
+  "形容詞 -ed / -ing"
+ ],
+ "ep": {
+  "dur": 110.1,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.95,
+    "who": "",
+    "en": "這一集，注意看房子的時候，人的心情和房子給人的感覺，用的字尾不一樣。"
+   },
+   {
+    "s": 6.95,
+    "e": 10.25,
+    "who": "Agent",
+    "en": "Welcome, gentlemen! You're going to be amazed by this one.",
+    "z": "歡迎兩位！這間一定會讓你們很驚豔。",
+    "m": [
+     "amazed"
+    ]
+   },
+   {
+    "s": 10.57,
+    "e": 14.28,
+    "who": "Ben",
+    "en": "The ad said cozy and full of character. I'm really excited.",
+    "z": "廣告說溫馨又有特色，我超興奮的。",
+    "m": [
+     "excited"
+    ]
+   },
+   {
+    "s": 14.6,
+    "e": 18.71,
+    "who": "Wei",
+    "en": "Cozy usually means tiny, Ben. Let's keep an open mind.",
+    "z": "溫馨通常就是很小，Ben。先別想太多。"
+   },
+   {
+    "s": 19.03,
+    "e": 21.31,
+    "who": "Agent",
+    "en": "And here it is! This is the living room.",
+    "z": "就是這裡！這是客廳。"
+   },
+   {
+    "s": 21.63,
+    "e": 23.51,
+    "who": "Wei",
+    "en": "Where? I only see a corridor.",
+    "z": "哪裡？我只看到一條走廊。"
+   },
+   {
+    "s": 23.83,
+    "e": 25.43,
+    "who": "Agent",
+    "en": "You're standing in it, sir.",
+    "z": "先生，您就站在裡面。"
+   },
+   {
+    "s": 25.75,
+    "e": 28.76,
+    "who": "Ben",
+    "en": "It's a bit smaller than I pictured. Where's the bedroom?",
+    "z": "比我想像的小一點。臥室呢？"
+   },
+   {
+    "s": 29.08,
+    "e": 31.71,
+    "who": "Agent",
+    "en": "Same room. It's a very exciting concept.",
+    "z": "同一間，這是很令人興奮的概念。",
+    "m": [
+     "exciting"
+    ]
+   },
+   {
+    "s": 32.03,
+    "e": 34.68,
+    "who": "Wei",
+    "en": "What's that noise? It sounds like a train.",
+    "z": "那是什麼聲音？聽起來像火車。"
+   },
+   {
+    "s": 35.0,
+    "e": 39.15,
+    "who": "Agent",
+    "en": "That's the train. It's only every six minutes. People find it relaxing.",
+    "z": "那就是火車，六分鐘才一班，很多人覺得很療癒。",
+    "m": [
+     "relaxing"
+    ]
+   },
+   {
+    "s": 39.47,
+    "e": 41.53,
+    "who": "Ben",
+    "en": "I'd be exhausted in a week.",
+    "z": "我一個禮拜就會累垮。",
+    "m": [
+     "exhausted"
+    ]
+   },
+   {
+    "s": 41.85,
+    "e": 46.32,
+    "who": "Wei",
+    "en": "The photo showed a balcony with a sea view. I was pretty impressed by that.",
+    "z": "照片上有看得到海的陽台，那個我還滿佩服的。",
+    "m": [
+     "impressed"
+    ]
+   },
+   {
+    "s": 46.64,
+    "e": 50.69,
+    "who": "Agent",
+    "en": "Ah, yes. If you lean out of this window and look left, there's a poster of the sea.",
+    "z": "喔對。您從這扇窗戶探出去往左看，有一張海的海報。"
+   },
+   {
+    "s": 51.01,
+    "e": 54.79,
+    "who": "Wei",
+    "en": "That's a travel agency. It's on the other side of the street.",
+    "z": "那是旅行社，在馬路對面。"
+   },
+   {
+    "s": 55.11,
+    "e": 57.83,
+    "who": "Ben",
+    "en": "Well, that's disappointing. And what's this door?",
+    "z": "嗯，真讓人失望。這扇門是什麼？",
+    "m": [
+     "disappointing"
+    ]
+   },
+   {
+    "s": 58.15,
+    "e": 61.83,
+    "who": "Agent",
+    "en": "That's the bathroom. The shower is above the toilet, so you save time.",
+    "z": "浴室。蓮蓬頭在馬桶上方，可以省時間。"
+   },
+   {
+    "s": 62.15,
+    "e": 65.96,
+    "who": "Wei",
+    "en": "I'm confused. Is that the kitchen sink, or the bathroom sink?",
+    "z": "我搞糊塗了。那是廚房的水槽，還是浴室的洗手台？",
+    "m": [
+     "confused"
+    ]
+   },
+   {
+    "s": 66.28,
+    "e": 69.81,
+    "who": "Agent",
+    "en": "Yes. It's very surprising, isn't it? Two for the price of one.",
+    "z": "都是。很讓人驚喜吧？買一送一。",
+    "m": [
+     "surprising"
+    ]
+   },
+   {
+    "s": 70.13,
+    "e": 74.12,
+    "who": "Ben",
+    "en": "Wei, can I have a word? I'm embarrassed to say this, but I kind of like it.",
+    "z": "Wei，借一步說話。說來不好意思，但我有點喜歡。",
+    "m": [
+     "embarrassed"
+    ]
+   },
+   {
+    "s": 74.44,
+    "e": 78.13,
+    "who": "Wei",
+    "en": "You like it? Ben, you can touch all four walls at once!",
+    "z": "你喜歡？Ben，你可以同時摸到四面牆耶！"
+   },
+   {
+    "s": 78.45,
+    "e": 82.61,
+    "who": "Ben",
+    "en": "Exactly! I'd never have to get up. I could turn off the light with my foot.",
+    "z": "就是啊！我永遠不用起床，用腳就可以關燈。"
+   },
+   {
+    "s": 82.93,
+    "e": 87.25,
+    "who": "Wei",
+    "en": "That's the most depressing thing I've ever heard. How much is the rent?",
+    "z": "這是我聽過最令人沮喪的話。租金多少？",
+    "m": [
+     "depressing"
+    ]
+   },
+   {
+    "s": 87.57,
+    "e": 90.27,
+    "who": "Agent",
+    "en": "Twenty-five thousand. Plus the character fee.",
+    "z": "兩萬五，外加特色費。"
+   },
+   {
+    "s": 90.59,
+    "e": 94.12,
+    "who": "Wei",
+    "en": "The what? You can't be serious. For a cupboard with a train in it?",
+    "z": "什麼費？你不是認真的吧。一個裡面有火車的櫃子要這個價？"
+   },
+   {
+    "s": 94.44,
+    "e": 97.33,
+    "who": "Ben",
+    "en": "Okay, now I'm shocked. That's a total rip-off.",
+    "z": "好，這下我嚇到了，根本是坑人。",
+    "m": [
+     "shocked"
+    ]
+   },
+   {
+    "s": 97.65,
+    "e": 100.04,
+    "who": "Wei",
+    "en": "Thanks for your time, but I think we'll pass.",
+    "z": "謝謝你抽空，但我們還是算了。"
+   },
+   {
+    "s": 100.36,
+    "e": 104.66,
+    "who": "Agent",
+    "en": "Wait! I've got another one. It's charming, it's rustic, and it's very close to nature.",
+    "z": "等等！我還有一間，迷人、有鄉村風，還非常接近大自然。"
+   },
+   {
+    "s": 104.98,
+    "e": 106.79,
+    "who": "Wei",
+    "en": "Let me guess. There's no roof.",
+    "z": "讓我猜，沒有屋頂。"
+   },
+   {
+    "s": 107.11,
+    "e": 108.83,
+    "who": "Agent",
+    "en": "You've seen it already, sir?",
+    "z": "先生，您已經看過了？"
+   }
+  ],
+  "f": "audio/ep114-f8b697e4.mp3",
+  "b": 881901
+ },
+ "rv": {
+  "dur": 37.0,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.74,
+    "who": "中文",
+    "en": "真讓人失望。",
+    "q": 1
+   },
+   {
+    "s": 5.74,
+    "e": 7.62,
+    "who": "Ben",
+    "en": "Well, that's disappointing.",
+    "why": "東西讓人失望用 disappointing；人感到失望用 disappointed。"
+   },
+   {
+    "s": 9.22,
+    "e": 11.65,
+    "who": "中文",
+    "en": "我搞糊塗了，那是廚房的水槽嗎？",
+    "q": 1
+   },
+   {
+    "s": 15.65,
+    "e": 18.34,
+    "who": "Wei",
+    "en": "I'm confused. Is that the kitchen sink?",
+    "why": "人覺得困惑用 confused；說 I'm confusing 會變成我讓別人搞不懂。"
+   },
+   {
+    "s": 19.94,
+    "e": 21.11,
+    "who": "中文",
+    "en": "根本是坑人。",
+    "q": 1
+   },
+   {
+    "s": 25.11,
+    "e": 26.95,
+    "who": "Ben",
+    "en": "That's a total rip-off.",
+    "why": "rip-off 是價格離譜、被敲竹槓，口語用，前面要有 a。"
+   },
+   {
+    "s": 28.55,
+    "e": 30.1,
+    "who": "中文",
+    "en": "我想我們還是算了。",
+    "q": 1
+   },
+   {
+    "s": 34.1,
+    "e": 35.41,
+    "who": "Wei",
+    "en": "I think we'll pass.",
+    "why": "pass 是婉拒、不要了；用 we'll 表示當下決定，比 no 客氣。"
+   }
+  ],
+  "f": "audio/rv114-9bb3e59f.mp3",
+  "b": 296685
+ }
+}
