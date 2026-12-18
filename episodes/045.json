@@ -1,0 +1,185 @@
+{
+ "n": 45,
+ "level": 2,
+ "title": "Somebody Else's Soup",
+ "zh": "別人的湯",
+ "scene": "餐廳與購物",
+ "tags": [
+  "禮貌請求"
+ ],
+ "grammar": "Could I get… / Can we have…",
+ "intro": "這一集，注意在餐廳反映問題的時候，怎麼說才客氣又不失立場。",
+ "lines": [
+  {
+   "who": "Staff",
+   "en": "Here we are. One seafood soup and one fried rice. Enjoy.",
+   "z": "來，一碗海鮮湯、一份炒飯，請慢用。"
+  },
+  {
+   "who": "Emma",
+   "en": "Wei. That isn't what you ordered.",
+   "z": "Wei，這不是你點的。"
+  },
+  {
+   "who": "Wei",
+   "en": "It's fine. I don't want to make a fuss.",
+   "z": "沒關係，我不想小題大作。"
+  },
+  {
+   "who": "Emma",
+   "en": "You ordered beef noodles. That soup is looking at you.",
+   "z": "你點的是牛肉麵。那碗湯正在看著你耶。"
+  },
+  {
+   "who": "Wei",
+   "en": "It does have a lot of eyes. Okay. Excuse me?",
+   "z": "眼睛是滿多的。好吧。不好意思？"
+  },
+  {
+   "who": "Staff",
+   "en": "Yes, sir? Is everything all right?",
+   "z": "是，先生，餐點都還好嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "I think there's been a mix-up. I ordered the beef noodles. *Could I get those instead*, please?",
+   "z": "好像送錯了，我點的是牛肉麵，可以麻煩幫我換嗎？"
+  },
+  {
+   "who": "Staff",
+   "en": "Oh, I'm terribly sorry. Let me sort that out right away. I don't know where my head is today.",
+   "z": "喔，真的很抱歉，我馬上處理。我今天不知道在恍神什麼。"
+  },
+  {
+   "who": "Wei",
+   "en": "No rush. *And could we have some more napkins*, when you get a chance?",
+   "z": "不急。還有，您方便的時候，可以再給我們一些紙巾嗎？"
+  },
+  {
+   "who": "Emma",
+   "en": "Look at you. So polite. I would have sent it flying back.",
+   "z": "看看你，這麼客氣。換成我早就叫他端回去了。"
+  },
+  {
+   "who": "Wei",
+   "en": "She's had a long day. You can tell by her shoes. Everybody makes mistakes.",
+   "z": "她今天很累了，看她的鞋子就知道。誰都會出錯嘛。"
+  },
+  {
+   "who": "Emma",
+   "en": "You get that from Dad.",
+   "z": "這點你像爸。"
+  },
+  {
+   "who": "Staff",
+   "en": "Sorry to bother you again. *Would you mind if I took* the soup back?",
+   "z": "不好意思再打擾一下，我可以把湯收走嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Of course not. Here.",
+   "z": "當然可以，給你。"
+  },
+  {
+   "who": "Staff",
+   "en": "Thank you. The thing is, the gentleman at table nine is eating your noodles.",
+   "z": "謝謝。是這樣的，九號桌的先生正在吃您的麵。"
+  },
+  {
+   "who": "Emma",
+   "en": "He's what?",
+   "z": "他在幹嘛？"
+  },
+  {
+   "who": "Staff",
+   "en": "He's nearly finished, I'm afraid. He says they're excellent.",
+   "z": "很抱歉，他快吃完了。他說非常好吃。"
+  },
+  {
+   "who": "Wei",
+   "en": "Well, I'm glad somebody's enjoying them. *Could you make me* another bowl?",
+   "z": "嗯，有人吃得開心就好。可以再幫我做一碗嗎？"
+  },
+  {
+   "who": "Staff",
+   "en": "That's the problem. Those were the last ones. We've run out of beef until tomorrow.",
+   "z": "問題就在這裡，那是最後一碗，牛肉要明天才有。"
+  },
+  {
+   "who": "Emma",
+   "en": "All right, that's it. *May I speak to the manager*?",
+   "z": "好，夠了。我可以跟經理談談嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Emma, don't. *Can we just see the menu again*, please?",
+   "z": "Emma，不要啦。可以再給我們看一下菜單嗎？"
+  },
+  {
+   "who": "Staff",
+   "en": "Actually, the gentleman feels awful about it. He'd like to pay for your whole table.",
+   "z": "其實那位先生很過意不去，他想請你們整桌。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's very kind of him, but he really doesn't have to do that.",
+   "z": "他人真好，但真的不用這樣啦。"
+  },
+  {
+   "who": "Emma",
+   "en": "Let the man pay, Wei. *Could I get the lobster*, then?",
+   "z": "讓人家付吧，Wei。那我可以點龍蝦嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Emma! You can't order lobster with a stranger's money.",
+   "z": "Emma！你不能用陌生人的錢點龍蝦啦。"
+  },
+  {
+   "who": "Staff",
+   "en": "He also asked me to give you this. It's a note.",
+   "z": "他還請我把這個交給您，是一張紙條。"
+  },
+  {
+   "who": "Wei",
+   "en": "It says, sorry about your noodles. I recognized your voice. Why don't you ever answer my messages? Jay.",
+   "z": "上面寫：抱歉吃了你的麵。我認出你的聲音了。你怎麼都不回我訊息？Jay。"
+  },
+  {
+   "who": "Emma",
+   "en": "He says that? *Could you bring him over here*, please? By the ear.",
+   "z": "他說這種話？可以麻煩把他帶過來嗎？揪著耳朵帶過來。"
+  },
+  {
+   "who": "Wei",
+   "en": "And could you bring an extra chair?",
+   "z": "還有，可以多拿一張椅子嗎？"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我不想小題大作。",
+   "en": "I don't want to make a fuss.",
+   "who": "Wei",
+   "why": "make a fuss 是為小事大驚小怪；在餐廳不想計較時很常說。"
+  },
+  {
+   "zh": "好像搞混了。",
+   "en": "I think there's been a mix-up.",
+   "who": "Wei",
+   "why": "用 mix-up 說是弄混了，不怪對方，比 you made a mistake 客氣。"
+  },
+  {
+   "zh": "可以再幫我做一碗嗎？",
+   "en": "Could you make me another bowl?",
+   "who": "Wei",
+   "why": "could you 後面用原形 make，me 放在東西前面。"
+  },
+  {
+   "zh": "可以再給我們看一下菜單嗎？",
+   "en": "Can we just see the menu again, please?",
+   "who": "Wei",
+   "why": "要求看東西用 can we see；menu 前面要有 the。"
+  }
+ ]
+}

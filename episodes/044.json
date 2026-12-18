@@ -1,0 +1,180 @@
+{
+ "n": 44,
+ "level": 2,
+ "title": "The Dentist's Calendar",
+ "zh": "牙醫的行事曆",
+ "scene": "電話與預約",
+ "tags": [
+  "禮貌請求"
+ ],
+ "grammar": "I'd like to / Could I change…?",
+ "intro": "這一集，注意打電話改時間的時候，怎麼提出要求才有禮貌又清楚。",
+ "lines": [
+  {
+   "who": "Agent",
+   "en": "Good morning, Bright Smile Dental. How may I help you?",
+   "z": "早安，亮笑牙醫診所，請問有什麼需要？"
+  },
+  {
+   "who": "Wei",
+   "en": "Hi. *I'd like to change* my appointment, please. It's under Wei.",
+   "z": "你好，我想改約診時間，登記的名字是 Wei。"
+  },
+  {
+   "who": "Agent",
+   "en": "Of course. Let me look you up. Friday at nine, for a cleaning?",
+   "z": "好的，我查一下。星期五九點，洗牙，對嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "That's the one. Something came up at work. *Could I possibly move it* to next week?",
+   "z": "就是那個。工作臨時有事，可以改到下星期嗎？"
+  },
+  {
+   "who": "Agent",
+   "en": "Sure. I see you've moved it before. Let me count. Five times.",
+   "z": "可以。我看到您之前也改過。我數數看，五次。"
+  },
+  {
+   "who": "Wei",
+   "en": "Has it really been five?",
+   "z": "真的有五次嗎？"
+  },
+  {
+   "who": "Agent",
+   "en": "One flat tire, two meetings, a typhoon, and a cat.",
+   "z": "一次爆胎、兩次開會、一次颱風，還有一隻貓。"
+  },
+  {
+   "who": "Wei",
+   "en": "The cat was a genuine emergency.",
+   "z": "那隻貓是真的很緊急。"
+  },
+  {
+   "who": "Agent",
+   "en": "With all due respect, you told us you didn't have a cat, sir.",
+   "z": "先生，恕我直言，您跟我們說您沒有養貓。"
+  },
+  {
+   "who": "Wei",
+   "en": "It was somebody else's. Anyway, *would next Tuesday be possible*?",
+   "z": "是別人的。總之，下星期二可以嗎？"
+  },
+  {
+   "who": "Agent",
+   "en": "I'm afraid we're fully booked on Tuesday. How about Wednesday at eight?",
+   "z": "不好意思，星期二都滿了。星期三八點呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Eight in the morning? *I'd rather have* something later, if that's okay.",
+   "z": "早上八點？可以的話，我比較想要晚一點。"
+  },
+  {
+   "who": "Agent",
+   "en": "Thursday at six in the evening?",
+   "z": "星期四晚上六點？"
+  },
+  {
+   "who": "Wei",
+   "en": "Thursday's a bit tight. *Is there any chance* you have something at half past six?",
+   "z": "星期四有點趕。有沒有可能約六點半？"
+  },
+  {
+   "who": "Agent",
+   "en": "We close at half past six.",
+   "z": "我們六點半關門。"
+  },
+  {
+   "who": "Wei",
+   "en": "Right. *Could you put me* on a waiting list, then?",
+   "z": "喔。那可以幫我排候補嗎？"
+  },
+  {
+   "who": "Agent",
+   "en": "I could. But may I be honest with you, sir?",
+   "z": "可以。但我可以跟您說實話嗎，先生？"
+  },
+  {
+   "who": "Wei",
+   "en": "Please. Don't hold back.",
+   "z": "請說，不用客氣。"
+  },
+  {
+   "who": "Agent",
+   "en": "In my experience, people who move it five times aren't busy. They're scared.",
+   "z": "以我的經驗，改五次的人不是忙，是怕。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's ridiculous. I'm a grown man. Just out of curiosity, *could you tell me* how loud the machine is?",
+   "z": "太荒謬了，我是個大人了。純粹好奇，可以告訴我那台機器有多大聲嗎？"
+  },
+  {
+   "who": "Agent",
+   "en": "We have headphones. You can pick the music.",
+   "z": "我們有耳機，音樂可以自己選。"
+  },
+  {
+   "who": "Wei",
+   "en": "And *could I ask the dentist* to stop if I raise my hand?",
+   "z": "那我舉手的話，可以請醫生停下來嗎？"
+  },
+  {
+   "who": "Agent",
+   "en": "She always does. She's very gentle. She hums.",
+   "z": "她一定會停。她很溫柔，還會哼歌。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. You've talked me into it. Let's go ahead with Thursday at six.",
+   "z": "好吧，你說服我了。那就約星期四六點。"
+  },
+  {
+   "who": "Agent",
+   "en": "Wonderful. I've put you down. Actually, sir, we've just had a cancellation. *Would you like to come in* today at noon?",
+   "z": "太好了，幫您登記了。對了先生，剛好有人取消，您想今天中午過來嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Today? That's in an hour.",
+   "z": "今天？那只剩一個小時。"
+  },
+  {
+   "who": "Agent",
+   "en": "That's right. There's no time to find another cat.",
+   "z": "對，這次沒時間再去找一隻貓了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Fine. I'll bite the bullet. I'm on my way. Please get the headphones ready.",
+   "z": "好吧，我就咬牙面對。我現在過去，麻煩先把耳機準備好。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我想改一下我的約診。",
+   "en": "I'd like to change my appointment, please.",
+   "who": "Wei",
+   "why": "I'd like to 比 I want to 客氣，to 後面用原形。"
+  },
+  {
+   "zh": "可以幫我排候補嗎？",
+   "en": "Could you put me on a waiting list, then?",
+   "who": "Wei",
+   "why": "put someone on a waiting list 是排候補；請別人做事用 could you。"
+  },
+  {
+   "zh": "你說服我了。",
+   "en": "You've talked me into it.",
+   "who": "Wei",
+   "why": "talk someone into 是說服某人去做；反過來不要做是 talk out of。"
+  },
+  {
+   "zh": "好吧，我就咬牙面對。",
+   "en": "I'll bite the bullet.",
+   "who": "Wei",
+   "why": "bite the bullet 是硬著頭皮去做不想做的事，看牙醫特別適合。"
+  }
+ ]
+}

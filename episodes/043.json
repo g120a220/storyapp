@@ -1,0 +1,190 @@
+{
+ "n": 43,
+ "level": 2,
+ "title": "Four Little Jars",
+ "zh": "四個小罐子",
+ "scene": "請人幫忙",
+ "tags": [
+  "禮貌請求"
+ ],
+ "grammar": "Could you…? / Would you mind + Ving",
+ "intro": "這一集，注意請人幫忙的時候，怎麼問才客氣，動詞的樣子也會跟著變。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Leo, are you heading out?",
+   "z": "Leo，你要走了嗎？"
+  },
+  {
+   "who": "Leo",
+   "en": "In about five minutes, once I've found my other glove. Why? Did I forget something?",
+   "z": "再五分鐘，等我找到另一隻手套。怎麼了？我忘了什麼嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No, no. You're fine. *I was wondering if you could* do me a small favor.",
+   "z": "沒有沒有，你沒事。我想請你幫個小忙。"
+  },
+  {
+   "who": "Leo",
+   "en": "Sure. How small?",
+   "z": "好啊，多小的忙？"
+  },
+  {
+   "who": "Wei",
+   "en": "Tiny. *Would you mind putting* four jars in the fridge at six? I have to run to a meeting.",
+   "z": "超小。六點的時候，可以幫我把四個罐子放進冰箱嗎？我得趕去開會。"
+  },
+  {
+   "who": "Leo",
+   "en": "Four jars, fridge, six. I think I can handle that. Is there a catch?",
+   "z": "四個罐子、冰箱、六點。我應該沒問題。有什麼陷阱嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "You're a star. They're on the bench, next to the scale.",
+   "z": "你最棒了。罐子在實驗桌上，磅秤旁邊。"
+  },
+  {
+   "who": "Leo",
+   "en": "*Would you mind if I wrote* that down?",
+   "z": "我可以把這個記下來嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Not at all. Oh, and *could you label them* while you're at it?",
+   "z": "當然可以。喔，還有，既然要弄，可以順便貼標籤嗎？"
+  },
+  {
+   "who": "Leo",
+   "en": "Okay. Label them. What should the labels say?",
+   "z": "好，貼標籤。標籤要寫什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "Just the date and the time. And the batch number. And which shelf they came from.",
+   "z": "日期和時間就好。還有批號，還有是從哪個架子拿的。"
+  },
+  {
+   "who": "Leo",
+   "en": "That's four things.",
+   "z": "這樣是四件事。"
+  },
+  {
+   "who": "Wei",
+   "en": "Is it? Well, *could you possibly take* a quick photo of each one, too?",
+   "z": "是嗎？那，可以再麻煩你每個拍張照嗎？"
+  },
+  {
+   "who": "Leo",
+   "en": "Wei, this favor is getting bigger. It started out as one thing.",
+   "z": "Wei，這個忙越來越大了，一開始只有一件事耶。"
+  },
+  {
+   "who": "Wei",
+   "en": "I know, I know. I'm pushing my luck. Last thing, I swear.",
+   "z": "我知道我知道，我得寸進尺了。最後一件，我發誓。"
+  },
+  {
+   "who": "Leo",
+   "en": "Go on.",
+   "z": "說吧。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Would it be too much trouble to weigh* them before and after?",
+   "z": "放進去前後各秤一次，會不會太麻煩？"
+  },
+  {
+   "who": "Leo",
+   "en": "After what?",
+   "z": "什麼之後？"
+  },
+  {
+   "who": "Wei",
+   "en": "After two hours in the fridge.",
+   "z": "放冰箱兩個小時之後。"
+  },
+  {
+   "who": "Leo",
+   "en": "Two hours? So I'd be here until eight!",
+   "z": "兩個小時？那我要待到八點耶！"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh. When you put it like that, it's not a small favor at all.",
+   "z": "喔。你這樣一說，這根本不是小忙。"
+  },
+  {
+   "who": "Leo",
+   "en": "My mother is making dumplings tonight.",
+   "z": "我媽今晚包水餃。"
+  },
+  {
+   "who": "Wei",
+   "en": "Say no more. Go home. I'll skip the meeting.",
+   "z": "別說了，回家吧。我不去開會了。"
+  },
+  {
+   "who": "Leo",
+   "en": "What's the meeting about?",
+   "z": "那是什麼會？"
+  },
+  {
+   "who": "Wei",
+   "en": "Time management, believe it or not.",
+   "z": "你可能不信，是時間管理。"
+  },
+  {
+   "who": "Wei",
+   "en": "I've been to it three times. It always runs over.",
+   "z": "我已經去過三次了，每次都超時。"
+  },
+  {
+   "who": "Leo",
+   "en": "You know what? Let's meet in the middle. I'll put them in at six, and *could you take them out* at eight?",
+   "z": "不然這樣，我們各退一步。我六點放進去，你八點拿出來好嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Deal. That's a much better plan. You should run that meeting.",
+   "z": "成交，這計畫好多了。那個會應該由你來主持。"
+  },
+  {
+   "who": "Leo",
+   "en": "Thanks. And *would you mind lending me* an umbrella? It's raining cats and dogs out there.",
+   "z": "謝謝。那可以借我一把雨傘嗎？外面下超大。"
+  },
+  {
+   "who": "Wei",
+   "en": "Here. But it comes with a few small conditions.",
+   "z": "拿去。不過有幾個小小的條件。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "可以麻煩你把四個罐子放進冰箱嗎？",
+   "en": "Would you mind putting four jars in the fridge?",
+   "who": "Wei",
+   "why": "would you mind 後面的動詞要加 ing，所以是 putting。"
+  },
+  {
+   "zh": "你可以順便貼標籤嗎？",
+   "en": "Could you label them while you're at it?",
+   "who": "Wei",
+   "why": "while you're at it 是「既然在做了，就順便」；could you 後面用原形。"
+  },
+  {
+   "zh": "我得寸進尺了。",
+   "en": "I'm pushing my luck.",
+   "who": "Wei",
+   "why": "push one's luck 是已經得到好處還想要更多，常用來自嘲。"
+  },
+  {
+   "zh": "別說了，我懂。",
+   "en": "Say no more.",
+   "who": "Wei",
+   "why": "say no more 表示你不用解釋，我完全明白，也願意配合。"
+  }
+ ]
+}
