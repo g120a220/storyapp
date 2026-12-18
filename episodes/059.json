@@ -1,0 +1,185 @@
+{
+ "n": 59,
+ "level": 3,
+ "title": "The Quarter in Review",
+ "zh": "這一季的成績",
+ "scene": "客戶與簡報",
+ "tags": [
+  "現在完成式"
+ ],
+ "grammar": "We've improved / We've reduced",
+ "intro": "這一集，注意報告到目前為止的成果，和提到某個月發生的事，時態要分開。",
+ "lines": [
+  {
+   "who": "Sarah",
+   "en": "Thanks for making the time, Wei. I've skimmed your slides. They're suspiciously cheerful.",
+   "z": "謝謝你抽空，Wei。我大略看過你的簡報了，樂觀得有點可疑。"
+  },
+  {
+   "who": "Wei",
+   "en": "Guilty as charged. Let me start with the good news, and then I'll come clean about the rest.",
+   "z": "我認罪。我先講好消息，然後其他的再老實交代。"
+  },
+  {
+   "who": "Sarah",
+   "en": "I like the sound of that.",
+   "z": "聽起來不錯。"
+  },
+  {
+   "who": "Wei",
+   "en": "*We've cut complaints* by a third since the start of the quarter, and *we haven't missed a single delivery*.",
+   "z": "從這季開始到現在，客訴少了三分之一，交貨也沒有一次延誤。"
+  },
+  {
+   "who": "Sarah",
+   "en": "Credit where it's due, that's impressive. What's behind it?",
+   "z": "該誇的還是要誇，這很厲害。是怎麼做到的？"
+  },
+  {
+   "who": "Wei",
+   "en": "Mostly boring things done well. *We've stopped rushing* the final check, and *we've started calling people back* the same day.",
+   "z": "大多是把無聊的事做好。最後檢查不再趕，客戶來電當天就回。"
+  },
+  {
+   "who": "Sarah",
+   "en": "You'd be amazed how many suppliers drop the ball on that.",
+   "z": "你不知道有多少供應商連這點都做不好。"
+  },
+  {
+   "who": "Wei",
+   "en": "We were one of them. In October, I left your message sitting there for four days.",
+   "z": "我們以前也是。十月的時候，你的留言我放了四天沒回。"
+  },
+  {
+   "who": "Sarah",
+   "en": "Five. But who's counting?",
+   "z": "五天。不過誰在算呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "You are, clearly, and you have every right to.",
+   "z": "顯然是你，而且你完全有資格算。"
+  },
+  {
+   "who": "Sarah",
+   "en": "So where's the catch? You said you'd come clean.",
+   "z": "那問題在哪？你說要老實交代的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Slide nine. *We've reduced waste*, but nowhere near as much as I promised. I said twenty percent. *We've managed eleven*.",
+   "z": "第九張。我們減少了浪費，但遠不如我當初承諾的。我說兩成，目前做到百分之十一。"
+  },
+  {
+   "who": "Sarah",
+   "en": "That's barely half. What went wrong?",
+   "z": "才剛過一半。哪裡出了問題？"
+  },
+  {
+   "who": "Wei",
+   "en": "I was overly optimistic, plain and simple. I took our best week and assumed every week would look like it.",
+   "z": "簡單說，就是我太樂觀了。我拿最好的那一週，以為每週都會那樣。"
+  },
+  {
+   "who": "Sarah",
+   "en": "We've all been there. *Have you worked out* a realistic number?",
+   "z": "大家都犯過這種錯。那你算出比較實際的數字了嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Fifteen by spring. I'd stake my reputation on it. Well, my scooter, at least.",
+   "z": "春天前百分之十五。我拿名譽擔保。呃，至少拿機車擔保。"
+  },
+  {
+   "who": "Sarah",
+   "en": "I'll hold you to that. Now, I can't help noticing that slide twelve is blank.",
+   "z": "我會記住的。對了，我不得不問，第十二張是空白的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Ah. That isn't a mistake. It's for you.",
+   "z": "啊，那不是失誤，是留給你的。"
+  },
+  {
+   "who": "Sarah",
+   "en": "For me?",
+   "z": "給我的？"
+  },
+  {
+   "who": "Wei",
+   "en": "*We've talked about our numbers* for three months. *I've never once asked* what's been driving you up the wall.",
+   "z": "我們談自己的數字談了三個月，我卻從來沒問過，什麼事情讓你最抓狂。"
+  },
+  {
+   "who": "Sarah",
+   "en": "That's either very thoughtful or a clever way to dodge slide nine.",
+   "z": "這要嘛很貼心，要嘛是閃避第九張的高招。"
+  },
+  {
+   "who": "Wei",
+   "en": "Can't it be a bit of both?",
+   "z": "不能兩個都有一點嗎？"
+  },
+  {
+   "who": "Sarah",
+   "en": "Fine. The labels. The print's so tiny that my team has been using a magnifying glass.",
+   "z": "好吧，是標籤。字小到我的團隊一直在用放大鏡看。"
+  },
+  {
+   "who": "Wei",
+   "en": "The labels? Seriously? *Nobody's ever mentioned it*.",
+   "z": "標籤？真的假的？從來沒有人提過。"
+  },
+  {
+   "who": "Sarah",
+   "en": "Nobody ever asked. It's been the running joke of the warehouse.",
+   "z": "因為從來沒人問，這已經是倉庫裡的老笑話了。"
+  },
+  {
+   "who": "Wei",
+   "en": "I can fix that by Friday. It won't cost either of us a penny.",
+   "z": "這我星期五前就能改好，誰都不用多花一毛錢。"
+  },
+  {
+   "who": "Sarah",
+   "en": "So in one blank slide, *you've solved more* than in the other eleven.",
+   "z": "所以你用一張空白投影片解決的事，比另外十一張還多。"
+  },
+  {
+   "who": "Wei",
+   "en": "Next quarter, I'll send you twelve of them.",
+   "z": "那下一季，我寄十二張空白的給你。"
+  },
+  {
+   "who": "Sarah",
+   "en": "Don't push it. And make the page numbers bigger, too.",
+   "z": "別得寸進尺。還有，頁碼也放大一點。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我們一次交貨都沒有延誤。",
+   "en": "We haven't missed a single delivery.",
+   "who": "Wei",
+   "why": "從季初到現在的成果用 haven't 加過去分詞；a single 強調連一次都沒有。"
+  },
+  {
+   "zh": "我們減少了浪費。",
+   "en": "We've reduced waste.",
+   "who": "Wei",
+   "why": "報告到目前為止的成果用 we've；waste 不可數，不加 s。"
+  },
+  {
+   "zh": "其他的我會老實交代。",
+   "en": "I'll come clean about the rest.",
+   "who": "Wei",
+   "why": "come clean 是把隱瞞的事說出來，語氣誠實又帶點幽默。"
+  },
+  {
+   "zh": "我會記住你說的話。",
+   "en": "I'll hold you to that.",
+   "who": "Sarah",
+   "why": "hold someone to 是要對方說到做到，常用在承諾之後。"
+  }
+ ]
+}

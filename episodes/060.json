@@ -1,0 +1,185 @@
+{
+ "n": 60,
+ "level": 2,
+ "title": "Final Final Two",
+ "zh": "最終版的最終版",
+ "scene": "開會討論",
+ "tags": [
+  "現在完成式"
+ ],
+ "grammar": "Has anyone…? / I haven't…",
+ "intro": "這一集，注意問大家有沒有做過某件事，還有說自己還沒做，怎麼用現在完成的說法。",
+ "lines": [
+  {
+   "who": "Priya",
+   "en": "*Has anyone seen* the latest version of the report? We present in half an hour.",
+   "z": "有人看到報告的最新版嗎？再半小時就要報告了。"
+  },
+  {
+   "who": "Wei",
+   "en": "*I've got one* here, saved last Tuesday. It's called final.",
+   "z": "我這裡有一份，上星期二存的，檔名叫「最終版」。"
+  },
+  {
+   "who": "Leo",
+   "en": "*I've found another one*. Mine's called final two.",
+   "z": "我找到另一份，叫「最終版二」。"
+  },
+  {
+   "who": "Priya",
+   "en": "And I've been working on one called really final. This is getting out of hand.",
+   "z": "我一直在改的那份叫「真的最終版」。越來越失控了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Let's not panic. *Has anybody changed* anything since yesterday?",
+   "z": "先別慌。昨天之後有人改過什麼嗎？"
+  },
+  {
+   "who": "Leo",
+   "en": "*I haven't touched it*. I was too scared to open it.",
+   "z": "我沒動過，我連打開都不敢。"
+  },
+  {
+   "who": "Priya",
+   "en": "I fixed the chart on page four last night.",
+   "z": "我昨晚改了第四頁的圖表。"
+  },
+  {
+   "who": "Wei",
+   "en": "In which version?",
+   "z": "改在哪一版？"
+  },
+  {
+   "who": "Priya",
+   "en": "Good question. The one in my email, I think.",
+   "z": "好問題，應該是信箱裡那份吧。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. We need to get to the bottom of this, and fast. Leo, open all three side by side.",
+   "z": "好，我們得趕快搞清楚。Leo，把三份並排打開。"
+  },
+  {
+   "who": "Leo",
+   "en": "*I've already done that*. They all have different dates on the cover.",
+   "z": "我已經打開了，封面日期全都不一樣。"
+  },
+  {
+   "who": "Priya",
+   "en": "Which one's the newest?",
+   "z": "哪一份最新？"
+  },
+  {
+   "who": "Leo",
+   "en": "Well, one of them says February thirtieth.",
+   "z": "嗯，有一份寫二月三十日。"
+  },
+  {
+   "who": "Wei",
+   "en": "That one might be mine. I was half asleep when I saved it.",
+   "z": "那份可能是我的，我存檔的時候半夢半醒。"
+  },
+  {
+   "who": "Priya",
+   "en": "*Have you checked* the numbers, at least?",
+   "z": "你至少核對過數字了吧？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I haven't had a chance yet*. Let me see. Page two matches. Page three matches. Hang on.",
+   "z": "我還沒有機會。我看看，第二頁對得上，第三頁對得上。等等。"
+  },
+  {
+   "who": "Leo",
+   "en": "What is it? Did I break something? Please tell me I didn't break something.",
+   "z": "怎麼了？我弄壞什麼了嗎？拜託跟我說沒有。"
+  },
+  {
+   "who": "Wei",
+   "en": "No, you're off the hook. There's a photo of noodles on page five.",
+   "z": "沒有，不關你的事。第五頁有一張麵的照片。"
+  },
+  {
+   "who": "Priya",
+   "en": "That's my dinner. I must have dragged it in by accident.",
+   "z": "那是我的晚餐，一定是我不小心拖進去的。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Has Karin seen* this version?",
+   "z": "Karin 看過這一版嗎？"
+  },
+  {
+   "who": "Priya",
+   "en": "She replied this morning. She said, looks good, but add a scale.",
+   "z": "她今天早上回了。她說：看起來不錯，但要加比例尺。"
+  },
+  {
+   "who": "Leo",
+   "en": "A scale for the noodles?",
+   "z": "給麵加比例尺？"
+  },
+  {
+   "who": "Wei",
+   "en": "She always reads every page. That settles it. The one with the noodles is the real one.",
+   "z": "她每一頁都會看。這就確定了，有麵的那份才是真的。"
+  },
+  {
+   "who": "Priya",
+   "en": "So my dinner saved us. Delete the others, quick.",
+   "z": "所以是我的晚餐救了大家。快把其他的刪掉。"
+  },
+  {
+   "who": "Leo",
+   "en": "Done. *I've deleted two files*.",
+   "z": "好了，我刪了兩個檔案。"
+  },
+  {
+   "who": "Wei",
+   "en": "Great. And *you've kept* the one with the noodles, of course?",
+   "z": "太好了。有麵的那份有留著吧？"
+  },
+  {
+   "who": "Leo",
+   "en": "The one with the noodles? I thought you said that was a mistake.",
+   "z": "有麵的那份？我以為你說那是弄錯的。"
+  },
+  {
+   "who": "Priya",
+   "en": "Leo. Take your hands off the mouse. Slowly.",
+   "z": "Leo，手離開滑鼠，慢慢來。"
+  },
+  {
+   "who": "Wei",
+   "en": "Don't worry. Check the trash. *It hasn't gone anywhere*.",
+   "z": "別擔心，看一下資源回收筒，它還在那裡。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "有人看到報告的最新版嗎？",
+   "en": "Has anyone seen the latest version of the report?",
+   "who": "Priya",
+   "why": "anyone 算單數，用 has；see 的過去分詞是 seen。"
+  },
+  {
+   "zh": "我還沒有機會做。",
+   "en": "I haven't had a chance yet.",
+   "who": "Wei",
+   "why": "haven't 後面用過去分詞 had；yet 放句尾，a 不能漏。"
+  },
+  {
+   "zh": "這越來越失控了。",
+   "en": "This is getting out of hand.",
+   "who": "Priya",
+   "why": "out of hand 是失去控制；getting 表示情況正在變。"
+  },
+  {
+   "zh": "不關你的事了，你沒責任。",
+   "en": "You're off the hook.",
+   "who": "Wei",
+   "why": "off the hook 是脫身、不用負責，像魚從鉤子上逃掉。"
+  }
+ ]
+}

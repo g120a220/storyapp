@@ -1,0 +1,180 @@
+{
+ "n": 55,
+ "level": 2,
+ "title": "Two Truths and a Goat",
+ "zh": "兩真一假一隻羊",
+ "scene": "同事閒聊",
+ "tags": [
+  "現在完成式"
+ ],
+ "grammar": "Have you ever…? 和過去式追問",
+ "intro": "這一集，注意問有沒有做過的經驗，和追問細節的時候，時態要換。",
+ "lines": [
+  {
+   "who": "Mia",
+   "en": "Okay, lunchtime game. Everybody asks one question. Have you ever been on TV?",
+   "z": "好，午休遊戲。每個人問一題。你有沒有上過電視？"
+  },
+  {
+   "who": "Marco",
+   "en": "Of course I have. *I was on a cooking show* when I was nine.",
+   "z": "當然有。我九歲的時候上過烹飪節目。"
+  },
+  {
+   "who": "Wei",
+   "en": "Why am I not surprised? Did you win?",
+   "z": "我怎麼一點都不意外？你贏了嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "I set fire to a towel. They used it in the ad.",
+   "z": "我把毛巾燒了，他們還剪進廣告裡。"
+  },
+  {
+   "who": "Mia",
+   "en": "That's a tough act to follow. Your turn, Wei. *Have you ever lied* to get out of work?",
+   "z": "這很難超越耶。換你，Wei。你有沒有為了不上班說過謊？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I've never done that*. Well, hardly ever. I once said I had a sore throat.",
+   "z": "我從來沒有。嗯，幾乎沒有。有一次我說我喉嚨痛。"
+  },
+  {
+   "who": "Mia",
+   "en": "And *did you get away with it*?",
+   "z": "那有混過去嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Not really. I called in sick, and then I sang at a wedding. My boss was the groom's uncle.",
+   "z": "沒有。我請了病假，然後在婚禮上唱歌，結果我老闆是新郎的叔叔。"
+  },
+  {
+   "who": "Marco",
+   "en": "What are the odds? My turn. *Have you ever eaten* something without knowing what it was?",
+   "z": "哪有這麼巧的事？換我。你們有沒有吃過不知道是什麼的東西？"
+  },
+  {
+   "who": "Mia",
+   "en": "*I've eaten your lasagna*.",
+   "z": "我吃過你的千層麵。"
+  },
+  {
+   "who": "Marco",
+   "en": "That hurts. That's my grandmother's recipe.",
+   "z": "好傷人，那是我奶奶的食譜。"
+  },
+  {
+   "who": "Wei",
+   "en": "I've got a good one. *Have you ever been chased* by an animal?",
+   "z": "我有一題很好的。你們有沒有被動物追過？"
+  },
+  {
+   "who": "Mia",
+   "en": "No, but judging by your face, you have.",
+   "z": "沒有，但看你的表情，你有。"
+  },
+  {
+   "who": "Wei",
+   "en": "A goat. *It happened two years ago*, on a hike. It came out of nowhere.",
+   "z": "一隻羊。兩年前爬山的時候，牠突然冒出來。"
+  },
+  {
+   "who": "Marco",
+   "en": "What did you do to it?",
+   "z": "你對牠做了什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "Nothing! I was minding my own business. *I sat down*, I opened my lunch, and it took one look at me.",
+   "z": "什麼都沒有！我好好的，沒惹誰。我坐下來，打開午餐，牠看了我一眼。"
+  },
+  {
+   "who": "Mia",
+   "en": "How far did you run?",
+   "z": "你跑了多遠？"
+  },
+  {
+   "who": "Wei",
+   "en": "All the way to the car park. It only stopped to eat my hat.",
+   "z": "一路跑到停車場。牠只有停下來吃我帽子的時候沒追。"
+  },
+  {
+   "who": "Marco",
+   "en": "I don't buy it. You're making this up.",
+   "z": "我不信，你在瞎掰。"
+  },
+  {
+   "who": "Wei",
+   "en": "I can prove it. Ben filmed the whole thing instead of helping me.",
+   "z": "我可以證明。Ben 不幫我，還把整段錄下來。"
+  },
+  {
+   "who": "Mia",
+   "en": "Show me. Right now. Oh my goodness. You run like a penguin.",
+   "z": "給我看，現在。我的天啊，你跑步好像企鵝。"
+  },
+  {
+   "who": "Marco",
+   "en": "*I've never laughed so hard* at work. Play it again.",
+   "z": "我上班從來沒笑得這麼誇張過。再播一次。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay, that's enough. Give me my phone back.",
+   "z": "好了，夠了，手機還我。"
+  },
+  {
+   "who": "Mia",
+   "en": "One last question. *Have you ever trusted* the wrong person with a video?",
+   "z": "最後一題。你有沒有把影片交給不該信任的人過？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. Why do you ask? Mia, what did you just press?",
+   "z": "沒有，幹嘛問？Mia，你剛剛按了什麼？"
+  },
+  {
+   "who": "Marco",
+   "en": "My phone just buzzed. So did everybody else's.",
+   "z": "我手機剛震了一下，大家的也都震了。"
+  },
+  {
+   "who": "Mia",
+   "en": "Well, now you have.",
+   "z": "嗯，現在你有了。"
+  },
+  {
+   "who": "Wei",
+   "en": "*I've never regretted* a lunch break this much.",
+   "z": "我從來沒有這麼後悔過一次午休。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "你有沒有為了不上班說過謊？",
+   "en": "Have you ever lied to get out of work?",
+   "who": "Mia",
+   "why": "問經驗用 have you ever 加過去分詞；get out of 是逃避該做的事。"
+  },
+  {
+   "zh": "那是兩年前爬山時發生的。",
+   "en": "It happened two years ago, on a hike.",
+   "who": "Wei",
+   "why": "有 two years ago 這種明確時間，就要用過去式，不用 has happened。"
+  },
+  {
+   "zh": "那你有混過去嗎？",
+   "en": "Did you get away with it?",
+   "who": "Mia",
+   "why": "get away with 是做了壞事卻沒被抓到；追問細節用過去式。"
+  },
+  {
+   "zh": "我不信。",
+   "en": "I don't buy it.",
+   "who": "Marco",
+   "why": "buy 在這裡是相信，不是買；朋友吹牛時很常用。"
+  }
+ ]
+}
