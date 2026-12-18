@@ -1,0 +1,180 @@
+{
+ "n": 79,
+ "level": 1,
+ "title": "The New Year List",
+ "zh": "過年大掃除清單",
+ "scene": "生活大小事",
+ "tags": [
+  "易混淆動詞"
+ ],
+ "grammar": "make / do、say / tell",
+ "intro": "這一集，注意做家事、做菜、說話、告訴別人，中文差不多，英文要用不同的字。",
+ "lines": [
+  {
+   "who": "Emma",
+   "en": "Good, you're here. I made a list. Yours is the long one.",
+   "z": "很好，你來了。我列了清單，長的那張是你的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Happy New Year to you too. Why is mine longer?",
+   "z": "也祝你新年快樂。為什麼我的比較長？"
+  },
+  {
+   "who": "Emma",
+   "en": "Because you didn't do anything last year.",
+   "z": "因為你去年什麼都沒做。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's not true! I *made lunch*.",
+   "z": "才不是！我有做午餐。"
+  },
+  {
+   "who": "Emma",
+   "en": "You *made a mess*. I made lunch.",
+   "z": "你是弄得一團亂，午餐是我做的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay, okay. What do I do first?",
+   "z": "好啦好啦，我先做什麼？"
+  },
+  {
+   "who": "Emma",
+   "en": "*Do the dishes*, then do the windows. Jay is doing the floor.",
+   "z": "先洗碗，再擦窗戶。Jay 負責地板。"
+  },
+  {
+   "who": "Wei",
+   "en": "Jay is here? Where?",
+   "z": "Jay 在這裡？在哪？"
+  },
+  {
+   "who": "Emma",
+   "en": "*He said* he was on his way.",
+   "z": "他說他在路上了。"
+  },
+  {
+   "who": "Wei",
+   "en": "When did he say that?",
+   "z": "他什麼時候說的？"
+  },
+  {
+   "who": "Emma",
+   "en": "Yesterday.",
+   "z": "昨天。"
+  },
+  {
+   "who": "Wei",
+   "en": "Emma, I have to *tell you something*. I can't reach the high windows.",
+   "z": "Emma，我得跟你說一件事，高的窗戶我擦不到。"
+  },
+  {
+   "who": "Emma",
+   "en": "Use the chair. And *don't make any noise*. Dad is sleeping.",
+   "z": "用椅子。還有，不要出聲，爸在睡覺。"
+  },
+  {
+   "who": "Wei",
+   "en": "Fine. Hey, what's this box on top of the cupboard?",
+   "z": "好。欸，櫃子上面這個盒子是什麼？"
+  },
+  {
+   "who": "Emma",
+   "en": "What box? *Don't tell me* it's another box of photos.",
+   "z": "什麼盒子？不要跟我說又是一盒照片。"
+  },
+  {
+   "who": "Wei",
+   "en": "No. It's full of red envelopes. They have our names on them.",
+   "z": "不是，裡面都是紅包，上面有我們的名字。"
+  },
+  {
+   "who": "Emma",
+   "en": "Let me see. These are from when we were kids!",
+   "z": "我看看。這是我們小時候的！"
+  },
+  {
+   "who": "Wei",
+   "en": "Mom *always said* she was saving the money for us.",
+   "z": "媽以前都說她幫我們把錢存起來。"
+  },
+  {
+   "who": "Emma",
+   "en": "And I *never believed* her. She told the truth!",
+   "z": "我從來不信，結果她說的是真的！"
+  },
+  {
+   "who": "Wei",
+   "en": "How much is in there? Let's count it.",
+   "z": "裡面有多少？我們來數數看。"
+  },
+  {
+   "who": "Emma",
+   "en": "There's a letter too. It says, for Emma, Wei, and Jay.",
+   "z": "還有一封信，上面寫：給 Emma、Wei 和 Jay。"
+  },
+  {
+   "who": "Wei",
+   "en": "Read it. What does it say?",
+   "z": "唸出來，寫什麼？"
+  },
+  {
+   "who": "Emma",
+   "en": "*It says*, you can have this when you clean the cupboard.",
+   "z": "上面寫：你們打掃到這個櫃子的時候，就可以拿走。"
+  },
+  {
+   "who": "Wei",
+   "en": "So it was here for twenty years?",
+   "z": "所以它在這裡放了二十年？"
+  },
+  {
+   "who": "Emma",
+   "en": "Twenty years. Because *nobody did the cupboard*.",
+   "z": "二十年。因為從來沒有人打掃那個櫃子。"
+  },
+  {
+   "who": "Wei",
+   "en": "Let's do the garage next.",
+   "z": "我們接著去打掃車庫吧。"
+  },
+  {
+   "who": "Emma",
+   "en": "Now you *make a good point*. Bring the chair.",
+   "z": "你總算說對了一句話。把椅子帶著。"
+  },
+  {
+   "who": "Wei",
+   "en": "And don't tell Jay yet. He has to do the floor first.",
+   "z": "先別告訴 Jay，他得先把地板擦完。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我列了一張清單。",
+   "en": "I made a list.",
+   "who": "Emma",
+   "why": "列清單用 make，做出原本沒有的東西；list 前面要有 a。"
+  },
+  {
+   "zh": "先洗碗。",
+   "en": "Do the dishes.",
+   "who": "Emma",
+   "why": "做家事用 do，不用 make；the 不能漏，dishes 用複數。"
+  },
+  {
+   "zh": "我得告訴你一件事。",
+   "en": "I have to tell you something.",
+   "who": "Wei",
+   "why": "tell 後面直接接人；say 後面不能直接接 you。"
+  },
+  {
+   "zh": "他說他在路上了。",
+   "en": "He said he was on his way.",
+   "who": "Emma",
+   "why": "沒有接聽話的人用 said；要接人才用 told me。"
+  }
+ ]
+}

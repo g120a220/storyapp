@@ -1,0 +1,185 @@
+{
+ "n": 82,
+ "level": 1,
+ "title": "Measure Twice",
+ "zh": "量兩次",
+ "scene": "產線與實驗室",
+ "tags": [
+  "易混淆動詞"
+ ],
+ "grammar": "check / test / measure / confirm",
+ "intro": "這一集，注意檢查、測試、測量、確認，四個字的用法有什麼不同。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Okay, Leo. Today you're going to *measure the film*.",
+   "z": "好，Leo，今天你要量膜厚。"
+  },
+  {
+   "who": "Leo",
+   "en": "I'm ready. Is it difficult?",
+   "z": "我準備好了。很難嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Not at all. First, *check the machine*. Is it on zero?",
+   "z": "一點都不難。首先檢查機器，有歸零嗎？"
+  },
+  {
+   "who": "Leo",
+   "en": "It says zero point two.",
+   "z": "上面顯示零點二。"
+  },
+  {
+   "who": "Wei",
+   "en": "Then press the white button. *Check it again*.",
+   "z": "那按白色按鈕，再檢查一次。"
+  },
+  {
+   "who": "Leo",
+   "en": "Now it's zero. What's next?",
+   "z": "現在是零了。接下來呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Put the film here. It has to be flat. Now *measure it*.",
+   "z": "把膜放這裡，要放平。現在量。"
+  },
+  {
+   "who": "Leo",
+   "en": "Fifty. Is that good?",
+   "z": "五十。這樣好嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's one number. *We measure five places*, not one.",
+   "z": "這只是一個數字。我們要量五個地方，不是一個。"
+  },
+  {
+   "who": "Leo",
+   "en": "Why five?",
+   "z": "為什麼要五個？"
+  },
+  {
+   "who": "Wei",
+   "en": "Because the middle can be good, and the sides can be bad.",
+   "z": "因為中間可能是好的，旁邊是不好的。"
+  },
+  {
+   "who": "Leo",
+   "en": "Like my mother's cake. It's good in the middle and black on the sides.",
+   "z": "像我媽做的蛋糕，中間好吃，旁邊是焦的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Exactly. Write down all five numbers.",
+   "z": "沒錯。把五個數字都寫下來。"
+  },
+  {
+   "who": "Leo",
+   "en": "Fifty, fifty-one, fifty, forty-nine, and three hundred.",
+   "z": "五十、五十一、五十、四十九，和三百。"
+  },
+  {
+   "who": "Wei",
+   "en": "Three hundred? That can't be right. *Measure that one again*.",
+   "z": "三百？不可能。那個再量一次。"
+  },
+  {
+   "who": "Leo",
+   "en": "Three hundred and two.",
+   "z": "三百零二。"
+  },
+  {
+   "who": "Wei",
+   "en": "Hmm. Let's *test the machine*. Use this sample. We know it's fifty.",
+   "z": "嗯。我們來測試機器。用這片樣品，我們知道它是五十。"
+  },
+  {
+   "who": "Leo",
+   "en": "It says fifty.",
+   "z": "顯示五十。"
+  },
+  {
+   "who": "Wei",
+   "en": "So the machine is fine. Then *we need to confirm it* with Priya.",
+   "z": "那機器沒問題。這樣要跟 Priya 確認一下。"
+  },
+  {
+   "who": "Leo",
+   "en": "Before we call her, can I check one thing?",
+   "z": "打給她之前，我可以先檢查一件事嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Sure. What is it?",
+   "z": "可以，什麼事？"
+  },
+  {
+   "who": "Leo",
+   "en": "I had a sticker on my glove this morning. Now it's gone.",
+   "z": "我早上手套上有一張貼紙，現在不見了。"
+  },
+  {
+   "who": "Wei",
+   "en": "What kind of sticker?",
+   "z": "什麼樣的貼紙？"
+  },
+  {
+   "who": "Leo",
+   "en": "A little frog. For good luck.",
+   "z": "一隻小青蛙，帶來好運的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Turn the film over, Leo.",
+   "z": "Leo，把膜翻過來。"
+  },
+  {
+   "who": "Leo",
+   "en": "Oh. Hello, frog.",
+   "z": "喔，青蛙你好。"
+  },
+  {
+   "who": "Wei",
+   "en": "Well, now *we can confirm* one thing.",
+   "z": "好吧，現在我們可以確認一件事。"
+  },
+  {
+   "who": "Leo",
+   "en": "What's that?",
+   "z": "什麼事？"
+  },
+  {
+   "who": "Wei",
+   "en": "The film is fifty. And the frog is two hundred and fifty.",
+   "z": "膜是五十，青蛙是兩百五十。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "首先，檢查機器。",
+   "en": "First, check the machine.",
+   "who": "Wei",
+   "why": "看看有沒有問題用 check；試試看能不能正常運作用 test。"
+  },
+  {
+   "zh": "我們量五個地方，不是一個。",
+   "en": "We measure five places, not one.",
+   "who": "Wei",
+   "why": "得到數字的動作用 measure；places 是複數要加 s。"
+  },
+  {
+   "zh": "那個再量一次。",
+   "en": "Measure that one again.",
+   "who": "Wei",
+   "why": "重做一次用 again 放句尾；one 代替剛剛那個點。"
+  },
+  {
+   "zh": "我們需要跟她確認。",
+   "en": "We need to confirm it with Priya.",
+   "who": "Wei",
+   "why": "跟某人確認是 confirm it with，with 不能漏。"
+  }
+ ]
+}

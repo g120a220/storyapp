@@ -1,0 +1,180 @@
+{
+ "n": 80,
+ "level": 1,
+ "title": "Very, Very Large",
+ "zh": "非常非常大",
+ "scene": "電話與預約",
+ "tags": [
+  "易混淆動詞"
+ ],
+ "grammar": "change / exchange / return / refund",
+ "intro": "這一集，注意換貨、退貨、退錢，意思很接近，但用的字不一樣。",
+ "lines": [
+  {
+   "who": "Agent",
+   "en": "Hello, this is customer service. How can I help?",
+   "z": "您好，這裡是客服，請問需要什麼協助？"
+  },
+  {
+   "who": "Wei",
+   "en": "Hi. I bought a jacket, but it's the wrong size. *Can I exchange it*?",
+   "z": "你好。我買了一件外套，但尺寸不對，可以換嗎？"
+  },
+  {
+   "who": "Agent",
+   "en": "Of course. What's wrong with it?",
+   "z": "當然可以。是什麼問題呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's too big. My roommate and I can both wear it. Together.",
+   "z": "太大了，我跟室友可以一起穿，同時穿。"
+  },
+  {
+   "who": "Agent",
+   "en": "Oh dear. What size did you order?",
+   "z": "唉呀。您訂的是什麼尺寸？"
+  },
+  {
+   "who": "Wei",
+   "en": "Medium. But the box says extra, extra, extra large.",
+   "z": "中號，但盒子上寫特特特大號。"
+  },
+  {
+   "who": "Agent",
+   "en": "I'm sorry about that. *You can exchange it* for a medium, or return it.",
+   "z": "很抱歉。您可以換成中號，或是退貨。"
+  },
+  {
+   "who": "Wei",
+   "en": "*If I return it, do I get a refund*?",
+   "z": "退貨的話，會退錢嗎？"
+  },
+  {
+   "who": "Agent",
+   "en": "Yes. *We give a full refund* in seven days.",
+   "z": "會，七天內全額退款。"
+  },
+  {
+   "who": "Wei",
+   "en": "I don't want the money. I really like the color.",
+   "z": "我不想退錢，我真的很喜歡這個顏色。"
+  },
+  {
+   "who": "Agent",
+   "en": "Then *let's exchange it*. Please send it back to us first.",
+   "z": "那就換貨吧。麻煩您先寄回來給我們。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Do I need to pay for that?",
+   "z": "好。寄回去要付錢嗎？"
+  },
+  {
+   "who": "Agent",
+   "en": "No, it's free. *Did you change your address*?",
+   "z": "不用，免費的。您有換地址嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No, it's the same. Why?",
+   "z": "沒有，一樣的。怎麼了？"
+  },
+  {
+   "who": "Agent",
+   "en": "*You returned a tent* last month, from another city.",
+   "z": "您上個月從另一個城市退了一頂帳篷。"
+  },
+  {
+   "who": "Wei",
+   "en": "I didn't. Oh, wait. That was my friend Ben. He uses my account.",
+   "z": "我沒有啊。喔，等等，那是我朋友 Ben，他用我的帳號。"
+  },
+  {
+   "who": "Agent",
+   "en": "He's a big man, isn't he?",
+   "z": "他個子很高大，對吧？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. How do you know?",
+   "z": "對，你怎麼知道？"
+  },
+  {
+   "who": "Agent",
+   "en": "He called this morning. *He wants to exchange* a jacket too.",
+   "z": "他今天早上打來，他也想換一件外套。"
+  },
+  {
+   "who": "Wei",
+   "en": "Don't tell me. His is too small.",
+   "z": "讓我猜，他的太小。"
+  },
+  {
+   "who": "Agent",
+   "en": "It's a medium. He says he can only put it on one arm.",
+   "z": "是中號，他說只套得進一隻手臂。"
+  },
+  {
+   "who": "Wei",
+   "en": "So he has my jacket, and I have his!",
+   "z": "所以我的外套在他那，他的在我這！"
+  },
+  {
+   "who": "Agent",
+   "en": "That's right. *You don't need to return* anything.",
+   "z": "沒錯，您什麼都不用退。"
+  },
+  {
+   "who": "Wei",
+   "en": "We just need to *change jackets*.",
+   "z": "我們只要互換外套就好。"
+  },
+  {
+   "who": "Agent",
+   "en": "Yes. Is there anything else?",
+   "z": "對。還有什麼需要嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "One thing. *Can I get a refund* for the tent?",
+   "z": "有一件事，那頂帳篷的錢可以退給我嗎？"
+  },
+  {
+   "who": "Agent",
+   "en": "*We gave the refund* to Ben, sir.",
+   "z": "先生，錢已經退給 Ben 了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Of course you did. I'll change my password.",
+   "z": "我就知道。我要去改密碼了。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "這個可以換貨嗎？",
+   "en": "Can I exchange it?",
+   "who": "Wei",
+   "why": "同樣的東西換尺寸用 exchange，不用 change。"
+  },
+  {
+   "zh": "退貨的話，我會拿到退款嗎？",
+   "en": "If I return it, do I get a refund?",
+   "who": "Wei",
+   "why": "退東西用 return，退的錢是 a refund。"
+  },
+  {
+   "zh": "我要去改密碼了。",
+   "en": "I'll change my password.",
+   "who": "Wei",
+   "why": "改成另一個新的用 change；當下決定的事用 I'll。"
+  },
+  {
+   "zh": "你有換地址嗎？",
+   "en": "Did you change your address?",
+   "who": "Agent",
+   "why": "地址是改掉，用 change，不用 exchange；Did 後面用原形。"
+  }
+ ]
+}
