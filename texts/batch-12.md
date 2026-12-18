@@ -252,4 +252,4 @@ B2–C1｜聊影集與興趣｜scared / scary、excited / exciting
 - 你都不害怕嗎？ → Weren't you scared at all?（人害怕用 scared；恐怖的東西才用 scary。）
 - 很刺激，這點我承認。 → It was exciting, I'll give you that.（事情讓人興奮用 exciting；I'll give you that 是承認對方有道理。）
 - 你怎麼辦到的？ → How did you pull that off?（pull off 是成功做到很難的事；that 放在中間。）
-- 我迷上了。 → I'm hooked.（hooked 是像被鉤住一樣著迷，可以用在影集、遊戲、嗜好。）
+- 我迷上了，隔壁有一個更難的。 → Well, I'm hooked. There's a harder one next door.（hooked 是像被鉤住一樣著迷，可以用在影集、遊戲、嗜好。）
