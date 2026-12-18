@@ -1,0 +1,190 @@
+{
+ "n": 16,
+ "level": 1,
+ "title": "Thirty Tapes",
+ "zh": "三十膠帶",
+ "scene": "產線與實驗室",
+ "tags": [
+  "冠詞與單複數"
+ ],
+ "grammar": "不可數名詞：glue / water / equipment / information",
+ "intro": "這一集，注意有些東西不能直接數，要說一瓶、一卷、一件。",
+ "lines": [
+  {
+   "who": "Leo",
+   "en": "Hi, Wei. I'm ready. I have my list, my pen, and a second pen.",
+   "z": "嗨，Wei。我準備好了。清單、筆，還有備用的筆。"
+  },
+  {
+   "who": "Wei",
+   "en": "Relax, Leo. It's only *equipment*.",
+   "z": "放輕鬆，Leo，只是領器材而已。"
+  },
+  {
+   "who": "Leo",
+   "en": "Okay. First, how many glues do we need?",
+   "z": "好。首先，我們要幾個膠水？"
+  },
+  {
+   "who": "Wei",
+   "en": "*How much glue*. We need *two bottles of glue*.",
+   "z": "要說「多少膠水」。我們要兩瓶。"
+  },
+  {
+   "who": "Leo",
+   "en": "Two bottles of glue. Got it. And waters?",
+   "z": "兩瓶膠水，記下了。那水呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Just *water*. Take *some water* from that tank.",
+   "z": "就說水，不用加 s。從那個桶子裝一些。"
+  },
+  {
+   "who": "Leo",
+   "en": "*How much water*?",
+   "z": "要多少水？"
+  },
+  {
+   "who": "Wei",
+   "en": "Five liters. It's for cleaning, so don't drink it.",
+   "z": "五公升。那是清潔用的，別喝。"
+  },
+  {
+   "who": "Leo",
+   "en": "I already drank some.",
+   "z": "我已經喝了一點。"
+  },
+  {
+   "who": "Wei",
+   "en": "What?",
+   "z": "什麼？"
+  },
+  {
+   "who": "Leo",
+   "en": "Just a little! Is it bad?",
+   "z": "只有一點點！會怎樣嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No, it's clean water. But *get some information* first, okay?",
+   "z": "不會，是乾淨的水。但下次先問清楚，好嗎？"
+  },
+  {
+   "who": "Leo",
+   "en": "Yes. Information first. I'm writing that down.",
+   "z": "好，先問清楚。我記下來。"
+  },
+  {
+   "who": "Wei",
+   "en": "Good. Next, gloves. How many boxes are there?",
+   "z": "很好。接下來，手套。有幾盒？"
+  },
+  {
+   "who": "Leo",
+   "en": "Four boxes. And *the tape is here*. Thirty tapes.",
+   "z": "四盒。膠帶在這裡，三十膠帶。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thirty? Leo, where did you get thirty rolls?",
+   "z": "三十？Leo，你哪來的三十卷？"
+  },
+  {
+   "who": "Leo",
+   "en": "The list says, tape, thirty. So I took all of it.",
+   "z": "清單寫「膠帶，三十」，所以我全拿了。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's thirty meters. *One roll of tape*.",
+   "z": "那是三十公尺。一卷就夠了。"
+  },
+  {
+   "who": "Leo",
+   "en": "Oh no. The tape shelf is empty now. People looked at me.",
+   "z": "糟了。膠帶架現在空了，大家都在看我。"
+  },
+  {
+   "who": "Wei",
+   "en": "It's fine. We'll put them back. Is the glue open?",
+   "z": "沒關係，我們放回去就好。膠水打開了嗎？"
+  },
+  {
+   "who": "Leo",
+   "en": "Yes, I checked it. *It's very strong glue*.",
+   "z": "開了，我檢查過，這個膠水很黏。"
+  },
+  {
+   "who": "Wei",
+   "en": "How do you know?",
+   "z": "你怎麼知道？"
+  },
+  {
+   "who": "Leo",
+   "en": "Because I can't move my list.",
+   "z": "因為我的清單拿不起來了。"
+  },
+  {
+   "who": "Wei",
+   "en": "You glued the list to the table?",
+   "z": "你把清單黏在桌上了？"
+  },
+  {
+   "who": "Leo",
+   "en": "Not on purpose! There was *a little glue* under it.",
+   "z": "不是故意的！下面沾到一點膠水。"
+  },
+  {
+   "who": "Wei",
+   "en": "Well, now nobody can lose it.",
+   "z": "好吧，這下沒人會弄丟清單了。"
+  },
+  {
+   "who": "Leo",
+   "en": "I'm so sorry. Is this the worst first day ever?",
+   "z": "真的很對不起。這是不是史上最慘的第一天？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. At my old job, I locked myself in the storeroom.",
+   "z": "不是。我在前公司，第一天就把自己鎖在倉庫裡。"
+  },
+  {
+   "who": "Leo",
+   "en": "Really? Can I have *some advice*, then?",
+   "z": "真的嗎？那可以給我一點建議嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Sure. Never hold the glue and the door key together.",
+   "z": "可以。千萬不要同時拿膠水和門鑰匙。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我們需要兩瓶膠水。",
+   "en": "We need two bottles of glue.",
+   "who": "Wei",
+   "why": "膠水不能直接數，s 要加在 bottle 上，不加在 glue 上。"
+  },
+  {
+   "zh": "多少水？",
+   "en": "How much water?",
+   "who": "Leo",
+   "why": "水不可數，要問 how much，不是 how many。"
+  },
+  {
+   "zh": "這是很黏的膠水。",
+   "en": "It's very strong glue.",
+   "who": "Leo",
+   "why": "這裡講的是材質，不可數，所以前面不加 a；黏性強用 strong。"
+  },
+  {
+   "zh": "可以給我一點建議嗎？",
+   "en": "Can I have some advice?",
+   "who": "Leo",
+   "why": "advice 不可數，不能說 an advice，也不能加 s。"
+  }
+ ]
+}

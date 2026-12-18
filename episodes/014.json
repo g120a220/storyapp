@@ -1,0 +1,190 @@
+{
+ "n": 14,
+ "level": 1,
+ "title": "The Blue Box",
+ "zh": "藍色盒子",
+ "scene": "產線與實驗室",
+ "tags": [
+  "過去式"
+ ],
+ "grammar": "過去式：Did you…? / didn't + 原形",
+ "intro": "這一集，注意過去式的問句和否定句，後面的動詞要回到原形。",
+ "lines": [
+  {
+   "who": "Marco",
+   "en": "Wei, stop. Don't move. We have a thief.",
+   "z": "Wei，停，別動。我們這裡有小偷。"
+  },
+  {
+   "who": "Wei",
+   "en": "Good morning to you too, Marco.",
+   "z": "你也早啊，Marco。"
+  },
+  {
+   "who": "Marco",
+   "en": "My samples are gone. The blue box, on this shelf.",
+   "z": "我的樣品不見了。藍色盒子，就放在這個架上。"
+  },
+  {
+   "who": "Wei",
+   "en": "The film samples? For today's test?",
+   "z": "薄膜樣品？今天要測的那些？"
+  },
+  {
+   "who": "Marco",
+   "en": "Yes! *Did you move them* last night?",
+   "z": "對！你昨晚有移動它們嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No, *I didn't touch them*. I was at my desk.",
+   "z": "沒有，我沒碰。我那時候在座位上。"
+  },
+  {
+   "who": "Marco",
+   "en": "*What time did you leave*?",
+   "z": "你幾點走的？"
+  },
+  {
+   "who": "Wei",
+   "en": "About seven. You left before me, remember?",
+   "z": "七點左右。你比我早走，記得嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "Okay. *Did Priya come in* here?",
+   "z": "好。Priya 有進來過嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "She did, but *she didn't stay long*. She got her coat and left.",
+   "z": "有，但沒待多久。她拿了外套就走了。"
+  },
+  {
+   "who": "Marco",
+   "en": "*Did she have a box*?",
+   "z": "她有拿盒子嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No. She had an umbrella and half a sandwich.",
+   "z": "沒有。她拿著雨傘和半個三明治。"
+  },
+  {
+   "who": "Marco",
+   "en": "And Tom? Did he clean the lab?",
+   "z": "那 Tom 呢？他有打掃實驗室嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "He cleaned the floor. *He didn't open the fridge*.",
+   "z": "他拖了地，沒有開冰箱。"
+  },
+  {
+   "who": "Marco",
+   "en": "Why are you talking about the fridge?",
+   "z": "你幹嘛提到冰箱？"
+  },
+  {
+   "who": "Wei",
+   "en": "Because there's a blue box in it.",
+   "z": "因為裡面有一個藍色盒子。"
+  },
+  {
+   "who": "Marco",
+   "en": "What? *Why didn't you tell me*? Open it!",
+   "z": "什麼？你怎麼不早說？快打開！"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Marco, did your samples have tomato sauce on them?",
+   "z": "好。Marco，你的樣品上面有番茄醬嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "No. Why?",
+   "z": "沒有啊，怎麼了？"
+  },
+  {
+   "who": "Wei",
+   "en": "Because this is pasta.",
+   "z": "因為這是義大利麵。"
+  },
+  {
+   "who": "Marco",
+   "en": "That's my lunch! From yesterday! Why is it here?",
+   "z": "那是我的午餐！昨天的！怎麼會在這裡？"
+  },
+  {
+   "who": "Wei",
+   "en": "So your lunch stayed here. What did you take home?",
+   "z": "所以你的午餐留在這裡。那你帶了什麼回家？"
+  },
+  {
+   "who": "Marco",
+   "en": "A blue box. I put it in my bag, and oh no.",
+   "z": "一個藍色盒子。我放進包包，然後，糟了。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Did you look inside*?",
+   "z": "你有打開看嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "*I didn't look*. I was hungry, so I put it in the microwave.",
+   "z": "沒看。我那時候很餓，就直接放進微波爐。"
+  },
+  {
+   "who": "Wei",
+   "en": "Marco! Did you turn it on?",
+   "z": "Marco！你有按開始嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "No, no. My mother called, and I forgot about it.",
+   "z": "沒有沒有。我媽打來，我就忘了。"
+  },
+  {
+   "who": "Wei",
+   "en": "So your mother saved the test.",
+   "z": "所以是你媽救了這次測試。"
+  },
+  {
+   "who": "Marco",
+   "en": "Please don't tell Karin. I'll go home and get them.",
+   "z": "拜託別跟 Karin 說。我回家拿。"
+  },
+  {
+   "who": "Wei",
+   "en": "Fine. But I'm eating the pasta.",
+   "z": "好啊，但義大利麵歸我。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "你昨晚有移動它們嗎？",
+   "en": "Did you move them last night?",
+   "who": "Marco",
+   "why": "前面用了 Did，move 就不用再加 d。"
+  },
+  {
+   "zh": "她沒有待很久。",
+   "en": "She didn't stay long.",
+   "who": "Wei",
+   "why": "didn't 後面接原形 stay，不是 stayed。"
+  },
+  {
+   "zh": "你幾點離開的？",
+   "en": "What time did you leave?",
+   "who": "Marco",
+   "why": "疑問詞後面要有 did，動詞用原形 leave，不是 left。"
+  },
+  {
+   "zh": "你怎麼沒告訴我？",
+   "en": "Why didn't you tell me?",
+   "who": "Marco",
+   "why": "didn't 要放在 you 前面，後面用原形 tell。"
+  }
+ ]
+}

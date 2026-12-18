@@ -1,0 +1,195 @@
+{
+ "n": 15,
+ "level": 1,
+ "title": "Eight Drinks",
+ "zh": "八杯飲料",
+ "scene": "餐廳與購物",
+ "tags": [
+  "冠詞與單複數"
+ ],
+ "grammar": "冠詞與單複數：a / an / the、數量加 s",
+ "intro": "這一集，注意東西前面要不要加冠詞，兩個以上字尾要加 s。",
+ "lines": [
+  {
+   "who": "Staff",
+   "en": "Hi, what can I get you?",
+   "z": "嗨，要點什麼？"
+  },
+  {
+   "who": "Priya",
+   "en": "Hi. It's a big order. It's for the whole team.",
+   "z": "嗨，我們要點很多，是幫整組人點的。"
+  },
+  {
+   "who": "Wei",
+   "en": "I have *a list*. It's very clear.",
+   "z": "我有一張清單，寫得很清楚。"
+  },
+  {
+   "who": "Staff",
+   "en": "Great. Go ahead.",
+   "z": "太好了，請說。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Three lattes*, *two black coffees*, and *an iced tea*.",
+   "z": "三杯拿鐵、兩杯黑咖啡，還有一杯冰紅茶。"
+  },
+  {
+   "who": "Priya",
+   "en": "Wait. Marco wants *an espresso*, not a latte.",
+   "z": "等等，Marco 要的是濃縮咖啡，不是拿鐵。"
+  },
+  {
+   "who": "Wei",
+   "en": "Right. So, two lattes and an espresso.",
+   "z": "對。所以是兩杯拿鐵、一杯濃縮。"
+  },
+  {
+   "who": "Staff",
+   "en": "Two lattes, two black coffees, an iced tea, and an espresso.",
+   "z": "兩杯拿鐵、兩杯黑咖啡、一杯冰紅茶、一杯濃縮。"
+  },
+  {
+   "who": "Priya",
+   "en": "And Tom wants *a hot chocolate*.",
+   "z": "然後 Tom 要一杯熱可可。"
+  },
+  {
+   "who": "Wei",
+   "en": "Tom? Really?",
+   "z": "Tom？真的假的？"
+  },
+  {
+   "who": "Priya",
+   "en": "With *an extra cookie*. Don't tell him I told you.",
+   "z": "還要多一片餅乾。別說是我講的。"
+  },
+  {
+   "who": "Staff",
+   "en": "So that's seven drinks and *a cookie*?",
+   "z": "所以是七杯飲料和一片餅乾？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. No. Anna sent me a message. She wants *two bagels*.",
+   "z": "對。不對。Anna 傳訊息給我，她要兩個貝果。"
+  },
+  {
+   "who": "Staff",
+   "en": "Okay. Two bagels.",
+   "z": "好，兩個貝果。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh, and a latte. For Mia.",
+   "z": "喔，還有一杯拿鐵，給 Mia 的。"
+  },
+  {
+   "who": "Priya",
+   "en": "So three lattes again.",
+   "z": "所以又變回三杯拿鐵了。"
+  },
+  {
+   "who": "Wei",
+   "en": "My list isn't clear now. I need *a pen*.",
+   "z": "我的清單現在不清楚了。我需要一枝筆。"
+  },
+  {
+   "who": "Staff",
+   "en": "Here's a pen. Take your time. There are only ten people behind you.",
+   "z": "筆給你。慢慢來，你後面只有十個人而已。"
+  },
+  {
+   "who": "Wei",
+   "en": "Sorry, everyone! Okay, *the pen* doesn't work.",
+   "z": "各位不好意思！呃，這枝筆寫不出來。"
+  },
+  {
+   "who": "Priya",
+   "en": "Forget the pen. I'll count on my fingers.",
+   "z": "別管筆了，我用手指數。"
+  },
+  {
+   "who": "Staff",
+   "en": "And *the cookie* is for the hot chocolate?",
+   "z": "那餅乾是配熱可可的？"
+  },
+  {
+   "who": "Priya",
+   "en": "Yes. The cookie is for Tom. The bagels are for Anna.",
+   "z": "對。餅乾是 Tom 的，貝果是 Anna 的。"
+  },
+  {
+   "who": "Staff",
+   "en": "Eight drinks, two bagels, and one cookie. Is that everything?",
+   "z": "八杯飲料、兩個貝果、一片餅乾。這樣就好了嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. That's everything. I feel great.",
+   "z": "對，就這些。我覺得超棒。"
+  },
+  {
+   "who": "Staff",
+   "en": "Here you go. Have a nice day.",
+   "z": "這是您的餐點，祝你們有美好的一天。"
+  },
+  {
+   "who": "Priya",
+   "en": "Wei, which one is mine?",
+   "z": "Wei，哪一杯是我的？"
+  },
+  {
+   "who": "Wei",
+   "en": "Let me see. Marco, Tom, Anna, Mia, Karin. Oh.",
+   "z": "我看看。Marco、Tom、Anna、Mia、Karin。啊。"
+  },
+  {
+   "who": "Priya",
+   "en": "We forgot our own drinks, didn't we?",
+   "z": "我們忘了點自己的，對不對？"
+  },
+  {
+   "who": "Wei",
+   "en": "We did. And the line is longer now.",
+   "z": "對。而且現在排隊的人更多了。"
+  },
+  {
+   "who": "Priya",
+   "en": "Tom doesn't know about the cookie yet. Half each?",
+   "z": "Tom 還不知道有餅乾。一人一半？"
+  },
+  {
+   "who": "Wei",
+   "en": "Deal.",
+   "z": "成交。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "兩杯黑咖啡和一杯冰紅茶。",
+   "en": "Two black coffees, and an iced tea.",
+   "who": "Wei",
+   "why": "兩杯要加 s；iced 開頭是母音，所以用 an，不是 a。"
+  },
+  {
+   "zh": "我需要一枝筆。",
+   "en": "I need a pen.",
+   "who": "Wei",
+   "why": "pen 可以數，第一次提到要加 a。"
+  },
+  {
+   "zh": "這枝筆寫不出來。",
+   "en": "The pen doesn't work.",
+   "who": "Wei",
+   "why": "剛剛說過的那枝筆要用 the；寫不出來說 doesn't work。"
+  },
+  {
+   "zh": "她要兩個貝果。",
+   "en": "She wants two bagels.",
+   "who": "Wei",
+   "why": "兩個以上，bagel 要加 s；she 後面的 want 也要加 s。"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "n": 17,
+ "level": 1,
+ "title": "The Family Photo",
+ "zh": "全家福",
+ "scene": "聊家人朋友",
+ "tags": [
+  "第三人稱與 he/she"
+ ],
+ "grammar": "第三人稱：he / she / his / her，動詞加 s",
+ "intro": "這一集，注意他和她不要講反，後面的動詞要加 s。",
+ "lines": [
+  {
+   "who": "Mia",
+   "en": "Ooh, is that your family? Let me see!",
+   "z": "喔，那是你家人嗎？給我看！"
+  },
+  {
+   "who": "Wei",
+   "en": "Sure. It's from my dad's birthday.",
+   "z": "好啊。這是我爸生日那天拍的。"
+  },
+  {
+   "who": "Mia",
+   "en": "Who's this? The woman with the big sunglasses?",
+   "z": "這是誰？戴大墨鏡的那個女生？"
+  },
+  {
+   "who": "Wei",
+   "en": "That's my sister, Emma. *She loves those sunglasses*.",
+   "z": "那是我姊 Emma。她超愛那副墨鏡。"
+  },
+  {
+   "who": "Mia",
+   "en": "But she's inside a restaurant. There's no sun in there.",
+   "z": "可是她在餐廳裡面耶，裡面又沒太陽。"
+  },
+  {
+   "who": "Wei",
+   "en": "I know. *She wears them* everywhere.",
+   "z": "我知道。她到哪都戴。"
+  },
+  {
+   "who": "Mia",
+   "en": "I like her. What's she like?",
+   "z": "我喜歡她。她是什麼樣的人？"
+  },
+  {
+   "who": "Wei",
+   "en": "*She worries about everything*. *She calls me* every Sunday.",
+   "z": "她什麼都擔心。她每個星期天都打給我。"
+  },
+  {
+   "who": "Mia",
+   "en": "That's sweet. What does she say?",
+   "z": "好貼心喔。她都說什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "She asks one question. Did you eat vegetables?",
+   "z": "她只問一個問題：你有吃青菜嗎？"
+  },
+  {
+   "who": "Mia",
+   "en": "And what do you say?",
+   "z": "那你怎麼回？"
+  },
+  {
+   "who": "Wei",
+   "en": "I say yes. Then *she asks for a photo*.",
+   "z": "我說有。然後她就要我拍照。"
+  },
+  {
+   "who": "Mia",
+   "en": "Smart woman! And who's this guy?",
+   "z": "真聰明！那這個男生是誰？"
+  },
+  {
+   "who": "Wei",
+   "en": "That's my brother, Jay. *He hates photos*.",
+   "z": "那是我弟 Jay。他討厭拍照。"
+  },
+  {
+   "who": "Mia",
+   "en": "Is that his hand in front of his face?",
+   "z": "擋在他臉前面的是他的手嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. *He does that* in every picture.",
+   "z": "對。他每張照片都這樣。"
+  },
+  {
+   "who": "Mia",
+   "en": "So I can't see him at all. Is he nice?",
+   "z": "那我根本看不到他。他人好嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "He's great. But *he never answers his messages*.",
+   "z": "他人很好，但他從來不回訊息。"
+  },
+  {
+   "who": "Mia",
+   "en": "Never?",
+   "z": "從來不回？"
+  },
+  {
+   "who": "Wei",
+   "en": "I asked him a question in March. I guess *he needs more time*.",
+   "z": "我三月問他一個問題，我猜他還需要一點時間。"
+  },
+  {
+   "who": "Mia",
+   "en": "Send him this photo! Right now!",
+   "z": "把這張照片傳給他！現在！"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay, but he won't answer. Look. I sent it.",
+   "z": "好，但他不會回的。你看，我傳了。"
+  },
+  {
+   "who": "Mia",
+   "en": "Wei, your phone.",
+   "z": "Wei，你的手機。"
+  },
+  {
+   "who": "Wei",
+   "en": "No way. It's Jay. He answered in ten seconds!",
+   "z": "不會吧，是 Jay。他十秒就回了！"
+  },
+  {
+   "who": "Mia",
+   "en": "What does he say?",
+   "z": "他說什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "*He says*, delete it.",
+   "z": "他說：刪掉。"
+  },
+  {
+   "who": "Mia",
+   "en": "Ha! Now you know how to get an answer.",
+   "z": "哈！現在你知道怎麼讓他回訊息了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Wait, now Emma's texting me too. *She wants a copy*.",
+   "z": "等等，Emma 也傳來了。她要一張。"
+  },
+  {
+   "who": "Mia",
+   "en": "Aw. Does she like the photo?",
+   "z": "好溫馨。她喜歡這張照片嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "She says, where are the vegetables on your plate?",
+   "z": "她說：你盤子裡的青菜在哪？"
+  }
+ ],
+ "review": [
+  {
+   "zh": "她什麼都擔心。",
+   "en": "She worries about everything.",
+   "who": "Wei",
+   "why": "she 後面 worry 要變 worries，而且要接 about。"
+  },
+  {
+   "zh": "她每個星期天都打給我。",
+   "en": "She calls me every Sunday.",
+   "who": "Wei",
+   "why": "習慣用現在式，she 後面的 call 要加 s。"
+  },
+  {
+   "zh": "他討厭拍照。",
+   "en": "He hates photos.",
+   "who": "Wei",
+   "why": "弟弟是 he；hate 加 s，photos 也要加 s。"
+  },
+  {
+   "zh": "他從來不回他的訊息。",
+   "en": "He never answers his messages.",
+   "who": "Wei",
+   "why": "有 never，動詞還是要加 s；他的是 his，不是 her。"
+  }
+ ]
+}

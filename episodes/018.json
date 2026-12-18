@@ -1,0 +1,195 @@
+{
+ "n": 18,
+ "level": 1,
+ "title": "Who Is Paul?",
+ "zh": "Paul 是誰？",
+ "scene": "聊影集與興趣",
+ "tags": [
+  "第三人稱與 he/she"
+ ],
+ "grammar": "第三人稱：he does / she doesn't / does he…?",
+ "intro": "這一集，注意他和她的問句和否定句，用了助動詞，後面就不加 s。",
+ "lines": [
+  {
+   "who": "Ben",
+   "en": "Okay, I'm on the sofa. I have chips. Tell me about this show.",
+   "z": "好，我坐在沙發上了，也有洋芋片。跟我說說這部劇。"
+  },
+  {
+   "who": "Wei",
+   "en": "It's called The Last Guest. It's a mystery. You'll love it.",
+   "z": "叫做《最後的房客》，是懸疑劇，你一定會愛。"
+  },
+  {
+   "who": "Ben",
+   "en": "Who's the woman in the red coat?",
+   "z": "穿紅外套的女生是誰？"
+  },
+  {
+   "who": "Wei",
+   "en": "That's Nina. She's a detective. *She doesn't trust anyone*.",
+   "z": "那是 Nina，她是警探。她誰都不相信。"
+  },
+  {
+   "who": "Ben",
+   "en": "*Does she have a husband*? Is that Paul?",
+   "z": "她有老公嗎？是 Paul 嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No, Paul is her brother. He's a doctor.",
+   "z": "不是，Paul 是她哥。他是醫生。"
+  },
+  {
+   "who": "Ben",
+   "en": "So the tall guy is Paul.",
+   "z": "所以那個高個子是 Paul。"
+  },
+  {
+   "who": "Wei",
+   "en": "No, that's Victor. He owns the hotel.",
+   "z": "不是，那是 Victor，飯店是他的。"
+  },
+  {
+   "who": "Ben",
+   "en": "*Does he know Nina*?",
+   "z": "他認識 Nina 嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes, but *he doesn't like her*. She asks too many questions.",
+   "z": "認識，但他不喜歡她。她問太多問題了。"
+  },
+  {
+   "who": "Ben",
+   "en": "So do I. And where does Paul work? At the hotel?",
+   "z": "我也是。那 Paul 在哪裡工作？飯店嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "At the hospital, Ben. He's a doctor.",
+   "z": "醫院啦，Ben，他是醫生。"
+  },
+  {
+   "who": "Ben",
+   "en": "Right. And the old lady? Is she Paul's mother?",
+   "z": "對喔。那老太太呢？她是 Paul 的媽媽嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "That's Rosa, the cook. *She doesn't talk* much.",
+   "z": "那是廚師 Rosa。她話不多。"
+  },
+  {
+   "who": "Ben",
+   "en": "*Why doesn't she talk*?",
+   "z": "她為什麼不講話？"
+  },
+  {
+   "who": "Wei",
+   "en": "Because *she knows something*. Watch her face.",
+   "z": "因為她知道一些事。你看她的表情。"
+  },
+  {
+   "who": "Ben",
+   "en": "She looks hungry.",
+   "z": "她看起來很餓。"
+  },
+  {
+   "who": "Wei",
+   "en": "She's scared! Somebody killed the hotel manager, remember?",
+   "z": "她是害怕！有人殺了飯店經理，記得嗎？"
+  },
+  {
+   "who": "Ben",
+   "en": "Oh, there's a murder? When?",
+   "z": "喔，有命案？什麼時候？"
+  },
+  {
+   "who": "Wei",
+   "en": "In the first minute, Ben!",
+   "z": "第一分鐘，Ben！"
+  },
+  {
+   "who": "Ben",
+   "en": "I was opening the chips. Okay, it's Paul. *He did it*.",
+   "z": "我那時在開洋芋片。好，是 Paul，人是他殺的。"
+  },
+  {
+   "who": "Wei",
+   "en": "What? Why do you think that?",
+   "z": "什麼？你為什麼這樣想？"
+  },
+  {
+   "who": "Ben",
+   "en": "*Does he need a reason*?",
+   "z": "他需要理由嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes! And Paul is the nicest person in the show.",
+   "z": "需要！而且 Paul 是整部劇裡人最好的。"
+  },
+  {
+   "who": "Ben",
+   "en": "Why are you looking at me like that?",
+   "z": "你幹嘛這樣看我？"
+  },
+  {
+   "who": "Wei",
+   "en": "I finished it last night. It's Paul. *Nobody guesses Paul*!",
+   "z": "我昨晚看完了。就是 Paul。沒有人猜得到 Paul！"
+  },
+  {
+   "who": "Ben",
+   "en": "Really? I was right?",
+   "z": "真的？我猜對了？"
+  },
+  {
+   "who": "Wei",
+   "en": "How did you know?",
+   "z": "你怎麼知道的？"
+  },
+  {
+   "who": "Ben",
+   "en": "Easy. It's the only name I remember.",
+   "z": "簡單，我只記得這個名字。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm never watching a show with you again.",
+   "z": "我再也不要跟你一起看劇了。"
+  },
+  {
+   "who": "Ben",
+   "en": "You say that every week. Chips?",
+   "z": "你每個禮拜都這樣說。要洋芋片嗎？"
+  }
+ ],
+ "review": [
+  {
+   "zh": "她誰都不相信。",
+   "en": "She doesn't trust anyone.",
+   "who": "Wei",
+   "why": "she 用 doesn't，後面 trust 就不加 s。"
+  },
+  {
+   "zh": "她有老公嗎？",
+   "en": "Does she have a husband?",
+   "who": "Ben",
+   "why": "用了 Does，has 要變回 have；husband 前面要有 a。"
+  },
+  {
+   "zh": "他不喜歡她。",
+   "en": "He doesn't like her.",
+   "who": "Wei",
+   "why": "he 用 doesn't，不是 don't；受詞的她是 her。"
+  },
+  {
+   "zh": "她為什麼不講話？",
+   "en": "Why doesn't she talk?",
+   "who": "Ben",
+   "why": "doesn't 要放在 she 前面，talk 用原形。"
+  }
+ ]
+}
