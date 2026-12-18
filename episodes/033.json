@@ -8,7 +8,7 @@
   "第三人稱與 he/she"
  ],
  "grammar": "everybody / nobody / each + 單數動詞",
- "intro": "這一集，注意「每個人」和「沒有人」都算一個人，後面的動詞要加 s。",
+ "intro": "這一集，注意「每個人」和「沒有人」都算一個人，後面的動詞字尾要變。",
  "lines": [
   {
    "who": "Marco",
@@ -127,8 +127,8 @@
   },
   {
    "who": "Wei",
-   "en": "Your desk is always dark! And you told us about your first pet. It was a chicken.",
-   "z": "你的桌子老是很暗啊！而且你跟我們說過你的第一隻寵物，是一隻雞。"
+   "en": "And your first pet was a chicken. You told us, remember?",
+   "z": "而且你的第一隻寵物就是雞。你跟我們說過，記得嗎？"
   },
   {
    "who": "Marco",

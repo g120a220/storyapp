@@ -113,7 +113,7 @@ A2–B1｜同事閒聊｜everybody / nobody / each + 單數動詞
 | Marco | The man who writes my sample labels every day. | 那個每天幫我寫樣品標籤的男人。 |
 | Wei | I don't know what you're talking about. | 我不知道你在說什麼。 |
 | Marco | Wei! You gave me the chicken! | Wei！這隻雞是你送的！ |
-| Wei | Your desk is always dark! And you told us about your first pet. It was a chicken. | 你的桌子老是很暗啊！而且你跟我們說過你的第一隻寵物，是一隻雞。 |
+| Wei | And your first pet was a chicken. You told us, remember? | 而且你的第一隻寵物就是雞。你跟我們說過，記得嗎？ |
 | Marco | You remembered that? | 你還記得這件事？ |
 | Wei | **Everybody remembers it**. You tell us every Monday. | 每個人都記得，你每個星期一都在講。 |
 | Marco | I love it. I'm going to call her Wei. | 我好喜歡。我要把她取名叫 Wei。 |
@@ -239,7 +239,7 @@ A2–B1｜旅行與交通｜時刻表、does it stop at…?
 | Wei | Where is she now? | 她現在在哪裡？ |
 | Clerk | She took the express. **It doesn't stop** at Green Lake. | 她上了快車，那班不停綠湖。 |
 | Wei | Oh no. She never reads the signs. **Where does it stop**? | 糟了，她從來不看標示。那它停哪裡？ |
-| Clerk | At the tree. | 停那棵樹。 |
+| Clerk | It stops at the tree, and nowhere else. | 只停那棵樹，其他都不停。 |
 | Wei | Wait. The express stops at the tree? | 等等，快車會停那棵樹？ |
 | Clerk | I told you. It's very popular. | 我就說了，它很受歡迎。 |
 | Wei | One ticket to the tree, please. | 麻煩一張到那棵樹的車票。 |

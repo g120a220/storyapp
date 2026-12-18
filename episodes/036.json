@@ -127,8 +127,8 @@
   },
   {
    "who": "Clerk",
-   "en": "At the tree.",
-   "z": "停那棵樹。"
+   "en": "It stops at the tree, and nowhere else.",
+   "z": "只停那棵樹，其他都不停。"
   },
   {
    "who": "Wei",
