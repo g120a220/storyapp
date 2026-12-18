@@ -1,0 +1,324 @@
+{
+ "n": 56,
+ "level": 2,
+ "title": "The Handover",
+ "zh": "交班",
+ "grammar": "already / yet / just",
+ "scene": "產線與實驗室",
+ "tags": [
+  "現在完成式"
+ ],
+ "ep": {
+  "dur": 112.0,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.32,
+    "who": "",
+    "en": "這一集，注意說已經做了、還沒做、剛剛做完，動詞要用哪一種樣子。"
+   },
+   {
+    "s": 6.32,
+    "e": 9.67,
+    "who": "Tom",
+    "en": "Evening. You look dead on your feet. Shall we go through the list?",
+    "z": "晚安。你看起來快站不住了。我們把清單過一遍？"
+   },
+   {
+    "s": 9.99,
+    "e": 14.97,
+    "who": "Wei",
+    "en": "Please. I've already done most of it. Let's start at the top. I've cleaned the tank.",
+    "z": "麻煩了。大部分我都做完了。從第一項開始，槽我洗好了。",
+    "m": [
+     "I've already done"
+    ]
+   },
+   {
+    "s": 15.29,
+    "e": 18.24,
+    "who": "Tom",
+    "en": "Tank's clean. And have you changed the filter yet?",
+    "z": "槽洗好了。那濾芯換了嗎？",
+    "m": [
+     "have you changed the filter yet"
+    ]
+   },
+   {
+    "s": 18.56,
+    "e": 23.87,
+    "who": "Wei",
+    "en": "Not yet. I've just found the right size. It was hiding behind the paper towels.",
+    "z": "還沒。我剛剛才找到對的尺寸，它躲在擦手紙後面。",
+    "m": [
+     "I've just found"
+    ]
+   },
+   {
+    "s": 24.19,
+    "e": 26.66,
+    "who": "Tom",
+    "en": "It always is. I'll take care of that.",
+    "z": "它每次都在那。這個我來處理。"
+   },
+   {
+    "s": 26.98,
+    "e": 31.87,
+    "who": "Wei",
+    "en": "Thanks. I've already told Marco about the pump. He's going to swing by tomorrow.",
+    "z": "謝謝。泵浦的事我已經跟 Marco 說了，他明天會過來看一下。",
+    "m": [
+     "I've already told"
+    ]
+   },
+   {
+    "s": 32.19,
+    "e": 33.68,
+    "who": "Tom",
+    "en": "What's up with the pump?",
+    "z": "泵浦怎麼了？"
+   },
+   {
+    "s": 34.0,
+    "e": 38.62,
+    "who": "Wei",
+    "en": "It's been making a clicking sound on and off. Nothing serious so far.",
+    "z": "它斷斷續續有喀喀聲，目前不嚴重。"
+   },
+   {
+    "s": 38.94,
+    "e": 41.57,
+    "who": "Tom",
+    "en": "I'll keep an ear out. What about the samples?",
+    "z": "我會留意聽。樣品呢？"
+   },
+   {
+    "s": 41.89,
+    "e": 45.46,
+    "who": "Wei",
+    "en": "I've measured six of them. I haven't touched the last two yet.",
+    "z": "我量了六個，最後兩個還沒動。",
+    "m": [
+     "I've measured six of them",
+     "I haven't touched"
+    ]
+   },
+   {
+    "s": 45.78,
+    "e": 46.77,
+    "who": "Tom",
+    "en": "Why not?",
+    "z": "為什麼？"
+   },
+   {
+    "s": 47.09,
+    "e": 52.12,
+    "who": "Wei",
+    "en": "They're still warm. They've only just come out of the oven, so I'd give them an hour.",
+    "z": "還熱的，剛出烘箱，我會再放一個小時。",
+    "m": [
+     "They've only just come out"
+    ]
+   },
+   {
+    "s": 52.44,
+    "e": 55.49,
+    "who": "Tom",
+    "en": "Fine by me. Has anyone signed the safety sheet?",
+    "z": "我沒意見。安全檢查表有人簽了嗎？",
+    "m": [
+     "Has anyone signed"
+    ]
+   },
+   {
+    "s": 55.81,
+    "e": 58.79,
+    "who": "Wei",
+    "en": "Karin signed it at four. I put it on the board.",
+    "z": "Karin 四點簽的，我貼在板子上了。",
+    "m": [
+     "Karin signed it"
+    ]
+   },
+   {
+    "s": 59.11,
+    "e": 60.97,
+    "who": "Tom",
+    "en": "There's nothing on the board.",
+    "z": "板子上什麼都沒有。"
+   },
+   {
+    "s": 61.29,
+    "e": 65.47,
+    "who": "Wei",
+    "en": "What? I put it up with my own hands, right next to the lunch menu.",
+    "z": "什麼？我親手貼的，就在午餐菜單旁邊。"
+   },
+   {
+    "s": 65.79,
+    "e": 69.13,
+    "who": "Tom",
+    "en": "Lunch menu's there. With today's soup circled in red.",
+    "z": "午餐菜單有在，今天的湯還用紅筆圈起來。"
+   },
+   {
+    "s": 69.45,
+    "e": 72.51,
+    "who": "Wei",
+    "en": "Oh no. I've thrown away the wrong paper, haven't I?",
+    "z": "糟了，我丟錯紙了，對不對？",
+    "m": [
+     "I've thrown away"
+    ]
+   },
+   {
+    "s": 72.83,
+    "e": 75.76,
+    "who": "Tom",
+    "en": "Looks that way. Has the bin been emptied yet?",
+    "z": "看起來是。垃圾桶倒了沒？",
+    "m": [
+     "Has the bin been emptied yet"
+    ]
+   },
+   {
+    "s": 76.08,
+    "e": 79.33,
+    "who": "Wei",
+    "en": "I'm afraid so. The cleaner left ten minutes ago.",
+    "z": "恐怕倒了，清潔人員十分鐘前走的。"
+   },
+   {
+    "s": 79.65,
+    "e": 83.31,
+    "who": "Tom",
+    "en": "Then you'd better get a move on. Big blue bag, by the back gate.",
+    "z": "那你動作最好快一點。藍色大袋子，後門那邊。"
+   },
+   {
+    "s": 83.63,
+    "e": 87.93,
+    "who": "Wei",
+    "en": "Wish me luck. I've never gone through garbage in a lab coat before.",
+    "z": "祝我好運。我從來沒穿著實驗衣翻過垃圾。"
+   },
+   {
+    "s": 88.25,
+    "e": 91.06,
+    "who": "Tom",
+    "en": "Hold your horses. What's this in my pocket?",
+    "z": "先別急。我口袋裡這是什麼？"
+   },
+   {
+    "s": 91.38,
+    "e": 93.26,
+    "who": "Wei",
+    "en": "Tom. Is that the safety sheet?",
+    "z": "Tom，那是安全檢查表嗎？"
+   },
+   {
+    "s": 93.58,
+    "e": 97.31,
+    "who": "Tom",
+    "en": "Saw it in the bin on my way in. Thought somebody might want it.",
+    "z": "我進來的時候在垃圾桶裡看到的，想說可能有人會要。"
+   },
+   {
+    "s": 97.63,
+    "e": 100.92,
+    "who": "Wei",
+    "en": "You've had it this whole time? Why didn't you say something?",
+    "z": "你從頭到尾都拿著？你怎麼不說？"
+   },
+   {
+    "s": 101.24,
+    "e": 104.39,
+    "who": "Tom",
+    "en": "You hadn't got to that line yet. I like to go in order.",
+    "z": "你還沒講到那一項啊，我喜歡照順序來。"
+   },
+   {
+    "s": 104.71,
+    "e": 107.77,
+    "who": "Wei",
+    "en": "Fair enough. Next line. Has Wei gone home yet?",
+    "z": "說得也是。下一項，Wei 回家了沒？",
+    "m": [
+     "Has Wei gone home yet"
+    ]
+   },
+   {
+    "s": 108.09,
+    "e": 110.73,
+    "who": "Tom",
+    "en": "Not yet. But he's about to. Good night.",
+    "z": "還沒，不過快了。晚安。"
+   }
+  ],
+  "f": "audio/ep056-b0a0955f.mp3",
+  "b": 897069
+ },
+ "rv": {
+  "dur": 36.4,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.78,
+    "who": "中文",
+    "en": "濾芯換了沒？",
+    "q": 1
+   },
+   {
+    "s": 5.78,
+    "e": 7.98,
+    "who": "Tom",
+    "en": "Have you changed the filter yet?",
+    "why": "問做了沒，用 have 加過去分詞，yet 放句尾。"
+   },
+   {
+    "s": 9.58,
+    "e": 11.78,
+    "who": "中文",
+    "en": "我已經跟他說泵浦的事了。",
+    "q": 1
+   },
+   {
+    "s": 15.78,
+    "e": 18.16,
+    "who": "Wei",
+    "en": "I've already told Marco about the pump.",
+    "why": "already 放在 have 和過去分詞中間；tell 變 told。"
+   },
+   {
+    "s": 19.76,
+    "e": 21.13,
+    "who": "中文",
+    "en": "她四點簽的。",
+    "q": 1
+   },
+   {
+    "s": 25.13,
+    "e": 26.73,
+    "who": "Wei",
+    "en": "Karin signed it at four.",
+    "why": "有明確時間 at four，就要用過去式 signed，不用 has signed。"
+   },
+   {
+    "s": 28.33,
+    "e": 29.31,
+    "who": "中文",
+    "en": "先別急。",
+    "q": 1
+   },
+   {
+    "s": 33.31,
+    "e": 34.83,
+    "who": "Tom",
+    "en": "Hold your horses.",
+    "why": "字面是拉住你的馬，意思是先等等、別衝動。"
+   }
+  ],
+  "f": "audio/rv056-4472b31f.mp3",
+  "b": 292077
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "n": 57,
+ "level": 2,
+ "title": "Ten Years of Ben",
+ "zh": "認識十年",
+ "grammar": "have known / have been + for / since",
+ "scene": "聊家人朋友",
+ "tags": [
+  "現在完成式"
+ ],
+ "ep": {
+  "dur": 120.7,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 7.05,
+    "who": "",
+    "en": "這一集，注意從以前一直到現在的關係，要用哪個時態，還有一段時間和起點的說法。"
+   },
+   {
+    "s": 8.05,
+    "e": 11.61,
+    "who": "Wei",
+    "en": "Mia, this is Ben. We've known each other for ten years.",
+    "z": "Mia，這是 Ben，我們認識十年了。",
+    "m": [
+     "We've known each other for ten years"
+    ]
+   },
+   {
+    "s": 11.93,
+    "e": 18.99,
+    "who": "Mia",
+    "en": "Ten years! I've heard so much about you. You're the one who sleeps standing up.",
+    "z": "十年！我常聽他講你，你就是那個站著睡覺的。"
+   },
+   {
+    "s": 19.31,
+    "e": 21.84,
+    "who": "Ben",
+    "en": "It's a gift. And you're the one with the group chat.",
+    "z": "那是天分。你就是那個有群組的。"
+   },
+   {
+    "s": 22.16,
+    "e": 24.96,
+    "who": "Mia",
+    "en": "Guilty. So, how did you two meet?",
+    "z": "是我沒錯。那你們怎麼認識的？"
+   },
+   {
+    "s": 25.28,
+    "e": 29.11,
+    "who": "Wei",
+    "en": "We met in our first year of college. He was sitting in my seat.",
+    "z": "大一認識的。他坐了我的位子。",
+    "m": [
+     "We met in our first year"
+    ]
+   },
+   {
+    "s": 29.43,
+    "e": 32.53,
+    "who": "Ben",
+    "en": "It was my seat. It's been my seat since the first day.",
+    "z": "那是我的位子。從第一天起就是我的位子。",
+    "m": [
+     "It's been my seat since the first day"
+    ]
+   },
+   {
+    "s": 32.85,
+    "e": 36.27,
+    "who": "Wei",
+    "en": "We've been arguing about it for a decade, and I'm right.",
+    "z": "這件事我們吵了十年，而且我是對的。",
+    "m": [
+     "We've been arguing about it"
+    ]
+   },
+   {
+    "s": 36.59,
+    "e": 42.99,
+    "who": "Mia",
+    "en": "That's adorable, and a little sad. Have you two ever had a real fight?",
+    "z": "好可愛，也有點可憐。你們真的吵過架嗎？",
+    "m": [
+     "Have you two ever had a real fight"
+    ]
+   },
+   {
+    "s": 43.31,
+    "e": 46.11,
+    "who": "Ben",
+    "en": "Once. Over a sandwich. We didn't speak for a week.",
+    "z": "一次，為了一個三明治，一個禮拜沒講話。"
+   },
+   {
+    "s": 46.43,
+    "e": 48.45,
+    "who": "Wei",
+    "en": "It was three days, and you started it.",
+    "z": "是三天，而且是你先開始的。"
+   },
+   {
+    "s": 48.77,
+    "e": 52.81,
+    "who": "Mia",
+    "en": "What's he like as a friend? Be honest, Wei.",
+    "z": "他當朋友怎麼樣？老實說，Wei。"
+   },
+   {
+    "s": 53.13,
+    "e": 60.0,
+    "who": "Wei",
+    "en": "He's late for everything. He's owed me money since twenty nineteen. But when push comes to shove, he shows up.",
+    "z": "他什麼都遲到，從二〇一九年欠我錢到現在。但真的有事的時候，他一定會到。",
+    "m": [
+     "He's owed me money since twenty nineteen"
+    ]
+   },
+   {
+    "s": 60.32,
+    "e": 63.02,
+    "who": "Ben",
+    "en": "That's the nicest thing you've ever said about me.",
+    "z": "這是你說過我最好聽的話。",
+    "m": [
+     "you've ever said about me"
+    ]
+   },
+   {
+    "s": 63.34,
+    "e": 64.84,
+    "who": "Mia",
+    "en": "Give me an example.",
+    "z": "舉個例子。"
+   },
+   {
+    "s": 65.16,
+    "e": 71.05,
+    "who": "Wei",
+    "en": "When I moved to Hsinchu, my van broke down at two in the morning. I called him, half asleep.",
+    "z": "我搬到新竹的時候，貨車半夜兩點拋錨。我睏得要命，打給他。"
+   },
+   {
+    "s": 71.37,
+    "e": 73.61,
+    "who": "Ben",
+    "en": "I was half asleep. You were screaming.",
+    "z": "睏的人是我，你在尖叫。"
+   },
+   {
+    "s": 73.93,
+    "e": 78.86,
+    "who": "Wei",
+    "en": "He drove for two hours, in his pajamas, to pick me up. No questions asked.",
+    "z": "他穿著睡衣開了兩個小時來接我，什麼都沒問。"
+   },
+   {
+    "s": 79.18,
+    "e": 81.71,
+    "who": "Mia",
+    "en": "Aw, Ben! You're a big softie.",
+    "z": "喔，Ben！你心很軟嘛。"
+   },
+   {
+    "s": 82.03,
+    "e": 84.99,
+    "who": "Ben",
+    "en": "I had one question. I asked if there'd be breakfast.",
+    "z": "我有問一個問題，我問有沒有早餐。"
+   },
+   {
+    "s": 85.31,
+    "e": 88.78,
+    "who": "Mia",
+    "en": "And how long have you lived in the same city?",
+    "z": "那你們住同一個城市多久了？",
+    "m": [
+     "how long have you lived"
+    ]
+   },
+   {
+    "s": 89.1,
+    "e": 92.8,
+    "who": "Wei",
+    "en": "We don't, technically. But he's been on my sofa since Friday.",
+    "z": "嚴格說沒有。但他從星期五就一直在我家沙發上。",
+    "m": [
+     "he's been on my sofa since Friday"
+    ]
+   },
+   {
+    "s": 93.12,
+    "e": 96.33,
+    "who": "Ben",
+    "en": "I've been meaning to leave. It's a very comfortable sofa.",
+    "z": "我一直有打算要走，只是那張沙發太舒服了。",
+    "m": [
+     "I've been meaning to leave"
+    ]
+   },
+   {
+    "s": 96.65,
+    "e": 103.05,
+    "who": "Mia",
+    "en": "You know, I've worked with Wei for a while now, and I've never seen him laugh this much.",
+    "z": "你知道嗎，我跟 Wei 共事一陣子了，從沒看過他笑成這樣。",
+    "m": [
+     "I've worked with Wei for a while now"
+    ]
+   },
+   {
+    "s": 103.37,
+    "e": 105.17,
+    "who": "Wei",
+    "en": "He brings out the worst in me.",
+    "z": "他會激發出我最糟的一面。"
+   },
+   {
+    "s": 105.49,
+    "e": 107.48,
+    "who": "Ben",
+    "en": "So, Mia, is this seat taken?",
+    "z": "那，Mia，這個位子有人坐嗎？"
+   },
+   {
+    "s": 107.8,
+    "e": 110.61,
+    "who": "Wei",
+    "en": "Don't even think about it, Ben. That's my seat.",
+    "z": "想都別想，Ben，那是我的位子。"
+   },
+   {
+    "s": 110.93,
+    "e": 112.36,
+    "who": "Ben",
+    "en": "Here we go again.",
+    "z": "又來了。"
+   },
+   {
+    "s": 112.68,
+    "e": 116.4,
+    "who": "Mia",
+    "en": "Boys, I'll take the seat. Problem solved.",
+    "z": "兩位，這位子我坐，解決了。"
+   },
+   {
+    "s": 116.72,
+    "e": 119.35,
+    "who": "Wei",
+    "en": "Ten years, and nobody's ever thought of that.",
+    "z": "十年了，從來沒有人想到這招。",
+    "m": [
+     "nobody's ever thought of that"
+    ]
+   }
+  ],
+  "f": "audio/ep057-df701180.mp3",
+  "b": 965997
+ },
+ "rv": {
+  "dur": 39.0,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.05,
+    "who": "中文",
+    "en": "我們認識十年了。",
+    "q": 1
+   },
+   {
+    "s": 6.05,
+    "e": 8.28,
+    "who": "Wei",
+    "en": "We've known each other for ten years.",
+    "why": "從以前認識到現在，用 have known 加 for 一段時間，不說 we know。"
+   },
+   {
+    "s": 9.88,
+    "e": 12.65,
+    "who": "中文",
+    "en": "他從星期五就一直在我的沙發上。",
+    "q": 1
+   },
+   {
+    "s": 16.65,
+    "e": 18.82,
+    "who": "Wei",
+    "en": "He's been on my sofa since Friday.",
+    "why": "起點用 since，長度用 for；he's been 是 he has been。"
+   },
+   {
+    "s": 20.42,
+    "e": 22.96,
+    "who": "中文",
+    "en": "真的有事的時候，他一定會出現。",
+    "q": 1
+   },
+   {
+    "s": 26.96,
+    "e": 29.45,
+    "who": "Wei",
+    "en": "When push comes to shove, he shows up.",
+    "why": "when push comes to shove 是到了緊要關頭；show up 是到場、出現。"
+   },
+   {
+    "s": 31.05,
+    "e": 31.92,
+    "who": "中文",
+    "en": "又來了。",
+    "q": 1
+   },
+   {
+    "s": 35.92,
+    "e": 37.41,
+    "who": "Ben",
+    "en": "Here we go again.",
+    "why": "同樣的事又發生時，帶點無奈或好笑的說法。"
+   }
+  ],
+  "f": "audio/rv057-9835b276.mp3",
+  "b": 312813
+ }
+}

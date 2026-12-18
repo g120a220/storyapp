@@ -1,0 +1,315 @@
+{
+ "n": 59,
+ "level": 3,
+ "title": "The Quarter in Review",
+ "zh": "這一季的成績",
+ "grammar": "We've improved / We've reduced",
+ "scene": "客戶與簡報",
+ "tags": [
+  "現在完成式"
+ ],
+ "ep": {
+  "dur": 131.9,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.18,
+    "who": "",
+    "en": "這一集，注意報告到目前為止的成果，和提到某個月發生的事，時態要分開。"
+   },
+   {
+    "s": 7.18,
+    "e": 12.04,
+    "who": "Sarah",
+    "en": "Thanks for making the time, Wei. I've skimmed your slides. They're suspiciously cheerful.",
+    "z": "謝謝你抽空，Wei。我大略看過你的簡報了，樂觀得有點可疑。"
+   },
+   {
+    "s": 12.36,
+    "e": 18.37,
+    "who": "Wei",
+    "en": "Guilty as charged. Let me start with the good news, and then I'll come clean about the rest.",
+    "z": "我認罪。我先講好消息，然後其他的再老實交代。"
+   },
+   {
+    "s": 18.69,
+    "e": 20.12,
+    "who": "Sarah",
+    "en": "I like the sound of that.",
+    "z": "聽起來不錯。"
+   },
+   {
+    "s": 20.44,
+    "e": 26.41,
+    "who": "Wei",
+    "en": "We've cut complaints by a third since the start of the quarter, and we haven't missed a single delivery.",
+    "z": "從這季開始到現在，客訴少了三分之一，交貨也沒有一次延誤。",
+    "m": [
+     "We've cut complaints",
+     "we haven't missed a single delivery"
+    ]
+   },
+   {
+    "s": 26.73,
+    "e": 29.79,
+    "who": "Sarah",
+    "en": "Credit where it's due, that's impressive. What's behind it?",
+    "z": "該誇的還是要誇，這很厲害。是怎麼做到的？"
+   },
+   {
+    "s": 30.11,
+    "e": 37.94,
+    "who": "Wei",
+    "en": "Mostly boring things done well. We've stopped rushing the final check, and we've started calling people back the same day.",
+    "z": "大多是把無聊的事做好。最後檢查不再趕，客戶來電當天就回。",
+    "m": [
+     "We've stopped rushing",
+     "we've started calling people back"
+    ]
+   },
+   {
+    "s": 38.26,
+    "e": 41.52,
+    "who": "Sarah",
+    "en": "You'd be amazed how many suppliers drop the ball on that.",
+    "z": "你不知道有多少供應商連這點都做不好。"
+   },
+   {
+    "s": 41.84,
+    "e": 46.86,
+    "who": "Wei",
+    "en": "We were one of them. In October, I left your message sitting there for four days.",
+    "z": "我們以前也是。十月的時候，你的留言我放了四天沒回。"
+   },
+   {
+    "s": 47.18,
+    "e": 48.66,
+    "who": "Sarah",
+    "en": "Five. But who's counting?",
+    "z": "五天。不過誰在算呢？"
+   },
+   {
+    "s": 48.98,
+    "e": 51.66,
+    "who": "Wei",
+    "en": "You are, clearly, and you have every right to.",
+    "z": "顯然是你，而且你完全有資格算。"
+   },
+   {
+    "s": 51.98,
+    "e": 54.48,
+    "who": "Sarah",
+    "en": "So where's the catch? You said you'd come clean.",
+    "z": "那問題在哪？你說要老實交代的。"
+   },
+   {
+    "s": 54.8,
+    "e": 63.07,
+    "who": "Wei",
+    "en": "Slide nine. We've reduced waste, but nowhere near as much as I promised. I said twenty percent. We've managed eleven.",
+    "z": "第九張。我們減少了浪費，但遠不如我當初承諾的。我說兩成，目前做到百分之十一。",
+    "m": [
+     "We've reduced waste",
+     "We've managed eleven"
+    ]
+   },
+   {
+    "s": 63.39,
+    "e": 65.27,
+    "who": "Sarah",
+    "en": "That's barely half. What went wrong?",
+    "z": "才剛過一半。哪裡出了問題？"
+   },
+   {
+    "s": 65.59,
+    "e": 72.92,
+    "who": "Wei",
+    "en": "I was overly optimistic, plain and simple. I took our best week and assumed every week would look like it.",
+    "z": "簡單說，就是我太樂觀了。我拿最好的那一週，以為每週都會那樣。"
+   },
+   {
+    "s": 73.24,
+    "e": 76.34,
+    "who": "Sarah",
+    "en": "We've all been there. Have you worked out a realistic number?",
+    "z": "大家都犯過這種錯。那你算出比較實際的數字了嗎？",
+    "m": [
+     "Have you worked out"
+    ]
+   },
+   {
+    "s": 76.66,
+    "e": 82.15,
+    "who": "Wei",
+    "en": "Fifteen by spring. I'd stake my reputation on it. Well, my scooter, at least.",
+    "z": "春天前百分之十五。我拿名譽擔保。呃，至少拿機車擔保。"
+   },
+   {
+    "s": 82.47,
+    "e": 86.92,
+    "who": "Sarah",
+    "en": "I'll hold you to that. Now, I can't help noticing that slide twelve is blank.",
+    "z": "我會記住的。對了，我不得不問，第十二張是空白的。"
+   },
+   {
+    "s": 87.24,
+    "e": 89.49,
+    "who": "Wei",
+    "en": "Ah. That isn't a mistake. It's for you.",
+    "z": "啊，那不是失誤，是留給你的。"
+   },
+   {
+    "s": 89.81,
+    "e": 90.58,
+    "who": "Sarah",
+    "en": "For me?",
+    "z": "給我的？"
+   },
+   {
+    "s": 90.9,
+    "e": 96.85,
+    "who": "Wei",
+    "en": "We've talked about our numbers for three months. I've never once asked what's been driving you up the wall.",
+    "z": "我們談自己的數字談了三個月，我卻從來沒問過，什麼事情讓你最抓狂。",
+    "m": [
+     "We've talked about our numbers",
+     "I've never once asked"
+    ]
+   },
+   {
+    "s": 97.17,
+    "e": 100.75,
+    "who": "Sarah",
+    "en": "That's either very thoughtful or a clever way to dodge slide nine.",
+    "z": "這要嘛很貼心，要嘛是閃避第九張的高招。"
+   },
+   {
+    "s": 101.07,
+    "e": 102.47,
+    "who": "Wei",
+    "en": "Can't it be a bit of both?",
+    "z": "不能兩個都有一點嗎？"
+   },
+   {
+    "s": 102.79,
+    "e": 108.43,
+    "who": "Sarah",
+    "en": "Fine. The labels. The print's so tiny that my team has been using a magnifying glass.",
+    "z": "好吧，是標籤。字小到我的團隊一直在用放大鏡看。"
+   },
+   {
+    "s": 108.75,
+    "e": 112.02,
+    "who": "Wei",
+    "en": "The labels? Seriously? Nobody's ever mentioned it.",
+    "z": "標籤？真的假的？從來沒有人提過。",
+    "m": [
+     "Nobody's ever mentioned it"
+    ]
+   },
+   {
+    "s": 112.34,
+    "e": 115.96,
+    "who": "Sarah",
+    "en": "Nobody ever asked. It's been the running joke of the warehouse.",
+    "z": "因為從來沒人問，這已經是倉庫裡的老笑話了。"
+   },
+   {
+    "s": 116.28,
+    "e": 120.38,
+    "who": "Wei",
+    "en": "I can fix that by Friday. It won't cost either of us a penny.",
+    "z": "這我星期五前就能改好，誰都不用多花一毛錢。"
+   },
+   {
+    "s": 120.7,
+    "e": 124.48,
+    "who": "Sarah",
+    "en": "So in one blank slide, you've solved more than in the other eleven.",
+    "z": "所以你用一張空白投影片解決的事，比另外十一張還多。",
+    "m": [
+     "you've solved more"
+    ]
+   },
+   {
+    "s": 124.8,
+    "e": 127.36,
+    "who": "Wei",
+    "en": "Next quarter, I'll send you twelve of them.",
+    "z": "那下一季，我寄十二張空白的給你。"
+   },
+   {
+    "s": 127.68,
+    "e": 130.57,
+    "who": "Sarah",
+    "en": "Don't push it. And make the page numbers bigger, too.",
+    "z": "別得寸進尺。還有，頁碼也放大一點。"
+   }
+  ],
+  "f": "audio/ep059-977a3b72.mp3",
+  "b": 1055853
+ },
+ "rv": {
+  "dur": 36.6,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.71,
+    "who": "中文",
+    "en": "我們一次交貨都沒有延誤。",
+    "q": 1
+   },
+   {
+    "s": 6.71,
+    "e": 8.99,
+    "who": "Wei",
+    "en": "We haven't missed a single delivery.",
+    "why": "從季初到現在的成果用 haven't 加過去分詞；a single 強調連一次都沒有。"
+   },
+   {
+    "s": 10.59,
+    "e": 11.94,
+    "who": "中文",
+    "en": "我們減少了浪費。",
+    "q": 1
+   },
+   {
+    "s": 15.94,
+    "e": 17.35,
+    "who": "Wei",
+    "en": "We've reduced waste.",
+    "why": "報告到目前為止的成果用 we've；waste 不可數，不加 s。"
+   },
+   {
+    "s": 18.95,
+    "e": 20.75,
+    "who": "中文",
+    "en": "其他的我會老實交代。",
+    "q": 1
+   },
+   {
+    "s": 24.75,
+    "e": 26.52,
+    "who": "Wei",
+    "en": "I'll come clean about the rest.",
+    "why": "come clean 是把隱瞞的事說出來，語氣誠實又帶點幽默。"
+   },
+   {
+    "s": 28.12,
+    "e": 29.78,
+    "who": "中文",
+    "en": "我會記住你說的話。",
+    "q": 1
+   },
+   {
+    "s": 33.78,
+    "e": 35.04,
+    "who": "Sarah",
+    "en": "I'll hold you to that.",
+    "why": "hold someone to 是要對方說到做到，常用在承諾之後。"
+   }
+  ],
+  "f": "audio/rv059-c304caf1.mp3",
+  "b": 293805
+ }
+}
