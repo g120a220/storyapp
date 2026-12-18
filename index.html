@@ -17,6 +17,8 @@ button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}button:disab
 .pri{background:var(--ac);color:var(--on);border-color:var(--ac);font-weight:600}
 .two{display:grid;gap:10px}.two button{text-align:left;width:100%}.two small{display:block;font-weight:400}
 .q{display:flex;gap:6px;margin:10px 0 2px}.q i{flex:1;height:6px;border-radius:3px;background:var(--line)}.q i.r{flex:.5}.q i.on{background:var(--ac)}.q i.r.on{background:var(--rv)}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden}.seg button{border:0;border-radius:0}.seg [aria-checked=true]{background:var(--soft);font-weight:700;box-shadow:inset 0 -3px var(--ac)}
+.ep{display:flex;gap:8px;border-top:1px solid var(--line);padding:8px 0}.ep>button:first-child{flex:1;text-align:left;border:0;padding:4px}.ep.on>button:first-child{color:var(--ac)}.ep [aria-pressed]{font-size:14px;min-width:76px;color:var(--mut)}.ep [aria-pressed=true]{background:var(--soft);color:var(--ink)}summary{min-height:32px;cursor:pointer}
 #subs{max-height:46vh;overflow-y:auto;margin:10px -8px 0;-webkit-overflow-scrolling:touch}
 .ln{display:block;width:100%;text-align:left;border:0;border-radius:8px;padding:8px;min-height:0;color:var(--mut)}.ln b{font-size:13px;display:block;font-weight:600}
 .ln.cur{background:var(--soft);color:var(--ink)}.rv .ln.cur{background:var(--rvs)}
@@ -30,19 +32,21 @@ input[type=range]{width:100%;accent-color:var(--ac);height:28px;margin:0}
 .tm{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}[hidden]{display:none!important}
 </style></head><body>
-<header><h1>故事耳機</h1><p class="mut">測試版：先確認 iPhone 鎖屏時會不會自動接下一段</p></header>
+<header><h1>故事耳機</h1><p class="mut">聽 3 集，再複習這 3 集的句子</p></header>
 
-<section id="test"><h2>鎖屏測試</h2>
-<ol class="how"><li>戴上耳機，按下面其中一個測試</li><li>馬上鎖屏，聽到換段為止</li><li>解鎖回來看結果</li></ol>
-<div class="two"><button class="pri" id="quick" disabled>快速測試<small>3 段聲音複習，約 2 分鐘，會換段 2 次</small></button>
-<button id="full" disabled>正式播放<small>隨機 3 集，再複習這 3 集，播完自動換下一組</small></button></div>
+<section id="test"><h2>播放方式</h2>
+<div class="seg" role="radiogroup" aria-label="播放方式"><button role="radio" data-o="seq">照順序</button><button role="radio" data-o="rnd">隨機</button></div>
+<p class="mut" id="od" style="margin:8px 0 12px"></p>
+<button class="pri" id="full" style="width:100%" disabled>開始播放</button>
 <p class="mut" id="dl" role="status" style="margin:10px 0 0">準備音檔中…</p></section>
-
-<section id="result" hidden><h2>測試結果</h2><div id="res" role="status"></div><ol id="log"></ol>
-<div class="row"><button id="copy">複製結果</button><button id="clr">清除</button></div></section>
 
 <section id="now" hidden><h2 id="ti"></h2><p class="mut" id="gr"></p><div class="q" id="q" aria-hidden="true"></div><div id="subs"></div></section>
 <section id="gram" hidden><h2>文法重點</h2><p class="mut">點一句可以重聽。</p><div id="gl"></div></section>
+
+<section><h2>全部集數</h2><p class="mut">點一集就從那集開始。聽完會自動標成「聽過」，也可以自己改。</p><div id="eps"></div></section>
+
+<section id="result" hidden><details><summary>鎖屏換段紀錄</summary><div id="res" role="status" style="margin-top:8px"></div><ol id="log"></ol>
+<div class="row"><button id="copy">複製結果</button><button id="clr">清除</button></div></details></section>
 
 <section><h2>版本</h2><p id="ver"></p><p class="mut" id="vmsg" role="status"></p><div id="vlog"></div>
 <div class="row"><button id="chk">檢查更新</button><button class="pri" id="upd" hidden>立即更新</button></div></section>
@@ -51,8 +55,8 @@ input[type=range]{width:100%;accent-color:var(--ac);height:28px;margin:0}
 <div id="bt"><button id="bk">倒退 10 秒</button><button id="pp" class="pri">播放</button><button id="nx">下一段</button></div></div></div>
 <audio id="a" playsinline preload="auto"></audio>
 <script>
-const VER='0.1.0',$=i=>document.getElementById(i),a=$('a');
-let D=[],urls={},list=[],idx=-1,mode='',seeking=false,stopAt=null;
+const VER='0.2.0',$=i=>document.getElementById(i),a=$('a');
+let D=[],urls={},list=[],idx=-1,seeking=false,stopAt=null;
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const mm=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -62,24 +66,41 @@ async function blobOf(u){let c=null,r=null;try{c=await caches.open('audio');r=aw
   if(!r){r=await fetch(u);if(!r.ok)throw Error(r.status);if(c)try{await c.put(u,r.clone())}catch(e){}}
   return URL.createObjectURL(new Blob([await r.arrayBuffer()],{type:'audio/mpeg'}))}
 async function load(){
-  try{D=await (await fetch('data.json')).json();const fs=D.flatMap(e=>[e.ep.f,e.rv.f]);let n=0;
+  try{D=await (await fetch('data.json')).json();orderUi();epsUi();const fs=D.flatMap(e=>[e.ep.f,e.rv.f]);let n=0;
     for(const f of fs){if(!urls[f])urls[f]=await blobOf(f);$('dl').textContent=`準備音檔中… ${++n}/${fs.length}`}
-    $('dl').textContent='音檔已存在手機裡，沒有網路也能聽。';$('quick').disabled=$('full').disabled=false;
+    $('dl').textContent='音檔已存在手機裡，沒有網路也能聽。';$('full').disabled=false;
     try{const c=await caches.open('audio');for(const q of await c.keys())if(!fs.some(f=>q.url.endsWith(f)))c.delete(q)}catch(e){}
   }catch(e){$('dl').innerHTML='音檔下載失敗，請確認有網路。 <button id="re">重試</button>';$('re').onclick=load}}
 
 /* ---- queue ---- */
 const shuf=x=>{x=[...x];for(let i=x.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[x[i],x[j]]=[x[j],x[i]]}return x};
-function group(){const g=shuf(D).slice(0,3);return [...g.map(e=>({e,k:'ep'})),...g.map(e=>({e,k:'rv'}))]}
-function start(m){mode=m;list=m==='quick'?D.map(e=>({e,k:'rv'})):group();log=[];saveLog();go(0)}
+const SIZE=3;let order=store.get('order','seq'),heard=new Set(store.get('heard',[])),pos=store.get('pos',1);
+const setPos=n=>{pos=n;store.set('pos',n)},after=n=>{const i=D.findIndex(e=>e.n===n);return D[(i+1)%D.length].n};
+/* random only draws from episodes already heard, unless there are fewer than 3 of them */
+const pool=()=>{const h=D.filter(e=>heard.has(e.n));return h.length>=SIZE?h:D};
+function pick(have){const out=[...have],max=Math.min(SIZE,D.length);
+  if(order==='seq'){let n=have.length?after(have[have.length-1].n):pos;while(out.length<max){const e=D.find(x=>x.n===n)||D[0];if(out.includes(e))break;out.push(e);n=after(e.n)}}
+  else out.push(...shuf(pool().filter(e=>!out.includes(e))).slice(0,max-out.length));
+  return out}
+const build=g=>[...g.map(e=>({e,k:'ep'})),...g.map(e=>({e,k:'rv'}))];
+const group=()=>build(pick([]));
+function start(n){trans=null;if(n){list=build(pick([D.find(e=>e.n===n)]))}else list=group();go(0)}
+function setOrder(o){if(o===order)return;order=o;store.set('order',o);const x=list[idx];
+  if(x&&x.k==='ep')list=build(pick(list.slice(0,idx+1).map(y=>y.e)));orderUi();if(x)draw()}
+function orderUi(){document.querySelectorAll('[data-o]').forEach(b=>b.setAttribute('aria-checked',b.dataset.o===order));
+  const h=D.filter(e=>heard.has(e.n)).length;
+  $('od').textContent=order==='seq'?`從第 ${pos} 集接著聽，聽到最後一集再從頭。`:h>=SIZE?`從聽過的 ${h} 集裡隨機抽。`:`聽過的還不到 ${SIZE} 集，先從全部集數裡抽。`}
+function epsUi(){const x=list[idx];$('eps').innerHTML=D.map(e=>`<div class="ep ${x&&x.e===e?'on':''}"><button data-p="${e.n}"><b>第 ${e.n} 集 ${esc(e.zh)}</b><br><span class="mut">${esc(e.grammar)}｜${mm(e.ep.dur)}</span></button><button data-h="${e.n}" aria-pressed="${heard.has(e.n)}">${heard.has(e.n)?'聽過':'沒聽過'}</button></div>`).join('')}
+function setHeard(n,v){v?heard.add(n):heard.delete(n);store.set('heard',[...heard]);epsUi();orderUi()}
 const T=x=>x.k==='ep'?x.e.ep:x.e.rv;
 const name=x=>(x.k==='rv'?'複習：':'')+`第 ${x.e.n} 集 ${x.e.zh}`;
 function go(i){
-  if(i>=list.length){if(mode==='quick'){idx=list.length-1;ui();return}list=group();i=0}
-  idx=i;stopAt=null;a.src=urls[T(list[i]).f];play();meta();draw()}
+  if(i>=list.length){list=group();i=0}
+  idx=i;stopAt=null;if(order==='seq'&&list[i].k==='ep')setPos(list[i].e.n);a.src=urls[T(list[i]).f];play();meta();draw()}
 function play(){const p=a.play();if(p)p.catch(e=>{if(e.name!=='AbortError'&&trans)trans.err=e.name;ui()})}
 function next(){const x=list[idx];if(!x)return;trans=null;
-  if(mode==='full'&&x.k==='rv')go(list.length);else go(idx+1)}
+  leave(x);if(x.k==='rv')go(list.length);else go(idx+1)}
+function leave(x){if(order==='seq'&&x.k==='ep')setPos(after(x.e.n))}
 function back(){a.currentTime=Math.max(0,a.currentTime-10)}
 
 /* ---- transition measuring: did the next part start on time while the screen was off? ---- */
@@ -90,15 +111,15 @@ document.addEventListener('visibilitychange',()=>{const n=Date.now();if(document
   setTimeout(()=>{if(trans&&a.paused)fail();draw();showLog()},1500)}});
 const mark=()=>{if(!a.paused&&isFinite(a.duration))due=Date.now()+(a.duration-a.currentTime)*1000/a.playbackRate};
 a.addEventListener('timeupdate',()=>{mark();if(stopAt!==null&&a.currentTime>=stopAt){stopAt=null;a.pause()}tick()});
-a.addEventListener('ended',()=>{if(idx>=list.length-1&&mode==='quick'){ui();return}
-  trans={due:due||Date.now(),from:name(list[idx])};go(idx+1);if(trans)trans.to=name(list[idx])});
+a.addEventListener('ended',()=>{const x=list[idx];if(x.k==='ep'){leave(x);setHeard(x.e.n,true)}
+  trans={due:due||Date.now(),from:name(x)};go(idx+1);if(trans)trans.to=name(list[idx])});
 a.addEventListener('playing',()=>{mark();if(trans){const late=(Date.now()-trans.due)/1000;add(late<5,late)}ui()});
-function add(ok,late){log.push({ok,late:Math.max(0,late),lock:hiddenAt(trans.due),to:name(list[idx]),err:trans.err||''});trans=null;saveLog()}
+function add(ok,late){if(log.length>=60)log.shift();log.push({ok,late:Math.max(0,late),lock:hiddenAt(trans.due),to:name(list[idx]),err:trans.err||''});trans=null;saveLog()}
 function fail(){add(false,(Date.now()-trans.due)/1000)}
 function saveLog(){store.set('log',log);showLog()}
 function summary(){const L=log.filter(x=>x.lock),ok=L.filter(x=>x.ok).length;return {L,ok}}
 function showLog(){$('result').hidden=!log.length;if(!log.length)return;const {L,ok}=summary();
-  $('res').innerHTML=!L.length?'目前的換段都發生在螢幕亮著的時候，還沒測到鎖屏。請按下播放後馬上鎖屏。':
+  $('res').innerHTML=!L.length?'目前的換段都發生在螢幕亮著的時候，沒有鎖屏的紀錄。':
    ok===L.length?`<span class="ok">成功</span>：鎖屏時換段 ${L.length} 次，全部自動接上。`:
    `<span class="ng">有失敗</span>：鎖屏時換段 ${L.length} 次，接上 ${ok} 次。`;
   $('log').innerHTML=log.map(x=>`<li>${x.lock?'鎖屏':'螢幕亮'}｜接到「${esc(x.to)}」｜${x.ok?'成功':'沒接上'}，慢 ${x.late.toFixed(1)} 秒${x.err?'｜'+esc(x.err):''}</li>`).join('')}
@@ -121,7 +142,7 @@ function draw(){const x=list[idx];if(!x)return;$('now').hidden=$('bar').hidden=f
   $('subs').className=x.k==='rv'?'rv':'';$('subs').innerHTML=t.lines.map((l,i)=>`<button class="ln" data-i="${i}"><b>${esc(l.who)}</b><span>${esc(l.en)}</span></button>`).join('');
   $('gram').hidden=false;const es=[...new Set(list.map(y=>y.e))];
   $('gl').innerHTML=es.map(e=>`<p style="margin:14px 0 0"><b>第 ${e.n} 集</b> <span class="mut">${esc(e.grammar)}</span></p>`+e.rv.lines.map((l,i)=>l.why?`<div class="g"><button style="width:100%;text-align:left" data-e="${e.n}" data-i="${i}"><strong>${esc(l.en)}</strong><span class="mut">${esc(e.rv.lines[i-1].en)}</span></button><p class="mut" style="margin:6px 2px 0">${esc(l.why)}</p></div>`:'').join('')).join('');
-  cur=-1;tick();ui()}
+  cur=-1;tick();ui();epsUi();orderUi()}
 function tick(){const x=list[idx];if(!x||document.hidden)return;const t=T(x),s=a.currentTime;
   if(!seeking&&isFinite(a.duration)&&a.duration)$('sk').value=s/a.duration;$('t0').textContent=mm(s);$('t1').textContent=mm(a.duration||t.dur);
   const b=$('subs').children;let i=-1;t.lines.forEach((l,j)=>{if(s>=l.s-.05)i=j});
@@ -134,7 +155,8 @@ $('gl').onclick=e=>{const b=e.target.closest('[data-e]');if(!b)return;const ep=D
   let i=list.findIndex(x=>x.e===ep&&x.k==='rv');trans=null;if(i!==idx)go(i);const f=()=>{a.currentTime=l.s;stopAt=l.e+.2;play()};a.readyState?f():a.addEventListener('loadedmetadata',f,{once:true})};
 $('pp').onclick=()=>a.paused?play():a.pause();$('bk').onclick=back;$('nx').onclick=next;
 $('sk').oninput=()=>{seeking=true};$('sk').onchange=()=>{a.currentTime=$('sk').value*a.duration;seeking=false};
-$('quick').onclick=()=>start('quick');$('full').onclick=()=>start('full');
+$('full').onclick=()=>start();document.querySelector('.seg').onclick=e=>{const b=e.target.closest('[data-o]');if(b)setOrder(b.dataset.o)};
+$('eps').onclick=e=>{const p=e.target.closest('[data-p]'),h=e.target.closest('[data-h]');if(p){start(+p.dataset.p);scrollTo({top:$('now').offsetTop-10,behavior:'smooth'})}else if(h)setHeard(+h.dataset.h,!heard.has(+h.dataset.h))};
 
 /* ---- version + update button ---- */
 const SHELL=['index.html','data.json','manifest.json','icon-180.png','icon-512.png'];
@@ -152,5 +174,5 @@ async function update(){$('upd').disabled=true;$('vmsg').textContent='更新中�
   catch(e){$('vmsg').textContent=e===1?'新版還在上架，過幾分鐘再按一次。':'更新失敗，舊版仍可使用，請再試一次。';$('upd').disabled=false}}
 $('ver').textContent='目前版本 v'+VER;$('chk').onclick=()=>check(false);$('upd').onclick=update;
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-showLog();load();check(true);
+orderUi();showLog();load();check(true);
 </script></body></html>
