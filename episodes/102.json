@@ -1,0 +1,185 @@
+{
+ "n": 102,
+ "level": 3,
+ "title": "The Dress Rehearsal",
+ "zh": "正式彩排",
+ "scene": "客戶與簡報",
+ "tags": [
+  "綜合複習"
+ ],
+ "grammar": "過去式、冠詞、第三人稱一起用",
+ "intro": "這一集，把最容易漏掉的小地方一次複習，注意過去的動詞、東西前面的小字，還有單數動詞的字尾。",
+ "lines": [
+  {
+   "who": "Marco",
+   "en": "Okay, the stage is yours. I'm the audience. I'm cold, I'm bored, and I've got a train to catch.",
+   "z": "好，舞台是你的。我是觀眾，我很冷、很無聊，還要趕火車。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's oddly specific. Right. Good morning, everyone. *This year, we faced a problem* that nobody saw coming.",
+   "z": "設定得真具體。好。各位早安。今年，我們遇到一個沒人料到的問題。"
+  },
+  {
+   "who": "Marco",
+   "en": "Stop.",
+   "z": "停。"
+  },
+  {
+   "who": "Wei",
+   "en": "I've said one sentence!",
+   "z": "我才講了一句！"
+  },
+  {
+   "who": "Marco",
+   "en": "You said it to your shoes. Your shoes already know the story.",
+   "z": "你是講給你的鞋子聽的，你的鞋子早就知道這個故事了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Fine. Eyes up. *In March, a customer called us* in the middle of the night.",
+   "z": "好，抬頭。三月的時候，一位客戶半夜打給我們。"
+  },
+  {
+   "who": "Marco",
+   "en": "*A customer*, good. First time we hear about him. And after that?",
+   "z": "「一位」客戶，很好，第一次提到。之後呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "After that, *the customer*. The customer sent us photos, and the photos weren't pretty.",
+   "z": "之後就是「那位」客戶。那位客戶傳了照片，那些照片不太好看。"
+  },
+  {
+   "who": "Marco",
+   "en": "Now you've got me. I forgot about my train. Carry on.",
+   "z": "你抓住我了，我都忘了火車。繼續。"
+  },
+  {
+   "who": "Wei",
+   "en": "My colleague Priya runs our lab. *She checks every sample twice*, and she never takes no for an answer.",
+   "z": "我的同事 Priya 管理實驗室。每個樣品她都檢查兩次，而且從不輕易罷休。"
+  },
+  {
+   "who": "Marco",
+   "en": "Where's my part?",
+   "z": "我的部分呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm getting there. Marco, on the other hand, *talks to the machines*.",
+   "z": "快到了。至於 Marco，他會跟機器說話。"
+  },
+  {
+   "who": "Marco",
+   "en": "They answer, sometimes. Say that I'm handsome.",
+   "z": "它們有時候會回答。說我很帥。"
+  },
+  {
+   "who": "Wei",
+   "en": "It's a technical talk, Marco. Moving swiftly on. *We ran the test eleven times*, and it failed eleven times.",
+   "z": "這是技術演講，Marco。趕快往下。我們測了十一次，失敗了十一次。"
+  },
+  {
+   "who": "Marco",
+   "en": "Pause there. Let it sink in. Failure is delicious if you give it a second.",
+   "z": "那裡停一下，讓大家消化。失敗多停一秒，就會很有味道。"
+  },
+  {
+   "who": "Wei",
+   "en": "Since when are you so good at this?",
+   "z": "你什麼時候這麼會了？"
+  },
+  {
+   "who": "Marco",
+   "en": "I come from a long line of people who wave their arms. Go on.",
+   "z": "我們家世世代代都是比手畫腳的人。繼續。"
+  },
+  {
+   "who": "Wei",
+   "en": "On the twelfth try, *it worked*. Nobody cheered. We just stood there, too tired to speak.",
+   "z": "第十二次，成功了。沒有人歡呼，我們只是站在那裡，累到說不出話。"
+  },
+  {
+   "who": "Marco",
+   "en": "That's not how I remember it. I cried like a baby.",
+   "z": "我記得的不是這樣，我哭得像個嬰兒。"
+  },
+  {
+   "who": "Wei",
+   "en": "Do you want that in the talk?",
+   "z": "你想要我講出來嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "On slide nine, with a photo. What else? Your ending's a bit flat, if I may say so.",
+   "z": "放第九張，附照片。還有，恕我直言，你的結尾有點平。"
+  },
+  {
+   "who": "Wei",
+   "en": "It just says, thank you, any questions.",
+   "z": "上面只寫：謝謝，有問題嗎。"
+  },
+  {
+   "who": "Marco",
+   "en": "Exactly. It lands like a wet towel. What did this year actually teach you?",
+   "z": "就是啊，像濕毛巾掉在地上。這一年到底教了你什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "Honestly? *I came here* scared to open my mouth. *Then somebody told me* to speak up, and somebody brought me coffee.",
+   "z": "老實說？我剛來的時候，連開口都怕。後來有人叫我大聲說出來，有人帶咖啡給我。"
+  },
+  {
+   "who": "Marco",
+   "en": "And somebody gave you a pilot line.",
+   "z": "還有人借你一條產線。"
+  },
+  {
+   "who": "Wei",
+   "en": "And *somebody picked apart every slide* until it was worth listening to. So, thank you, Marco.",
+   "z": "還有人把每一張投影片挑毛病挑到值得一聽為止。所以，謝謝你，Marco。"
+  },
+  {
+   "who": "Marco",
+   "en": "That's your ending. Don't change a word. Why are the lights so bright in here?",
+   "z": "這就是你的結尾，一個字都別改。這裡的燈怎麼這麼亮？"
+  },
+  {
+   "who": "Wei",
+   "en": "Are you crying again?",
+   "z": "你又在哭了嗎？"
+  },
+  {
+   "who": "Marco",
+   "en": "*It has nothing to do* with you. It's the projector. From the top, please. And look up!",
+   "z": "跟你沒關係，是投影機的關係。從頭再來一次，麻煩。還有，抬頭！"
+  }
+ ],
+ "review": [
+  {
+   "zh": "三月的時候，一位客戶打給我們。",
+   "en": "In March, a customer called us.",
+   "who": "Wei",
+   "why": "第一次提到的人用 a；月份前用 in；過去的事 call 加 ed。"
+  },
+  {
+   "zh": "每個樣品她都檢查兩次。",
+   "en": "She checks every sample twice.",
+   "who": "Wei",
+   "why": "she 後面的 check 加 s；every 後面用單數 sample。"
+  },
+  {
+   "zh": "讓大家慢慢消化。",
+   "en": "Let it sink in.",
+   "who": "Marco",
+   "why": "sink in 是讓話或事實慢慢被理解、感受到，演講停頓時常說。"
+  },
+  {
+   "zh": "沒有人歡呼。",
+   "en": "Nobody cheered.",
+   "who": "Wei",
+   "why": "過去式 cheer 要加 ed；nobody 已經是否定，不用 didn't。"
+  }
+ ]
+}

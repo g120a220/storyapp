@@ -1,0 +1,185 @@
+{
+ "n": 98,
+ "level": 2,
+ "title": "The Valve That Hisses",
+ "zh": "會嘶嘶叫的閥門",
+ "scene": "產線與實驗室",
+ "tags": [
+  "關係子句"
+ ],
+ "grammar": "the valve that… / the person who…",
+ "intro": "這一集，注意在電話裡描述東西，怎麼用一句話讓對方找到正確的那一個。",
+ "lines": [
+  {
+   "who": "Tom",
+   "en": "Wei? Tom here. There's an alarm going off, and I'm standing in front of about fifty valves.",
+   "z": "Wei？我是 Tom。警報在響，我面前大概有五十個閥門。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay, Tom, bear with me. I'm at home, so you'll have to be my eyes. You want *the valve that controls* the rinse water.",
+   "z": "好，Tom，等我一下。我在家，所以你要當我的眼睛。你要找的是控制沖洗水的閥門。"
+  },
+  {
+   "who": "Tom",
+   "en": "They all look like valves that control something.",
+   "z": "每個看起來都控制著什麼。"
+  },
+  {
+   "who": "Wei",
+   "en": "True. It's *the one that has* a yellow tag on it.",
+   "z": "也對。是掛著黃色牌子的那個。"
+  },
+  {
+   "who": "Tom",
+   "en": "There are six with yellow tags.",
+   "z": "掛黃牌子的有六個。"
+  },
+  {
+   "who": "Wei",
+   "en": "Six? *The person who put* those up got carried away.",
+   "z": "六個？掛牌子的那個人也太投入了。"
+  },
+  {
+   "who": "Tom",
+   "en": "That was you, Wei.",
+   "z": "那個人就是你，Wei。"
+  },
+  {
+   "who": "Wei",
+   "en": "Right. So it was. Let's try something else. Can you see *a pipe that goes* through the wall?",
+   "z": "對喔，是我。換個方法。你看得到一根穿過牆壁的水管嗎？"
+  },
+  {
+   "who": "Tom",
+   "en": "Got it. The fat one.",
+   "z": "看到了，粗的那根。"
+  },
+  {
+   "who": "Wei",
+   "en": "Follow it down to the floor. There should be *a box that looks* like a mailbox.",
+   "z": "順著它往下到地板，應該有一個長得像信箱的盒子。"
+  },
+  {
+   "who": "Tom",
+   "en": "I see *a box that looks* like a birdhouse.",
+   "z": "我看到一個長得像鳥屋的盒子。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's the one. I'm not much of an artist. Now, there are two handles right behind it.",
+   "z": "就是它，我不太會畫圖。它後面有兩個把手。"
+  },
+  {
+   "who": "Tom",
+   "en": "A red and a blue.",
+   "z": "一紅一藍。"
+  },
+  {
+   "who": "Wei",
+   "en": "Whatever you do, don't touch *the one that's red*.",
+   "z": "不管怎樣，千萬不要碰紅色那個。"
+  },
+  {
+   "who": "Tom",
+   "en": "What happens if I touch the red?",
+   "z": "碰了紅色的會怎樣？"
+  },
+  {
+   "who": "Wei",
+   "en": "You'd get very wet, and so would *the people who work* downstairs.",
+   "z": "你會全身濕透，樓下上班的人也會。"
+  },
+  {
+   "who": "Tom",
+   "en": "Understood. Blue it is. Turning it now. It's stiff.",
+   "z": "了解，那就藍色。在轉了，好緊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Put your back into it. Is the alarm still on?",
+   "z": "用點力。警報還在響嗎？"
+  },
+  {
+   "who": "Tom",
+   "en": "Still on. And now there's *a sound that I don't like*.",
+   "z": "還在。而且現在有一個我不喜歡的聲音。"
+  },
+  {
+   "who": "Wei",
+   "en": "What kind of sound? Is it like a hiss?",
+   "z": "什麼聲音？像嘶嘶聲嗎？"
+  },
+  {
+   "who": "Tom",
+   "en": "More like singing.",
+   "z": "比較像唱歌。"
+  },
+  {
+   "who": "Wei",
+   "en": "Singing? Tom, is there anyone else in the room?",
+   "z": "唱歌？Tom，房間裡還有別人嗎？"
+  },
+  {
+   "who": "Tom",
+   "en": "Just *the new fellow who started* last week. He's got headphones on.",
+   "z": "只有上禮拜剛來的那個新人，他戴著耳機。"
+  },
+  {
+   "who": "Wei",
+   "en": "Ask him if he's leaning on anything.",
+   "z": "問他是不是靠在什麼東西上面。"
+  },
+  {
+   "who": "Tom",
+   "en": "Hold the line. He's leaning on *a button that says* alarm test.",
+   "z": "等一下。他靠在一個寫著「警報測試」的按鈕上。"
+  },
+  {
+   "who": "Wei",
+   "en": "So there's nothing wrong with the water at all.",
+   "z": "所以水根本沒有問題。"
+  },
+  {
+   "who": "Tom",
+   "en": "Not a thing. He says sorry. He thought it was part of the song.",
+   "z": "一點都沒有。他說抱歉，他以為那是歌的一部分。"
+  },
+  {
+   "who": "Wei",
+   "en": "Well, look on the bright side. Now you know *the valve that matters*.",
+   "z": "好吧，往好處想，現在你知道重要的是哪個閥門了。"
+  },
+  {
+   "who": "Tom",
+   "en": "I've known it for thirty years. I just wanted to see if you did.",
+   "z": "我三十年前就知道了，我只是想看看你知不知道。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "是有黃色牌子的那個。",
+   "en": "It's the one that has a yellow tag on it.",
+   "who": "Wei",
+   "why": "用 that 描述東西；the one 是單數，後面用 has，不用 have。"
+  },
+  {
+   "zh": "他是上禮拜才來的那個新人。",
+   "en": "The new fellow who started last week.",
+   "who": "Tom",
+   "why": "描述人用 who，不用 which；last week 是明確時間，用過去式。"
+  },
+  {
+   "zh": "請等我一下。",
+   "en": "Bear with me.",
+   "who": "Wei",
+   "why": "bear with me 是請對方耐心等一下，比 wait 客氣，電話中很常用。"
+  },
+  {
+   "zh": "千萬不要碰。",
+   "en": "Whatever you do, don't touch the one that's red.",
+   "who": "Wei",
+   "why": "whatever you do 放在前面，是加強警告，意思是無論如何都別做。"
+  }
+ ]
+}
