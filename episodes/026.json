@@ -1,0 +1,185 @@
+{
+ "n": 26,
+ "level": 2,
+ "title": "A Team of Thirty",
+ "zh": "三十人的團隊",
+ "scene": "面試",
+ "tags": [
+  "現在完成式"
+ ],
+ "grammar": "現在完成式：have worked / have led，對比 in 2024 I…",
+ "intro": "這一集，注意累積到現在的經驗，和發生在某一年的事，時態不一樣。",
+ "lines": [
+  {
+   "who": "David",
+   "en": "So, Wei, I've got your résumé here. I'm going to be picky, if you don't mind.",
+   "z": "Wei，你的履歷在我這裡。我會問得細一點，你不介意吧。"
+  },
+  {
+   "who": "Wei",
+   "en": "Not at all. Go ahead.",
+   "z": "不會，請說。"
+  },
+  {
+   "who": "David",
+   "en": "It says *you've worked in coatings* for six years. I added it up, and I got five and a half.",
+   "z": "上面寫你做塗料六年。我加了一下，是五年半。"
+  },
+  {
+   "who": "Wei",
+   "en": "You're right. *I've worked in coatings* for five and a half years, to be exact. I rounded up.",
+   "z": "您說得對。精確來說是五年半，我多算了半年。"
+  },
+  {
+   "who": "David",
+   "en": "Fair enough. And what have you actually done in that time?",
+   "z": "可以理解。那這段時間你實際做了什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "Mostly product development. *I've taken four products* from the lab to mass production.",
+   "z": "主要是產品開發。我把四項產品從實驗室帶到量產。"
+  },
+  {
+   "who": "David",
+   "en": "Four. When was the last one?",
+   "z": "四項。最近一次是什麼時候？"
+  },
+  {
+   "who": "Wei",
+   "en": "In twenty twenty-four. *We launched it* in March, after about a year of testing.",
+   "z": "二〇二四年。測試了大約一年，三月上市。"
+  },
+  {
+   "who": "David",
+   "en": "Did you see it through from start to finish?",
+   "z": "你從頭到尾都有參與嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes, from the first sample to the first shipment. I even helped load the truck.",
+   "z": "有，從第一個樣品到第一批出貨，我連搬貨上車都幫忙了。"
+  },
+  {
+   "who": "David",
+   "en": "You're very hands-on, then.",
+   "z": "那你很喜歡親力親為。"
+  },
+  {
+   "who": "Wei",
+   "en": "I try to be. *I've always learned more* on the factory floor than at my desk.",
+   "z": "我盡量。我在現場學到的，一直都比在座位上多。"
+  },
+  {
+   "who": "David",
+   "en": "All right. It also says you cut waste by twenty percent. Was that all you?",
+   "z": "好。上面還寫你減少了兩成的浪費，全是你的功勞嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "No, I can't take all the credit. The idea came from an operator. I ran the tests and proved it worked.",
+   "z": "不是，我不能獨占功勞。點子是一位作業員想的，我負責做測試，證明有效。"
+  },
+  {
+   "who": "David",
+   "en": "Good. Most people say yes to that question.",
+   "z": "很好。大部分人遇到這題都說是。"
+  },
+  {
+   "who": "Wei",
+   "en": "*I've thought about saying yes*. But he'd find out. He's my mechanic's cousin.",
+   "z": "我有想過說是，但他會知道的，他是我機車行老闆的表弟。"
+  },
+  {
+   "who": "David",
+   "en": "Now, this is the one I've been waiting for. Leadership. *You've led a team of thirty*?",
+   "z": "接下來是我一直等著問的。領導經驗。你帶過三十人的團隊？"
+  },
+  {
+   "who": "Wei",
+   "en": "Thirty? Sorry, could I see that?",
+   "z": "三十？不好意思，可以讓我看一下嗎？"
+  },
+  {
+   "who": "David",
+   "en": "Right here. A team of thirty people.",
+   "z": "就在這裡，三十人的團隊。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh no. That's a typo. It should say three.",
+   "z": "糟了，是打錯字，應該是三個人。"
+  },
+  {
+   "who": "David",
+   "en": "Three. That's quite a difference.",
+   "z": "三個，差滿多的。"
+  },
+  {
+   "who": "Wei",
+   "en": "It is. *I've never led thirty people* in my life. I've never even had thirty people at my birthday party.",
+   "z": "是啊。我這輩子從來沒帶過三十個人，連我的生日派對都沒來過三十個人。"
+  },
+  {
+   "who": "David",
+   "en": "You could have kept quiet, you know. On paper, it looked great.",
+   "z": "你其實可以不說的。書面上看起來很漂亮。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'd rather lose the job now than get caught out in the first week.",
+   "z": "我寧可現在丟掉機會，也不想第一週就被拆穿。"
+  },
+  {
+   "who": "David",
+   "en": "So tell me about the three.",
+   "z": "那說說那三個人吧。"
+  },
+  {
+   "who": "Wei",
+   "en": "In twenty twenty-three, *I trained two new engineers* and a technician. *They've all stayed* with the company since then.",
+   "z": "二〇二三年，我帶了兩位新工程師和一位技術員。他們到現在都還留在公司。"
+  },
+  {
+   "who": "David",
+   "en": "All three? These days, that's rarer than leading thirty.",
+   "z": "三個都留下來？這年頭，這比帶三十個人還稀有。"
+  },
+  {
+   "who": "Wei",
+   "en": "Can I put that on my résumé?",
+   "z": "這句我可以寫進履歷嗎？"
+  },
+  {
+   "who": "David",
+   "en": "Only if you check the spelling.",
+   "z": "先檢查錯字再說。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我做塗料五年半了。",
+   "en": "I've worked in coatings for five and a half years.",
+   "who": "Wei",
+   "why": "從過去做到現在還在做，用 have worked 加 for，不用過去式。"
+  },
+  {
+   "zh": "我們三月推出了它。",
+   "en": "We launched it in March.",
+   "who": "Wei",
+   "why": "有明確的過去時間，就用過去式，不能用 have launched。"
+  },
+  {
+   "zh": "我不能獨占功勞。",
+   "en": "I can't take all the credit.",
+   "who": "Wei",
+   "why": "take credit 是把功勞算在自己身上；談團隊成果時，這樣說很得體。"
+  },
+  {
+   "zh": "你從頭到尾都有參與嗎？",
+   "en": "Did you see it through from start to finish?",
+   "who": "David",
+   "why": "see it through 是把一件事堅持做到完成，不是看穿的意思。"
+  }
+ ]
+}

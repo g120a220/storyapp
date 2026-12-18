@@ -12,7 +12,7 @@ A2–B1｜產線與實驗室｜be 動詞：am / is / are、was / were
 | Wei | **The floor is clean**. | 地板是乾淨的。 |
 | Tom | Is it dry? | 是乾的嗎？ |
 | Wei | Yes. Somebody washed it. **It was wet** an hour ago, but **it's dry** now. | 是。有人洗過地，一個小時前是濕的，現在乾了。 |
-| Tom | Good. The rollers? | 好。滾輪呢？ |
+| Tom | Good. I don't want to fall down again. The rollers? | 好，我可不想再滑倒一次。滾輪呢？ |
 | Wei | **The rollers are clean** too. I checked them twice. | 滾輪也是乾淨的，我檢查了兩次。 |
 | Tom | Check them three times. Dust is very small, and it's very patient. | 檢查三次。灰塵很小，又很有耐心。 |
 | Wei | Okay. They're still clean. And **the oven is hot**. | 好。還是乾淨的。烘箱也熱了。 |
@@ -23,13 +23,13 @@ A2–B1｜產線與實驗室｜be 動詞：am / is / are、was / were
 | Tom | Are they closed? | 都關了嗎？ |
 | Wei | **They're closed**. All four of them. | 都關了，四扇都是。 |
 | Tom | Okay, son. Push the green button. | 好，年輕人，按綠色按鈕。 |
-| Wei | Here we go. Huh. **Why is the light red**? | 開始囉。咦，燈怎麼是紅的？ |
+| Wei | Okay, here we go. Huh. **Why is the light red**? | 開始囉。咦，燈怎麼是紅的？ |
 | Tom | You tell me. | 你說呢。 |
 | Wei | The power is on. Everything is ready. **Is the machine angry** with me? | 電源開著，全部都準備好了。是機器在生我的氣嗎？ |
 | Tom | Machines aren't angry. People are careless. | 機器不會生氣，是人粗心。 |
 | Wei | But **I was careful**! I checked everything! | 可是我很小心啊！我全部都檢查過了！ |
 | Tom | Everything? Look at door four. | 全部？你看看四號門。 |
-| Wei | It was closed a minute ago. Oh. What's that blue thing? | 一分鐘前還是關的。喔，那個藍藍的是什麼？ |
+| Wei | It was closed a minute ago. Oh. What's that little blue thing? | 一分鐘前還是關的。喔，那個藍藍的是什麼？ |
 | Tom | That's a glove. It's in the door. | 是手套，夾在門上。 |
 | Wei | Who leaves a glove in a door? | 誰會把手套夾在門上啊？ |
 | Tom | Look at your hands, Wei. | Wei，看看你的手。 |

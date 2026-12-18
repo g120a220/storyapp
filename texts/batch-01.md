@@ -202,7 +202,7 @@ A2–B1｜聊家人朋友｜第三人稱：he / she / his / her，動詞加 s
 | Wei | Yes. **He does that** in every picture. | 對。他每張照片都這樣。 |
 | Mia | So I can't see him at all. Is he nice? | 那我根本看不到他。他人好嗎？ |
 | Wei | He's great. But **he never answers his messages**. | 他人很好，但他從來不回訊息。 |
-| Mia | Never? | 從來不回？ |
+| Mia | Never? Not even on your birthday? | 從來不回？連你生日也不回？ |
 | Wei | I asked him a question in March. I guess **he needs more time**. | 我三月問他一個問題，我猜他還需要一點時間。 |
 | Mia | Send him this photo! Right now! | 把這張照片傳給他！現在！ |
 | Wei | Okay, but he won't answer. Look. I sent it. | 好，但他不會回的。你看，我傳了。 |

@@ -1,0 +1,180 @@
+{
+ "n": 28,
+ "level": 2,
+ "title": "What Would You Do?",
+ "zh": "換作是你會怎麼做",
+ "scene": "面試",
+ "tags": [
+  "條件句"
+ ],
+ "grammar": "條件句：What would you do if…? I would…",
+ "intro": "這一集，注意講假設的情況，條件那半句用過去式，結果那半句用助動詞。",
+ "lines": [
+  {
+   "who": "Helen",
+   "en": "I'm going to put you on the spot, Wei. Three situations, no preparation. Ready?",
+   "z": "我要考考你的臨場反應，Wei。三個情境，不給準備時間。可以嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "As ready as I'll ever be.",
+   "z": "沒辦法更準備好了。"
+  },
+  {
+   "who": "Helen",
+   "en": "Number one. A customer needs samples tomorrow, and your test fails tonight. *What would you do*?",
+   "z": "第一題。客戶明天就要樣品，但你今晚測試失敗了。你會怎麼做？"
+  },
+  {
+   "who": "Wei",
+   "en": "First, *I'd call the customer* tonight, not tomorrow. Bad news doesn't get better with age.",
+   "z": "首先，我今晚就打給客戶，不會等明天。壞消息放久了不會變好。"
+  },
+  {
+   "who": "Helen",
+   "en": "You'd tell them it failed? You wouldn't try to buy some time?",
+   "z": "你會直接說失敗了？不會想辦法拖一下時間？"
+  },
+  {
+   "who": "Wei",
+   "en": "*If I hid it, they'd find out* sooner or later. *I'd rather give them* a bad evening than a bad month.",
+   "z": "我如果隱瞞，他們遲早會發現。我寧可讓他們一個晚上不好過，也不要一整個月不好過。"
+  },
+  {
+   "who": "Helen",
+   "en": "And if they shouted at you?",
+   "z": "那如果他們對你大吼呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "I'd let them finish. Then I'd tell them exactly when they'd hear from me again.",
+   "z": "我會讓他們吼完，然後明確告訴他們，我什麼時候會再回報。"
+  },
+  {
+   "who": "Helen",
+   "en": "So you'd keep them in the loop.",
+   "z": "所以你會讓他們隨時掌握狀況。"
+  },
+  {
+   "who": "Wei",
+   "en": "Right. People can handle a delay. What they can't handle is silence.",
+   "z": "對。延誤大家還能接受，沒消息才受不了。"
+  },
+  {
+   "who": "Helen",
+   "en": "Number two. You notice a senior colleague skipping a safety check. Everybody likes him.",
+   "z": "第二題。你發現一位資深同事跳過安全檢查，而且大家都很喜歡他。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's a tricky one. *If it were dangerous right then*, I'd stop the line first and talk later.",
+   "z": "這題很棘手。如果當下就有危險，我會先停線，之後再談。"
+  },
+  {
+   "who": "Helen",
+   "en": "And if it weren't?",
+   "z": "那如果沒有立即危險呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'd pull him aside* and ask him why. Maybe he's cutting corners, or maybe the check makes no sense.",
+   "z": "我會私下找他，問他原因。他可能是在偷工減料，也可能是那項檢查根本不合理。"
+  },
+  {
+   "who": "Helen",
+   "en": "Suppose he told you to mind your own business.",
+   "z": "假設他叫你少管閒事。"
+  },
+  {
+   "who": "Wei",
+   "en": "Then *I'd have to report it*. I wouldn't enjoy it, but I'd enjoy an accident a lot less.",
+   "z": "那我就必須往上報。我不會樂意，但出意外我更不樂意。"
+  },
+  {
+   "who": "Helen",
+   "en": "You wouldn't sugarcoat it?",
+   "z": "你不會講得委婉一點？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'd be polite*, but I'd stand my ground. He might be angry for a week. He'd still have ten fingers.",
+   "z": "我會很客氣，但不會退讓。他可能會氣一個星期，但十根手指都還在。"
+  },
+  {
+   "who": "Helen",
+   "en": "Good. Number three.",
+   "z": "很好。第三題。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm ready for anything now.",
+   "z": "我現在什麼都不怕了。"
+  },
+  {
+   "who": "Helen",
+   "en": "*What would you do if* an interviewer spilled coffee all over your résumé?",
+   "z": "如果面試官把咖啡整杯打翻在你的履歷上，你會怎麼做？"
+  },
+  {
+   "who": "Wei",
+   "en": "That's very specific. Um, *I'd offer her a tissue*, and I'd say it was an old copy anyway.",
+   "z": "好具體的情境。呃，我會遞一張面紙給她，跟她說反正那是舊的版本。"
+  },
+  {
+   "who": "Helen",
+   "en": "And if she felt terrible about it?",
+   "z": "如果她覺得很過意不去呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "I'd tell her I'd brought a spare one. Helen, is this still hypothetical?",
+   "z": "我會說我有多帶一份。Helen，這還是假設題嗎？"
+  },
+  {
+   "who": "Helen",
+   "en": "Not since about ten minutes ago. I've been hiding it under my notebook.",
+   "z": "大概十分鐘前就不是了。我一直把它藏在筆記本下面。"
+  },
+  {
+   "who": "Wei",
+   "en": "Well, here's a tissue. And here's the spare copy.",
+   "z": "那，面紙給你，這是備份。"
+  },
+  {
+   "who": "Helen",
+   "en": "You really did bring one.",
+   "z": "你還真的有多帶。"
+  },
+  {
+   "who": "Wei",
+   "en": "I brought three. I spill things too.",
+   "z": "我帶了三份，我自己也常打翻東西。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "如果我隱瞞，他們會發現。",
+   "en": "If I hid it, they'd find out.",
+   "who": "Wei",
+   "why": "假設的條件用過去式 hid，結果用 would 加原形。"
+  },
+  {
+   "zh": "我會私下找他談。",
+   "en": "I'd pull him aside.",
+   "who": "Wei",
+   "why": "pull someone aside 是把人帶到旁邊私下談，不讓對方當眾難堪。"
+  },
+  {
+   "zh": "我就必須把這件事報上去。",
+   "en": "I'd have to report it.",
+   "who": "Wei",
+   "why": "I'd 是 I would 的縮寫，後面接原形 have to，不要漏掉那個 d 的音。"
+  },
+  {
+   "zh": "我會很客氣，但不會退讓。",
+   "en": "I'd be polite, but I'd stand my ground.",
+   "who": "Wei",
+   "why": "stand one's ground 是堅持立場；polite 前面要有 be。"
+  }
+ ]
+}

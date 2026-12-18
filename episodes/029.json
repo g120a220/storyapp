@@ -1,0 +1,185 @@
+{
+ "n": 29,
+ "level": 2,
+ "title": "Why Is This Job Open?",
+ "zh": "這個職缺為什麼空著",
+ "scene": "面試",
+ "tags": [
+  "問句與間接問句"
+ ],
+ "grammar": "間接問句：Could you tell me what… is",
+ "intro": "這一集，注意問句包在另一句裡面的時候，裡面的順序要變回直述句。",
+ "lines": [
+  {
+   "who": "Helen",
+   "en": "That's everything from me. Now it's your turn. What would you like to know?",
+   "z": "我的問題都問完了。換你了，你想知道什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "Thanks. I made a list. First, *could you tell me what a normal week looks like*?",
+   "z": "謝謝，我列了清單。首先，可以告訴我平常的一週是什麼樣子嗎？"
+  },
+  {
+   "who": "Helen",
+   "en": "Honestly? There's no such thing. You'd wear a lot of hats here.",
+   "z": "老實說，沒有所謂的平常。你在這裡會身兼很多角色。"
+  },
+  {
+   "who": "Wei",
+   "en": "I don't mind hats. *Do you know which one I'd wear* the most?",
+   "z": "身兼多職我不介意。您知道我最常做的會是哪一個嗎？"
+  },
+  {
+   "who": "Helen",
+   "en": "Problem solver, probably. Something breaks, and everybody looks at you.",
+   "z": "大概是解決問題的人吧。東西一壞，大家都看著你。"
+  },
+  {
+   "who": "Wei",
+   "en": "That sounds familiar. *I was also wondering how big the team is*.",
+   "z": "聽起來很熟悉。我也想知道團隊有多大。"
+  },
+  {
+   "who": "Helen",
+   "en": "Six people. Seven, if you count the robot.",
+   "z": "六個人。把機器人算進去就七個。"
+  },
+  {
+   "who": "Wei",
+   "en": "Does the robot come to meetings?",
+   "z": "機器人會來開會嗎？"
+  },
+  {
+   "who": "Helen",
+   "en": "No, and it's the most productive one we have.",
+   "z": "不會，而且它是我們產能最高的一位。"
+  },
+  {
+   "who": "Wei",
+   "en": "Makes sense. *Can you tell me how long it takes* to get up to speed?",
+   "z": "有道理。可以告訴我大概要多久才能上手嗎？"
+  },
+  {
+   "who": "Helen",
+   "en": "There's a steep learning curve. I'd say three months before you stop feeling lost.",
+   "z": "一開始要學的很多。我會說三個月，才不會覺得自己在狀況外。"
+  },
+  {
+   "who": "Wei",
+   "en": "That's good to know. I'd want to hit the ground running, but three months sounds realistic.",
+   "z": "知道這點很好。我會想一來就馬上進入狀況，但三個月聽起來比較實際。"
+  },
+  {
+   "who": "Helen",
+   "en": "You've got more questions, I can tell.",
+   "z": "看得出來你還有問題。"
+  },
+  {
+   "who": "Wei",
+   "en": "Just a few. Do you mind if I ask a direct one?",
+   "z": "還有幾個。您介意我問一個直接一點的嗎？"
+  },
+  {
+   "who": "Helen",
+   "en": "Please. I've been asking you direct ones all morning.",
+   "z": "請問。我整個早上都在問你直接的問題。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Could you tell me why this position is open*?",
+   "z": "可以告訴我，這個職缺為什麼會空出來嗎？"
+  },
+  {
+   "who": "Helen",
+   "en": "The last person moved on.",
+   "z": "上一個人離開這個位子了。"
+  },
+  {
+   "who": "Wei",
+   "en": "I see. *May I ask what made them leave*? If people keep leaving, that's a bit of a red flag.",
+   "z": "了解。我可以問是什麼讓他離開的嗎？如果大家一直走，那就有點像警訊了。"
+  },
+  {
+   "who": "Helen",
+   "en": "She was tired of fixing the same machine every night. She complained to the director for two years.",
+   "z": "她厭倦了每晚修同一台機器，跟總監抱怨了兩年。"
+  },
+  {
+   "who": "Wei",
+   "en": "Two years? And *do you know if anyone listened*?",
+   "z": "兩年？那您知道有人聽進去嗎？"
+  },
+  {
+   "who": "Helen",
+   "en": "Eventually, yes. They bought a new machine, and they gave her a bigger job.",
+   "z": "後來有。他們買了新機器，也給了她更高的職位。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh, that's a happy ending. *Do you know where she is now*?",
+   "z": "喔，是圓滿結局。您知道她現在在哪裡嗎？"
+  },
+  {
+   "who": "Helen",
+   "en": "She's sitting across from you, wondering if you always dig this deep.",
+   "z": "她就坐在你對面，心想你是不是每次都挖得這麼深。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh. I hope I didn't overstep.",
+   "z": "喔。希望我沒有問得太過頭。"
+  },
+  {
+   "who": "Helen",
+   "en": "Not at all. You'd be surprised how many people just ask about parking.",
+   "z": "完全不會。你一定想不到，有多少人只問停車的事。"
+  },
+  {
+   "who": "Wei",
+   "en": "Actually, that was my next question.",
+   "z": "其實，那是我下一個問題。"
+  },
+  {
+   "who": "Helen",
+   "en": "Go on, then. Ask me properly.",
+   "z": "那就問吧，好好問。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Could you tell me where the parking is*, and *when I can expect to hear back*?",
+   "z": "可以告訴我停車場在哪裡，還有什麼時候會有消息嗎？"
+  },
+  {
+   "who": "Helen",
+   "en": "Behind the building, and by Friday. Bring your list.",
+   "z": "大樓後面，星期五之前。記得帶你的清單。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "可以告訴我這個職缺為什麼空著嗎？",
+   "en": "Could you tell me why this position is open?",
+   "who": "Wei",
+   "why": "問句包在裡面時，is 要放回主詞後面，不說 why is this position open。"
+  },
+  {
+   "zh": "你知道她現在在哪裡嗎？",
+   "en": "Do you know where she is now?",
+   "who": "Wei",
+   "why": "前面已經是問句，裡面就用 she is，不用 is she。"
+  },
+  {
+   "zh": "一開始要學的東西很多。",
+   "en": "There's a steep learning curve.",
+   "who": "Helen",
+   "why": "steep learning curve 指短時間內要學很多，常用來形容新工作。"
+  },
+  {
+   "zh": "希望我沒有問得太過頭。",
+   "en": "I hope I didn't overstep.",
+   "who": "Wei",
+   "why": "overstep 是超過該有的分寸；問完敏感問題後，用這句緩和氣氛。"
+  }
+ ]
+}
