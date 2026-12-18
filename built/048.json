@@ -1,0 +1,316 @@
+{
+ "n": 48,
+ "level": 3,
+ "title": "Nice and Smooth",
+ "zh": "夠滑就好",
+ "grammar": "確認客戶需求的問句",
+ "scene": "客戶與簡報",
+ "tags": [
+  "問句與間接問句"
+ ],
+ "ep": {
+  "dur": 120.2,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 4.59,
+    "who": "",
+    "en": "這一集，注意怎麼用委婉的問句，把模糊的要求問到清楚。"
+   },
+   {
+    "s": 5.59,
+    "e": 11.12,
+    "who": "Wei",
+    "en": "Thanks for sending the spec over, Kevin. Would you mind if I went through it line by line?",
+    "z": "謝謝你把規格傳過來，Kevin。你介意我逐條跟你確認嗎？",
+    "m": [
+     "Would you mind if I went through it"
+    ]
+   },
+   {
+    "s": 11.44,
+    "e": 14.03,
+    "who": "Kevin",
+    "en": "Be my guest. Fair warning, I wrote it on a train.",
+    "z": "請便。先提醒你，那是我在火車上寫的。"
+   },
+   {
+    "s": 14.35,
+    "e": 20.36,
+    "who": "Wei",
+    "en": "That might explain line one. It says the surface should be, and I quote, nice and smooth.",
+    "z": "難怪第一條會那樣。上面寫著，我照唸：表面要夠滑。"
+   },
+   {
+    "s": 20.68,
+    "e": 21.91,
+    "who": "Kevin",
+    "en": "What's wrong with that?",
+    "z": "有什麼問題嗎？"
+   },
+   {
+    "s": 22.23,
+    "e": 27.14,
+    "who": "Wei",
+    "en": "Nothing, in spirit. I'm just wondering what nice would look like as a number.",
+    "z": "精神上沒有。我只是在想，「夠」換成數字會是多少。",
+    "m": [
+     "I'm just wondering what nice would look like"
+    ]
+   },
+   {
+    "s": 27.46,
+    "e": 31.35,
+    "who": "Kevin",
+    "en": "Smoother than the last batch. My boss ran his thumb over it and made a face.",
+    "z": "比上一批滑。我老闆用拇指摸了一下，臉色很難看。"
+   },
+   {
+    "s": 31.67,
+    "e": 35.89,
+    "who": "Wei",
+    "en": "So, reading between the lines, the real test is your boss's thumb.",
+    "z": "所以言下之意，真正的檢驗標準是你老闆的拇指。"
+   },
+   {
+    "s": 36.21,
+    "e": 37.63,
+    "who": "Kevin",
+    "en": "Off the record? Yes.",
+    "z": "私底下說？對。"
+   },
+   {
+    "s": 37.95,
+    "e": 42.37,
+    "who": "Wei",
+    "en": "Do you happen to know how he'd feel if I sent three samples, and he picked one?",
+    "z": "你覺得，如果我寄三個樣品讓他挑一個，他會願意嗎？",
+    "m": [
+     "Do you happen to know how he'd feel"
+    ]
+   },
+   {
+    "s": 42.69,
+    "e": 44.99,
+    "who": "Kevin",
+    "en": "He'd be over the moon. He loves picking things.",
+    "z": "他會樂翻天，他最愛挑東西了。"
+   },
+   {
+    "s": 45.31,
+    "e": 50.94,
+    "who": "Wei",
+    "en": "Great. Then we measure his favorite, and that becomes the spec. Line two. Quick delivery.",
+    "z": "太好了。那我們就量他最喜歡的那個，拿來當規格。第二條，交貨要快。"
+   },
+   {
+    "s": 51.26,
+    "e": 52.78,
+    "who": "Kevin",
+    "en": "That one's clear, surely.",
+    "z": "這條總夠清楚了吧。"
+   },
+   {
+    "s": 53.1,
+    "e": 58.65,
+    "who": "Wei",
+    "en": "Could I ask what you mean by quick? My idea of quick and Marco's are a month apart.",
+    "z": "可以請問「快」是指多快嗎？我跟 Marco 對快的定義差了一個月。",
+    "m": [
+     "Could I ask what you mean by quick"
+    ]
+   },
+   {
+    "s": 58.97,
+    "e": 61.01,
+    "who": "Kevin",
+    "en": "Fair point. Two weeks, give or take.",
+    "z": "說得也是。兩個禮拜，上下差一點沒關係。"
+   },
+   {
+    "s": 61.33,
+    "e": 65.14,
+    "who": "Wei",
+    "en": "Is that two weeks from today, or from when he picks his favorite?",
+    "z": "是從今天算兩週，還是從他選定開始算？",
+    "m": [
+     "Is that two weeks from today",
+     "or from when he picks"
+    ]
+   },
+   {
+    "s": 65.46,
+    "e": 67.91,
+    "who": "Kevin",
+    "en": "You're a tough crowd, you know that? From when he picks.",
+    "z": "你還真難應付，你知道嗎？從他選定開始算。"
+   },
+   {
+    "s": 68.23,
+    "e": 75.25,
+    "who": "Wei",
+    "en": "I'd rather be a pain now than a disappointment later. Line three just says, same as before, but better.",
+    "z": "我寧可現在惹人煩，也不要之後讓人失望。第三條只寫：跟之前一樣，但要更好。"
+   },
+   {
+    "s": 75.57,
+    "e": 77.89,
+    "who": "Kevin",
+    "en": "In my defense, we'd just gone through a tunnel.",
+    "z": "容我辯解一下，那時候火車剛好過隧道。"
+   },
+   {
+    "s": 78.21,
+    "e": 82.5,
+    "who": "Wei",
+    "en": "If you had to put your finger on one thing, what would you want fixed first?",
+    "z": "如果只能挑一件事，你最希望先改善什麼？",
+    "m": [
+     "If you had to put your finger on one thing",
+     "what would you want fixed first"
+    ]
+   },
+   {
+    "s": 82.82,
+    "e": 86.51,
+    "who": "Kevin",
+    "en": "Honestly? The smell. The operators have been grumbling about it for months.",
+    "z": "老實說？味道。作業員已經抱怨好幾個月了。"
+   },
+   {
+    "s": 86.83,
+    "e": 88.84,
+    "who": "Wei",
+    "en": "The smell? It isn't in here at all.",
+    "z": "味道？規格裡完全沒提到啊。"
+   },
+   {
+    "s": 89.16,
+    "e": 91.24,
+    "who": "Kevin",
+    "en": "Isn't it? I could have sworn I put that in.",
+    "z": "沒有嗎？我明明記得有寫。"
+   },
+   {
+    "s": 91.56,
+    "e": 93.87,
+    "who": "Wei",
+    "en": "Can you tell me when they notice it most?",
+    "z": "可以告訴我他們什麼時候最明顯聞到嗎？",
+    "m": [
+     "Can you tell me when they notice it most"
+    ]
+   },
+   {
+    "s": 94.19,
+    "e": 98.25,
+    "who": "Kevin",
+    "en": "First thing in the morning, when they open the drums. It hits you like a brick wall.",
+    "z": "一早開桶的時候，那味道簡直是迎面撞過來。"
+   },
+   {
+    "s": 98.57,
+    "e": 103.34,
+    "who": "Wei",
+    "en": "That's worth its weight in gold. We'd have spent two weeks polishing the wrong thing.",
+    "z": "這個資訊太寶貴了，不然我們會花兩個禮拜把錯的地方磨到發亮。"
+   },
+   {
+    "s": 103.66,
+    "e": 106.38,
+    "who": "Kevin",
+    "en": "So the most important line was the one I left out.",
+    "z": "所以最重要的那一條，是我漏寫的那條。"
+   },
+   {
+    "s": 106.7,
+    "e": 112.38,
+    "who": "Wei",
+    "en": "It usually is. Is there anything else you haven't mentioned because it seemed too obvious?",
+    "z": "通常都是。還有沒有什麼，是因為你覺得太理所當然，所以沒提的？",
+    "m": [
+     "Is there anything else you haven't mentioned"
+    ]
+   },
+   {
+    "s": 112.7,
+    "e": 114.6,
+    "who": "Kevin",
+    "en": "Let me think. Oh. It has to be blue.",
+    "z": "我想想。喔，一定要是藍色的。"
+   },
+   {
+    "s": 114.92,
+    "e": 118.84,
+    "who": "Wei",
+    "en": "Blue. Right. Kevin, next time, please take a longer train.",
+    "z": "藍色。好。Kevin，下次請搭久一點的火車。"
+   }
+  ],
+  "f": "audio/ep048-e45abe19.mp3",
+  "b": 961965
+ },
+ "rv": {
+  "dur": 39.3,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.91,
+    "who": "中文",
+    "en": "可以請問你說的快是指什麼嗎？",
+    "q": 1
+   },
+   {
+    "s": 6.91,
+    "e": 8.92,
+    "who": "Wei",
+    "en": "Could I ask what you mean by quick?",
+    "why": "包在裡面要說 what you mean，不用 do；by 後面接對方用的那個詞。"
+   },
+   {
+    "s": 10.52,
+    "e": 13.63,
+    "who": "中文",
+    "en": "可以告訴我他們什麼時候最明顯聞到嗎？",
+    "q": 1
+   },
+   {
+    "s": 17.63,
+    "e": 19.96,
+    "who": "Wei",
+    "en": "Can you tell me when they notice it most?",
+    "why": "when 後面用直述句 they notice，不加 do。"
+   },
+   {
+    "s": 21.56,
+    "e": 23.24,
+    "who": "中文",
+    "en": "他會開心得不得了。",
+    "q": 1
+   },
+   {
+    "s": 27.24,
+    "e": 28.57,
+    "who": "Kevin",
+    "en": "He'd be over the moon.",
+    "why": "over the moon 是樂翻天；這裡是假設，所以用 he'd，也就是 he would。"
+   },
+   {
+    "s": 30.17,
+    "e": 31.83,
+    "who": "中文",
+    "en": "這個資訊太寶貴了。",
+    "q": 1
+   },
+   {
+    "s": 35.83,
+    "e": 37.69,
+    "who": "Wei",
+    "en": "That's worth its weight in gold.",
+    "why": "worth its weight in gold 形容人或資訊非常有價值。"
+   }
+  ],
+  "f": "audio/rv048-f80b6e0d.mp3",
+  "b": 314925
+ }
+}

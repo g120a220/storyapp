@@ -1,0 +1,307 @@
+{
+ "n": 46,
+ "level": 2,
+ "title": "The Invisible Meeting",
+ "zh": "看不見的會議",
+ "grammar": "Do you know when / where + 直述",
+ "scene": "開會討論",
+ "tags": [
+  "問句與間接問句"
+ ],
+ "ep": {
+  "dur": 131.4,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.39,
+    "who": "",
+    "en": "這一集，注意問句包在另一句裡面的時候，裡面的順序不能倒過來。"
+   },
+   {
+    "s": 6.39,
+    "e": 10.49,
+    "who": "Mia",
+    "en": "Wei! Thank goodness. Do you know where the meeting is?",
+    "z": "Wei！謝天謝地。你知道會議在哪裡開嗎？",
+    "m": [
+     "Do you know where the meeting is"
+    ]
+   },
+   {
+    "s": 10.81,
+    "e": 14.86,
+    "who": "Wei",
+    "en": "I was about to ask you the same thing. I thought it was in Room Two.",
+    "z": "我才正要問你。我以為是在二號會議室。"
+   },
+   {
+    "s": 15.18,
+    "e": 18.58,
+    "who": "Mia",
+    "en": "I've just been there. There's a yoga class.",
+    "z": "我剛去過，裡面在上瑜伽課。"
+   },
+   {
+    "s": 18.9,
+    "e": 21.34,
+    "who": "Wei",
+    "en": "A yoga class? In the middle of the day?",
+    "z": "瑜伽課？大白天的？"
+   },
+   {
+    "s": 21.66,
+    "e": 30.0,
+    "who": "Mia",
+    "en": "They asked me to join. I was tempted, to be honest. Any idea what time it starts?",
+    "z": "他們還邀我加入，我差點心動。你知道幾點開始嗎？",
+    "m": [
+     "Any idea what time it starts"
+    ]
+   },
+   {
+    "s": 30.32,
+    "e": 35.23,
+    "who": "Wei",
+    "en": "It was two o'clock. Then somebody moved it to three. Or maybe to Thursday.",
+    "z": "本來是兩點，後來有人改到三點，也可能是改到星期四。"
+   },
+   {
+    "s": 35.55,
+    "e": 38.03,
+    "who": "Mia",
+    "en": "Do you remember who sent the email?",
+    "z": "你記得是誰寄的信嗎？",
+    "m": [
+     "Do you remember who sent"
+    ]
+   },
+   {
+    "s": 38.35,
+    "e": 43.53,
+    "who": "Wei",
+    "en": "That's the thing. There were four emails. Each one said, please ignore the last one.",
+    "z": "問題就在這裡。一共有四封信，每一封都寫：請忽略上一封。"
+   },
+   {
+    "s": 43.85,
+    "e": 47.32,
+    "who": "Mia",
+    "en": "So the last one is the only real one.",
+    "z": "所以只有最後一封是真的。"
+   },
+   {
+    "s": 47.64,
+    "e": 49.99,
+    "who": "Wei",
+    "en": "The last one just said, never mind.",
+    "z": "最後一封只寫了：當我沒說。"
+   },
+   {
+    "s": 50.31,
+    "e": 56.32,
+    "who": "Mia",
+    "en": "Oh, this is a mess. Let's think it through. Do you know who else is coming?",
+    "z": "喔，真是一團亂。我們理一下。你知道還有誰要來嗎？",
+    "m": [
+     "Do you know who else is coming"
+    ]
+   },
+   {
+    "s": 56.64,
+    "e": 62.21,
+    "who": "Wei",
+    "en": "Marco, for one. I bumped into him earlier. He asked me if I knew what it was about.",
+    "z": "Marco 就是一個。我稍早碰到他，他問我知不知道會議是講什麼的。",
+    "m": [
+     "He asked me if I knew what it was about"
+    ]
+   },
+   {
+    "s": 62.53,
+    "e": 63.89,
+    "who": "Mia",
+    "en": "And? What's it about?",
+    "z": "那，是講什麼的？"
+   },
+   {
+    "s": 64.21,
+    "e": 69.15,
+    "who": "Wei",
+    "en": "I was hoping you'd know that, too. You always know everything before anyone else.",
+    "z": "我本來以為你會知道，你的消息一向最靈通。"
+   },
+   {
+    "s": 69.47,
+    "e": 72.04,
+    "who": "Mia",
+    "en": "I just go where the calendar tells me.",
+    "z": "行事曆叫我去哪，我就去哪。"
+   },
+   {
+    "s": 72.36,
+    "e": 76.53,
+    "who": "Wei",
+    "en": "Same here. I wonder how many people are wandering around like us.",
+    "z": "我也是。不知道有多少人跟我們一樣在到處亂晃。",
+    "m": [
+     "I wonder how many people are wandering"
+    ]
+   },
+   {
+    "s": 76.85,
+    "e": 83.47,
+    "who": "Mia",
+    "en": "I've counted six. There's a man on the stairs who looks completely lost.",
+    "z": "我數到六個。樓梯上有個男的，看起來徹底迷失了。"
+   },
+   {
+    "s": 83.79,
+    "e": 90.91,
+    "who": "Wei",
+    "en": "That's the delivery guy. He's been looking for Anna since noon. I don't have the heart to tell him she's on holiday.",
+    "z": "那是送貨的，他從中午就在找 Anna。我不忍心告訴他 Anna 在休假。"
+   },
+   {
+    "s": 91.23,
+    "e": 97.93,
+    "who": "Mia",
+    "en": "Okay, new plan. Let's find out who called the meeting in the first place.",
+    "z": "好，換個計畫。我們來查一開始是誰召集這場會的。"
+   },
+   {
+    "s": 98.25,
+    "e": 103.67,
+    "who": "Wei",
+    "en": "Good thinking. Let me scroll all the way down. It says, organized by. Oh no.",
+    "z": "好主意。我往下滑。上面寫，召集人是。糟了。"
+   },
+   {
+    "s": 103.99,
+    "e": 105.26,
+    "who": "Mia",
+    "en": "What? Who is it?",
+    "z": "怎麼了？是誰？"
+   },
+   {
+    "s": 105.58,
+    "e": 107.34,
+    "who": "Wei",
+    "en": "Can you guess whose name it is?",
+    "z": "你猜得到是誰的名字嗎？",
+    "m": [
+     "Can you guess whose name it is"
+    ]
+   },
+   {
+    "s": 107.66,
+    "e": 109.33,
+    "who": "Mia",
+    "en": "Is it somebody scary?",
+    "z": "是很可怕的人嗎？"
+   },
+   {
+    "s": 109.65,
+    "e": 110.77,
+    "who": "Wei",
+    "en": "It's yours, Mia.",
+    "z": "是你的，Mia。"
+   },
+   {
+    "s": 111.09,
+    "e": 116.72,
+    "who": "Mia",
+    "en": "Mine? I never, oh. Oh! The meeting about having fewer meetings!",
+    "z": "我的？我從來沒，喔。喔！那個討論怎麼減少開會的會議！"
+   },
+   {
+    "s": 117.04,
+    "e": 120.28,
+    "who": "Wei",
+    "en": "You set up a meeting about having fewer meetings.",
+    "z": "你開了一場會，來討論怎麼減少開會。"
+   },
+   {
+    "s": 120.6,
+    "e": 126.14,
+    "who": "Mia",
+    "en": "And then I forgot all about it. Do you think anyone will notice?",
+    "z": "然後我忘得一乾二淨。你覺得會有人發現嗎？",
+    "m": [
+     "Do you think anyone will notice"
+    ]
+   },
+   {
+    "s": 126.46,
+    "e": 130.09,
+    "who": "Wei",
+    "en": "Just send one more email. Say it was a huge success.",
+    "z": "再寄一封信就好，說會議非常成功。"
+   }
+  ],
+  "f": "audio/ep046-8e421b05.mp3",
+  "b": 1052013
+ },
+ "rv": {
+  "dur": 38.1,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.24,
+    "who": "中文",
+    "en": "你知道會議在哪裡嗎？",
+    "q": 1
+   },
+   {
+    "s": 6.24,
+    "e": 8.22,
+    "who": "Mia",
+    "en": "Do you know where the meeting is?",
+    "why": "包在裡面的問句順序不倒過來，is 要放最後，不是 where is the meeting。"
+   },
+   {
+    "s": 9.82,
+    "e": 11.86,
+    "who": "中文",
+    "en": "你記得是誰寄了那封信嗎？",
+    "q": 1
+   },
+   {
+    "s": 15.86,
+    "e": 18.35,
+    "who": "Mia",
+    "en": "Do you remember who sent the email?",
+    "why": "who 本身就是主詞，所以直接接 sent，不用加 did。"
+   },
+   {
+    "s": 19.95,
+    "e": 21.94,
+    "who": "中文",
+    "en": "我才正要問你同一件事。",
+    "q": 1
+   },
+   {
+    "s": 25.94,
+    "e": 28.05,
+    "who": "Wei",
+    "en": "I was about to ask you the same thing.",
+    "why": "be about to 是正要做某事；about to 後面用原形。"
+   },
+   {
+    "s": 29.65,
+    "e": 31.11,
+    "who": "中文",
+    "en": "我們從頭理一下。",
+    "q": 1
+   },
+   {
+    "s": 35.11,
+    "e": 36.52,
+    "who": "Mia",
+    "en": "Let's think it through.",
+    "why": "think through 是把事情從頭到尾想清楚；it 要放在中間。"
+   }
+  ],
+  "f": "audio/rv046-d9bdf3d2.mp3",
+  "b": 305709
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "n": 44,
+ "level": 2,
+ "title": "The Dentist's Calendar",
+ "zh": "牙醫的行事曆",
+ "grammar": "I'd like to / Could I change…?",
+ "scene": "電話與預約",
+ "tags": [
+  "禮貌請求"
+ ],
+ "ep": {
+  "dur": 112.9,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.71,
+    "who": "",
+    "en": "這一集，注意打電話改時間的時候，怎麼提出要求才有禮貌又清楚。"
+   },
+   {
+    "s": 6.71,
+    "e": 9.74,
+    "who": "Agent",
+    "en": "Good morning, Bright Smile Dental. How may I help you?",
+    "z": "早安，亮笑牙醫診所，請問有什麼需要？"
+   },
+   {
+    "s": 10.06,
+    "e": 14.2,
+    "who": "Wei",
+    "en": "Hi. I'd like to change my appointment, please. It's under Wei.",
+    "z": "你好，我想改約診時間，登記的名字是 Wei。",
+    "m": [
+     "I'd like to change"
+    ]
+   },
+   {
+    "s": 14.52,
+    "e": 17.81,
+    "who": "Agent",
+    "en": "Of course. Let me look you up. Friday at nine, for a cleaning?",
+    "z": "好的，我查一下。星期五九點，洗牙，對嗎？"
+   },
+   {
+    "s": 18.13,
+    "e": 23.2,
+    "who": "Wei",
+    "en": "That's the one. Something came up at work. Could I possibly move it to next week?",
+    "z": "就是那個。工作臨時有事，可以改到下星期嗎？",
+    "m": [
+     "Could I possibly move it"
+    ]
+   },
+   {
+    "s": 23.52,
+    "e": 27.19,
+    "who": "Agent",
+    "en": "Sure. I see you've moved it before. Let me count. Five times.",
+    "z": "可以。我看到您之前也改過。我數數看，五次。"
+   },
+   {
+    "s": 27.51,
+    "e": 29.18,
+    "who": "Wei",
+    "en": "Has it really been five?",
+    "z": "真的有五次嗎？"
+   },
+   {
+    "s": 29.5,
+    "e": 32.65,
+    "who": "Agent",
+    "en": "One flat tire, two meetings, a typhoon, and a cat.",
+    "z": "一次爆胎、兩次開會、一次颱風，還有一隻貓。"
+   },
+   {
+    "s": 32.97,
+    "e": 35.35,
+    "who": "Wei",
+    "en": "The cat was a genuine emergency.",
+    "z": "那隻貓是真的很緊急。"
+   },
+   {
+    "s": 35.67,
+    "e": 38.8,
+    "who": "Agent",
+    "en": "With all due respect, you told us you didn't have a cat, sir.",
+    "z": "先生，恕我直言，您跟我們說您沒有養貓。"
+   },
+   {
+    "s": 39.12,
+    "e": 43.42,
+    "who": "Wei",
+    "en": "It was somebody else's. Anyway, would next Tuesday be possible?",
+    "z": "是別人的。總之，下星期二可以嗎？",
+    "m": [
+     "would next Tuesday be possible"
+    ]
+   },
+   {
+    "s": 43.74,
+    "e": 47.6,
+    "who": "Agent",
+    "en": "I'm afraid we're fully booked on Tuesday. How about Wednesday at eight?",
+    "z": "不好意思，星期二都滿了。星期三八點呢？"
+   },
+   {
+    "s": 47.92,
+    "e": 51.93,
+    "who": "Wei",
+    "en": "Eight in the morning? I'd rather have something later, if that's okay.",
+    "z": "早上八點？可以的話，我比較想要晚一點。",
+    "m": [
+     "I'd rather have"
+    ]
+   },
+   {
+    "s": 52.25,
+    "e": 54.32,
+    "who": "Agent",
+    "en": "Thursday at six in the evening?",
+    "z": "星期四晚上六點？"
+   },
+   {
+    "s": 54.64,
+    "e": 59.55,
+    "who": "Wei",
+    "en": "Thursday's a bit tight. Is there any chance you have something at half past six?",
+    "z": "星期四有點趕。有沒有可能約六點半？",
+    "m": [
+     "Is there any chance"
+    ]
+   },
+   {
+    "s": 59.87,
+    "e": 61.71,
+    "who": "Agent",
+    "en": "We close at half past six.",
+    "z": "我們六點半關門。"
+   },
+   {
+    "s": 62.03,
+    "e": 64.48,
+    "who": "Wei",
+    "en": "Right. Could you put me on a waiting list, then?",
+    "z": "喔。那可以幫我排候補嗎？",
+    "m": [
+     "Could you put me"
+    ]
+   },
+   {
+    "s": 64.8,
+    "e": 67.16,
+    "who": "Agent",
+    "en": "I could. But may I be honest with you, sir?",
+    "z": "可以。但我可以跟您說實話嗎，先生？"
+   },
+   {
+    "s": 67.48,
+    "e": 69.01,
+    "who": "Wei",
+    "en": "Please. Don't hold back.",
+    "z": "請說，不用客氣。"
+   },
+   {
+    "s": 69.33,
+    "e": 73.51,
+    "who": "Agent",
+    "en": "In my experience, people who move it five times aren't busy. They're scared.",
+    "z": "以我的經驗，改五次的人不是忙，是怕。"
+   },
+   {
+    "s": 73.83,
+    "e": 80.66,
+    "who": "Wei",
+    "en": "That's ridiculous. I'm a grown man. Just out of curiosity, could you tell me how loud the machine is?",
+    "z": "太荒謬了，我是個大人了。純粹好奇，可以告訴我那台機器有多大聲嗎？",
+    "m": [
+     "could you tell me"
+    ]
+   },
+   {
+    "s": 80.98,
+    "e": 83.39,
+    "who": "Agent",
+    "en": "We have headphones. You can pick the music.",
+    "z": "我們有耳機，音樂可以自己選。"
+   },
+   {
+    "s": 83.71,
+    "e": 87.1,
+    "who": "Wei",
+    "en": "And could I ask the dentist to stop if I raise my hand?",
+    "z": "那我舉手的話，可以請醫生停下來嗎？",
+    "m": [
+     "could I ask the dentist"
+    ]
+   },
+   {
+    "s": 87.42,
+    "e": 90.31,
+    "who": "Agent",
+    "en": "She always does. She's very gentle. She hums.",
+    "z": "她一定會停。她很溫柔，還會哼歌。"
+   },
+   {
+    "s": 90.63,
+    "e": 94.9,
+    "who": "Wei",
+    "en": "Okay. You've talked me into it. Let's go ahead with Thursday at six.",
+    "z": "好吧，你說服我了。那就約星期四六點。"
+   },
+   {
+    "s": 95.22,
+    "e": 101.19,
+    "who": "Agent",
+    "en": "Wonderful. I've put you down. Actually, sir, we've just had a cancellation. Would you like to come in today at noon?",
+    "z": "太好了，幫您登記了。對了先生，剛好有人取消，您想今天中午過來嗎？",
+    "m": [
+     "Would you like to come in"
+    ]
+   },
+   {
+    "s": 101.51,
+    "e": 103.11,
+    "who": "Wei",
+    "en": "Today? That's in an hour.",
+    "z": "今天？那只剩一個小時。"
+   },
+   {
+    "s": 103.43,
+    "e": 106.27,
+    "who": "Agent",
+    "en": "That's right. There's no time to find another cat.",
+    "z": "對，這次沒時間再去找一隻貓了。"
+   },
+   {
+    "s": 106.59,
+    "e": 111.53,
+    "who": "Wei",
+    "en": "Fine. I'll bite the bullet. I'm on my way. Please get the headphones ready.",
+    "z": "好吧，我就咬牙面對。我現在過去，麻煩先把耳機準備好。"
+   }
+  ],
+  "f": "audio/ep044-ec1362d8.mp3",
+  "b": 903597
+ },
+ "rv": {
+  "dur": 36.2,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.27,
+    "who": "中文",
+    "en": "我想改一下我的約診。",
+    "q": 1
+   },
+   {
+    "s": 6.27,
+    "e": 8.83,
+    "who": "Wei",
+    "en": "I'd like to change my appointment, please.",
+    "why": "I'd like to 比 I want to 客氣，to 後面用原形。"
+   },
+   {
+    "s": 10.43,
+    "e": 11.88,
+    "who": "中文",
+    "en": "可以幫我排候補嗎？",
+    "q": 1
+   },
+   {
+    "s": 15.88,
+    "e": 18.01,
+    "who": "Wei",
+    "en": "Could you put me on a waiting list, then?",
+    "why": "put someone on a waiting list 是排候補；請別人做事用 could you。"
+   },
+   {
+    "s": 19.61,
+    "e": 20.77,
+    "who": "中文",
+    "en": "你說服我了。",
+    "q": 1
+   },
+   {
+    "s": 24.77,
+    "e": 26.09,
+    "who": "Wei",
+    "en": "You've talked me into it.",
+    "why": "talk someone into 是說服某人去做；反過來不要做是 talk out of。"
+   },
+   {
+    "s": 27.69,
+    "e": 29.28,
+    "who": "中文",
+    "en": "好吧，我就咬牙面對。",
+    "q": 1
+   },
+   {
+    "s": 33.28,
+    "e": 34.56,
+    "who": "Wei",
+    "en": "I'll bite the bullet.",
+    "why": "bite the bullet 是硬著頭皮去做不想做的事，看牙醫特別適合。"
+   }
+  ],
+  "f": "audio/rv044-1a555133.mp3",
+  "b": 289965
+ }
+}

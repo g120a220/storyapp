@@ -1,0 +1,307 @@
+{
+ "n": 47,
+ "level": 2,
+ "title": "Twice Around the Fountain",
+ "zh": "繞了噴水池兩圈",
+ "grammar": "Could you tell me how to get to…",
+ "scene": "旅行與交通",
+ "tags": [
+  "問句與間接問句"
+ ],
+ "ep": {
+  "dur": 106.5,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.35,
+    "who": "",
+    "en": "這一集，注意問路時用比較客氣的問法，疑問詞後面的順序要小心。"
+   },
+   {
+    "s": 6.35,
+    "e": 11.65,
+    "who": "Wei",
+    "en": "Excuse me. Sorry to bother you. Could you tell me how to get to the old library?",
+    "z": "不好意思打擾一下，可以告訴我怎麼去舊圖書館嗎？",
+    "m": [
+     "Could you tell me how to get to"
+    ]
+   },
+   {
+    "s": 11.97,
+    "e": 16.34,
+    "who": "Clerk",
+    "en": "Certainly. Go straight, turn left at the fountain, and it's on your right. You can't miss it.",
+    "z": "當然。直走，到噴水池左轉，就在右手邊，一定看得到。"
+   },
+   {
+    "s": 16.66,
+    "e": 19.26,
+    "who": "Wei",
+    "en": "Straight, left, right. Got it. Thanks a lot.",
+    "z": "直走、左邊、右邊。了解，非常感謝。"
+   },
+   {
+    "s": 19.58,
+    "e": 21.28,
+    "who": "Clerk",
+    "en": "Back already? How was it?",
+    "z": "這麼快就回來了？圖書館怎麼樣？"
+   },
+   {
+    "s": 21.6,
+    "e": 26.0,
+    "who": "Wei",
+    "en": "I missed it. I turned left at the fountain and ended up in a car park.",
+    "z": "我沒看到。我在噴水池左轉，結果走到停車場。"
+   },
+   {
+    "s": 26.32,
+    "e": 28.59,
+    "who": "Clerk",
+    "en": "Ah. May I ask which fountain you turned at?",
+    "z": "啊。請問您是在哪個噴水池轉彎的？",
+    "m": [
+     "May I ask which fountain you turned at"
+    ]
+   },
+   {
+    "s": 28.91,
+    "e": 31.92,
+    "who": "Wei",
+    "en": "The one with the fish. Do you mean there's more than one?",
+    "z": "有魚的那個。你是說不只一個？",
+    "m": [
+     "Do you mean there's more than one"
+    ]
+   },
+   {
+    "s": 32.24,
+    "e": 35.09,
+    "who": "Clerk",
+    "en": "There are three. You want the one with the angry lion.",
+    "z": "有三個。您要找的是獅子很生氣的那個。"
+   },
+   {
+    "s": 35.41,
+    "e": 40.24,
+    "who": "Wei",
+    "en": "Okay. I'm hopeless with directions. Could you show me where we are on this map?",
+    "z": "好，我是路痴。可以在這張地圖上指給我看我們在哪裡嗎？",
+    "m": [
+     "Could you show me where we are"
+    ]
+   },
+   {
+    "s": 40.56,
+    "e": 44.06,
+    "who": "Clerk",
+    "en": "We're here. Actually, hold on. This is a map of a different city.",
+    "z": "我們在這裡。等等，這是別的城市的地圖。"
+   },
+   {
+    "s": 44.38,
+    "e": 49.51,
+    "who": "Wei",
+    "en": "That would explain the river I was looking for. I bought it at the airport in a hurry.",
+    "z": "難怪我一直找不到那條河。這是我在機場匆匆忙忙買的。"
+   },
+   {
+    "s": 49.83,
+    "e": 52.78,
+    "who": "Clerk",
+    "en": "Here, take one of ours. Head for the lion, then left.",
+    "z": "來，拿一張我們的。往獅子走，然後左轉。"
+   },
+   {
+    "s": 53.1,
+    "e": 56.11,
+    "who": "Wei",
+    "en": "Angry lion, left. Third time lucky, right?",
+    "z": "生氣的獅子，左轉。再試一次總會成功吧？"
+   },
+   {
+    "s": 56.43,
+    "e": 59.17,
+    "who": "Clerk",
+    "en": "This is only your second try, sir. Good luck.",
+    "z": "先生，這才第二次。祝您好運。"
+   },
+   {
+    "s": 59.49,
+    "e": 60.53,
+    "who": "Wei",
+    "en": "It's me again.",
+    "z": "又是我。"
+   },
+   {
+    "s": 60.85,
+    "e": 62.41,
+    "who": "Clerk",
+    "en": "Oh dear. The lion?",
+    "z": "唉呀。獅子嗎？"
+   },
+   {
+    "s": 62.73,
+    "e": 67.1,
+    "who": "Wei",
+    "en": "I found the lion. I turned left. Do you know why there's a wall there?",
+    "z": "我找到獅子了，也左轉了。你知道為什麼那裡有一面牆嗎？",
+    "m": [
+     "Do you know why there's a wall there"
+    ]
+   },
+   {
+    "s": 67.42,
+    "e": 70.33,
+    "who": "Clerk",
+    "en": "A wall? Since when? Let me find out what's going on.",
+    "z": "牆？什麼時候有的？我來問問是怎麼回事。",
+    "m": [
+     "Let me find out what's going on"
+    ]
+   },
+   {
+    "s": 70.65,
+    "e": 75.92,
+    "who": "Wei",
+    "en": "I also met a very nice couple who were looking for it too. I gave them directions.",
+    "z": "我還遇到一對很親切的夫妻，他們也在找，我幫他們指了路。"
+   },
+   {
+    "s": 76.24,
+    "e": 78.12,
+    "who": "Clerk",
+    "en": "Could I ask what you told them?",
+    "z": "可以請問您怎麼跟他們說的嗎？",
+    "m": [
+     "Could I ask what you told them"
+    ]
+   },
+   {
+    "s": 78.44,
+    "e": 80.82,
+    "who": "Wei",
+    "en": "To ask you. They should be here any minute.",
+    "z": "叫他們來問你，他們應該馬上就到。"
+   },
+   {
+    "s": 81.14,
+    "e": 84.67,
+    "who": "Clerk",
+    "en": "Right. I've just got off the phone. The library moved last month.",
+    "z": "好。我剛問完電話，圖書館上個月搬走了。"
+   },
+   {
+    "s": 84.99,
+    "e": 87.28,
+    "who": "Wei",
+    "en": "Moved? Please don't say across town.",
+    "z": "搬走了？拜託不要說是城市另一頭。"
+   },
+   {
+    "s": 87.6,
+    "e": 90.31,
+    "who": "Clerk",
+    "en": "Not exactly. Do you see where that blue sign is?",
+    "z": "也不算。您有看到那個藍色招牌嗎？",
+    "m": [
+     "Do you see where that blue sign is"
+    ]
+   },
+   {
+    "s": 90.63,
+    "e": 93.15,
+    "who": "Wei",
+    "en": "Right behind you? That says library.",
+    "z": "你正後方那個？上面寫圖書館。"
+   },
+   {
+    "s": 93.47,
+    "e": 97.36,
+    "who": "Clerk",
+    "en": "It does, doesn't it? I've worked here for a week, and I've never turned around.",
+    "z": "還真的是耶。我在這裡上班一個禮拜，從來沒轉過頭。"
+   },
+   {
+    "s": 97.68,
+    "e": 101.66,
+    "who": "Wei",
+    "en": "So I've walked in circles for an hour, and it was ten steps away.",
+    "z": "所以我繞了一個小時的圈子，它就在十步之外。"
+   },
+   {
+    "s": 101.98,
+    "e": 105.21,
+    "who": "Clerk",
+    "en": "Look on the bright side. You've seen two of our three fountains.",
+    "z": "往好處想，我們三個噴水池您已經看過兩個了。"
+   }
+  ],
+  "f": "audio/ep047-2f190501.mp3",
+  "b": 852909
+ },
+ "rv": {
+  "dur": 38.1,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 3.07,
+    "who": "中文",
+    "en": "可以告訴我怎麼去舊圖書館嗎？",
+    "q": 1
+   },
+   {
+    "s": 7.07,
+    "e": 9.96,
+    "who": "Wei",
+    "en": "Could you tell me how to get to the old library?",
+    "why": "how to get to 後面接地點；問句開頭已經是 could，後面不用再倒裝。"
+   },
+   {
+    "s": 11.56,
+    "e": 13.53,
+    "who": "中文",
+    "en": "可以指給我看我們在哪裡嗎？",
+    "q": 1
+   },
+   {
+    "s": 17.53,
+    "e": 19.13,
+    "who": "Wei",
+    "en": "Could you show me where we are?",
+    "why": "包在裡面要說 where we are，不是 where are we。"
+   },
+   {
+    "s": 20.73,
+    "e": 22.57,
+    "who": "中文",
+    "en": "結果我走到停車場。",
+    "q": 1
+   },
+   {
+    "s": 26.57,
+    "e": 28.17,
+    "who": "Wei",
+    "en": "Ended up in a car park.",
+    "why": "end up 是最後意外變成某個結果，後面接地點用 in。"
+   },
+   {
+    "s": 29.77,
+    "e": 30.9,
+    "who": "中文",
+    "en": "往好處想。",
+    "q": 1
+   },
+   {
+    "s": 34.9,
+    "e": 36.47,
+    "who": "Clerk",
+    "en": "Look on the bright side.",
+    "why": "安慰別人往好的一面看，用 on，前面的 the 也不能漏。"
+   }
+  ],
+  "f": "audio/rv047-3166196a.mp3",
+  "b": 305325
+ }
+}
