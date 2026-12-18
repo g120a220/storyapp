@@ -20,7 +20,7 @@ button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}button:disab
 .seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden}.seg button{border:0;border-radius:0}.seg [aria-checked=true]{background:var(--soft);font-weight:700;box-shadow:inset 0 -3px var(--ac)}
 .ep{display:flex;gap:8px;border-top:1px solid var(--line);padding:8px 0}.ep>button:first-child{flex:1;text-align:left;border:0;padding:4px}.ep.on>button:first-child{color:var(--ac)}.ep [aria-pressed]{font-size:14px;min-width:76px;color:var(--mut)}.ep [aria-pressed=true]{background:var(--soft);color:var(--ink)}summary{min-height:32px;cursor:pointer}
 #subs{max-height:46vh;overflow-y:auto;margin:10px -8px 0;-webkit-overflow-scrolling:touch}
-.ln{display:block;width:100%;text-align:left;border:0;border-radius:8px;padding:8px;min-height:0;color:var(--mut)}.ln b{font-size:13px;display:block;font-weight:600}
+.ln{display:flex;gap:4px;align-items:flex-start;border-radius:8px;padding:0 0 0 8px;color:var(--mut)}.lt{flex:1;display:block;text-align:left;border:0;padding:8px 0;min-height:0}.fv{border:0;min-width:44px;font-size:20px;padding:4px}.fv[aria-pressed=true]{color:var(--rv)}.ln b{font-size:13px;display:block;font-weight:600}
 .ln.cur{background:var(--soft);color:var(--ink)}.rv .ln.cur{background:var(--rvs)}
 .g{border-top:1px solid var(--line);padding:10px 0}.g:first-of-type{border:0}.g strong{display:block}
 #res{font-variant-numeric:tabular-nums}.ok{color:var(--ac);font-weight:700}.ng{color:var(--bad);font-weight:700}
@@ -40,7 +40,7 @@ mark{background:#ffe58a;color:#2b2200;border-radius:3px;padding:0 2px}@media(pre
 .ln .z{display:block;font-size:15px;color:var(--mut)}.nozh .ln .z{display:none}.ln.mine b::after{content:"（你）"}
 .ln.you{background:var(--rvs);color:var(--ink);position:relative;overflow:hidden}.ln.you b::after{content:"　換你說"}
 .ln.you::before{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--rv);transform-origin:left;animation:w var(--d) linear forwards}@keyframes w{from{transform:scaleX(1)}to{transform:scaleX(0)}}
-.ep .st{font-size:22px;min-width:46px;padding:4px;color:var(--mut)}.ep .st[aria-pressed=true]{color:var(--rv);background:var(--rvs)}#eps{max-height:62vh;overflow-y:auto}.tag{font-size:13px;color:var(--mut)}.tm{align-items:center;margin-bottom:6px}#spd{border:1px solid var(--line);min-height:30px;padding:0 10px;font-size:14px}
+.ep .st{font-size:22px;min-width:46px;padding:4px;color:var(--mut)}.ep .st[aria-pressed=true]{color:var(--rv);background:var(--rvs)}.tb{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.tb th,.tb td{text-align:right;padding:6px 4px;border-top:1px solid var(--line)}.tb th:first-child,.tb td:first-child{text-align:left}.tb thead th{border:0;font-size:14px;color:var(--mut)}.tgl[aria-pressed=true]{background:var(--soft);border-color:var(--ac);font-weight:700}.fl{display:flex;gap:4px;border-top:1px solid var(--line);padding:8px 0}.fl div{flex:1}#eps{max-height:62vh;overflow-y:auto}.tag{font-size:13px;color:var(--mut)}.tm{align-items:center;margin-bottom:6px}#spd{border:1px solid var(--line);min-height:30px;padding:0 10px;font-size:14px}
 </style></head><body>
 <header><h1>故事耳機</h1><p class="mut">聽 3 集，再複習這 3 集的句子</p></header>
 
@@ -57,23 +57,29 @@ mark{background:#ffe58a;color:#2b2200;border-radius:3px;padding:0 2px}@media(pre
 <label for="rt">速度 <b id="rv"></b></label><input type="range" id="rt" min="0.8" max="2" step="0.1">
 <p class="mut">複習最快 1 倍，留時間讓你想。</p>
 <label class="ck"><input type="checkbox" id="rvon">每 3 集後複習句子</label>
+<label style="display:flex;gap:10px;align-items:center;margin:0 0 12px">定時停止<select id="slp" style="width:auto"><option value="0">關</option><option value="15">15 分鐘</option><option value="30">30 分鐘</option><option value="60">60 分鐘</option></select><span class="mut" id="slt"></span></label>
 <button class="pri" id="full" style="width:100%" disabled>開始播放</button>
 <p class="mut" id="dl" role="status" style="margin:10px 0 8px"></p><button id="dlb" hidden></button></section>
 
 <section id="now" hidden><h2 id="ti"></h2><p class="mut" id="gr"></p><div class="q" id="q" aria-hidden="true"></div>
-<div class="row"><label class="ck"><input type="checkbox" id="zh">中文字幕</label></div>
+<div class="row" style="margin-top:10px"><label class="ck"><input type="checkbox" id="zh">中文字幕</label><button class="tgl" id="lp" aria-pressed="false">重複這一句</button></div>
 <div id="srx" hidden><p class="mut" style="margin:0 0 8px">先在心裡講出英文，再按下面的按鈕。鎖屏時：耳機「下一首」是想出來了，「上一首」是沒想出來。</p><button id="sre">太簡單，不再出現</button></div>
 <div id="sh"><p style="margin:4px 0 6px"><b>分角色跟讀</b></p>
 <div class="seg s3" id="shm" role="radiogroup" aria-label="分角色跟讀"><button role="radio" data-m="">關</button><button role="radio" data-m="echo">先聽再說</button><button role="radio" data-m="first">先說再聽</button></div>
-<div id="sho" hidden><div class="chips" id="role" role="radiogroup" aria-label="你的角色"></div><label class="ck"><input type="checkbox" id="hide">藏住我的英文台詞</label>
+<div id="sho" hidden><div class="chips" id="role" role="radiogroup" aria-label="你的角色"></div><label class="ck"><input type="checkbox" id="hide">藏住我的英文台詞</label><br><label class="ck"><input type="checkbox" id="rc">錄下我的聲音來對照</label>
+<div id="rcb" class="row" hidden style="margin-bottom:8px"><button id="rcm">聽我的</button><button id="rco">聽原句</button><button id="rca">重說一次</button></div><p class="mut" id="rcn" role="status" style="margin:0 0 6px"></p>
 <p class="mut" id="shn" role="status" style="margin:0"></p></div></div>
 <div id="subs"></div></section>
 <section id="gram" hidden><h2>文法重點</h2><p class="mut">點一句可以重聽。</p><div id="gl"></div></section>
+
+<section id="favs" hidden><details><summary id="fvs"></summary><p class="mut" style="margin:8px 0">會優先排進每天的複習。先播上一句，換你接下一句。</p><button id="fvp">現在練這些句子</button><div id="fvl" style="margin-top:10px"></div></details></section>
 
 <section><h2>全部集數</h2><p class="mut">點一集就從那集開始。按 ☆ 加入我的清單。聽完會自動標成「聽過」，也可以自己改。</p><div id="eps"></div></section>
 
 <section id="result" hidden><details><summary>鎖屏換段紀錄</summary><div id="res" role="status" style="margin-top:8px"></div><ol id="log"></ol>
 <div class="row"><button id="copy">複製結果</button><button id="clr">清除</button></div></details></section>
+
+<section><details><summary>這週紀錄</summary><div id="stt" style="margin-top:8px"></div></details></section>
 
 <section><details><summary>備份進度</summary><p class="mut" style="margin-top:8px">聽過的集數、我的清單和複習進度都只存在這支手機。換手機或刪掉 App 前先複製一份。</p>
 <div class="row"><button id="bkc">複製備份</button><button id="bkr">還原</button></div><textarea id="bkt" aria-label="備份內容" placeholder="把備份貼在這裡，再按還原" style="width:100%;height:80px;margin-top:10px;font:14px monospace;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:8px"></textarea><p class="mut" id="bkm" role="status"></p></details></section>
@@ -83,9 +89,9 @@ mark{background:#ffe58a;color:#2b2200;border-radius:3px;padding:0 2px}@media(pre
 
 <div id="bar" hidden><div><input type="range" id="sk" min="0" max="1" step="0.001" value="0" aria-label="播放進度"><div class="tm"><span id="t0">0:00</span><button id="spd" aria-label="切換速度"></button><span id="t1">0:00</span></div>
 <div id="bt"><button id="bk">倒退 10 秒</button><button id="pp" class="pri">播放</button><button id="nx">下一段</button></div></div></div>
-<audio id="a" playsinline preload="auto"></audio>
+<audio id="a" playsinline preload="auto"></audio><audio id="me" playsinline></audio>
 <script>
-const VER='0.5.0',$=i=>document.getElementById(i),a=$('a');
+const VER='0.6.0',$=i=>document.getElementById(i),a=$('a');
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const mm=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -133,20 +139,36 @@ function setList(l){list=l;nextG=build(pick([],eps(l)))}
 function start(n){endWait(false);trans=null;const l=n?build(pick([D.find(e=>e.n===n)])):build(pick([]));if(!l.length)return;setList(l);go(0);preload()}
 function replan(){const x=list[idx];if(!x)nextG=build(pick([]));else if(x.k==='ep'){const l=build(pick(eps(list).slice(0,idx+1)));setList(l)}else nextG=build(pick([],eps(list)));if(x)draw();refresh();preload()}
 const SILENT='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
-let seekTo=null;
-function go(i){endWait(false);srWait=false;if(list[0]&&list[0].k==='sr'&&i>=list.length)return srDone();
+let seekTo=null,loopI=null;
+$('lp').onclick=()=>{loopI=loopI===null?Math.max(1,cur):null;loopUi();if(loopI!==null&&a.paused&&!wait)play()};
+function loopUi(){const x=list[idx],v=x&&x.k==='ep'&&!on();$('lp').hidden=!v;$('lp').setAttribute('aria-pressed',loopI!==null);$('lp').textContent=loopI!==null?'重複中，按一下停止':'重複這一句'}
+
+function go(i){endWait(false);srWait=false;clearTimeout(srGap);srGap=null;loopI=null;if(list[i])list[i].gap=false;if(list[0]&&list[0].k==='sr'&&i>=list.length)return srDone();
   if(i>=list.length){if(!nextG.length)return;setList(nextG);i=0;setTimeout(preload,0)}
   idx=i;stopAt=null;const x=list[i],f=T(x).f;done=-1;if(order==='seq'&&x.k==='ep')setPos(x.e.n);
   seekTo=x.k==='sr'?x.t.a:null;
   if(urls[f]){loading=0;if(x.k==='sr'&&a.src===urls[f]&&a.readyState){a.currentTime=seekTo;seekTo=null}else a.src=urls[f];setRate();play()}
   else{const id=loading=Date.now();a.src=SILENT;a.play().catch(()=>{});
     blob(f).then(u=>{if(loading!==id)return;loading=0;a.src=u;setRate();play()}).catch(()=>{if(loading===id){loading=0;$('gr').textContent='這集還沒下載，請連上網路再試。';ui()}})}
-  meta();draw()}
+  if(lastMe&&lastMe.e!==x.e)dropMe();meta();draw()}
 function play(){const p=a.play();if(p)p.catch(e=>{if(e.name!=='AbortError'&&trans)trans.err=e.name;ui()})}
 const after=e=>{const F=flt();return(F.find(y=>y.n>e.n)||F[0]||e).n};
 function leave(x){if(order==='seq'&&x.k==='ep')setPos(after(x.e))}
 function next(){const x=list[idx];if(!x)return;trans=null;if(x.k==='sr')return grade(true);leave(x);if(x.k==='rv')go(list.length);else go(idx+1)}
 function back(){if(list[idx]&&list[idx].k==='sr')return grade(false);endWait(false);done=-1;a.currentTime=Math.max(0,a.currentTime-10)}
+
+/* ---- sleep timer ---- */
+let slpAt=0;$('slp').onchange=()=>{const m=+$('slp').value;slpAt=m?Date.now()+m*6e4:0;$('slt').textContent=m?new Date(slpAt).toTimeString().slice(0,5)+' 停':''};
+function slpCheck(){if(slpAt&&Date.now()>=slpAt){slpAt=0;$('slp').value='0';$('slt').textContent='';endWait(false);a.pause();return true}}
+
+/* ---- daily totals: seconds listened, lines spoken, sentences reviewed ---- */
+let stat=store.get('stat',{}),tickAt=0,dirty=0;
+function count(k,v){const d=dayNo(),o=stat[d]??={m:0,r:0,s:0};o[k]+=v;dirty+=k==='m'?v:99;if(dirty>15)saveStat()}
+function saveStat(){dirty=0;const d=dayNo();for(const k in stat)if(k<d-60)delete stat[k];store.set('stat',stat)}
+function heardTime(){const n=Date.now();if(tickAt&&!a.paused)count('m',Math.min(5,(n-tickAt)/1000));tickAt=a.paused?0:n}
+function statUi(){const d=dayNo(),W='日一二三四五六',R=[0,1,2,3,4,5,6].map(i=>[d-i,stat[d-i]||{m:0,r:0,s:0}]),q=R.reduce((t,[,o])=>({m:t.m+o.m,r:t.r+o.r,s:t.s+o.s}),{m:0,r:0,s:0}),row=(n,o,t='td')=>`<tr><${t}>${n}</${t}><${t}>${Math.round(o.m/60)}</${t}><${t}>${o.r}</${t}><${t}>${o.s}</${t}></tr>`;
+  $('stt').innerHTML=`<table class="tb"><thead><tr><th></th><th>聽（分鐘）</th><th>說（句）</th><th>複習（句）</th></tr></thead><tbody>${R.map(([k,o],i)=>{const t=new Date(k*864e5);return row(i?`${t.getUTCMonth()+1}/${t.getUTCDate()}（${W[t.getUTCDay()]}）`:'今天',o)}).join('')}${row('7 天合計',q,'th')}</tbody></table>`}
+$('stt').closest('details').ontoggle=statUi;
 
 /* ---- speed ---- */
 function setRate(){const x=list[idx],r=x&&x.k!=='ep'?Math.min(1,rate):rate;a.preservesPitch=a.webkitPreservesPitch=true;a.defaultPlaybackRate=r;a.playbackRate=r;
@@ -158,13 +180,21 @@ a.addEventListener('loadedmetadata',()=>{if(loading)return;setRate();if(seekTo!=
 /* ---- daily review on a forgetting curve: 1, 3, 7, 16, 35 days, with a daily cap ---- */
 const IV=[1,3,7,16,35];let srs=store.get('srs',{}),cap=store.get('cap',12),today=store.get('today',null),srWait=false;
 const dayNo=()=>{const d=new Date(Date.now()-4*36e5);return Math.round(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
-function srItem(id){const[n,i]=id.split('-').map(Number),e=D.find(x=>x.n===n);if(!e)return null;const q=e.rv.lines[i*2],w=e.rv.lines[i*2+1];if(!w)return null;
+let fav=new Set(store.get('fav',[])),srGap=null;const fid=(n,i)=>'f'+n+'-'+i;
+function setFav(k){const on=!fav.has(k);on?fav.add(k):(fav.delete(k),delete srs[k],store.set('srs',srs));store.set('fav',[...fav]);if(today&&!today.done.length)today=null;favUi();srUi();return on}
+function favItem(id){const[n,i]=id.slice(1).split('-').map(Number),e=D.find(x=>x.n===n),w=e&&e.ep.lines[i];if(!w)return null;const q=i>1?e.ep.lines[i-1]:null,me={...w,fv:1};
+  return{e,k:'sr',id,t:{f:e.ep.f,a:Math.max(0,(q||w).s-.05),g:q?q.e+.03:null,r:w.s-.05,z:w.e+.06,dur:w.e-(q||w).s,lines:q?[q,me]:[me]}}}
+function favUi(){const L=[...fav].map(favItem).filter(Boolean);$('favs').hidden=!L.length;$('fvs').textContent=`收藏的句子（${L.length}）`;
+  $('fvl').innerHTML=L.map(x=>{const l=x.t.lines.at(-1);return`<div class="fl"><div><b>${esc(l.en)}</b><br><span class="mut">${esc(l.z||'')}｜第 ${x.e.n} 集</span></div><button class="fv" data-f="${x.id}" aria-label="取消收藏" aria-pressed="true">★</button></div>`}).join('')}
+$('fvl').onclick=e=>{const b=e.target.closest('[data-f]');if(b){setFav(b.dataset.f);if(idx>=0&&list[idx].k==='ep')draw()}};
+$('fvp').onclick=()=>{const l=[...fav].map(favItem).filter(Boolean);if(!l.length)return;endWait(false);l.forEach(x=>x.free=true);trans=null;list=l;nextG=[];go(0);preload();scrollTo({top:$('now').offsetTop-10,behavior:'smooth'})};
+function srItem(id){if(id[0]==='f')return favItem(id);const[n,i]=id.split('-').map(Number),e=D.find(x=>x.n===n);if(!e)return null;const q=e.rv.lines[i*2],w=e.rv.lines[i*2+1];if(!w)return null;
   return{e,k:'sr',id,t:{f:e.rv.f,a:Math.max(0,q.s-.15),z:w.e+.8,dur:w.e-q.s,lines:[q,w]}}}
 /* due ones first (weakest first); what does not fit waits for tomorrow; at most 4 new ones, only when there is room */
 function plan(){const d=dayNo(),was=today&&today.d===d?today.done:[];if(was.length&&today.cap===cap)return today;const lim=Math.max(0,cap-was.length);
   const due=Object.entries(srs).filter(([k,v])=>v.due<=d&&srItem(k)).sort((x,y)=>x[1].b-y[1].b||x[1].due-y[1].due).map(x=>x[0]);
-  const fresh=D.filter(e=>heard.has(e.n)).flatMap(e=>[0,1,2,3].map(i=>e.n+'-'+i)).filter(k=>!srs[k]&&srItem(k));
-  const ids=due.slice(0,lim);const room=Math.min(4-was.filter(k=>(today.fr||[]).includes(k)).length,lim-ids.length),byEp=[...fresh].sort((x,y)=>+x.split('-')[1]-+y.split('-')[1]);
+  const fresh=[...fav].filter(k=>!srs[k]&&srItem(k)).concat(D.filter(e=>heard.has(e.n)).flatMap(e=>[0,1,2,3].map(i=>e.n+'-'+i)).filter(k=>!srs[k]&&srItem(k)));
+  const ids=due.slice(0,lim);const room=Math.min(4-was.filter(k=>(today.fr||[]).includes(k)).length,lim-ids.length),ord=k=>k[0]==='f'?-1:+k.split('-')[1],byEp=[...fresh].sort((x,y)=>ord(x)-ord(y));
   const nu=byEp.slice(0,Math.max(0,room));today={d,cap,ids:[...was,...ids,...nu],done:was,fr:[...was.filter(k=>(today.fr||[]).includes(k)),...nu],nw:nu.length,late:Math.max(0,due.length-lim)};store.set('today',today);return today}
 const left=()=>{const p=plan();return p.ids.filter(k=>!p.done.includes(k))};
 function srUi(){if(!D.length)return;const p=plan(),L=left(),d=dayNo();$('cap').value=cap;$('srb').disabled=false;$('srb').textContent=p.done.length&&L.length?'繼續複習':'開始複習';
@@ -172,16 +202,35 @@ function srUi(){if(!D.length)return;const p=plan(),L=left(),d=dayNo();$('cap').v
   else if(!L.length){const t=Object.entries(srs).filter(([k,v])=>v.due<=d+1&&srItem(k)).length;$('sri').textContent=`今天的 ${p.ids.length} 句做完了。明天大約 ${Math.min(cap,t)} 句。`;$('srb').textContent='再聽一次（不影響進度）'}
   else $('sri').textContent=`剩 ${L.length} 句，約 ${Math.max(1,Math.round(L.length*11/60))} 分鐘`+(p.nw&&!p.done.length?`，其中 ${p.nw} 句是新的`:'')+(p.late?`。另外 ${p.late} 句排到之後，不會累加在今天。`:'。')}
 function srStart(){endWait(false);const L=left(),again=!L.length,l=(again?plan().ids:L).map(srItem).filter(Boolean);if(!l.length)return;if(again)l.forEach(x=>x.free=true);trans=null;list=l;nextG=[];go(0);preload();scrollTo({top:$('now').offsetTop-10,behavior:'smooth'})}
-function mark1(x,r){if(x.free)return;const p=plan(),d=dayNo(),v=srs[x.id]||{b:-1};
+function mark1(x,r){count('s',1);if(x.free)return;const p=plan(),d=dayNo(),v=srs[x.id]||{b:-1};
   if(r===true){v.b++;v.due=v.b>=IV.length?1e9:d+IV[v.b]}else if(r===false){v.b=0;v.due=d+1}else if(r==='out'){v.b=IV.length;v.due=1e9}else{v.b=Math.max(0,v.b);v.due=d+IV[Math.min(v.b,IV.length-1)]}
   srs[x.id]=v;store.set('srs',srs);if(!p.done.includes(x.id))p.done.push(x.id);today=p;store.set('today',p)}
 function grade(r){const x=list[idx];if(!x||x.k!=='sr')return;mark1(x,r);if(r===false&&(x.tries||0)<2)list.push({...x,free:true,tries:(x.tries||0)+1});go(idx+1)}
+function gapEnd(){clearTimeout(srGap);srGap=null;const x=list[idx];if(x&&x.k==='sr'){a.currentTime=x.t.r;play()}ui()}
 /* screen off: no answer given, so the interval stays the same and it moves on by itself */
 function srEnd(){if(document.hidden){mark1(list[idx],null);return go(idx+1)}srWait=true;a.pause();tick();ui()}
 function srDone(){a.pause();list=[];idx=-1;nextG=build(pick([]));$('now').hidden=$('bar').hidden=$('gram').hidden=true;refresh();preload();scrollTo({top:0,behavior:'smooth'})}
 $('srb').onclick=srStart;$('sre').onclick=()=>grade('out');$('cap').onchange=()=>{cap=+$('cap').value;store.set('cap',cap);srUi()};
 
 /* ---- role practice: the story stops at your lines and waits for you ---- */
+/* recordings live in memory only and are never sent anywhere */
+let mic=null,rec=null,me=null,lastMe=null,rcOn=false;const M=$('me');
+async function micOn(){try{try{if(navigator.audioSession)navigator.audioSession.type='play-and-record'}catch(e){}
+    M.src=SILENT;M.play().catch(()=>{});mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true}});rcOn=true;$('rcn').textContent='說完會先播你的聲音。錄音只暫存在手機，換集就刪掉。'}
+  catch(e){micOff();$('rcn').textContent=e.name==='NotAllowedError'?'沒有麥克風權限。請到 iPhone 設定裡允許後再打開。':'打不開麥克風，請再試一次。'}$('rc').checked=rcOn}
+function micOff(){rcOn=false;if(mic)mic.getTracks().forEach(t=>t.stop());mic=null;$('rc').checked=false;$('rcn').textContent='';dropMe();try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}}
+function dropMe(){if(lastMe)URL.revokeObjectURL(lastMe.url);lastMe=null;$('rcb').hidden=true}
+$('rc').onchange=()=>$('rc').checked?micOn():micOff();
+function recStart(){if(!rcOn||!mic)return;try{const c=[],m=new MediaRecorder(mic);m.ondataavailable=e=>e.data.size&&c.push(e.data);m.chunks=c;m.start();rec=m}catch(e){rec=null}}
+function recStop(keep,w){const m=rec;rec=null;if(!m)return false;if(!keep){m.onstop=null;try{m.stop()}catch(e){}return false}
+  const id=me={w};m.onstop=()=>{dropMe();lastMe={url:URL.createObjectURL(new Blob(m.chunks,{type:m.mimeType})),w,e:list[idx]&&list[idx].e};$('rcb').hidden=false;if(me!==id)return;M.src=lastMe.url;M.play().catch(()=>mineEnd())};
+  try{m.stop()}catch(e){me=null;return false}ui();return true}
+function mineEnd(){if(!me)return;const x=me;me=null;M.pause();if(x.w&&!x.only)resume(x.w);ui()}
+M.onended=()=>{if(me)mineEnd()};
+$('rcm').onclick=()=>{if(!lastMe||wait)return;a.pause();me={only:true};M.src=lastMe.url;M.play().catch(()=>mineEnd());ui()};
+$('rco').onclick=()=>{if(!lastMe||!on())return;endWait(false);const l=lastMe.w.l;done=lastMe.w.i;a.currentTime=l.s;stopAt=l.e+.05;play()};
+$('rca').onclick=()=>{if(!lastMe||!on())return;const w=lastMe.w;endWait(false);a.currentTime=sh.mode==='echo'?w.l.e:w.l.s;turn(w.i,w.l)};
+
 let sh={mode:'',role:store.get('role','Wei'),hide:store.get('hide',false)},done=-1,wait=null,lock=null;
 const roles=e=>[...new Set(e.ep.lines.slice(1).map(l=>l.who))].filter(w=>w!=='Everyone');
 const on=()=>sh.mode&&list[idx]&&list[idx].k==='ep',role=()=>{const R=roles(list[idx].e);return sh.role==='*'||R.includes(sh.role)?sh.role:R[0]};
@@ -189,28 +238,31 @@ const mine=l=>l.who&&l.who!=='Everyone'&&(role()==='*'||l.who===role());
 function watch(){if(!on())return;if(!wait&&!a.paused&&!loading){const L=T(list[idx]).lines,t=a.currentTime;
     for(let i=1;i<L.length;i++){const l=L[i];if(i===done||!mine(l))continue;const at=sh.mode==='echo'?l.e:l.s-.05;if(t>=at&&t<at+.3){turn(i,l);break}}}
   requestAnimationFrame(watch)}
-function turn(i,l){done=i;a.pause();const ms=((l.e-l.s)*1.3+.8)*1000;wait={i,l,t:setTimeout(()=>endWait(true),ms)};
+function turn(i,l){done=i;a.pause();const ms=((l.e-l.s)*1.3+.8)*1000;wait={i,l,t:setTimeout(()=>endWait(true),ms)};recStart();
   const b=$('subs').children[i];if(b){b.style.setProperty('--d',ms+'ms');b.classList.add('you')}tick();ui()}
-function endWait(go){if(!wait)return;const w=wait;clearTimeout(w.t);wait=null;const b=$('subs').children[w.i];if(b)b.classList.remove('you');
-  if(go){if(sh.mode==='first')a.currentTime=w.l.s;reveal=w.i;play()}tick();ui()}
+function endWait(go){if(!go&&me){me=null;M.pause()}if(!wait)return;const w=wait;clearTimeout(w.t);wait=null;const b=$('subs').children[w.i];if(b)b.classList.remove('you');
+  if(go){count('r',1);reveal=w.i;if(!recStop(true,w))resume(w)}else recStop(false);tick();ui()}
+function resume(w){if(sh.mode==='first')a.currentTime=w.l.s;play()}
 let reveal=-1;
-function setSh(m){endWait(true);const was=sh.mode;sh.mode=m;done=-1;reveal=-1;shUi();draw();if(m&&!was)requestAnimationFrame(watch);awake()}
+function setSh(m){const pl=!!wait||!!me;endWait(false);if(pl)play();loopI=null;if(!m&&rcOn)micOff();const was=sh.mode;sh.mode=m;done=-1;reveal=-1;shUi();draw();if(m&&!was)requestAnimationFrame(watch);awake()}
 function shUi(){const x=list[idx];$('sh').hidden=!x||x.k!=='ep';document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-checked',b.dataset.m===sh.mode));$('sho').hidden=!sh.mode;$('hide').checked=sh.hide;
   if(!x||x.k!=='ep')return;const r=role();$('role').innerHTML=[...roles(x.e),'*'].map(w=>`<button role="radio" data-r="${w}" aria-checked="${w===r}">${w==='*'?'每個人':w}</button>`).join('');
   $('shn').textContent=(sh.mode==='echo'?'先播你的台詞，再停下來讓你跟著說。':'輪到你時先停，說完再播原句給你對照。')+'螢幕要亮著。播完停在這集，不會接下一集。'}
 async function awake(){try{if(sh.mode&&!lock&&!document.hidden){lock=await navigator.wakeLock.request('screen');lock.addEventListener('release',()=>lock=null)}else if(!sh.mode&&lock)await lock.release()}catch(e){}}
 $('shm').onclick=e=>{const b=e.target.closest('[data-m]');if(b)setSh(b.dataset.m)};
-$('role').onclick=e=>{const b=e.target.closest('[data-r]');if(b){endWait(true);sh.role=b.dataset.r;store.set('role',sh.role);done=-1;reveal=-1;shUi();draw()}};
+$('role').onclick=e=>{const b=e.target.closest('[data-r]');if(b){const pl=!!wait||!!me;endWait(false);if(pl)play();sh.role=b.dataset.r;store.set('role',sh.role);done=-1;reveal=-1;shUi();draw()}};
 $('hide').onchange=()=>{sh.hide=$('hide').checked;store.set('hide',sh.hide);draw()};
 
 /* ---- did the next part start on time while the screen was off? ---- */
 let log=store.get('log',[]),trans=null,due=0,hid=[];
 const hiddenAt=t=>hid.some(h=>h[0]<=t&&(h[1]===null||h[1]>=t));
 if(document.hidden)hid.push([Date.now(),null]);
-document.addEventListener('visibilitychange',()=>{const n=Date.now();if(document.hidden)hid.push([n,null]);else{const h=hid[hid.length-1];if(h&&h[1]===null)h[1]=n;awake();
+document.addEventListener('visibilitychange',()=>{const n=Date.now();if(document.hidden){hid.push([n,null]);if(rcOn){recStop(false);micOff()}}else{const h=hid[hid.length-1];if(h&&h[1]===null)h[1]=n;awake();
   setTimeout(()=>{if(trans&&a.paused)add(false,(Date.now()-trans.due)/1000);draw();showLog()},1500)}});
 const mark=()=>{if(!a.paused&&!loading&&isFinite(a.duration))due=Date.now()+(a.duration-a.currentTime)*1000/a.playbackRate};
-a.addEventListener('timeupdate',()=>{if(loading)return;mark();if(stopAt!==null&&a.currentTime>=stopAt){stopAt=null;a.pause()}const y=list[idx];if(y&&y.k==='sr'&&seekTo===null&&!srWait&&a.currentTime>=y.t.z)return srEnd();tick()});
+a.addEventListener('timeupdate',()=>{if(loading)return;heardTime();if(slpCheck())return;mark();if(stopAt!==null&&a.currentTime>=stopAt){stopAt=null;a.pause()}const y=list[idx];if(y&&y.k==='sr'&&seekTo===null&&!srWait){if(y.t.g&&!y.gap&&!document.hidden&&!a.paused&&a.currentTime>=y.t.g&&a.currentTime<y.t.r+.3){y.gap=true;a.pause();srGap=setTimeout(gapEnd,5000);tick();ui();return}
+    if(a.currentTime>=y.t.z)return srEnd()}
+  const L=loopI!==null&&y&&y.k==='ep'&&!on()?T(y).lines[loopI]:null;if(L&&a.currentTime>=L.e+.04)a.currentTime=L.s;tick()});
 a.addEventListener('ended',()=>{if(loading)return;const x=list[idx];if(x.k==='ep'){setHeard(x.e.n,true);if(on()){a.currentTime=0;done=-1;reveal=-1;draw();$('shn').textContent='這集練完了。按播放再練一次，或按下一段。';return}leave(x)}
   trans={due:due||Date.now()};go(idx+1)});
 a.addEventListener('playing',()=>{if(loading)return;mark();if(trans){const late=(Date.now()-trans.due)/1000;add(late<5,late)}ui()});
@@ -226,28 +278,28 @@ $('clr').onclick=()=>{log=[];saveLog()};
 
 /* ---- lock screen and earphone controls ---- */
 function meta(){const x=list[idx];if(!('mediaSession'in navigator)||!x)return;navigator.mediaSession.metadata=new MediaMetadata({title:name(x),artist:'The Formula',album:'故事耳機',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]})}
-if('mediaSession'in navigator){const h=(k,f)=>{try{navigator.mediaSession.setActionHandler(k,f)}catch(e){}};h('play',()=>srWait?$('pp').onclick():wait?endWait(true):play());h('pause',()=>a.pause());h('nexttrack',next);h('previoustrack',back);h('seekto',d=>{if(list[idx]&&list[idx].k==='sr')return;done=-1;a.currentTime=d.seekTime})}
+if('mediaSession'in navigator){const h=(k,f)=>{try{navigator.mediaSession.setActionHandler(k,f)}catch(e){}};h('play',()=>srGap?gapEnd():srWait?$('pp').onclick():wait?endWait(true):play());h('pause',()=>a.pause());h('nexttrack',next);h('previoustrack',back);h('seekto',d=>{if(list[idx]&&list[idx].k==='sr')return;done=-1;a.currentTime=d.seekTime})}
 try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
 
 /* ---- drawing ---- */
 let cur=-1;
 const hl=l=>{let h=esc(l.en);for(const m of l.m||[])h=h.replace(esc(m),'<mark>$&</mark>');return h};
-const covered=(x,l,i)=>x.k!=='ep'?l.why&&i>cur:on()&&sh.hide&&mine(l)&&reveal!==i&&!(sh.mode==='echo'&&i===cur);
-function refresh(){srUi();srcUi();orderUi();epsUi();setRate();dlUi()}
+const covered=(x,l,i)=>x.k!=='ep'?(l.why||l.fv)&&i>cur:on()&&sh.hide&&mine(l)&&reveal!==i&&!(sh.mode==='echo'&&i===cur);
+function refresh(){srUi();favUi();srcUi();orderUi();epsUi();setRate();dlUi()}
 function draw(){const x=list[idx];if(!x)return;$('now').hidden=$('bar').hidden=false;const t=T(x),sr=x.k==='sr';$('gram').hidden=sr;$('srx').hidden=!sr;$('bk').textContent=sr?'沒想出來':'倒退 10 秒';$('nx').textContent=sr?'想出來了':'下一段';
-  $('ti').textContent=name(x);$('gr').textContent=x.k==='ep'?`${LV[lvl(x.e)]}｜${x.e.scene}｜這集注意：${x.e.grammar}`:sr?`第 ${x.e.n} 集 ${x.e.zh}`+(x.tries?'｜再試一次':''):'聽到中文後，先在心裡講出英文';
+  $('ti').textContent=name(x);$('gr').textContent=x.k==='ep'?`${LV[lvl(x.e)]}｜${x.e.scene}｜這集注意：${x.e.grammar}`:sr?(x.t.lines.at(-1).fv?'收藏｜':'')+`第 ${x.e.n} 集 ${x.e.zh}`+(x.tries?'｜再試一次':''):'聽到中文後，先在心裡講出英文';
   $('q').innerHTML=list.map((y,i)=>`<i class="${y.k==='rv'?'r ':''}${i<=idx?'on':''}"></i>`).join('');
   $('subs').className=(x.k!=='ep'?'rv ':'')+($('zh').checked||sr?'':'nozh');
-  $('subs').innerHTML=t.lines.map((l,i)=>`<button class="ln ${on()&&mine(l)?'mine':''}" data-i="${i}"><b>${esc(l.who)}</b><span class="e"></span>${l.z||sr&&l.why?`<span class="z">${sr?'':esc(l.z)}</span>`:''}</button>`).join('');
+  $('subs').innerHTML=t.lines.map((l,i)=>`<div class="ln ${on()&&mine(l)?'mine':''}" data-i="${i}"><button class="lt"><b>${esc(l.who)}</b><span class="e"></span>${l.z||sr&&l.why?`<span class="z">${esc(l.z||'')}</span>`:''}</button>${x.k==='ep'&&l.who?`<button class="fv" aria-label="收藏這句" aria-pressed="${fav.has(fid(x.e.n,i))}">${fav.has(fid(x.e.n,i))?'★':'☆'}</button>`:''}</div>`).join('');
   const es=eps(list);$('gl').innerHTML=es.map(e=>`<p style="margin:14px 0 0"><b>第 ${e.n} 集</b> <span class="mut">${esc(e.grammar)}</span></p>`+e.rv.lines.map((l,i)=>l.why?`<div class="g"><button style="width:100%;text-align:left" data-e="${e.n}" data-i="${i}"><strong>${esc(l.en)}</strong><span class="mut">${esc(e.rv.lines[i-1].en)}</span></button><p class="mut" style="margin:6px 2px 0">${esc(l.why)}</p></div>`:'').join('')).join('');
   cur=-1;shUi();tick();ui();refresh()}
 function tick(){const x=list[idx];if(!x||document.hidden)return;const t=T(x),sr=x.k==='sr',s=loading||seekTo!==null?(sr?t.a:0):a.currentTime,ok=!loading&&isFinite(a.duration)&&a.duration;
   if(!seeking)$('sk').value=sr?(s-t.a)/(t.z-t.a):ok?s/a.duration:0;$('t0').textContent=mm(sr?s-t.a:s);$('t1').textContent=mm(sr?t.z-t.a:ok?a.duration:t.dur);
   const b=$('subs').children;let i=wait?wait.i:-1;if(!wait)t.lines.forEach((l,j)=>{if(s>=l.s-.05)i=j});
   const ch=i!==cur;if(ch&&b[cur])b[cur].classList.remove('cur');cur=i;
-  for(let j=0;j<b.length;j++){const l=t.lines[j],c=covered(x,l,j)?'0':'1',el=b[j].querySelector('.e');if(el.dataset.c!==c){el.dataset.c=c;el.innerHTML=c==='1'?hl(l):'……';if(sr&&l.why)b[j].querySelector('.z').textContent=c==='1'?l.why:''}}
+  for(let j=0;j<b.length;j++){const l=t.lines[j],c=covered(x,l,j)?'0':'1',el=b[j].querySelector('.e');if(el.dataset.c!==c){el.dataset.c=c;el.innerHTML=c==='1'?hl(l):'……';if(sr&&l.why&&!l.fv)b[j].querySelector('.z').textContent=c==='1'?l.why:''}}
   if(ch&&b[i]){b[i].classList.add('cur');const p=$('subs');p.scrollTop=b[i].offsetTop-p.offsetTop-p.clientHeight/2+b[i].clientHeight/2}}
-function ui(){$('pp').textContent=srWait?'再聽一次':wait?'說完了':loading?'載入中':a.paused?'播放':'暫停'}
+function ui(){loopUi();$('pp').textContent=me?'略過':srGap?'看答案':srWait?'再聽一次':wait?'說完了':loading?'載入中':a.paused?'播放':'暫停'}
 function srcUi(){document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-checked',b.dataset.s===srcM));$('flts').hidden=srcM==='mine';$('rvon').checked=rvOn;document.querySelector('[data-s=mine]').textContent=`我的清單（${D.filter(e=>star.has(e.n)).length}）`}
 function setStar(n){star.has(n)?star.delete(n):star.add(n);store.set('star',[...star]);if(srcM==='mine'){const x=list[idx];x&&x.k==='ep'?replan():(nextG=build(pick([])),refresh())}else refresh()}
 $('sro').onclick=e=>{const b=e.target.closest('[data-s]');if(b&&b.dataset.s!==srcM){srcM=b.dataset.s;store.set('src',srcM);replan()}};
@@ -256,11 +308,11 @@ function orderUi(){document.querySelectorAll('[data-l]').forEach(b=>b.setAttribu
   const p=F.find(e=>e.n>=pos)||F[0];$('od').textContent=!F.length?'':order==='seq'?`共 ${F.length} 集，從第 ${p.n} 集接著聽${srcM==='mine'?'，播完會一直循環':''}。`:srcM==='mine'?`在這 ${F.length} 集裡隨機循環。`:h>=SIZE?`從聽過的 ${h} 集裡隨機抽。`:`聽過的還不到 ${SIZE} 集，先從全部 ${F.length} 集裡抽。`}
 function epsUi(){const x=list[idx],p=$('eps').scrollTop;$('eps').innerHTML=flt().map(e=>`<div class="ep ${x&&x.e===e?'on':''}"><button data-p="${e.n}"><b>第 ${e.n} 集 ${esc(e.zh)}</b><br><span class="mut">${esc(e.grammar)}</span><br><span class="tag">${LV[lvl(e)]}｜${esc(e.scene)}｜${mm(e.ep.dur)}${saved.has(base(e.ep.f))?'':'｜未下載'}</span></button><button class="st" data-t="${e.n}" aria-label="我的清單" aria-pressed="${star.has(e.n)}">${star.has(e.n)?'★':'☆'}</button><button data-h="${e.n}" aria-pressed="${heard.has(e.n)}">${heard.has(e.n)?'聽過':'沒聽過'}</button></div>`).join('')||`<p class="mut">${srcM==='mine'?'清單是空的。':'沒有符合的集數。'}</p>`;$('eps').scrollTop=p}
 function setHeard(n,v){v?heard.add(n):heard.delete(n);store.set('heard',[...heard]);epsUi();orderUi();srUi()}
-a.addEventListener('pause',ui);
-$('subs').onclick=e=>{const b=e.target.closest('.ln');if(!b||loading)return;srWait=false;endWait(false);done=-1;reveal=-1;a.currentTime=T(list[idx]).lines[b.dataset.i].s;play()};
+a.addEventListener('pause',()=>{tickAt=0;saveStat();ui()});
+$('subs').onclick=e=>{const b=e.target.closest('.ln');if(!b||loading)return;const v=e.target.closest('.fv');if(v){const on=setFav(fid(list[idx].e.n,+b.dataset.i));v.textContent=on?'★':'☆';v.setAttribute('aria-pressed',on);return}if(loopI!==null)loopI=+b.dataset.i;clearTimeout(srGap);srGap=null;srWait=false;endWait(false);done=-1;reveal=-1;a.currentTime=T(list[idx]).lines[b.dataset.i].s;play()};
 $('gl').onclick=e=>{const b=e.target.closest('[data-e]');if(!b)return;const ep=D.find(x=>x.n==b.dataset.e),l=ep.rv.lines[b.dataset.i];const i=list.findIndex(x=>x.e===ep&&x.k==='rv');trans=null;if(i!==idx)go(i);
   const f=()=>{if(loading)return a.addEventListener('loadedmetadata',f,{once:true});a.currentTime=l.s;stopAt=l.e+.2;play()};a.readyState&&!loading?f():a.addEventListener('loadedmetadata',f,{once:true})};
-$('pp').onclick=()=>srWait?(srWait=false,a.currentTime=list[idx].t.a,play()):wait?endWait(true):loading?0:a.paused?play():a.pause();$('bk').onclick=back;$('nx').onclick=next;
+$('pp').onclick=()=>me?mineEnd():srGap?gapEnd():srWait?(srWait=false,list[idx].gap=false,a.currentTime=list[idx].t.a,play()):wait?endWait(true):loading?0:a.paused?play():a.pause();$('bk').onclick=back;$('nx').onclick=next;
 $('sk').oninput=()=>{seeking=true};$('sk').onchange=()=>{endWait(false);done=-1;if(isFinite(a.duration)){const x=list[idx];srWait=false;a.currentTime=x&&x.k==='sr'?x.t.a+$('sk').value*(x.t.z-x.t.a-.3):$('sk').value*a.duration}seeking=false};
 $('full').onclick=()=>start();$('ord').onclick=e=>{const b=e.target.closest('[data-o]');if(b&&b.dataset.o!==order){order=b.dataset.o;store.set('order',order);replan()}};
 $('lvs').onclick=e=>{const b=e.target.closest('[data-l]');if(b&&+b.dataset.l!==lv){lv=+b.dataset.l;store.set('lv',lv);replan()}};
@@ -269,7 +321,7 @@ $('zh').checked=store.get('zh',true);$('zh').onchange=()=>{store.set('zh',$('zh'
 $('eps').onclick=e=>{const p=e.target.closest('[data-p]'),h=e.target.closest('[data-h]'),t=e.target.closest('[data-t]');if(t)setStar(+t.dataset.t);else if(p){start(+p.dataset.p);scrollTo({top:$('now').offsetTop-10,behavior:'smooth'})}else if(h)setHeard(+h.dataset.h,!heard.has(+h.dataset.h))};
 
 /* ---- backup ---- */
-const KEYS=['order','heard','pos','fs','fg','lv','rate','role','hide','zh','srs','today','star','src','cap','rvOn'];
+const KEYS=['order','heard','pos','fs','fg','lv','rate','role','hide','zh','srs','today','star','src','cap','rvOn','fav','stat'];
 $('bkc').onclick=async()=>{const t=JSON.stringify(Object.fromEntries(KEYS.map(k=>[k,store.get(k,null)]).filter(x=>x[1]!==null)));$('bkt').value=t;try{await navigator.clipboard.writeText(t);$('bkm').textContent='已複製，貼到備忘錄存起來。'}catch(e){$('bkt').select();$('bkm').textContent='請長按上面的文字複製。'}};
 $('bkr').onclick=()=>{let o;try{o=JSON.parse($('bkt').value);if(!Array.isArray(o.heard))throw 0}catch(e){$('bkm').textContent='內容不對，請貼上完整的備份。';return}
   if(!confirm('還原會蓋掉這支手機現在的進度，確定嗎？'))return;for(const k of KEYS)if(k in o)store.set(k,o[k]);location.reload()};
