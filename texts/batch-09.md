@@ -104,8 +104,7 @@ B2–C1｜旅行與交通｜faster / more convenient than
 | Emma | Not if we leave early. **The earlier we leave**, **the better**. | 早點出發就不會。越早走越好。 |
 | Wei | How early is early? | 多早叫早？ |
 | Emma | Four. I'll bring coffee and those little egg sandwiches you like. | 四點。我會帶咖啡，還有你愛吃的雞蛋小三明治。 |
-| Wei | In the morning? **That's even worse than** the traffic! | 早上四點？那比塞車還糟！ |
-| Wei | Nice try. I'm not getting up at four for an egg. | 想得美，我才不要為了一顆蛋四點起床。 |
+| Wei | In the morning? **That's even worse than** the traffic! I'm not getting up at four for an egg sandwich. | 早上四點？那比塞車還糟！我才不要為了雞蛋三明治四點起床。 |
 | Emma | You can always sleep in the car. | 你可以在車上睡。 |
 | Wei | With you driving? I'd sooner sleep on the roof. No offense. | 你開車的時候？我寧可睡在車頂上。沒有冒犯的意思。 |
 | Emma | None taken. I've never had an accident. | 沒關係。我從來沒出過車禍。 |
