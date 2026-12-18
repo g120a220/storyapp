@@ -1,0 +1,319 @@
+{
+ "n": 104,
+ "level": 1,
+ "title": "The Right Cold Medicine",
+ "zh": "買感冒藥",
+ "grammar": "take / need / feel / have",
+ "scene": "看醫生與健康",
+ "tags": [
+  "易混淆動詞"
+ ],
+ "ep": {
+  "dur": 80.7,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 5.3,
+    "who": "",
+    "en": "這一集，注意吃藥、需要、感覺、有症狀，四個常用動詞各自怎麼用。"
+   },
+   {
+    "s": 6.3,
+    "e": 8.45,
+    "who": "Staff",
+    "en": "Hi there. Can I help you find something?",
+    "z": "你好，需要幫你找什麼嗎？"
+   },
+   {
+    "s": 8.77,
+    "e": 11.61,
+    "who": "Wei",
+    "en": "Yes, please. I need something for a cold.",
+    "z": "對，麻煩了。我需要感冒用的藥。"
+   },
+   {
+    "s": 11.93,
+    "e": 13.44,
+    "who": "Staff",
+    "en": "Sure. Do you have a cough?",
+    "z": "好的。有咳嗽嗎？",
+    "m": [
+     "Do you have a cough"
+    ]
+   },
+   {
+    "s": 13.76,
+    "e": 16.67,
+    "who": "Wei",
+    "en": "No. I have a runny nose. It never stops.",
+    "z": "沒有，是流鼻水，流個不停。",
+    "m": [
+     "I have a runny nose"
+    ]
+   },
+   {
+    "s": 16.99,
+    "e": 18.78,
+    "who": "Staff",
+    "en": "Do you feel hot, or cold?",
+    "z": "會覺得熱還是冷？",
+    "m": [
+     "Do you feel hot"
+    ]
+   },
+   {
+    "s": 19.1,
+    "e": 22.2,
+    "who": "Wei",
+    "en": "I feel fine. I just need a lot of tissues.",
+    "z": "我覺得還好，只是需要很多面紙。",
+    "m": [
+     "I feel fine"
+    ]
+   },
+   {
+    "s": 22.52,
+    "e": 24.92,
+    "who": "Staff",
+    "en": "Okay. Are you taking any other medicine?",
+    "z": "好。你現在有在吃其他的藥嗎？",
+    "m": [
+     "Are you taking any other medicine"
+    ]
+   },
+   {
+    "s": 25.24,
+    "e": 27.11,
+    "who": "Wei",
+    "en": "No, nothing. Only coffee.",
+    "z": "沒有，只有咖啡。"
+   },
+   {
+    "s": 27.43,
+    "e": 29.37,
+    "who": "Staff",
+    "en": "Coffee isn't medicine, sir.",
+    "z": "先生，咖啡不是藥。"
+   },
+   {
+    "s": 29.69,
+    "e": 32.47,
+    "who": "Wei",
+    "en": "It is on Mondays. I feel sick without it.",
+    "z": "星期一的時候是，沒喝我會不舒服。"
+   },
+   {
+    "s": 32.79,
+    "e": 34.37,
+    "who": "Staff",
+    "en": "Do you have any allergies?",
+    "z": "你有對什麼過敏嗎？",
+    "m": [
+     "Do you have any allergies"
+    ]
+   },
+   {
+    "s": 34.69,
+    "e": 36.76,
+    "who": "Wei",
+    "en": "I don't think so. Why do you ask?",
+    "z": "應該沒有。為什麼這樣問？"
+   },
+   {
+    "s": 37.08,
+    "e": 39.94,
+    "who": "Staff",
+    "en": "Because your eyes are red too. When did this start?",
+    "z": "因為你的眼睛也紅紅的。什麼時候開始的？"
+   },
+   {
+    "s": 40.26,
+    "e": 43.31,
+    "who": "Wei",
+    "en": "On Sunday. My neighbor gave me some flowers.",
+    "z": "星期天，我鄰居送我一些花。"
+   },
+   {
+    "s": 43.63,
+    "e": 45.15,
+    "who": "Staff",
+    "en": "Where are the flowers now?",
+    "z": "花現在在哪裡？"
+   },
+   {
+    "s": 45.47,
+    "e": 48.4,
+    "who": "Wei",
+    "en": "Next to my bed. They're very big and yellow.",
+    "z": "在我床邊，又大又黃。"
+   },
+   {
+    "s": 48.72,
+    "e": 50.4,
+    "who": "Staff",
+    "en": "And how do you feel at work?",
+    "z": "那你上班的時候覺得怎樣？",
+    "m": [
+     "how do you feel"
+    ]
+   },
+   {
+    "s": 50.72,
+    "e": 52.86,
+    "who": "Wei",
+    "en": "At work? I feel great. Oh. Oh!",
+    "z": "上班的時候？很好啊。喔。喔！",
+    "m": [
+     "I feel great"
+    ]
+   },
+   {
+    "s": 53.18,
+    "e": 56.24,
+    "who": "Staff",
+    "en": "Yes. I think it's the flowers. You need some fresh air.",
+    "z": "對，我想是花的關係，你需要新鮮空氣。",
+    "m": [
+     "You need some fresh air"
+    ]
+   },
+   {
+    "s": 56.56,
+    "e": 58.01,
+    "who": "Wei",
+    "en": "So I don't have a cold?",
+    "z": "所以我沒有感冒？"
+   },
+   {
+    "s": 58.33,
+    "e": 61.14,
+    "who": "Staff",
+    "en": "Maybe not. Take the flowers out of your room first.",
+    "z": "可能沒有。先把花拿出房間。",
+    "m": [
+     "Take the flowers"
+    ]
+   },
+   {
+    "s": 61.46,
+    "e": 63.29,
+    "who": "Wei",
+    "en": "And do I need to take anything?",
+    "z": "那我需要吃什麼嗎？",
+    "m": [
+     "do I need to take anything"
+    ]
+   },
+   {
+    "s": 63.61,
+    "e": 66.55,
+    "who": "Staff",
+    "en": "Wait two days. See a doctor if you don't feel better.",
+    "z": "先等兩天，沒有好轉的話就去看醫生。",
+    "m": [
+     "See a doctor"
+    ]
+   },
+   {
+    "s": 66.87,
+    "e": 70.21,
+    "who": "Wei",
+    "en": "Okay. But what do I tell my neighbor? She's so sweet.",
+    "z": "好。可是我要怎麼跟鄰居說？她人那麼好。"
+   },
+   {
+    "s": 70.53,
+    "e": 72.91,
+    "who": "Staff",
+    "en": "Say they're too beautiful for one small room.",
+    "z": "就說花太漂亮了，放在小房間太可惜。"
+   },
+   {
+    "s": 73.23,
+    "e": 75.17,
+    "who": "Wei",
+    "en": "Wow. Do you sell that in a bottle?",
+    "z": "哇，這種話你們有賣瓶裝的嗎？"
+   },
+   {
+    "s": 75.49,
+    "e": 77.97,
+    "who": "Staff",
+    "en": "No, but tissues are three for two today.",
+    "z": "沒有，但面紙今天買二送一。"
+   },
+   {
+    "s": 78.29,
+    "e": 79.39,
+    "who": "Wei",
+    "en": "I'll take six.",
+    "z": "我要六包。"
+   }
+  ],
+  "f": "audio/ep104-1e4a6f5c.mp3",
+  "b": 646317
+ },
+ "rv": {
+  "dur": 36.3,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 1.79,
+    "who": "中文",
+    "en": "我在流鼻水。",
+    "q": 1
+   },
+   {
+    "s": 5.79,
+    "e": 7.25,
+    "who": "Wei",
+    "en": "I have a runny nose.",
+    "why": "說症狀用 have a；runny nose 是流鼻水。"
+   },
+   {
+    "s": 8.85,
+    "e": 10.82,
+    "who": "中文",
+    "en": "你現在有在吃其他的藥嗎？",
+    "q": 1
+   },
+   {
+    "s": 14.82,
+    "e": 16.92,
+    "who": "Staff",
+    "en": "Are you taking any other medicine?",
+    "why": "吃藥用 take，不用 eat；最近持續在吃用 are taking。"
+   },
+   {
+    "s": 18.52,
+    "e": 20.45,
+    "who": "中文",
+    "en": "你上班的時候覺得怎樣？",
+    "q": 1
+   },
+   {
+    "s": 24.45,
+    "e": 26.01,
+    "who": "Staff",
+    "en": "How do you feel at work?",
+    "why": "問感覺用 how do you feel，不用 how are you feel。"
+   },
+   {
+    "s": 27.61,
+    "e": 29.02,
+    "who": "中文",
+    "en": "我需要吃什麼藥嗎？",
+    "q": 1
+   },
+   {
+    "s": 33.02,
+    "e": 34.68,
+    "who": "Wei",
+    "en": "Do I need to take anything?",
+    "why": "need 後面接 to 加原形；問句要有 do。"
+   }
+  ],
+  "f": "audio/rv104-f3e63997.mp3",
+  "b": 290925
+ }
+}

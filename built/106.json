@@ -1,0 +1,319 @@
+{
+ "n": 106,
+ "level": 1,
+ "title": "Three Kilos Too Many",
+ "zh": "超重三公斤",
+ "grammar": "in / on / under / through 位置",
+ "scene": "旅行與交通",
+ "tags": [
+  "介系詞"
+ ],
+ "ep": {
+  "dur": 86.0,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 6.35,
+    "who": "",
+    "en": "這一集，注意東西放在裡面、上面、下面，還有通過某個地方，用的小字都不同。"
+   },
+   {
+    "s": 7.35,
+    "e": 10.34,
+    "who": "Clerk",
+    "en": "Good morning. Passport, please. Put your bag on the belt.",
+    "z": "早安，護照麻煩一下。行李請放在輸送帶上。"
+   },
+   {
+    "s": 10.66,
+    "e": 14.88,
+    "who": "Wei",
+    "en": "Sure. Here's my passport. It's in this pocket. No, in the other one.",
+    "z": "好。這是我的護照，在這個口袋。不對，在另一個。",
+    "m": [
+     "in this pocket"
+    ]
+   },
+   {
+    "s": 15.2,
+    "e": 17.59,
+    "who": "Clerk",
+    "en": "Take your time. Any batteries in your bag?",
+    "z": "慢慢來。行李裡面有電池嗎？",
+    "m": [
+     "in your bag"
+    ]
+   },
+   {
+    "s": 17.91,
+    "e": 19.47,
+    "who": "Wei",
+    "en": "No, they're in my backpack.",
+    "z": "沒有，在我的背包裡。",
+    "m": [
+     "in my backpack"
+    ]
+   },
+   {
+    "s": 19.79,
+    "e": 22.44,
+    "who": "Clerk",
+    "en": "Good. Oh. Your bag is three kilos too heavy.",
+    "z": "很好。喔，您的行李超重三公斤。"
+   },
+   {
+    "s": 22.76,
+    "e": 24.77,
+    "who": "Wei",
+    "en": "Three kilos? What can I do?",
+    "z": "三公斤？那怎麼辦？"
+   },
+   {
+    "s": 25.09,
+    "e": 27.57,
+    "who": "Clerk",
+    "en": "You can pay, or you can take something out.",
+    "z": "可以付錢，或是拿一些東西出來。"
+   },
+   {
+    "s": 27.89,
+    "e": 31.39,
+    "who": "Wei",
+    "en": "I'll take something out. Can I open it here, on the floor?",
+    "z": "我拿東西出來。我可以在這裡的地上打開嗎？",
+    "m": [
+     "on the floor"
+    ]
+   },
+   {
+    "s": 31.71,
+    "e": 34.67,
+    "who": "Clerk",
+    "en": "Yes, but please be quick. There are people behind you.",
+    "z": "可以，但請快一點，後面有人在排隊。",
+    "m": [
+     "behind you"
+    ]
+   },
+   {
+    "s": 34.99,
+    "e": 38.66,
+    "who": "Wei",
+    "en": "Okay. Shoes, books, a jacket. I can put the jacket on.",
+    "z": "好。鞋子、書、外套。外套我可以穿上。"
+   },
+   {
+    "s": 38.98,
+    "e": 40.39,
+    "who": "Clerk",
+    "en": "That's one kilo.",
+    "z": "這樣一公斤。"
+   },
+   {
+    "s": 40.71,
+    "e": 44.16,
+    "who": "Wei",
+    "en": "Another jacket. I'll put it on top of the first one.",
+    "z": "還有一件外套，我套在第一件上面。",
+    "m": [
+     "on top of the first one"
+    ]
+   },
+   {
+    "s": 44.48,
+    "e": 46.09,
+    "who": "Clerk",
+    "en": "Two kilos. One more.",
+    "z": "兩公斤了，再一公斤。"
+   },
+   {
+    "s": 46.41,
+    "e": 48.07,
+    "who": "Wei",
+    "en": "What's this under my shirts?",
+    "z": "我襯衫下面這是什麼？",
+    "m": [
+     "under my shirts"
+    ]
+   },
+   {
+    "s": 48.39,
+    "e": 50.13,
+    "who": "Clerk",
+    "en": "It looks like a pineapple.",
+    "z": "看起來像鳳梨。"
+   },
+   {
+    "s": 50.45,
+    "e": 53.22,
+    "who": "Wei",
+    "en": "My sister! She put a pineapple in my bag!",
+    "z": "我姊！她把鳳梨放進我的行李！",
+    "m": [
+     "in my bag"
+    ]
+   },
+   {
+    "s": 53.54,
+    "e": 56.02,
+    "who": "Clerk",
+    "en": "I'm sorry, you can't take that on the plane.",
+    "z": "不好意思，那個不能帶上飛機。",
+    "m": [
+     "on the plane"
+    ]
+   },
+   {
+    "s": 56.34,
+    "e": 57.78,
+    "who": "Wei",
+    "en": "Oh. Do you like pineapple?",
+    "z": "喔。那你喜歡鳳梨嗎？"
+   },
+   {
+    "s": 58.1,
+    "e": 59.94,
+    "who": "Clerk",
+    "en": "I can't take gifts, sir.",
+    "z": "先生，我不能收禮物。"
+   },
+   {
+    "s": 60.26,
+    "e": 62.34,
+    "who": "Wei",
+    "en": "It's not a gift. It's a problem.",
+    "z": "這不是禮物，是個麻煩。"
+   },
+   {
+    "s": 62.66,
+    "e": 65.71,
+    "who": "Clerk",
+    "en": "There's a table next to the door. People leave food there.",
+    "z": "門旁邊有一張桌子，大家會把食物留在那裡。",
+    "m": [
+     "next to the door"
+    ]
+   },
+   {
+    "s": 66.03,
+    "e": 69.12,
+    "who": "Wei",
+    "en": "Perfect. Goodbye, pineapple. How's the bag now?",
+    "z": "太好了。鳳梨再見。現在行李怎麼樣？"
+   },
+   {
+    "s": 69.44,
+    "e": 72.07,
+    "who": "Clerk",
+    "en": "Just right. Here's your boarding pass. Gate nine.",
+    "z": "剛剛好。這是您的登機證，九號登機門。"
+   },
+   {
+    "s": 72.39,
+    "e": 74.12,
+    "who": "Wei",
+    "en": "Thank you. How do I get there?",
+    "z": "謝謝。要怎麼走？"
+   },
+   {
+    "s": 74.44,
+    "e": 77.8,
+    "who": "Clerk",
+    "en": "Go through security, turn left, and walk past the shops.",
+    "z": "通過安檢，左轉，再走過商店區。",
+    "m": [
+     "through security"
+    ]
+   },
+   {
+    "s": 78.12,
+    "e": 79.89,
+    "who": "Wei",
+    "en": "Great. I'm really hot now.",
+    "z": "好。我現在好熱。"
+   },
+   {
+    "s": 80.21,
+    "e": 82.16,
+    "who": "Clerk",
+    "en": "You're wearing two jackets, sir.",
+    "z": "先生，您穿了兩件外套。"
+   },
+   {
+    "s": 82.48,
+    "e": 84.69,
+    "who": "Wei",
+    "en": "And a hat. The hat was in my shoe.",
+    "z": "還有一頂帽子，帽子原本塞在鞋子裡。",
+    "m": [
+     "in my shoe"
+    ]
+   }
+  ],
+  "f": "audio/ep106-b4bd1480.mp3",
+  "b": 688749
+ },
+ "rv": {
+  "dur": 36.1,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.09,
+    "who": "中文",
+    "en": "它們在我的背包裡。",
+    "q": 1
+   },
+   {
+    "s": 6.09,
+    "e": 7.43,
+    "who": "Wei",
+    "en": "They're in my backpack.",
+    "why": "在裡面用 in；電池是複數，用 they're。"
+   },
+   {
+    "s": 9.03,
+    "e": 11.12,
+    "who": "中文",
+    "en": "請把行李放在輸送帶上。",
+    "q": 1
+   },
+   {
+    "s": 15.12,
+    "e": 16.78,
+    "who": "Clerk",
+    "en": "Put your bag on the belt.",
+    "why": "放在表面上用 on，不用 in；belt 前面用 the。"
+   },
+   {
+    "s": 18.38,
+    "e": 19.43,
+    "who": "中文",
+    "en": "通過安檢。",
+    "q": 1
+   },
+   {
+    "s": 23.43,
+    "e": 25.24,
+    "who": "Clerk",
+    "en": "Go through security.",
+    "why": "從中間穿過用 through；security 前面不加 the。"
+   },
+   {
+    "s": 26.84,
+    "e": 28.5,
+    "who": "中文",
+    "en": "那個不能帶上飛機。",
+    "q": 1
+   },
+   {
+    "s": 32.5,
+    "e": 34.55,
+    "who": "Clerk",
+    "en": "You can't take that on the plane.",
+    "why": "在飛機上用 on the plane，不用 in；can't 後面用原形。"
+   }
+  ],
+  "f": "audio/rv106-7cc3ddf4.mp3",
+  "b": 289965
+ }
+}

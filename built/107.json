@@ -1,0 +1,318 @@
+{
+ "n": 107,
+ "level": 1,
+ "title": "Nothing to Declare",
+ "zh": "入境海關",
+ "grammar": "be going to / I'm staying for…",
+ "scene": "旅行與交通",
+ "tags": [
+  "未來式"
+ ],
+ "ep": {
+  "dur": 81.9,
+  "lines": [
+   {
+    "s": 0.4,
+    "e": 4.67,
+    "who": "",
+    "en": "這一集，注意入境的時候，怎麼說明你要待多久、要做什麼。"
+   },
+   {
+    "s": 5.67,
+    "e": 7.25,
+    "who": "Officer",
+    "en": "Next, please. Passport.",
+    "z": "下一位，護照。"
+   },
+   {
+    "s": 7.57,
+    "e": 10.18,
+    "who": "Wei",
+    "en": "Good morning. I mean, good evening. Hello.",
+    "z": "早安。我是說，晚安。你好。"
+   },
+   {
+    "s": 10.5,
+    "e": 12.17,
+    "who": "Officer",
+    "en": "What's the purpose of your visit?",
+    "z": "此行的目的是什麼？"
+   },
+   {
+    "s": 12.49,
+    "e": 15.66,
+    "who": "Wei",
+    "en": "Work. No, holiday! I'm going to visit a friend.",
+    "z": "工作。不對，度假！我要去找朋友。",
+    "m": [
+     "I'm going to visit"
+    ]
+   },
+   {
+    "s": 15.98,
+    "e": 17.51,
+    "who": "Officer",
+    "en": "Work or holiday, sir?",
+    "z": "先生，是工作還是度假？"
+   },
+   {
+    "s": 17.83,
+    "e": 20.25,
+    "who": "Wei",
+    "en": "Holiday. Sorry. I'm a little nervous.",
+    "z": "度假。不好意思，我有點緊張。"
+   },
+   {
+    "s": 20.57,
+    "e": 22.28,
+    "who": "Officer",
+    "en": "How long are you going to stay?",
+    "z": "你打算待多久？",
+    "m": [
+     "are you going to stay"
+    ]
+   },
+   {
+    "s": 22.6,
+    "e": 25.89,
+    "who": "Wei",
+    "en": "I'm staying for seven years. Days! Seven days!",
+    "z": "我要待七年。天！是七天！",
+    "m": [
+     "I'm staying for seven years"
+    ]
+   },
+   {
+    "s": 26.21,
+    "e": 28.07,
+    "who": "Officer",
+    "en": "Seven days. Where are you staying?",
+    "z": "七天。你住哪裡？",
+    "m": [
+     "are you staying"
+    ]
+   },
+   {
+    "s": 28.39,
+    "e": 32.02,
+    "who": "Wei",
+    "en": "I'm staying with my friend. He has a house near the desert.",
+    "z": "我住朋友家，他在沙漠附近有一間房子。",
+    "m": [
+     "I'm staying with my friend"
+    ]
+   },
+   {
+    "s": 32.34,
+    "e": 33.72,
+    "who": "Officer",
+    "en": "What does your friend do?",
+    "z": "你朋友是做什麼的？"
+   },
+   {
+    "s": 34.04,
+    "e": 36.79,
+    "who": "Wei",
+    "en": "He's an engineer. He's going to pick me up.",
+    "z": "他是工程師，他會來接我。",
+    "m": [
+     "He's going to pick me up"
+    ]
+   },
+   {
+    "s": 37.11,
+    "e": 39.42,
+    "who": "Officer",
+    "en": "And what are you going to do for seven days?",
+    "z": "那這七天你要做什麼？",
+    "m": [
+     "are you going to do"
+    ]
+   },
+   {
+    "s": 39.74,
+    "e": 43.23,
+    "who": "Wei",
+    "en": "We're going to see the stars. And we're going to eat a lot.",
+    "z": "我們要去看星星，還要吃很多東西。",
+    "m": [
+     "We're going to see the stars",
+     "we're going to eat"
+    ]
+   },
+   {
+    "s": 43.55,
+    "e": 45.16,
+    "who": "Officer",
+    "en": "Do you have a return ticket?",
+    "z": "你有回程機票嗎？"
+   },
+   {
+    "s": 45.48,
+    "e": 48.64,
+    "who": "Wei",
+    "en": "Yes. I'm flying home next Friday. Here it is.",
+    "z": "有，我下星期五飛回家。在這裡。",
+    "m": [
+     "I'm flying home"
+    ]
+   },
+   {
+    "s": 48.96,
+    "e": 50.79,
+    "who": "Officer",
+    "en": "This is a library card, sir.",
+    "z": "這是借書證。"
+   },
+   {
+    "s": 51.11,
+    "e": 54.18,
+    "who": "Wei",
+    "en": "Oh! Sorry. This one. No, that's my gym card.",
+    "z": "喔！抱歉，這張。不對，那是健身房的卡。"
+   },
+   {
+    "s": 54.5,
+    "e": 56.02,
+    "who": "Officer",
+    "en": "Take a deep breath, sir.",
+    "z": "先生，深呼吸。"
+   },
+   {
+    "s": 56.34,
+    "e": 58.4,
+    "who": "Wei",
+    "en": "Okay. Here. This is the ticket.",
+    "z": "好。來，這才是機票。"
+   },
+   {
+    "s": 58.72,
+    "e": 60.72,
+    "who": "Officer",
+    "en": "Thank you. Do you have any food with you?",
+    "z": "謝謝。你有帶食物嗎？"
+   },
+   {
+    "s": 61.04,
+    "e": 64.31,
+    "who": "Wei",
+    "en": "No. My sister tried, but I left it at the airport.",
+    "z": "沒有，我姊有試過，但我留在機場了。"
+   },
+   {
+    "s": 64.63,
+    "e": 66.16,
+    "who": "Officer",
+    "en": "What was it? Meat? Fruit?",
+    "z": "是什麼？肉？水果？"
+   },
+   {
+    "s": 66.48,
+    "e": 67.47,
+    "who": "Wei",
+    "en": "A pineapple.",
+    "z": "一顆鳳梨。"
+   },
+   {
+    "s": 67.79,
+    "e": 69.62,
+    "who": "Officer",
+    "en": "Why are you wearing two jackets?",
+    "z": "你為什麼穿兩件外套？"
+   },
+   {
+    "s": 69.94,
+    "e": 72.76,
+    "who": "Wei",
+    "en": "It's a long story. It's about the pineapple.",
+    "z": "說來話長，跟那顆鳳梨有關。"
+   },
+   {
+    "s": 73.08,
+    "e": 75.62,
+    "who": "Officer",
+    "en": "You know what? I believe you. Nobody makes that up.",
+    "z": "你知道嗎？我相信你，沒有人會編這種故事。"
+   },
+   {
+    "s": 75.94,
+    "e": 77.08,
+    "who": "Wei",
+    "en": "So I can go?",
+    "z": "所以我可以走了嗎？"
+   },
+   {
+    "s": 77.4,
+    "e": 80.56,
+    "who": "Officer",
+    "en": "Yes. Welcome. And take off one jacket. It's forty degrees.",
+    "z": "可以，歡迎。還有，脫掉一件外套吧，外面四十度。"
+   }
+  ],
+  "f": "audio/ep107-bfce332a.mp3",
+  "b": 655725
+ },
+ "rv": {
+  "dur": 36.3,
+  "lines": [
+   {
+    "s": 0.6,
+    "e": 2.34,
+    "who": "中文",
+    "en": "我要去拜訪一個朋友。",
+    "q": 1
+   },
+   {
+    "s": 6.34,
+    "e": 8.12,
+    "who": "Wei",
+    "en": "I'm going to visit a friend.",
+    "why": "說明計畫用 be going to，前面的 I'm 不能漏；friend 前面要有 a。"
+   },
+   {
+    "s": 9.72,
+    "e": 11.07,
+    "who": "中文",
+    "en": "你打算待多久？",
+    "q": 1
+   },
+   {
+    "s": 15.07,
+    "e": 16.82,
+    "who": "Officer",
+    "en": "How long are you going to stay?",
+    "why": "問打算用 are you going to，後面接原形 stay。"
+   },
+   {
+    "s": 18.42,
+    "e": 19.78,
+    "who": "中文",
+    "en": "我住在朋友家。",
+    "q": 1
+   },
+   {
+    "s": 23.78,
+    "e": 25.41,
+    "who": "Wei",
+    "en": "I'm staying with my friend.",
+    "why": "旅行時暫住用 staying，不用 living；住某人家用 with。"
+   },
+   {
+    "s": 27.01,
+    "e": 28.73,
+    "who": "中文",
+    "en": "我下星期五飛回家。",
+    "q": 1
+   },
+   {
+    "s": 32.73,
+    "e": 34.69,
+    "who": "Wei",
+    "en": "I'm flying home next Friday.",
+    "why": "安排好的行程用 I'm 加 ing；next Friday 前面不加 on。"
+   }
+  ],
+  "f": "audio/rv107-0bba92b0.mp3",
+  "b": 291117
+ }
+}
