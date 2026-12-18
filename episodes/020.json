@@ -1,0 +1,185 @@
+{
+ "n": 20,
+ "level": 1,
+ "title": "The Wall That Won't Dry",
+ "zh": "刷不乾的牆",
+ "scene": "生活大小事",
+ "tags": [
+  "be 動詞"
+ ],
+ "grammar": "be 動詞不和一般動詞並用：it dries slowly",
+ "intro": "這一集，注意已經有一般動詞的時候，前面就不要再加 be 動詞。",
+ "lines": [
+  {
+   "who": "Grace",
+   "en": "Wei, come and touch this wall.",
+   "z": "Wei，你過來摸摸這面牆。"
+  },
+  {
+   "who": "Wei",
+   "en": "Grace, *it's still wet*! We painted it this morning.",
+   "z": "Grace，還是濕的耶！我們早上刷的。"
+  },
+  {
+   "who": "Grace",
+   "en": "Is that normal? You work with paint.",
+   "z": "這樣正常嗎？你不是做塗料的嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "I work with coatings. But yes, *this paint dries fast*.",
+   "z": "我是做塗層的。不過對，這種漆乾得很快。"
+  },
+  {
+   "who": "Grace",
+   "en": "Well, *it dries very slowly* in my house.",
+   "z": "可是它在我家乾得很慢。"
+  },
+  {
+   "who": "Wei",
+   "en": "Let me read the can. It says, *it dries in two hours*.",
+   "z": "我看一下罐子。上面寫兩個小時就乾。"
+  },
+  {
+   "who": "Grace",
+   "en": "It's six o'clock now. That's eight hours.",
+   "z": "現在六點了，已經八個小時了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Don't worry. I do this for a living.",
+   "z": "別擔心，我就是靠這個吃飯的。"
+  },
+  {
+   "who": "Grace",
+   "en": "You said that at noon, dear.",
+   "z": "親愛的，你中午就這樣說了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. Is the window open?",
+   "z": "好。窗戶有開嗎？"
+  },
+  {
+   "who": "Grace",
+   "en": "Yes. And the fan is on. *It works well*.",
+   "z": "有，電風扇也開著，運轉得很好。"
+  },
+  {
+   "who": "Wei",
+   "en": "The fan is fine. The paint smells normal. *It looks normal*.",
+   "z": "電風扇沒問題。漆聞起來正常，看起來也正常。"
+  },
+  {
+   "who": "Grace",
+   "en": "So the wall is the problem?",
+   "z": "所以是牆的問題？"
+  },
+  {
+   "who": "Wei",
+   "en": "Maybe. Wait. *Do you hear that*?",
+   "z": "可能吧。等等，你有聽到嗎？"
+  },
+  {
+   "who": "Grace",
+   "en": "Hear what?",
+   "z": "聽到什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "A small sound. *It comes from* behind the sofa.",
+   "z": "一個小小的聲音，從沙發後面傳來的。"
+  },
+  {
+   "who": "Grace",
+   "en": "Oh, that's only my little machine. It's for the plants.",
+   "z": "喔，那只是我的小機器，給植物用的。"
+  },
+  {
+   "who": "Wei",
+   "en": "What does it do?",
+   "z": "它是做什麼的？"
+  },
+  {
+   "who": "Grace",
+   "en": "*It makes the air wet*. My orchids love it.",
+   "z": "它會讓空氣變濕，我的蘭花很愛。"
+  },
+  {
+   "who": "Wei",
+   "en": "Grace. It's a humidifier. It's one meter from the wall!",
+   "z": "Grace，那是加濕器，離牆壁才一公尺！"
+  },
+  {
+   "who": "Grace",
+   "en": "Is that bad?",
+   "z": "這樣不好嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "We're drying the wall, and your machine is watering it.",
+   "z": "我們在把牆弄乾，你的機器在幫牆澆水。"
+  },
+  {
+   "who": "Grace",
+   "en": "Oh my. I taught school for thirty years, and I never thought of that.",
+   "z": "天啊，我教書三十年，從來沒想到這個。"
+  },
+  {
+   "who": "Wei",
+   "en": "I'm a coating engineer, and it took me eight hours.",
+   "z": "我是塗料工程師，還花了八個小時才發現。"
+  },
+  {
+   "who": "Grace",
+   "en": "Let's tell people it took one.",
+   "z": "我們就跟別人說花了一個小時。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thank you. Look, *it feels dry* already.",
+   "z": "謝謝你。你看，摸起來已經乾了。"
+  },
+  {
+   "who": "Grace",
+   "en": "Wonderful! Here, take an orchid home.",
+   "z": "太好了！來，帶一盆蘭花回家。"
+  },
+  {
+   "who": "Wei",
+   "en": "Oh no. *Plants die quickly* in my house.",
+   "z": "不要啦，植物在我家很快就死了。"
+  },
+  {
+   "who": "Grace",
+   "en": "Then take the machine too. *It works quietly*.",
+   "z": "那機器也帶走吧，它很安靜。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "它乾得很慢。",
+   "en": "It dries very slowly.",
+   "who": "Grace",
+   "why": "dries 已經是動詞，前面不要再加 is；it 後面要加 s。"
+  },
+  {
+   "zh": "它運轉得很好。",
+   "en": "It works well.",
+   "who": "Grace",
+   "why": "works 是動詞，不能說 it is work；修飾動詞用 well，不用 good。"
+  },
+  {
+   "zh": "它看起來很正常。",
+   "en": "It looks normal.",
+   "who": "Wei",
+   "why": "looks 本身就是動詞，不要說 it is look。"
+  },
+  {
+   "zh": "植物在我家很快就死了。",
+   "en": "Plants die quickly in my house.",
+   "who": "Wei",
+   "why": "die 是動詞，不加 are；修飾動詞用 quickly。"
+  }
+ ]
+}

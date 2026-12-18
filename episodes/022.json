@@ -1,0 +1,195 @@
+{
+ "n": 22,
+ "level": 1,
+ "title": "The Secret Noodle Shop",
+ "zh": "祕密麵店",
+ "scene": "同事閒聊",
+ "tags": [
+  "there is 與 have"
+ ],
+ "grammar": "there is / there are 對比 I have",
+ "intro": "這一集，注意講某個地方有什麼，和講我有什麼，說法不一樣。",
+ "lines": [
+  {
+   "who": "Mia",
+   "en": "You saw the new office! Tell me everything. Is there food?",
+   "z": "你去看新辦公室了！快全部告訴我。附近有吃的嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Hi, Mia. Yes. *There's a bakery* across the street.",
+   "z": "嗨，Mia。有，對面有一家麵包店。"
+  },
+  {
+   "who": "Mia",
+   "en": "I love it already. What else?",
+   "z": "我已經愛上了。還有呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "*There are two coffee shops*, and *there's a small park*.",
+   "z": "有兩家咖啡店，還有一個小公園。"
+  },
+  {
+   "who": "Mia",
+   "en": "*Is there a gym*?",
+   "z": "有健身房嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "There is, but *there aren't any windows*. It looks sad.",
+   "z": "有，但沒有窗戶，看起來很悲慘。"
+  },
+  {
+   "who": "Mia",
+   "en": "Fine. I don't have time for a gym. Now, parking.",
+   "z": "沒差，我沒時間去健身房。那停車呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Ah. *There's a problem* with parking.",
+   "z": "啊，停車有點問題。"
+  },
+  {
+   "who": "Mia",
+   "en": "How big is the problem?",
+   "z": "多大的問題？"
+  },
+  {
+   "who": "Wei",
+   "en": "*There are forty spaces* for scooters.",
+   "z": "有四十個機車位。"
+  },
+  {
+   "who": "Mia",
+   "en": "Forty is good!",
+   "z": "四十個不錯啊！"
+  },
+  {
+   "who": "Wei",
+   "en": "*There are two hundred people* in the building.",
+   "z": "那棟樓有兩百個人。"
+  },
+  {
+   "who": "Mia",
+   "en": "Oh. Do you have a plan?",
+   "z": "喔。那你有計畫嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "*I have an alarm clock*. I'm going to wake up at six.",
+   "z": "我有鬧鐘，我打算六點起床。"
+  },
+  {
+   "who": "Mia",
+   "en": "You? At six? Okay. And lunch? *Are there any good places*?",
+   "z": "你？六點？好吧。那午餐呢？有什麼好吃的店嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "*There's one place*. But it's a secret.",
+   "z": "有一家，但這是祕密。"
+  },
+  {
+   "who": "Mia",
+   "en": "I'm very good with secrets.",
+   "z": "我很會保守祕密的。"
+  },
+  {
+   "who": "Wei",
+   "en": "You told everybody about my birthday.",
+   "z": "你把我的生日告訴所有人。"
+  },
+  {
+   "who": "Mia",
+   "en": "That was for the cake. Come on. What is it?",
+   "z": "那是為了蛋糕。快說嘛，是什麼？"
+  },
+  {
+   "who": "Wei",
+   "en": "It's a noodle shop. There isn't a sign. There are only six chairs.",
+   "z": "是一家麵店，沒有招牌，只有六張椅子。"
+  },
+  {
+   "who": "Mia",
+   "en": "Six chairs? Do they have dumplings?",
+   "z": "六張椅子？他們有水餃嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "They do. The best in town. Please, Mia, don't tell anyone.",
+   "z": "有，全城最好吃的。拜託，Mia，別跟任何人說。"
+  },
+  {
+   "who": "Mia",
+   "en": "I won't. But I have a small question.",
+   "z": "不會啦。但我有個小問題。"
+  },
+  {
+   "who": "Wei",
+   "en": "What?",
+   "z": "什麼？"
+  },
+  {
+   "who": "Mia",
+   "en": "*Is there a limit* for group lunches?",
+   "z": "團體午餐有人數限制嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Mia. What did you do?",
+   "z": "Mia，你做了什麼？"
+  },
+  {
+   "who": "Mia",
+   "en": "I have a lunch group on my phone. There are fifty people in it.",
+   "z": "我手機裡有個午餐群組，裡面有五十個人。"
+  },
+  {
+   "who": "Wei",
+   "en": "Fifty people? For six chairs?",
+   "z": "五十個人？六張椅子？"
+  },
+  {
+   "who": "Mia",
+   "en": "Don't worry. I have one good friend, so I saved him a seat.",
+   "z": "別擔心，我有一個好朋友，所以幫他留了位子。"
+  },
+  {
+   "who": "Wei",
+   "en": "Is it me?",
+   "z": "是我嗎？"
+  },
+  {
+   "who": "Mia",
+   "en": "Bring your alarm clock.",
+   "z": "記得帶你的鬧鐘。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "有兩家咖啡店。",
+   "en": "There are two coffee shops.",
+   "who": "Wei",
+   "why": "某地有東西用 there are，不用 have；兩家要加 s。"
+  },
+  {
+   "zh": "停車有個問題。",
+   "en": "There's a problem with parking.",
+   "who": "Wei",
+   "why": "單數用 there's，problem 前面要有 a。"
+  },
+  {
+   "zh": "我有一個鬧鐘。",
+   "en": "I have an alarm clock.",
+   "who": "Wei",
+   "why": "自己擁有的用 have；alarm 是母音開頭，用 an。"
+  },
+  {
+   "zh": "有什麼好吃的店嗎？",
+   "en": "Are there any good places?",
+   "who": "Mia",
+   "why": "問句把 are 移到 there 前面，places 用複數。"
+  }
+ ]
+}

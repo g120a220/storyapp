@@ -1,0 +1,190 @@
+{
+ "n": 24,
+ "level": 1,
+ "title": "Whose Tent Is It?",
+ "zh": "誰的帳篷",
+ "scene": "電話與預約",
+ "tags": [
+  "易混淆動詞"
+ ],
+ "grammar": "borrow / lend、bring / take",
+ "intro": "這一集，注意借進來和借出去、帶過來和帶過去，用的動詞不一樣。",
+ "lines": [
+  {
+   "who": "Wei",
+   "en": "Ben, are you busy?",
+   "z": "Ben，你在忙嗎？"
+  },
+  {
+   "who": "Ben",
+   "en": "Very. I'm lying on the floor.",
+   "z": "很忙，我正躺在地上。"
+  },
+  {
+   "who": "Wei",
+   "en": "*Can I borrow your tent* this weekend?",
+   "z": "這週末可以跟你借帳篷嗎？"
+  },
+  {
+   "who": "Ben",
+   "en": "My tent? Sure. *I can lend you* the big one.",
+   "z": "我的帳篷？可以啊，大的那個借你。"
+  },
+  {
+   "who": "Wei",
+   "en": "Great. And *can you lend me* a sleeping bag?",
+   "z": "太好了。那可以借我一個睡袋嗎？"
+  },
+  {
+   "who": "Ben",
+   "en": "I have two. One is clean.",
+   "z": "我有兩個，有一個是乾淨的。"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'll borrow the clean one*. Do you have a lamp?",
+   "z": "我借乾淨的那個。你有燈嗎？"
+  },
+  {
+   "who": "Ben",
+   "en": "*I lent it to my neighbor*. He never gave it back.",
+   "z": "我借給鄰居了，他一直沒還。"
+  },
+  {
+   "who": "Wei",
+   "en": "Some people are terrible.",
+   "z": "有些人真的很糟糕。"
+  },
+  {
+   "who": "Ben",
+   "en": "I know, right? So when do you need everything?",
+   "z": "就是說啊。那你什麼時候要用？"
+  },
+  {
+   "who": "Wei",
+   "en": "Friday. *Can you bring it* to my place?",
+   "z": "星期五。你可以帶來我家嗎？"
+  },
+  {
+   "who": "Ben",
+   "en": "That's far. And I'm on the floor.",
+   "z": "好遠喔，而且我還躺在地上。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay, I'll come to you. *I'll bring some beer*.",
+   "z": "好吧，我去找你，我會帶啤酒過去。"
+  },
+  {
+   "who": "Ben",
+   "en": "Now we're friends. Come at seven.",
+   "z": "這才是朋友。七點來。"
+  },
+  {
+   "who": "Wei",
+   "en": "Seven is good. *I'll take the tent home* on my scooter.",
+   "z": "七點可以。我騎車把帳篷載回家。"
+  },
+  {
+   "who": "Ben",
+   "en": "On your scooter? It's really big. You'll need a rope.",
+   "z": "騎車？它很大耶，你會需要一條繩子。"
+  },
+  {
+   "who": "Wei",
+   "en": "*I'll take a rope* with me, then. What color is it?",
+   "z": "那我帶條繩子去。它是什麼顏色？"
+  },
+  {
+   "who": "Ben",
+   "en": "Orange. It has a hole near the door. And a little star.",
+   "z": "橘色。門旁邊有一個洞，還有一顆小星星。"
+  },
+  {
+   "who": "Wei",
+   "en": "A star? Did somebody draw it with a blue pen?",
+   "z": "星星？是用藍筆畫的嗎？"
+  },
+  {
+   "who": "Ben",
+   "en": "Yes! How did you know?",
+   "z": "對！你怎麼知道？"
+  },
+  {
+   "who": "Wei",
+   "en": "Because I drew it. Ben, that's my tent!",
+   "z": "因為是我畫的。Ben，那是我的帳篷！"
+  },
+  {
+   "who": "Ben",
+   "en": "No, it isn't. Wait. Is it?",
+   "z": "不是吧。等等，是嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "*You borrowed it* three years ago! For one night!",
+   "z": "你三年前跟我借的！說只借一晚！"
+  },
+  {
+   "who": "Ben",
+   "en": "Oh. It was a very long night.",
+   "z": "喔，那一晚還真長。"
+  },
+  {
+   "who": "Wei",
+   "en": "So I'm asking to borrow my own tent.",
+   "z": "所以我現在是在跟你借我自己的帳篷。"
+  },
+  {
+   "who": "Ben",
+   "en": "And I said yes. I'm a good friend.",
+   "z": "而且我還答應了，我真是個好朋友。"
+  },
+  {
+   "who": "Wei",
+   "en": "What about the sleeping bag?",
+   "z": "那睡袋呢？"
+  },
+  {
+   "who": "Ben",
+   "en": "The clean one is mine. The other one is yours.",
+   "z": "乾淨的那個是我的，另一個是你的。"
+  },
+  {
+   "who": "Wei",
+   "en": "Then *I'm taking the beer home* too, Ben. All of it.",
+   "z": "那啤酒我也要帶回家，Ben，全部。"
+  },
+  {
+   "who": "Ben",
+   "en": "But you haven't brought it yet!",
+   "z": "可是你都還沒帶來！"
+  }
+ ],
+ "review": [
+  {
+   "zh": "可以跟你借帳篷嗎？",
+   "en": "Can I borrow your tent?",
+   "who": "Wei",
+   "why": "跟別人借進來用 borrow，不是 lend。"
+  },
+  {
+   "zh": "你可以借我一個睡袋嗎？",
+   "en": "Can you lend me a sleeping bag?",
+   "who": "Wei",
+   "why": "對方借出來給你用 lend；後面先接 me，再接東西。"
+  },
+  {
+   "zh": "你可以帶來我家嗎？",
+   "en": "Can you bring it to my place?",
+   "who": "Wei",
+   "why": "往說話的人這邊帶，用 bring，不是 take。"
+  },
+  {
+   "zh": "我會把帳篷帶回家。",
+   "en": "I'll take the tent home.",
+   "who": "Wei",
+   "why": "從那裡帶走用 take；home 前面不加 to。"
+  }
+ ]
+}

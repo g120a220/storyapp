@@ -1,0 +1,185 @@
+{
+ "n": 23,
+ "level": 1,
+ "title": "A Table for Six",
+ "zh": "六人一桌",
+ "scene": "餐廳與購物",
+ "tags": [
+  "易混淆動詞"
+ ],
+ "grammar": "book / order / reserve / make 的分別",
+ "intro": "這一集，注意訂位、點餐、預約，用的動詞都不一樣。",
+ "lines": [
+  {
+   "who": "Staff",
+   "en": "Hello, Seven Ducks Kitchen. How can I help you?",
+   "z": "您好，七鴨小館，有什麼可以幫您？"
+  },
+  {
+   "who": "Wei",
+   "en": "Hi. I'd like to order a table for six.",
+   "z": "你好，我想點一張六人的桌子。"
+  },
+  {
+   "who": "Staff",
+   "en": "Sorry, sir. We don't sell tables. We sell duck.",
+   "z": "先生不好意思，我們不賣桌子，我們賣鴨子。"
+  },
+  {
+   "who": "Wei",
+   "en": "No, no. *I want to book a table*. For Friday night.",
+   "z": "不是不是，我要訂位，星期五晚上。"
+  },
+  {
+   "who": "Staff",
+   "en": "Ah! Okay. *Would you like to order* some food too?",
+   "z": "喔！好的。那您要順便點餐嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes, sure. Six bowls of duck noodles, please.",
+   "z": "好啊，六碗鴨肉麵，麻煩了。"
+  },
+  {
+   "who": "Staff",
+   "en": "Six duck noodles. And your address?",
+   "z": "六碗鴨肉麵。您的地址是？"
+  },
+  {
+   "who": "Wei",
+   "en": "My address? Um, it's the Maple Building, third floor.",
+   "z": "我的地址？呃，楓葉大樓三樓。"
+  },
+  {
+   "who": "Staff",
+   "en": "Great. And is that cash or card?",
+   "z": "好的。付現還是刷卡？"
+  },
+  {
+   "who": "Wei",
+   "en": "Card, I guess. You ask a lot of questions.",
+   "z": "刷卡吧。你們問題還真多。"
+  },
+  {
+   "who": "Staff",
+   "en": "We want to make you happy, sir.",
+   "z": "我們希望讓您滿意，先生。"
+  },
+  {
+   "who": "Wei",
+   "en": "So, *did you reserve the table*?",
+   "z": "那位子幫我留了嗎？"
+  },
+  {
+   "who": "Staff",
+   "en": "What table?",
+   "z": "什麼位子？"
+  },
+  {
+   "who": "Wei",
+   "en": "The table for six! On Friday! *I need to make a reservation*.",
+   "z": "六個人的位子！星期五！我要訂位。"
+  },
+  {
+   "who": "Staff",
+   "en": "Oh, you want to eat here!",
+   "z": "喔，您要在店裡吃啊！"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes! *I'm making a reservation*. It's my friend's birthday.",
+   "z": "對！我在訂位。是我朋友生日。"
+  },
+  {
+   "who": "Staff",
+   "en": "I see. Friday, six people. What time?",
+   "z": "了解。星期五，六位。幾點呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "Seven o'clock. And *can you make a cake*?",
+   "z": "七點。你們可以做蛋糕嗎？"
+  },
+  {
+   "who": "Staff",
+   "en": "We can make a duck cake.",
+   "z": "我們可以做鴨肉蛋糕。"
+  },
+  {
+   "who": "Wei",
+   "en": "A cake with duck in it?",
+   "z": "裡面包鴨肉的蛋糕？"
+  },
+  {
+   "who": "Staff",
+   "en": "A cake that looks like a duck. It's very cute.",
+   "z": "長得像鴨子的蛋糕，很可愛。"
+  },
+  {
+   "who": "Wei",
+   "en": "Perfect. *I'll order one*. No meat, please.",
+   "z": "太好了，我訂一個。不要放肉，謝謝。"
+  },
+  {
+   "who": "Staff",
+   "en": "Done. *Your table is booked*, and *your cake is ordered*.",
+   "z": "好了。您的位子訂好了，蛋糕也訂了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Thank you. That was hard work.",
+   "z": "謝謝，好累啊。"
+  },
+  {
+   "who": "Staff",
+   "en": "One more thing, sir. Please open your door.",
+   "z": "還有一件事，先生。麻煩您開個門。"
+  },
+  {
+   "who": "Wei",
+   "en": "My door? Why?",
+   "z": "我的門？為什麼？"
+  },
+  {
+   "who": "Staff",
+   "en": "The driver is there with your six duck noodles.",
+   "z": "外送員帶著您的六碗鴨肉麵到了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Now? But I'm alone in the office!",
+   "z": "現在？可是辦公室只有我一個人！"
+  },
+  {
+   "who": "Staff",
+   "en": "Then I hope you're hungry.",
+   "z": "那希望您夠餓。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "我要訂位。",
+   "en": "I want to book a table.",
+   "who": "Wei",
+   "why": "訂位子用 book，不用 order；table 前面要有 a。"
+  },
+  {
+   "zh": "我需要訂位。",
+   "en": "I need to make a reservation.",
+   "who": "Wei",
+   "why": "reservation 是名詞，要搭配 make；前面要有 a。"
+  },
+  {
+   "zh": "你有把那桌留下來嗎？",
+   "en": "Did you reserve the table?",
+   "who": "Wei",
+   "why": "把位子保留下來用 reserve；有 Did，動詞用原形。"
+  },
+  {
+   "zh": "我會訂一個。",
+   "en": "I'll order one.",
+   "who": "Wei",
+   "why": "要店家準備一樣東西用 order，不是 book。"
+  }
+ ]
+}

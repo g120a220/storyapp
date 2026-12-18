@@ -1,0 +1,190 @@
+{
+ "n": 19,
+ "level": 1,
+ "title": "Ready to Start",
+ "zh": "準備開線",
+ "scene": "產線與實驗室",
+ "tags": [
+  "be 動詞"
+ ],
+ "grammar": "be 動詞：am / is / are、was / were",
+ "intro": "這一集，注意說狀態的時候，形容詞前面一定要有 be 動詞。",
+ "lines": [
+  {
+   "who": "Tom",
+   "en": "Morning. Got the checklist?",
+   "z": "早。檢查表帶了嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Right here. *I'm ready*, Tom.",
+   "z": "在這裡。我準備好了，Tom。"
+  },
+  {
+   "who": "Tom",
+   "en": "We'll see. First one. The floor.",
+   "z": "等著瞧。第一項，地板。"
+  },
+  {
+   "who": "Wei",
+   "en": "*The floor is clean*.",
+   "z": "地板是乾淨的。"
+  },
+  {
+   "who": "Tom",
+   "en": "Is it dry?",
+   "z": "是乾的嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "Yes. Somebody washed it. *It was wet* an hour ago, but *it's dry* now.",
+   "z": "是。有人洗過地，一個小時前是濕的，現在乾了。"
+  },
+  {
+   "who": "Tom",
+   "en": "Good. The rollers?",
+   "z": "好。滾輪呢？"
+  },
+  {
+   "who": "Wei",
+   "en": "*The rollers are clean* too. I checked them twice.",
+   "z": "滾輪也是乾淨的，我檢查了兩次。"
+  },
+  {
+   "who": "Tom",
+   "en": "Check them three times. Dust is very small, and it's very patient.",
+   "z": "檢查三次。灰塵很小，又很有耐心。"
+  },
+  {
+   "who": "Wei",
+   "en": "Okay. They're still clean. And *the oven is hot*.",
+   "z": "好。還是乾淨的。烘箱也熱了。"
+  },
+  {
+   "who": "Tom",
+   "en": "How hot?",
+   "z": "多熱？"
+  },
+  {
+   "who": "Wei",
+   "en": "Eighty degrees. *Yesterday it was too cold*, remember?",
+   "z": "八十度。昨天太冷了，記得嗎？"
+  },
+  {
+   "who": "Tom",
+   "en": "I remember. *We were here* until nine. My dinner was cold too.",
+   "z": "記得。我們在這裡待到九點，我的晚餐也冷了。"
+  },
+  {
+   "who": "Wei",
+   "en": "Sorry about that. Tonight will be better. Next, the doors.",
+   "z": "真不好意思，今晚會好一點的。下一項，門。"
+  },
+  {
+   "who": "Tom",
+   "en": "Are they closed?",
+   "z": "都關了嗎？"
+  },
+  {
+   "who": "Wei",
+   "en": "*They're closed*. All four of them.",
+   "z": "都關了，四扇都是。"
+  },
+  {
+   "who": "Tom",
+   "en": "Okay, son. Push the green button.",
+   "z": "好，年輕人，按綠色按鈕。"
+  },
+  {
+   "who": "Wei",
+   "en": "Here we go. Huh. *Why is the light red*?",
+   "z": "開始囉。咦，燈怎麼是紅的？"
+  },
+  {
+   "who": "Tom",
+   "en": "You tell me.",
+   "z": "你說呢。"
+  },
+  {
+   "who": "Wei",
+   "en": "The power is on. Everything is ready. *Is the machine angry* with me?",
+   "z": "電源開著，全部都準備好了。是機器在生我的氣嗎？"
+  },
+  {
+   "who": "Tom",
+   "en": "Machines aren't angry. People are careless.",
+   "z": "機器不會生氣，是人粗心。"
+  },
+  {
+   "who": "Wei",
+   "en": "But *I was careful*! I checked everything!",
+   "z": "可是我很小心啊！我全部都檢查過了！"
+  },
+  {
+   "who": "Tom",
+   "en": "Everything? Look at door four.",
+   "z": "全部？你看看四號門。"
+  },
+  {
+   "who": "Wei",
+   "en": "It was closed a minute ago. Oh. What's that blue thing?",
+   "z": "一分鐘前還是關的。喔，那個藍藍的是什麼？"
+  },
+  {
+   "who": "Tom",
+   "en": "That's a glove. It's in the door.",
+   "z": "是手套，夾在門上。"
+  },
+  {
+   "who": "Wei",
+   "en": "Who leaves a glove in a door?",
+   "z": "誰會把手套夾在門上啊？"
+  },
+  {
+   "who": "Tom",
+   "en": "Look at your hands, Wei.",
+   "z": "Wei，看看你的手。"
+  },
+  {
+   "who": "Wei",
+   "en": "One glove. Oh no. It's mine.",
+   "z": "只有一隻手套。糟糕，是我的。"
+  },
+  {
+   "who": "Tom",
+   "en": "Now the light is green. Add it to the list.",
+   "z": "現在燈綠了。把這項加進檢查表。"
+  },
+  {
+   "who": "Wei",
+   "en": "Number twelve. Wei's hands. Two gloves.",
+   "z": "第十二項：Wei 的手，兩隻手套。"
+  }
+ ],
+ "review": [
+  {
+   "zh": "地板是乾淨的。",
+   "en": "The floor is clean.",
+   "who": "Wei",
+   "why": "clean 是形容詞，前面要有 is。"
+  },
+  {
+   "zh": "滾輪也是乾淨的。",
+   "en": "The rollers are clean too.",
+   "who": "Wei",
+   "why": "rollers 是複數，要用 are，不是 is。"
+  },
+  {
+   "zh": "昨天太冷了。",
+   "en": "Yesterday it was too cold.",
+   "who": "Wei",
+   "why": "講昨天的狀態要用 was；cold 前面不能沒有 be 動詞。"
+  },
+  {
+   "zh": "燈怎麼是紅的？",
+   "en": "Why is the light red?",
+   "who": "Wei",
+   "why": "問句要把 is 移到 the light 前面。"
+  }
+ ]
+}
