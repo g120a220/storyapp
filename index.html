@@ -72,7 +72,7 @@ body:not([data-v=play]) #bt button{min-height:44px}
 
 <main id="v-play" class="v" hidden><div id="emp"><p>還沒有在播放。</p><button class="pri" data-v="home">去選要聽什麼</button></div>
 <div id="now" hidden><h2 id="ti"></h2><p class="mut one" id="gr"></p><div class="q" id="q" aria-hidden="true"></div>
-<div id="chs"><div class="top"><div class="seg s3" id="mds" role="radiogroup" aria-label="練習方式"><button role="radio" data-md="l">聽</button><button role="radio" data-md="s">跟</button><button role="radio" data-md="t">說</button></div><button id="stb" aria-expanded="false">設定</button></div>
+<div id="chs"><div class="top"><div class="seg" id="mds" role="radiogroup" aria-label="練習方式"><button role="radio" data-md="l">聽</button><button role="radio" data-md="t">說</button></div><button id="stb" aria-expanded="false">設定</button></div>
 <p class="mut" id="mh"></p>
 <div class="row" id="tgs"><button id="lp" class="tg" aria-pressed="false">重複這句</button><label class="tg"><input type="checkbox" id="hide">藏英文</label><label class="tg" id="rcw"><input type="checkbox" id="rc">錄音</label></div>
 <p class="mut" id="rcn" role="status"></p></div>
@@ -109,7 +109,7 @@ body:not([data-v=play]) #bt button{min-height:44px}
 <nav id="nav"><button data-v="home"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>今天</button><button data-v="play"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg>播放</button><button data-v="eps"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>集數</button><button data-v="more"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="4"/></svg>更多<i id="dot" hidden></i></button></nav></div>
 <audio id="a" playsinline preload="auto"></audio><audio id="me" playsinline></audio>
 <script>
-const VER='0.8.2',$=i=>document.getElementById(i),a=$('a');
+const VER='0.8.3',$=i=>document.getElementById(i),a=$('a');
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const mm=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -147,8 +147,8 @@ function show(v){view=v;document.body.dataset.v=v;document.querySelectorAll('.v'
 const dock=()=>document.documentElement.style.setProperty('--dock',$('dock').offsetHeight+'px');
 document.addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(b)show(b.dataset.v)});new ResizeObserver(dock).observe($('dock'));
 function pnUi(){const x=list[idx],ep=!!x&&x.k==='ep';if(x&&x.k==='sr')pn=false;$('pnl').hidden=!pn;$('stb').setAttribute('aria-expanded',pn);$('rw').hidden=!ep;
-  document.querySelectorAll('[data-md]').forEach(b=>{b.setAttribute('aria-checked',ep&&b.dataset.md===md);b.disabled=!ep});$('tgs').hidden=!ep||pn||!!cmp;$('mh').hidden=pn||!!cmp;$('lp').hidden=md==='t';$('hide').parentNode.hidden=md==='l';$('rcw').hidden=md!=='t';$('rcn').hidden=md!=='t'||pn||!!cmp;
-  $('mh').textContent=!ep?'':{l:'放著聽，會自動接下一集。可以鎖屏。',s:'慢半秒跟著說，聲音不會停。',t:`輪到 ${role()==='*'?'每一句':role()} 時會停下來，你先說，再聽原句。`}[md];
+  document.querySelectorAll('[data-md]').forEach(b=>{b.setAttribute('aria-checked',ep&&b.dataset.md===md);b.disabled=!ep});$('tgs').hidden=!ep||pn||!!cmp;$('mh').hidden=pn||!!cmp;$('lp').hidden=md==='t';$('hide').parentNode.hidden=false;$('rcw').hidden=md!=='t';$('rcn').hidden=md!=='t'||pn||!!cmp;
+  $('mh').textContent=!ep?'':{l:sh.hide?'只看中文，慢半秒跟著說（shadowing）。':'放著聽，會自動接下一集，可以鎖屏。想跟著說就勾「藏英文」。',t:`輪到 ${role()==='*'?'每一句':role()} 時會停下來，你先說，再聽原句。`}[md];
   $('subs').hidden=!!cmp;$('cmp').hidden=!cmp}
 $('stb').onclick=()=>{pn=!pn;pnUi()};
 $('mds').onclick=e=>{const b=e.target.closest('[data-md]');if(b&&b.dataset.md!==md)setMd(b.dataset.md)};
@@ -329,7 +329,7 @@ function setSh(m){const pl=!!wait||!!me||!!cmp;endWait(false);if(pl)play();loopI
 function shUi(){const x=list[idx];pnUi();$('hide').checked=sh.hide;if(!x||x.k!=='ep')return;const r=role();$('role').innerHTML=[...roles(x.e),'*'].map(w=>`<button role="radio" data-r="${w}" aria-checked="${w===r}">${w==='*'?'每個人':w}</button>`).join('')}
 async function awake(){try{if(md!=='l'&&!lock&&!document.hidden){lock=await navigator.wakeLock.request('screen');lock.addEventListener('release',()=>lock=null)}else if(md==='l'&&lock)await lock.release()}catch(e){}}
 $('role').onclick=e=>{const b=e.target.closest('[data-r]');if(b){const pl=!!wait||!!me;endWait(false);if(pl)play();sh.role=b.dataset.r;store.set('role',sh.role);done=-1;reveal=-1;shUi();draw()}};
-$('hide').onchange=()=>{sh.hide=$('hide').checked;store.set('hide',sh.hide);draw()};
+$('hide').onchange=()=>{sh.hide=$('hide').checked;store.set('hide',sh.hide);draw();pnUi()};
 
 /* ---- did the next part start on time while the screen was off? ---- */
 let log=store.get('log',[]),trans=null,due=0,hid=[];
@@ -341,7 +341,7 @@ const mark=()=>{if(!a.paused&&!loading&&isFinite(a.duration))due=Date.now()+(a.d
 a.addEventListener('timeupdate',()=>{if(loading)return;heardTime();if(slpCheck())return;mark();if(stopAt!==null&&a.currentTime>=stopAt){stopAt=null;a.pause();if(cmp){cmpUi('wait');ui()}}const y=list[idx];if(y&&y.k==='sr'&&seekTo===null&&!srWait){if(y.t.g&&!y.gap&&!document.hidden&&!a.paused&&a.currentTime>=y.t.g&&a.currentTime<y.t.r+.3){y.gap=true;a.pause();srGap=setTimeout(gapEnd,5000);tick();ui();return}
     if(a.currentTime>=y.t.z)return srEnd()}
   const L=loopI!==null&&y&&y.k==='ep'&&!on()?T(y).lines[loopI]:null;if(L&&a.currentTime>=L.e+.04)a.currentTime=L.s;tick()});
-a.addEventListener('ended',()=>{if(loading)return;const x=list[idx];if(x.k==='ep'){setHeard(x.e.n,true);if(md!=='l'){a.currentTime=0;done=-1;reveal=-1;draw();$('note').textContent=md==='s'?'這集跟完了。再跟一次，或換成「說」。':'這集說完了。再練一次，或按下一段。';return}leave(x)}
+a.addEventListener('ended',()=>{if(loading)return;const x=list[idx];if(x.k==='ep'){setHeard(x.e.n,true);if(md!=='l'){a.currentTime=0;done=-1;reveal=-1;draw();$('note').textContent='這集說完了。再練一次，或按下一段。';return}leave(x)}
   trans={due:due||Date.now()};go(idx+1)});
 a.addEventListener('playing',()=>{if(loading)return;mark();if(trans){const late=(Date.now()-trans.due)/1000;add(late<5,late)}ui()});
 function add(ok,late){if(log.length>=60)log.shift();log.push({ok,late:Math.max(0,late),lock:hiddenAt(trans.due),to:name(list[idx]),err:trans.err||''});trans=null;saveLog()}
@@ -362,7 +362,7 @@ try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
 /* ---- drawing ---- */
 let cur=-1,zhOn=store.get('zh',true);
 const hl=l=>{let h=esc(l.en);for(const m of l.m||[])h=h.replace(esc(m),'<mark>$&</mark>');return h};
-const covered=(x,l,i)=>x.k!=='ep'?(l.why||l.fv)&&i>cur:sh.hide&&!!l.who&&(md==='s'||on()&&mine(l)&&reveal!==i);
+const covered=(x,l,i)=>x.k!=='ep'?(l.why||l.fv)&&i>cur:sh.hide&&!!l.who&&(md==='l'||on()&&mine(l)&&reveal!==i);
 function refresh(){srUi();favUi();srcUi();orderUi();epsUi();setRate();dlUi()}
 function draw(){const x=list[idx];if(!x)return;$('now').hidden=$('bar').hidden=false;$('emp').hidden=true;$('note').textContent='';const t=T(x),sr=x.k==='sr';$('chs').hidden=sr;$('gram').hidden=sr;$('srx').hidden=!sr;$('mini').textContent=name(x);pnUi();$('bk').textContent=sr?'沒想出來':'倒退 10 秒';$('nx').textContent=sr?'想出來了':'下一段';
   $('ti').textContent=name(x);$('gr').textContent=x.k==='ep'?`${LV[lvl(x.e)]}｜${x.e.scene}｜這集注意：${x.e.grammar}`:sr?(x.t.lines.at(-1).fv?'收藏｜':'')+`第 ${x.e.n} 集 ${x.e.zh}`+(x.tries?'｜再試一次':''):'聽到中文後，先在心裡講出英文';
