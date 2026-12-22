@@ -109,7 +109,7 @@ body:not([data-v=play]) #bt button{min-height:44px}
 <nav id="nav"><button data-v="home"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>今天</button><button data-v="play"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg>播放</button><button data-v="eps"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>集數</button><button data-v="more"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="4"/></svg>更多<i id="dot" hidden></i></button></nav></div>
 <audio id="a" playsinline preload="auto"></audio><audio id="me" playsinline></audio>
 <script>
-const VER='0.8.1',$=i=>document.getElementById(i),a=$('a');
+const VER='0.8.2',$=i=>document.getElementById(i),a=$('a');
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const mm=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -388,10 +388,17 @@ function epsUi(){const x=list[idx],p=$('eps').scrollTop;$('eps').innerHTML=flt()
 function setHeard(n,v){v?heard.add(n):heard.delete(n);store.set('heard',[...heard]);epsUi();orderUi();srUi()}
 a.addEventListener('pause',()=>{tickAt=0;saveStat();ui()});
 $('subs').onclick=e=>{const b=e.target.closest('.ln');if(!b||loading)return;const v=e.target.closest('.fv');if(v){const on=setFav(fid(list[idx].e.n,+b.dataset.i));v.textContent=on?'★':'☆';v.setAttribute('aria-pressed',on);return}if(loopI!==null)loopI=+b.dataset.i;clearTimeout(srGap);srGap=null;srWait=false;endWait(false);done=-1;reveal=-1;a.currentTime=T(list[idx]).lines[b.dataset.i].s;play()};
-$('gl').onclick=e=>{const b=e.target.closest('[data-e]');if(!b)return;const ep=D.find(x=>x.n==b.dataset.e),l=ep.rv.lines[b.dataset.i];const i=list.findIndex(x=>x.e===ep&&x.k==='rv');trans=null;if(i!==idx)go(i);
+$('gl').onclick=e=>{const b=e.target.closest('[data-e]');if(!b)return;const ep=D.find(x=>x.n==b.dataset.e),l=ep.rv.lines[b.dataset.i],x=list[idx],k=t=>t.toLowerCase().replace(/[^a-z']/g,'');
+  const j=x&&x.k==='ep'&&x.e===ep?ep.ep.lines.findIndex(y=>k(y.en).includes(k(l.en))):-1;
+  if(j>0){const y=ep.ep.lines[j];endWait(false);done=j;a.currentTime=y.s;stopAt=y.e+.2;play();return}
+  const i=list.findIndex(x=>x.e===ep&&x.k==='rv');trans=null;if(i!==idx)go(i);
   const f=()=>{if(loading)return a.addEventListener('loadedmetadata',f,{once:true});a.currentTime=l.s;stopAt=l.e+.2;play()};a.readyState&&!loading?f():a.addEventListener('loadedmetadata',f,{once:true})};
 $('pp').onclick=()=>cmp?(me&&(me=null,M.pause()),cmpGo()):me?mineEnd():srGap?gapEnd():srWait?(srWait=false,list[idx].gap=false,a.currentTime=list[idx].t.a,play()):wait?endWait(true):loading?0:a.paused?play():a.pause();$('bk').onclick=back;$('nx').onclick=next;
-$('sk').oninput=()=>{seeking=true};$('sk').onchange=()=>{endWait(false);done=-1;if(isFinite(a.duration)){const x=list[idx];srWait=false;a.currentTime=x&&x.k==='sr'?x.t.a+$('sk').value*(x.t.z-x.t.a-.3):$('sk').value*a.duration}seeking=false};
+/* iPhone sometimes sends no "change" after a drag, so a drag also ends on release or after a short pause */
+let skT=0;function skEnd(){if(!seeking)return;clearTimeout(skT);seeking=false;endWait(false);done=-1;const x=list[idx];if(!x)return;srWait=false;
+  if(x.k==='sr')a.currentTime=x.t.a+$('sk').value*(x.t.z-x.t.a-.3);else if(isFinite(a.duration))a.currentTime=$('sk').value*a.duration;tick()}
+$('sk').oninput=()=>{seeking=true;clearTimeout(skT);skT=setTimeout(skEnd,1200)};$('sk').onchange=skEnd;
+for(const k of['pointerup','pointercancel','touchend','touchcancel','mouseup'])$('sk').addEventListener(k,()=>setTimeout(skEnd,50));
 $('full').onclick=()=>{if(md!=='l')setMd('l');start();show('play')};$('ord').onclick=e=>{const b=e.target.closest('[data-o]');if(b&&b.dataset.o!==order){order=b.dataset.o;store.set('order',order);replan()}};
 $('lvs').onclick=e=>{const b=e.target.closest('[data-l]');if(b&&+b.dataset.l!==lv){lv=+b.dataset.l;store.set('lv',lv);replan()}};
 $('fs').onchange=()=>{fs=$('fs').value;store.set('fs',fs);replan()};$('fg').onchange=()=>{fg=$('fg').value;store.set('fg',fg);replan()};
